@@ -159,6 +159,10 @@ def redraw(arr, t):
             rr = r - y0
             if 0 <= rr < region.shape[0]:
                 region[rr][lab[rr]] = v
+    if not "".join(t["text"] if isinstance(t["text"], list) else [t["text"]]).strip():
+        full = arr.copy()                         # erase only: the game writes this label
+        full[y0:y1, x0:x1] = region
+        return full, 0
 
     font = get_font(t["font"])
     sp = t.get("sp", getattr(font, "sp", 1))

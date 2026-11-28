@@ -19,6 +19,6 @@ CALL base/cutscene/ending/victory1.txt
 CALL base/cutscene/ending/victory2.txt
 
 #(Sequence 3 -- final slide show)
-CALL addons/turkce/cutscene/ending/final.txt
+CALL turkce/cutscene/ending/final.txt
 
 #(***************************** The End ********************************)

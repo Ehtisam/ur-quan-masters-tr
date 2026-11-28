@@ -61,9 +61,8 @@ def main():
         folder = SRC / ani_rel.rsplit("/", 1)[0]
         frames = {l.split()[0] for l in (SRC / ani_rel).read_text().splitlines() if l.strip()}
         keep = [dict(t) for t in targets if (folder / t["file"]).exists() and t["file"] in frames]
-        for t in keep:                        # MegaMod writes FUEL / CREW itself over the panel
-            if t["file"] == "flagshipstatus-000.png" and t["text"] in ("YAKIT", "EKİP"):
-                t["text"] = " "
+        # FUEL / CREW: MegaMod draws its own label box over the panel, its frame stays as is
+        keep = [t for t in keep if str(t["text"]).strip()]
         keep = [t for t in keep if has_label(folder, ani_rel, t)]
         skipped = len(targets) - len(keep)
         if not keep:

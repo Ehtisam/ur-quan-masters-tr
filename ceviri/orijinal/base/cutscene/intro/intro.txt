@@ -26,9 +26,9 @@ TBC 000000
 TE TRACED
 
 #(Load font to use later)
-FONT 0 addons/turkce/fonts/starcon.fon
+FONT 0 turkce/fonts/starcon.fon
 #(Load font to use later)
-FONT 1 addons/turkce/fonts/slides.fon
+FONT 1 turkce/fonts/slides.fon
 
 #(************ Title Screen ******************************************)
 
@@ -38,7 +38,7 @@ FONT 1 addons/turkce/fonts/slides.fon
 FONT 0
 
 #(Set ANIM to draw slides from)
-ANI addons/turkce/cutscene/intro/title.ani
+ANI turkce/cutscene/intro/title.ani
 
 #(Set text fade in/out color; 0xRRGGBB)
 TFC 000000

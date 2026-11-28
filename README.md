@@ -36,7 +36,7 @@ Uydurma uzaylı kelimeleri, yıldız adları ve gemi sınıfı adları İngilizc
 - `uqm-turkce.uqm`: The Ur-Quan Masters 0.8.0 ve Steam'deki Free Stars: The Ur-Quan Masters için.
 - `mm-turkce.uqm`: UQM MegaMod 0.8.5 için.
 
-İki paket de oyunun `content\addons` klasörüne kopyalanır. MegaMod paketi kendiliğinden yüklenir. 0.8.0 ve Steam sürümünde oyunu `--addon turkce` seçeneğiyle başlatmak gerekir.
+`uqm-turkce.uqm` oyunun `content\packages` klasörüne, `mm-turkce.uqm` MegaMod'un `content\addons` klasörüne kopyalanır. İki paket de kendiliğinden yüklenir. Başlatma seçeneği ya da kısayol gerekmez.
 
 Ayrıntılı anlatım: [KURULUM.md](KURULUM.md)
 
@@ -50,9 +50,11 @@ Ayrıntılı anlatım: [KURULUM.md](KURULUM.md)
 
 ## Nasıl çalışır
 
-The Ur-Quan Masters, eklenti paketlerini (`.uqm` uzantılı zip dosyaları) `content\addons` klasöründen okur. Bir eklenti, kaynak haritası (`.rmp`) aracılığıyla oyunun metin, yazı tipi ve resim kaynaklarını kendi dosyalarıyla değiştirebilir.
+The Ur-Quan Masters, içeriğini `.uqm` uzantılı zip paketlerinden okur. Bir paket, kaynak haritası (`.rmp`) aracılığıyla oyunun metin, yazı tipi ve resim kaynaklarını kendi dosyalarıyla değiştirebilir.
 
-Yama da böyle bir eklentidir. Oyunun dosyalarına dokunmaz. Paket silindiğinde oyun İngilizceye döner.
+Yama da böyle bir pakettir. Oyunun dosyalarına dokunmaz. Paket silindiğinde oyun İngilizceye döner.
+
+Oyun `content\packages` klasöründeki her paketi açılışta yükler ve kaynak haritalarını ad sırasıyla okur. Yamanın haritası `zz-turkce.rmp` adını taşır. Bu ad sayesinde oyunun kendi haritasından sonra okunur. 3DO ses paketi bundan sonra yüklenir ve konuşmaları kendi İngilizce metinlerine bağlar. Bu yüzden yama, ses paketinin klasörüne de ikinci bir harita koyar. Oyun ses paketini yüklerken bu haritayı da okur ve konuşmalar sesli modda da Türkçe kalır.
 
 Oyunun yazı tiplerinde Türkçe harf yoktur. Yama, her yazı tipine `ç ğ ı İ ö ş ü` harflerini aynı yazı tipinin kendi harflerinden türeterek ekler. MegaMod'un HD yazı tiplerinde noktalar `i` harfinden, çengeller virgülden alınır.
 

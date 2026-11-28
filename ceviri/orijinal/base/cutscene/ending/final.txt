@@ -25,7 +25,7 @@ MUSIC base/cutscene/ending/victoryf.mod
 #(************* Slides *********************************************)
 
 #(Set font to use)
-FONT 0 addons/turkce/fonts/slides.fon
+FONT 0 turkce/fonts/slides.fon
 
 #(Set ANIM to draw slides from)
 ANI base/cutscene/ending/ending.ani

@@ -11,20 +11,16 @@ Paketleri [Releases](https://github.com/Ehtisam/ur-quan-masters-tr/releases) say
 ## The Ur-Quan Masters 0.8.0
 
 1. Oyunu kurarken 3DO ses paketini (3DO Voice) de seç. Yama, sesli konuşmaların metnine göre hazırlandı.
-2. `uqm-turkce.uqm` dosyasını oyun klasöründeki `content\addons` klasörüne kopyala.
-3. Oyunu `--addon turkce` seçeneğiyle başlat. Bunun için masaüstüne oyunun bir kısayolunu oluştur, kısayola sağ tıkla ve Özellikler'i aç. Hedef satırının sonuna bir boşluk bırakıp `--addon turkce` ekle. Oyunu `C:\Oyunlar\UQM` klasörüne kurduysan hedef şöyle görünür:
+2. `uqm-turkce.uqm` dosyasını oyun klasöründeki `content\packages` klasörüne kopyala. Oyunun kendi içerik paketi (`uqm-0.8.0-content.uqm`) de bu klasördedir.
 
-```
-"C:\Oyunlar\UQM\uqm.exe" --addon turkce
-```
-
-Oyunu bu kısayoldan açtığında menüler ve konuşmalar Türkçe görünür. Kısayol olmadan açtığında oyun İngilizce açılır.
+Başka bir ayar gerekmez. Oyun bu klasördeki paketleri kendiliğinden yükler.
 
 ## Free Stars: The Ur-Quan Masters (Steam)
 
 1. Steam kitaplığında oyuna sağ tıkla, Yönet > Yerel dosyalara göz at'ı seç.
-2. Açılan klasördeki `content\addons` klasörüne `uqm-turkce.uqm` dosyasını kopyala. `addons` klasörü yoksa oluştur.
-3. Oyuna sağ tıkla, Özellikler > Genel > Başlatma Seçenekleri kutusuna `--addon turkce` yaz.
+2. Açılan klasördeki `content\packages` klasörüne `uqm-turkce.uqm` dosyasını kopyala.
+
+Başka bir ayar gerekmez. Oyunu Steam'den her zamanki gibi başlat.
 
 Steam sürümü oyunun 0.8.0 sürümüne dayanır. Yama bu sürümde henüz denenmedi.
 
@@ -37,9 +33,19 @@ Başka bir ayar gerekmez. MegaMod paketi kendiliğinden yükler. Orijinal görü
 
 HD mod için MegaMod'un HD içerik paketi (`mm-0.8.5-hd-content.uqm`) de `content\addons` klasöründe olmalıdır. Kurulum programı onu oraya koyar.
 
+## 1.0 sürümünden geçiş
+
+1.0 sürümünde 0.8.0 ve Steam paketi `content\addons` klasörüne konuyordu ve oyun `--addon turkce` seçeneğiyle başlatılıyordu. 1.1 sürümünde bunlara gerek kalmadı.
+
+1. Eski `uqm-turkce.uqm` dosyasını `content\addons` klasöründen sil.
+2. Yeni dosyayı `content\packages` klasörüne kopyala.
+3. Kısayola ya da Steam'in başlatma seçeneklerine eklediğin `--addon turkce` yazısını kaldır.
+
+MegaMod paketinin yeri değişmedi.
+
 ## Kaldırma
 
-Paketi `content\addons` klasöründen sil. 0.8.0 ve Steam sürümünde `--addon turkce` seçeneğini de kaldır. Yama oyunun kendi dosyalarına dokunmaz.
+0.8.0 ve Steam sürümünde `uqm-turkce.uqm` dosyasını `content\packages` klasöründen sil. MegaMod'da `mm-turkce.uqm` dosyasını `content\addons` klasöründen sil. Yama oyunun kendi dosyalarına dokunmaz.
 
 ## Kayıtlar
 

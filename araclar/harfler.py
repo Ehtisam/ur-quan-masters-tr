@@ -239,13 +239,33 @@ MARKS = {"dots": add_dots, "dot": add_dot, "breve": add_breve,
          "cedilla": add_cedilla, "dotless": make_dotless}
 
 
+def load(path):
+    """Glyph as RGBA where alpha is the ink. Fonts without an alpha channel
+    (slides: RGB, pt13/17/45: L) are white ink on black; their brightness
+    becomes the alpha. Returns (image, original mode or None)."""
+    im = Image.open(path)
+    if im.mode in ("RGB", "L"):
+        lum = im.convert("L")
+        return Image.merge("RGBA", (lum, lum, lum, lum)), im.mode
+    return im.convert("RGBA"), None
+
+
+def store(im, mode, path):
+    """Save in the base glyph's own kind of PNG."""
+    if mode:
+        black = Image.new("RGBA", im.size, (0, 0, 0, 255))
+        Image.alpha_composite(black, im).convert(mode).save(path)
+    else:
+        im.save(path)
+
+
 def build_font(font_dir):
     global FONT_TOP
     tops = []
     for g in font_dir.glob("*.png"):
         if not 0x21 <= int(g.stem, 16) <= 0x7E:   # odd symbols such as the infinity sign sit higher
             continue
-        r = rows_with_ink(Image.open(g).convert("RGBA"))
+        r = rows_with_ink(load(g)[0])
         if r:
             tops.append(r[0])
     FONT_TOP = min(tops) if tops else 0
@@ -258,14 +278,14 @@ def build_font(font_dir):
         base_file = font_dir / name(ord(base))
         if not base_file.exists() or (out_dir / name(cp)).exists():
             continue
-        im = Image.open(base_file).convert("RGBA")
+        im, mode = load(base_file)
         if not rows_with_ink(im):
             continue
         ok = MARKS[mark](im)
         if not ok:
             skipped.append(chr(cp))
-            im = Image.open(base_file).convert("RGBA")  # plain copy is better than nothing
-        im.save(out_dir / name(cp))
+            im, mode = load(base_file)               # plain copy is better than nothing
+        store(im, mode, out_dir / name(cp))
         made.append(chr(cp))
     return made, skipped
 

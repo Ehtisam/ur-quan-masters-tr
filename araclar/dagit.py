@@ -24,15 +24,15 @@ def fix_paths(lines):
     out = []
     for line in lines:
         if line.startswith("FONT ") and "base/fonts/" in line:
-            line = line.replace("base/fonts/", "addons/turkce/fonts/")
+            line = line.replace("base/fonts/", "turkce/fonts/")
         if line.startswith("ANI base/"):           # title card redrawn in Turkish
             rel = line[len("ANI base/"):]
             if (TR_BASE / rel).exists():
-                line = "ANI addons/turkce/" + rel
+                line = "ANI turkce/" + rel
         if line.startswith("CALL base/"):
             rel = line[len("CALL base/"):]
             if (TR_BASE / rel).exists():
-                line = "CALL addons/turkce/" + rel
+                line = "CALL turkce/" + rel
         out.append(line)
     return out
 

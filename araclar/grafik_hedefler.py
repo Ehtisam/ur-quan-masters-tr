@@ -33,14 +33,16 @@ TARGETS = {
       + [dict(COMBAT_INNER, file=f"playmenu-{i:03d}.png", text="SİBORG", bottom=8) for i in (32, 33, 34)],
 }
 
-# flagship status panel: CAPTAIN (one colour), FUEL and CREW (colour changes per row)
+# flagship status panel: CAPTAIN (one colour), FUEL and CREW (colour changes per row).
+# The game writes FUEL and CREW itself (game strings) on top of the picture, so
+# those two labels are only erased; a redrawn word would show twice.
 TARGETS["base/ui/flagshipstatus.ani"] = [
     dict(file="flagshipstatus-000.png", text="KAPTAN", font="@durum", erase=[242], core=242,
          box=(2, 2, 61, 13), bottom=5, bg=183),
-    dict(file="flagshipstatus-000.png", text="YAKIT", font="@durum",
+    dict(file="flagshipstatus-000.png", text=" ", font="@durum",
          erase=[142, 174, 206, 238, 253], core=142, box=(4, 31, 58, 36), bottom=4, bg=22,
          core_rows={31: 142, 32: 174, 33: 206, 34: 238, 35: 253}),
-    dict(file="flagshipstatus-000.png", text="EKİP", font="@durum",
+    dict(file="flagshipstatus-000.png", text=" ", font="@durum",
          erase=[100, 179, 145, 243, 177], core=100, box=(18, 110, 44, 115), bottom=4, bg=22,
          core_rows={110: 100, 111: 179, 112: 145, 113: 243, 114: 177}),
 ]
