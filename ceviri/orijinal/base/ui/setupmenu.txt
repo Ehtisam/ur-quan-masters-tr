@@ -237,7 +237,7 @@ Kademeli
 Akıcı
 
 #(CAT_13_OPT_0_DESC)
-Çatışmada üç yakınlaştırma seviyesi arasında geçiş yapar.
+Çatışmada üç yakınlaştırma düzeyi arasında geçiş yapar.
 PC çatışmasına benzer.
 
 #(CAT_13_OPT_1_DESC)

@@ -27,4 +27,17 @@ FIXES = [
      '<% comm.swapIfSeeded("", " takımyıldızı yakınında") %>'),
     # In-game test (2026-11-28): the status panel label did not fit; same word as the panel picture
     ("#(CREW)\nMÜRETTEBAT\n", "#(CREW)\nEKİP\n"),
+    # Box-width check (araclar/sigma.py, 2026-11-28): wider than the box the game draws them in
+    ("#(1 DataPlate)\n1 Veri Plakası\n", "#(1 DataPlate)\nVeri Plakası 1\n"),   # device list, 40 px per line
+    ("#(2 DataPlate)\n2 Veri Plakası\n", "#(2 DataPlate)\nVeri Plakası 2\n"),
+    ("#(3 DataPlate)\n3 Veri Plakası\n", "#(3 DataPlate)\nVeri Plakası 3\n"),
+    ("#(Fuel Use:)\nYakıt Tüketimi:\n", "#(Fuel Use:)\nİniş yakıtı:\n"),       # 60 px status box
+    ("#(spread:)\nyayılım:\n", "#(spread:)\ndağılım:\n"),                     # right-aligned at x 41
+    ("#(crew)\nmürettebat\n", "#(crew)\nekip\n"),                             # PC menu, 54 px
+    ("#(LANDER)\n|1|İNİŞ ARACI\n", "#(LANDER)\n|1|İNİŞ\n"),                   # save screen label, 69 px
+    # sis.c DrawSaveInfo copies these into byte buffers: TempExt[12], TempNom[10] (with + or -)
+    ("#(Extended)\n | Genişletilmiş\n", "#(Extended)\n | Geniş\n"),
+    ("#(Nomad)\n | Göçebe\n", "#(Nomad)\n | Göç\n"),
+    ("Çatışmada üç yakınlaştırma seviyesi arasında geçiş yapar.",            # settings help, screen width
+     "Çatışmada üç yakınlaştırma düzeyi arasında geçiş yapar."),
 ]

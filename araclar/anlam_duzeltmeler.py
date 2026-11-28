@@ -1274,4 +1274,17 @@ FIXES = [
     (LA, 381, 'O UKALA UZAYLI TEKNOLOJİSİ UZMANLARINDAN', 'O İNEK KSENOTEKNİSYENLERDEN'),
     # In-game test (2026-11-28): quit question overflowed its box (English 'Really Quit?' is 12 characters)
     (GS, 1858, 'Gerçekten çıkılsın mı?', 'Çıkılsın mı?'),
+    # Box-width check (araclar/sigma.py, 2026-11-28): strings wider than the box the game draws them in
+    # device list: the name is split at the first space and each half has about 40 px
+    (GS, 594, '1 Veri Plakası', 'Veri Plakası 1'),
+    (GS, 598, '2 Veri Plakası', 'Veri Plakası 2'),
+    (GS, 602, '3 Veri Plakası', 'Veri Plakası 3'),
+    # landing fuel in the 60 px status box ("Fuel Use:" + amount)
+    (GS, 1762, 'Yakıt Tüketimi:', 'İniş yakıtı:'),
+    # flagship stats: left label is right-aligned at x 40 (MegaMod: 41)
+    (GS, 1898, 'yayılım:', 'dağılım:'),
+    # PC menu item "crew(cost)" in a 54 px box; same word as the status panel in MegaMod
+    (GS, 2122, 'mürettebat', 'ekip'),
+    # settings help line wider than the screen
+    ("orijinal/base/ui/setupmenu.txt", 240, 'yakınlaştırma seviyesi arasında', 'yakınlaştırma düzeyi arasında'),
 ]

@@ -45,7 +45,7 @@ Ayrıntılı anlatım: [KURULUM.md](KURULUM.md)
 - Seslendirme İngilizcedir. Konuşmalar Türkçe altyazıyla görünür.
 - Klavye tuş adları, kumanda etiketleri, oyun logoları ve tersanedeki ırk ve gemi adları İngilizce kalır.
 - MegaMod'un rastgele yıldız haritası modunda (StarSeed) birkaç renk adı İngilizce çıkar. Bu adlar MegaMod'un kendi kodunda yazılıdır ve yamayla değişmez.
-- Türkçe kelimeler İngilizcedekilerden uzun olduğu için birkaç kısa yazı kutusuna sığmayabilir. Bu oynanışı etkilemez.
+- Menü ve arayüz yazıları, oyunun kaynak kodundaki kutu genişliklerine göre piksel piksel ölçüldü (`araclar/sigma.py`). Ölçülmeyen bir yerde yine de taşan bir yazı kalmış olabilir. Bu oynanışı etkilemez.
 - Steam sürümünde henüz denenmedi. Steam sürümü oyunun 0.8.0 sürümüne dayandığı için aynı paketin çalışması beklenir.
 
 ## Nasıl çalışır

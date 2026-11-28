@@ -591,15 +591,15 @@ Burvix Vericisi
 
 
 #(1 DataPlate)
-1 Veri Plakası
+Veri Plakası 1
 
 
 #(2 DataPlate)
-2 Veri Plakası
+Veri Plakası 2
 
 
 #(3 DataPlate)
-3 Veri Plakası
+Veri Plakası 3
 
 
 #(Taalo Shield)
@@ -1759,7 +1759,7 @@ Yakıt:
 
 
 #(Fuel Use:)
-Yakıt Tüketimi:
+İniş yakıtı:
 
 
 #(Enter name) -- NAMING_STRING_BASE
@@ -1895,7 +1895,7 @@ burun:
 
 
 #(spread:)
-yayılım:
+dağılım:
 
 
 #(side:)
@@ -2119,7 +2119,7 @@ geri
 
 
 #(crew)
-mürettebat
+ekip
 
 
 #(game)
