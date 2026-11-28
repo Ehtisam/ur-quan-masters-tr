@@ -1,0 +1,679 @@
+#(HELLO_BEFORE_AMBUSH_1)	syreen-000.ogg
+Kimliği belirsiz uzay gemisi, dikkat!
+Uyarıldınız! Bu köle dünya ve sakinleri Ur-Quan'lara aittir.
+Ben köle gezegen Gaia'nın Yıldız Üssü Komutanı Talana.
+Geminiz standart Hiyerarşi kimlik sinyallerine yanıt vermiyor.
+Bu nedenle Bağımsız olarak sınıflandırıldınız ve... NE?!
+Ekranımdaki görüntü doğru mu?!
+O gemiye komuta eden bir insan mı?
+Kimsiniz siz?
+
+#(HELLO_BEFORE_AMBUSH_2)	syreen-001.ogg
+Tekrar merhaba, hoş İnsan.
+Seni yeniden selamlamak içimi ısıtıyor.
+
+#(HELLO_BEFORE_AMBUSH_3)	syreen-002.ogg
+Tekrar hoş geldin, Dünyalı.
+Bizden ne diliyorsun?
+
+#(HELLO_BEFORE_AMBUSH_4)	syreen-003.ogg
+Evet, Kaptan?
+
+#(we_are_vice_squad)
+Biz Ahlak Polisiyiz. O kıyafetin hesabını verin... Derhal!
+
+#(OK_VICE)	syreen-004.ogg
+Ha? NE saçmalıyorsun sen?
+Bu bir Syreen Komutanının üniforması.
+Bu yıldız üssünün iklimi sabit 22 santigrat derecede tutuluyor.
+Burada ne giymemizi bekliyordun... parka mı?
+
+#(we_are_the_one_for_you_baby)
+Senin için doğru kişi benim, bebeğim!
+
+#(MAYBE_CAPTAIN)	syreen-005.ogg
+Ah, evet... İnsanların o ince sosyal zarafetini neredeyse unutmuştum.
+Görgü kuralları hiçbir zaman Dünyalıların güçlü yanı olmamıştı, değil mi?
+Türünüzün inkar edilemez cazibesi... başka yerlerde yatıyor.
+
+#(we_are_vindicator0)
+Ben Kaptan 
+
+#(we_are_vindicator1)
+, amiral gemisi 
+
+#(we_are_vindicator2)
+ komutanı.
+
+#(WELCOME_VINDICATOR0)	syreen-006.ogg
+Merhaba Kaptan 
+
+#(WELCOME_VINDICATOR1)
+, yıldız gemisi 
+
+#(WELCOME_VINDICATOR2)
+ komutanı.
+
+#(we_are_impressed)
+Biz... biz.. fazlasıyla etkilendik!
+
+#(SO_AM_I_CAPTAIN)	syreen-007.ogg
+Ben de öyle, Kaptan. Ben de öyle.
+Dünyalılar o kadar... o kadar... dünyevi ki!
+
+#(HOW_CAN_YOU_BE_HERE)	syreen-008.ogg
+Ama soruma tam olarak cevap vermedin.
+Neden buradasın? Nereden geliyorsun?
+Dünya'nın üzerindeki köle kalkanı kaldırıldı mı?
+Ur-Quan'lar nihayet yenilgiye uğratıldı mı?
+Kısacası, Kaptan... bizden ne istiyorsun?
+
+#(we_here_to_help)
+Sizi Ur-Quan köleliğinden kurtarmaya geldik!
+
+#(NO_NEED_HELP)	syreen-009.ogg
+Bak dostum, teklifini takdir ediyorum ama yardımını istemiyoruz.
+Neden mi? Sana nedenini söyleyeyim
+çünkü Ur-Quan'ları kışkırtacak hiçbir şey yapmayacağız. Nedeni bu.
+Kölelikten hoşlanmıyor olabiliriz ama elimizdeki diğer seçeneklerden katbekat iyi.
+Altımızda güzel bir dünya var... belki bir Syra değil ama en azından bir yuva.
+Bu, Savaştan önce... Ur-Quan'lar efendimiz olmadan önce sahip olduklarımızdan çok daha fazlası.
+
+#(we_need_help)
+Dürüst olmak gerekirse, Ur-Quan'ları yok etmek için yardımınıza ihtiyacımız var.
+
+#(CANT_GIVE_HELP)	syreen-010.ogg
+Bak Kaptan... senden hoşlandım... çekilmez bir insan olsan da... senden hoşlandım.
+Başka bir zamanda iyi dost olabilirdik... belki daha fazlası
+ama bu bir hayal ve benim işim gerçeklerle ilgilenmek.
+Burada kurduğumuz düzeni tehlikeye atacak hiçbir şey yapmayacağız.
+Yeni yuvamız Gaia'yı kaybetme riskini göze alamayacak kadar çok yol katettik... çok şey kaybettik.
+Bana yargılayıcı gözlerle bakma, Kaptan... neler yaşadığımızı bilmiyorsun.
+
+#(i_need_you)
+Hey, bebeğim... benim ihtiyacım olan sensin!
+
+#(OK_NEED)	syreen-011.ogg
+Bak. İnsan. Şunu kafana sok.
+Başka şartlar altında bu maskaralıkların ilgimi çekebilirdi, aslında oldukça sevimlisin
+ama burada ciddi bir durumla karşı karşıyayız ve şakalaşacak vaktimiz yok.
+Bizim hayatımız tehlikede, senin hayatın da öyle. Ur-Quan'lar burada olduğunu öğrenirse
+bize ne yaparlar bilmiyorum... sana ne yapacaklarını ise düşünemiyorum bile!
+Şimdi ciddileş... lütfen.
+
+#(i_need_touch_o_vision)
+Şu an tek ihtiyacım olan şey bir Dokunmatik-Vizyon.
+
+#(TOUCH_O_VISION)	syreen-012.ogg
+Bak. İnsan. Şunu kafana sok.
+Başka şartlar altında bu maskaralıkların ilgimi çekebilirdi, aslında oldukça sevimlisin
+ama burada ciddi bir durumla karşı karşıyayız ve şakalaşacak vaktimiz yok.
+Bizim hayatımız tehlikede, senin hayatın da öyle. Ur-Quan'lar burada olduğunu öğrenirse
+bize ne yaparlar bilmiyorum... sana ne yapacaklarını ise düşünemiyorum bile!
+Şimdi ciddileş... lütfen.
+
+#(know_about_deep_children)
+Talana, `Derin Çocuklar' diye bir şey duydun mu hiç?
+
+#(WHAT_ABOUT_DEEP_CHILDREN)	syreen-013.ogg
+Evet, sanırım. Bir şekilde Mycon dininin bir parçası değiller mi?
+Savaştan kalma Mycon HiperDalga yayınlarının kayıtları var elimizde... bayağı tuhaf şeyler.
+Mycon'lar öylece.. geveleyip duruyordu, söylediklerinden pek bir anlam çıkmıyordu.
+`Derin Çocuklar'dan ve `Işık Mızrakları'ndan çok bahsediyorlardı,
+ama ne hakkında konuştuklarını hiç anlayamamıştık.
+
+#(mycons_involved)
+Mycon Derin Çocuklarının gezegen kabuklarını parçaladığını söylesem... tıpkı Syra'nız gibi?
+
+#(WHAT_PROOF)	syreen-014.ogg
+Ne?! Sen ne dedin?!
+İnsan, şaka yapmıyor olsan iyi edersin. Syra, Dünya mizahına konu edilecek bir mesele değil.
+Şimdi ne demek istiyorsun gezegen kabuklarını parçalamakla? Nasıl?
+Syra'nın başına gelen BUYDU, evet, ama biz bunun doğal bir afet... bir meteor olduğunu sanıyorduk.
+Bunun başka bir şey... bu Derin Çocuklar olduğuna dair kanıtın var mı?
+
+#(have_no_proof)
+HENÜZ kanıtım yok ama dünyanızı Mycon'ların yok ettiğinden eminim.
+
+#(NEED_PROOF)	syreen-015.ogg
+Kaptan, söylediklerin doğruysa bu dünyamı altüst eder.
+Her bir Syreen'in kaybettiğimiz şeyi... Syra'yı... Cennetimizi her hatırladığında
+hayatının her günü hissettiği o acının eşini sen bilemezsin.
+Syra'nın yıkımından Mycon'ların ya da herhangi bir uzaylı ırkın sorumlu olabileceği fikri bile
+içimi KAVURUCU BİR ÖFKEYLE dolduruyor!
+Eğer bu doğruysa, faillerden intikamımızı alana dek buradaki hiçbirimize huzur yok demektir.
+Bu yıldız üssünden ayrılmanın bir yolunu bulur, yıldız gemilerimizi tespit eder ve o şeytani canavarları avlardık!
+Kaptan, söylediklerine dair kanıt toplarsan bize DERHAL haber vermelisin.
+Ama o zamana dek... bu konuyu bir daha açma. Fazlasıyla acı veriyor.
+
+#(have_proof)
+Talana. Dünyanız Syra'yı Mycon Derin Çocuklarının yok ettiğine dair kanıt getirdim.
+
+#(SEE_PROOF)	syreen-016.ogg
+Göster şu kanıtı bana, Kaptan!
+
+#(look_at_egg_sacks)
+Şu mantar yumurta keselerine bak. Bunları parçalanmış bir dünyadaki kabuk yarığının yakınında bulduk.
+
+#(HORRIBLE_TRUTH)	syreen-017.ogg
+Yüce tanrılar! Bu parçalar... Syra'daki yarıkların yakınında bulduğumuz kalıntılarla BİREBİR AYNI!
+Bu parçaların organik olabileceği hiç aklımıza gelmemişti!
+Atmosfere girişten sağ çıkmışlar!... organik hiçbir şey buna dayanamaz!... tabii
+TABİİ bu amaçla genetik olarak tasarlanmışsa başka!
+VE BU YETENEĞE SAHİP OLAN TEK IRK MYCONLAR!!
+MYCONLAR SUÇLARININ BEDELİNİ AĞIR ÖDEYECEK!!!
+Mycon iblisleri galakside özgürce dolaşıp kötülük saçarken burada elimiz kolumuz bağlı oturmayacağız.
+Ur-Quan'lara karşı savaşta iş birliğimizi istiyordun. İstediğini aldın... 
+tabii önce Mycon ırkından intikamımızı almamıza yardım edersen... onları yok etmemize yardım edersen!
+
+#(what_doing_here)
+Peki Komutan Talana, burada ne yapıyorsunuz?
+
+#(OUR_NEW_WORLD)	syreen-018.ogg
+Ur-Quan'lar bizi fethettiğinde, yirmi yıldan fazla zaman önce
+Otuz Bir Numaralı Habitat'ta yaşayan genç bir kızdım henüz.
+Ablam Diani, Uzay Devriyesi'nde bir yıldız gemisi subayıydı
+Raynet'teki son savunmada yer almıştı... geri dönemedi.
+Ur-Quan'lar bizi açık uzayda yakaladığında hepimiz öleceğimizi sanmıştık
+ama sonra, bizi öldürmek yerine Ur-Quan'lar bize bir seçenek sundu:
+ya savaş kölelerinin saflarına katılacaktık ya da ana dünyamızda köle kalkanına kapatılacaktık.
+Dünya halkı gibi biz de barışı seçtik. Nadasa bırakılmış köleler olduk.
+Ur-Quan'lar ana dünyamıza dönmemizi söylediğinde, bir ana dünyamız olmadığını açıkladık.
+Ur-Quan Efendi Nine bu durumla daha önce de karşılaştıklarını söyledi
+ve eğer onlara ihtiyaçlarımızın bir listesini verirsek
+bize bir gezegen bulmak için geniş astronomi veri tabanlarını kullanacaklarını belirtti!
+Biz de onlara Syra'yı anlattık... gökyüzünün rengini... bereketli yaşam formlarını,
+toprağının ve denizlerinin verimliliğini.
+Bir saatten kısa bir süre sonra Efendi Nine'den kısa ve öz bir mesaj aldık
+bu koordinatlara ilerleyip gemilerden inecektik. Burası yeni yuvamız olacaktı.
+Ve yeni dünyamız Gaia, tarif ettiğimiz her şeye sahipti.
+Yetmiş beş yıldır bir ana gezegen arıyorduk
+ve sonunda bize bir tane veren düşmanlarımız oldu.
+Ana kıtanın açıklarındaki küçük bir adada büyüdüm ve halkımın tamamı gibi
+her günümüzü köle kalkanının o hastalıklı, kızıl parıltısı altında geçirdik.
+Ur-Quan'lar yedi yıl önce bu yıldız üssünü yenileyip mürettebat yerleştirmek için geldiklerinde
+yeni komutan olarak ben seçildim.
+
+#(what_about_war)
+Peki savaşın sonunda size ne oldu?
+
+#(ABOUT_WAR)	syreen-019.ogg
+Halkınızla ilk karşılaştığımızda, ana gezegenimiz Syra'nın ölümünden beri
+neredeyse yetmiş beş yıldır yıldızların arasında başıboş dolaşıyorduk.
+İttifakınıza katıldık, ama `katıldık' kelimesini biraz zorlama kullanıyorum, çünkü başka seçeneğimiz yoktu.
+VUX'lar yavaş Habitat konvoylarımıza baskın yapıyordu ve gidecek başka yerimiz kalmamıştı.
+Hayatta kalmak için savaştık, Kaptan. Fazlası için değil.
+Dünya'daki halkınız yenilince İttifak öylece dağılıverdi.
+Yehat'lar ve Shofixti'ler kendi yıldızlarına çekildi ve peşlerinden gelmemizi istemedi.
+Arilou'lar, o ürkütücü küçük gelincikler, öylece sıvışıp kayıplara karıştı;
+bizi yaklaşan Ur-Quan Armadası'nın tam yolunun üzerinde, gidecek hiçbir yerimiz olmadan yapayalnız bıraktılar.
+Ne yapmamız gerekiyordu? Savaşmak mı? Habitat filomuzun üçte ikisi silahsızdı!
+Çoğu ışık hızını bile aşamıyor.
+Direnirsek yok edilecektik ve bunu biliyorduk.
+Ur-Quan'lar etrafımızı sarıp sonu `Ya da Ölün!' ile biten emirler yağdırmaya başlayınca
+sözlerini ciddiye aldık. İtaat ettik.
+Karşılığında bize aşağıdaki gezegeni, Gaia'yı verdiler.
+Güzel bir dünya, Kaptan. Sana gösterebilmeyi isterdim.
+Bu yüzden beni yanlış anlama. Özgürlüğümüzü herkes kadar seviyoruz
+ama burada güzel bir hayatımız var ve onu kaybetmek istemiyoruz.
+
+#(help_us)
+Özgürlüğü seviyor ve Ur-Quan'lardan nefret ediyorsanız neden bize yardım etmiyorsunuz?
+
+#(WONT_HELP)	syreen-020.ogg
+Daha önce de söylediğim gibi Kaptan, yardım etmek isterdik
+ama Gaia'yı kaybetme riskini göze alamayız.
+Bizi bu işe dahil edecek çok daha ikna edici bir sebep bulamadığın sürece
+tek başınasın.
+
+#(what_about_history)
+Bana biraz halkınızdan ve kültürünüzden bahseder misiniz?
+
+#(BEFORE_WAR)	syreen-021.ogg
+Türlerimiz neredeyse tıpatıp aynı, sırf tesadüf olamayacak kadar yakın.
+Bedenlerimiz çok benziyor, Kaptan.
+Ha! ha! Tabii... bazı kısımlar hariç...
+Kültürel gelişimimiz de büyük ölçüde paralel.
+Siz Dünyalılar gibi biz de eski dünyamızın yerlisi olan devasa sürüngenlerden
+kendilerini korumak amacıyla bir araya gelen ilkel kabilelerden evrilerek bir toplum oluşturduk.
+İki kültürümüz arasındaki temel fark... gelişim yollarımızdaki ayrım
+sizin tarih öncenize denk gelen bir dönemde, diyelim ki MÖ 5000 civarında gerçekleşti.
+Sizin dünyanızda tarım toplulukları, daha ilkel ama aynı zamanda daha saldırgan olan göçebe çoban halklar tarafından fethedildi.
+Bu durum, yirmi birinci yüzyılın başlarına dek neredeyse tüm Dünya kültürlerine sinen
+belirli bir tür cinsel ve siyasi tahakküm yapısına yol açtı.
+Syra'da ise elimizdeki tek ilkel göçebe kabileler dağlık bölgelerimize hapsolmuştu.
+Sürü hayvanları olan Yma'lar, tarım havzalarında ve ovalarda pek varlık gösteremedi.
+İki kültür çok daha sonrasına dek birbirinden izole kaldı
+ve o noktada da çiftçilerin teknolojik üstünlüğü büyük bir çatışmanın önünü kesti.
+
+#(what_about_homeworld)
+Syra nasıl bir yerdi?
+
+#(ABOUT_HOMEWORLD)	syreen-022.ogg
+Bizim cennetimizdi, Kaptan, bizim Cennet Bahçemiz.
+Yaşam çeşitliliği ve zenginliği Syra'ya yaklaşabilen bildiğimiz tek dünya Dünya'dır.
+Yine, iki türümüz hakkındaki pek çok şey gibi dünyalarımız da birbirine çok benziyordu
+en azından siz sizinkini beton ve plastikle kaplamaya başlamadan önce.
+Syra'nın yer çekimi Dünya'nınkinden biraz daha hafifti ve bir günü yüzde elli daha uzundu.
+Bu nedenle günlük döngümüz sizinkinden farklıdır.
+Yirmi saat uyanık kalır, ardından on saati... yatay geçiririz.
+
+#(what_happened)
+Syra'ya ne oldu?
+
+#(DONT_KNOW_HOW)	syreen-023.ogg
+Bu konu bizim için çok zor, Kaptan,
+ama o hüzünlü günleri anlatmaya çalışacağım.
+Sizin güneş sisteminiz gibi bizimkinin de geniş bir kuyruklu yıldız ve asteroit kuşağı vardı.
+Büyük meteor çarpmaları nadir de olsa gezegenimizde duyulmamış şeyler değildi.
+Bu yüzden bir asteroidin atmosferimizi delip yüzeye çarpması tam bir şok yaratmadı.
+Tuhaf olan şey, diğer pek çok meteorun aksine bunun çarpma anında toz olup dağılmamasıydı.
+Kabuğu delip geçti, hatta mantoya kadar indi
+ve bir `süper yanardağ' oluşturdu.
+Çarpmanın yarattığı depremler çok şiddetliydi.
+Kalderadan pompalanan magma civar arazide büyük yıkıma yol açtı
+ama birkaç hafta içinde soğuyarak yaranın üzerinde sert bir kaya kabuğu oluşturdu.
+Birkaç ay içinde ortalığı temizlemiştik, kaldera güzelce sakinleşiyordu
+ve işler neredeyse normale dönmüştü.
+Sonra, çarpmadan bir yıldan biraz fazla bir süre sonra, Syra'nın yüzeyinde kıyamet koptu.
+Her yerde devasa kalderalar açılıyordu... sadece meteorun düştüğü yerde değil, her yerde!
+Felaketin boyutunu hayal etmek imkansız
+Erimiş lav okyanuslarına kayan koskoca şehirler
+korkunç bir patlamayla toz olan kilometrelerce genişlikteki kara parçaları
+ve zehirli gaz ile aşırı ısınmış buhar bulutları Syra'nın etrafında bir ölüm kefeni ördü.
+
+#(what_about_outfit)
+Hadi ama, bıçağı da dahil şu kıyafet biraz saçma değil mi?
+
+#(HOPE_YOU_LIKE_IT)	syreen-024.ogg
+Belki başka bir zaman, Kaptan, sana üniformamın gizli işlevlerini gösterebilirim
+bıçağı da dahil!
+
+#(where_mates)
+Türünüzün erkeklerine ne oldu?
+
+#(MATES_KILLED)	syreen-025.ogg
+Syra yok edildiğinde hayatta kalan tek kişiler yörüngedekilerdi
+ve onların çoğu da yeni kurulan, çoğunluğu kadınlardan oluşan Uzay Devriyemizin üyeleriydi.
+Gemilerinden, yörünge platformlarından ve uydu karakollarından Syra'nın ölümünü izlediler.
+Felaket başladıktan sonraki üç gün içinde Syra'nın yüzey sıcaklığı neredeyse 75 derece yükselerek
+suyun kaynama noktasının üzerine çıktı.
+Cennetimiz, Cennet Bahçemiz Syra'nın artık yok olduğu anlaşılmıştı.
+Hayatta kalanlar yıllarını yörüngede geçirdi. Yüzeye birkaç keşif görevi düzenlediler
+ve gerçekten de bir avuç sağ kalan buldular, ama asıl uğraşları yola çıkış hazırlıkları yapmaktı.
+Uzay Devriyesi, hava tutabilen her şeye derme çatma itki üniteleri taktı:
+yörünge fabrikaları, araştırma kapsülleri, hatta oteller. Filo hazır olduğunda yörüngeden ayrıldılar ve arkalarına hiç bakmadılar.
+Türümüzün kalan son nüfusu on binden azdı, içlerinde sadece beş yüz erkek vardı
+ama onlar da en iyilerimiz ve en parlaklarımızdı.
+Sonraki yetmiş beş yıl boyunca halkımız ışık altı hızda yıldızların arasında dolaştı
+kendine yeni bir yuva arayarak.
+
+#(get_lonely)
+Hiç... yalnızlık çekmiyor musunuz? Hımm?
+
+#(MAKE_OUT_ALL_RIGHT)	syreen-026.ogg
+Ha! ha! ha! Bizim için endişelenme, Kaptan!
+Biz kendi aramızda gayet iyi idare ediyoruz.
+
+#(bye)
+Hoşça kalın, Komutan Talana. Geri döneceğim.
+
+#(GOODBYE)	syreen-027.ogg
+O zamana dek, Dünyalı.
+
+#(MUST_ACT)	
+Kaptan. Mycon'ların gezegenimizi vahşice katletmesinin sırrı, halkımın çoğunun tutumunu değiştirdi.
+Mycon iblisleri galakside özgürce dolaşıp kötülük saçarken burada elimiz kolumuz bağlı oturmayacağız.
+Ur-Quan'lara karşı savaşta iş birliğimizi istemiştin. İstediğini alacaksın... ama bir şartla:
+önce Mycon ırkından intikamımızı almamıza yardım edeceksin... onları yok etmemize yardım edeceksin!
+
+#(whats_next_step)
+Tamam. Peki bizden ne yapmamızı istiyorsun?
+
+#(OPEN_VAULT)	syreen-028.ogg
+İlk adımımız hareket kabiliyeti kazanmak.
+Gemide çok yetenekli yıldız gemisi subaylarımız var ve hepsi Mycon'ların peşine düşmek için can atıyor,
+ama Penetrator yıldız gemilerimiz olmadan tamamen etkisiz durumdayız.
+Bu yüzden ilk adımımız KESİNLİKLE Uzay Devriyesi savaş filomuzu geri almak olmalı.
+Ur-Quan'ların onları yok etmediğini biliyoruz... hiçbir şeyi israf etmezler
+ama onları yabancı bir gezegenin yüzeyindeki derin bir mahzene mühürlediklerine inanıyoruz.
+
+#(where_is_it)
+Gemilerinizin nerede olduğunu biliyor musun?
+
+#(DONT_KNOW_WHERE)	syreen-029.ogg
+Hayır, onu bulmak senin işin.
+Ama onları bulmana yardımcı olacak bazı ipuçlarımız olabilir.
+Penetrator'ları mahzene uçuran subaylarımız bunu tamamen kapalı sensörlerle yaptı.
+Yön bulmak için kullanabildikleri tek şey, etraflarını saran Dreadnought filosunun varlığıydı.
+Varış noktalarına ulaşıp gemilerini o devasa mahzene indirdiklerinde
+Dreadnought'lara ışınlandılar ve dış dünyayı yalnızca saliselik bir anlığına görebildiler.
+Anlayabildikleri kadarıyla güneş ya kırmızı ya da turuncuydu. Yolculuk süresi hesaplarına göre
+gidebilecekleri en uzak mesafe yaklaşık 200 Hiperuzay mesafe birimi.
+
+#(been_there)
+Oraya daha önce gittim. Mahzen Epsilon Camelopardalis I'in uydusunda ama açamadım.
+
+#(GREAT)	syreen-030.ogg
+Harika! O zaman iş neredeyse tamamlanmış sayılır!
+
+#(GIVE_SHUTTLE)	syreen-031.ogg
+Kaptan! En yetenekli subaylarımızdan oluşan küçük bir ekip topladık.
+Onları kendi küçük mekikleriyle senin gemine göndereceğiz.
+Verimlilik açısından subaylarımızı senin mürettebatından uzak tutmamızın daha iyi olacağını düşünüyoruz
+en azından görev sona erene kadar.
+Mahzene varır varmaz bizimkiler devralacak, mahzeni açmanın bir yolunu bulacak
+ve Penetrator'larımızı buraya geri getirecek.
+
+#(im_on_my_way)
+Pekala o zaman, Komutan Talana. Yola çıkıyorum.
+
+#(doing_this_for_you)
+Unutma, bunu senin için yapıyorum Tatlı Şey!
+
+#(if_i_die)
+Eğer ölürsem... sadece şunu bil ki senden... senden... gerçekten çok hoşlanıyorum!
+
+#(GOOD_LUCK)	syreen-032.ogg
+İyi şanslar, cesur Dünyalı. Görevin başarıyla tamamlandığında
+belki o zaman... birbirimizi daha yakından tanıyabiliriz.
+
+#(OK_FOUND_VAULT)	syreen-033.ogg
+Güzel, artık Mycon'lardan İNTİKAM alma planımıza geçebiliriz!
+Bize gösterdiğin Derin Çocuk parçaları üzerinde yaptığımız analizlerden
+ve Savaş sırasında kaydedilen Mycon yayınlarının incelemesinden
+Mycon'ların o iğrenç Derin Çocukları için nasıl bir dünya arzuladıklarını tespit ettik.
+Senin Dünyan... ya da bizim Syra'mız gibi... su ve oksijen bakımından zengin,
+erimiş ve aktif bir mantoya sahip bir gezegene ihtiyaçları var.
+Planımız Mycon'ları böyle bir gezegene çekmek ve hiç beklemedikleri bir anda onlara saldırmak.
+Tam da böyle bir dünya biliyoruz.
+Ur-Quan'lar halkıma yeni bir yuva bulmak için devasa gezegen verilerini analiz ederken
+Gaia'nın hemen ardından gelen en yakın adaylardan biri, Organon yıldızının yakınında dönen mavi bir dünyaydı.
+Kaptan, hizmetlerine tekrar ihtiyacımız var. Yapman gereken şey şu.
+Mycon'lara gidip onlara bu dünyadan bahsetmelisin.
+Dünyanın uygun olduğunu görecekler ve Organon'a gittiklerinde
+biz orada olacağız... onları bekliyor olacağız.
+Sonra da onları yok edeceğiz!
+
+#(what_now)
+Mycon'ların buna kanacağından emin misin? Bana neden inansınlar ki?
+
+#(HERES_THE_PLAN)	syreen-034.ogg
+Tüm kötülüklerine rağmen, Kaptan, Mycon'lar saf bir ırktır.
+Aldatmacayı anlamakta çok zorlanırlar.
+Onlara duymak istedikleri şeyi söylersen, sana inanacaklardır.
+
+#(whats_my_reward)
+Peki! Ya bütün bu tehlikeli işleri yaparken ölürsem? Peki ya... biz?
+
+#(HERES_REWARD)	syreen-035.ogg
+Korkarım İKİMİZİN de görevleri tehlikeli olacak, Kaptan.
+Birbirimizi bir daha hiç göremeyebiliriz.
+Ama şimdilik, en azından, şu var...
+
+#(bye_after_vault)
+Seni özleyeceğim, Talana.
+
+#(GOODBYE_AFTER_VAULT)	syreen-036.ogg
+Endişelenme, insanım. Bir gün... yeniden birlikte olacağız.
+
+#(HELLO_AFTER_AMBUSH_1)	syreen-037.ogg
+BAŞARDIK, Kaptan! Mycon filosu darmadağın oldu!
+ADALET YERİNİ BULDU!
+O alçak Mycon'lardan intikamımızı aldık!
+Tuzağımıza öyle güzel düştüler ki!
+Organon I'e yaklaştıklarında, biz uydusunun arkasına saklanmıştık.
+Yaklaştıkça gemileri o iğrenç ekim ayinlerine hazırlanmak için
+savaş düzenini bozdu.
+Gezegenin etrafına tamamen dağılmalarını bekledik, sonra saldırdık!
+Standart Mycon taktiği kütleçekim sapanı manevrasıyla yörüngeden hızla kaçmak olurdu
+ama Podship'ler yavaş hareket eden Derin Çocuk spor kapsüllerini terk etmeyi reddetti.
+Kütleçekim kuyusunda kaldılar ve BİZ DE ONLARI LİME LİME DOĞRADIK!
+Kendi aptallıkları yüzünden bir düzine gemi kaybetmiş olmalılar... kendi Plazmoitlerine çarparak!
+Geri kalanları mı?... eh, çoğunun icabına baktık... kendimize has yöntemlerimizle.
+Ve Kaptan, artık Mycon'lardan intikamımızı aldığımıza göre
+sana yıldız gemisi subaylarımızı ve Penetrator tasarımlarımızı veriyoruz ki gemilerimizi
+kendi filona katabilesin.
+
+#(HELLO_AFTER_AMBUSH_2)	syreen-038.ogg
+Merhaba cesur Dünyalı. Dönüşün bizleri mutlu etti.
+Halkım Syreen'ler sana sonsuza dek borçlu kalacak.
+Hatta subaylarımın çoğu, bizim adımıza gösterdiğin çabalar için... sana bizzat... teşekkür etmek istiyor.
+Yakın gelecekte bir haftanı ayırmanı öneririm
+ki bu yıldız üssünde sana yakışır kahraman karşılamasını hakkıyla görebilesin.
+
+#(HELLO_AFTER_AMBUSH_3)	syreen-039.ogg
+Ah, Kaptan! Zaferin coşkusu hala bedenimi titretiyor!
+Yıllardır sevgili ana gezegenimizin ölümünü geride bırakmanın hayalini kurduk
+ve sonunda bu gerçekleşti!
+Artık geçmişte yaşamıyoruz... NELER OLABİLİRDİ anılarına takılıp kalmıyoruz.
+Artık her birimiz geleceği planlıyor... aydınlık yarınlara doğru!
+Ve biliyor musun, Kaptan?
+Benim de planlarım var... Duymaktan çok hoşlanacağın planlar
+ama onları sonraya saklayacağım... baş başa... görüşebileceğimiz zamana.
+
+#(HELLO_AFTER_AMBUSH_4)	syreen-040.ogg
+Ah! Dünyalı yakışıklı Kaptanım benim!
+Senin için ne yapabilirim... lütfen söyle bana.
+
+#(what_now_after_ambush)
+Sana yapabileceğim başka bir şey var mı - ııı! - yani, SENİN İÇİN yapabileceğim.
+
+#(DO_THIS_AFTER_AMBUSH)	syreen-041.ogg
+Kaptan, bir sonraki adım gezegenimizin üzerindeki köle kalkanını indirmek.
+Bence bunu yapabilecek tek halk Chenjesu'lar
+ve bildiğim kadarıyla onlar da kendi kalkanlarının altında hapsolmuş durumdalar.
+Aslında... sadece asıl konuyu geçiştiriyorum, Kaptan.
+Senin gündeminde aslında tek bir madde var... Ur-Quan Hiyerarşisi'ni yok etmek!
+Bunu nasıl yapacaksın? Emin değilim
+ama o muhteşem geminle bile onlarla kafa kafaya çarpışamayacağını biliyorum.
+Zayıf noktalarını bulmalı ve sonra elindeki her şeyle oraya vurmalısın.
+
+#(what_about_you)
+Peki şimdi sana ne olacak?
+
+#(ABOUT_ME)	syreen-042.ogg
+Önümüzdeki birkaç ay oldukça meşgul olacağımı tahmin ediyorum
+Penetrator yıldız gemisi filomuzun onarımlarına nezaret etmek
+ve bu yıldız üssü için bir tür savunma sistemi hazırlamakla.
+Ur-Quan'lar buraya geri dönerse, onlar için hazırda küçük bir sürprizimiz olsun istiyoruz.
+
+#(whats_up_after_ambush)
+Ee, ne var ne yok Talana?
+
+#(GENERAL_INFO_AFTER_AMBUSH_1)	syreen-043.ogg
+Pek bir şey yok, Kaptan. Buralardaki en büyük heyecan kaynağı sensin gibi görünüyor.
+Emrimdeki neredeyse her subaydan talep aldım
+senin emrinde hizmet etmek üzere Dünya Yıldız Üssü'ne transfer edilmek istiyorlar.
+Bu Yıldız Üssü'nü yönetmiyor olsaydım, sıranın en başında ben olurdum.
+
+#(GENERAL_INFO_AFTER_AMBUSH_2)	syreen-044.ogg
+Yoğunlaşmış Hiyerarşi yayınları yakalıyoruz
+ama içeriklerini çeviremiyoruz.
+Hepsi Horologii takımyıldızı yönünden geliyor gibi görünüyor.
+
+#(GENERAL_INFO_AFTER_AMBUSH_3)	syreen-045.ogg
+Rapor edilecek yeni bir şey yok, Kaptan.
+
+#(GENERAL_INFO_AFTER_AMBUSH_4)	syreen-046.ogg
+Rapor edilecek yeni bir şey yok, Kaptan.
+
+#(bye_after_ambush)
+Hoşça kal Talana.
+
+#(GOODBYE_AFTER_AMBUSH)	syreen-047.ogg
+Hoşça kal insanım.
+
+#(FOUND_VAULT_YET_1)	syreen-048.ogg
+Gemi mahzenini henüz bulabildin mi?
+
+#(FOUND_VAULT_YET_2)	syreen-049.ogg
+Gemilerimizi bulma konusunda bir gelişme var mı, Kaptan?
+
+#(vault_hint)
+Iıı... hayır. Nerede olduğuna dair bir fikrin, en azından bir tahminin var mı?
+
+#(OK_HINT)	syreen-050.ogg
+Tek bildiğimiz mahzenin kırmızı ya da belki turuncu bir yıldızda olduğu ve konumumuzdan pek uzak olmadığı.
+
+#(found_vault)
+Evet! Epsilon Camelopardalis I'in uydusunda bulduk.
+
+#(bye_before_vault)
+Hoşça kal, Talana. Mahzeni bulmaya gidiyorum!
+
+#(GOODBYE_BEFORE_VAULT)	syreen-051.ogg
+İyi şanslar, Kaptan.
+
+#(what_do_i_get_for_this)
+Peki bunun karşılığında elime ne geçecek, ha? Hı? Ha?
+
+#(GRATITUDE)	syreen-052.ogg
+Ne yapacağını bilemeyeceğin kadar çok minnettarlık kazanacaksın, Kaptan.
+
+#(not_sure)
+Iıı... pek emin değilim. Kulağa tehlikeli geliyor.
+
+#(PLEASE)	syreen-053.ogg
+Lütfen, Kaptan, yardımına ihtiyacımız var!
+
+#(READY_FOR_AMBUSH)	syreen-054.ogg
+Burada Mycon'ları bekleyeceğiz.
+
+#(repeat_plan)
+Planı bir kez daha tekrarlayabilir misin?
+
+#(OK_REPEAT_PLAN)	syreen-055.ogg
+Tamam, işte plan, tekrar anlatıyorum.
+Mycon'lara gitmeli ve onlara Organon yıldız sistemindeki bir dünyadan bahsetmelisin.
+Onlara iğrenç Derin Çocukları için mükemmel dünyayı bulduğunu söyle.
+Biz orada saklanıp pusuda onları bekleyeceğiz.
+Sonra da onları yok edeceğiz.
+
+#(bye_before_ambush)
+İyi şanslar, Talana.
+
+#(GOODBYE_BEFORE_AMBUSH)	syreen-056.ogg
+Sana da öyle, insanım.
+
+#(what_about_us)
+Sanırım demek istediğim şu... Peki ya biz, Talana?
+
+#(ABOUT_US)	syreen-057.ogg
+Korkarım görevlerimiz bizi ayrı düşürecek, Kaptan
+Ama şimdilik, en azından, şu var...
+
+#(MORE_COMFORTABLE)	syreen-058.ogg
+İşte böyle daha iyi... şimdi 
+şunu çıkarmana yardım edeyim
+evet... şimdi çok daha rahat değil misin?
+
+#(in_the_spirit)
+Anlıyorum! Pekala, türler arası iletişim ruhuna uygun olarak, sadece şunu söyleyeyim: COWABUNGA!
+
+#(OK_SPIRIT)	syreen-059.ogg
+Ooo! O kelimeyi bir daha söyle!
+Beni çok heyecanlandırıyor!
+Senin için hoş bir şey yapma isteği uyandırıyor
+mesela şöyle...
+ve şöyle...
+ve özellikle de, şöyle!
+
+#(what_in_mind)
+Hey... aklından neler geçiyor böyle?
+
+#(SOMETHING_LIKE_THIS)	syreen-060.ogg
+Şey, başlangıç olarak şöyle bir şey yaparız diye düşünmüştüm
+tabii türün yeterince esnek değilse o başka
+sonra da biraz daha şuna benzer bir şeye geçeriz diye düşündüm... Mmmm... şöyle.
+ve sen kendine geldikten sonra, bunun eğlenceli olabileceğini düşündüm!
+ve eğer hala bilincin yerindeyse, şunu deneyebiliriz diye düşündüm
+daha önce hiç yapmamış olsam bile!
+
+#(hands_off)
+Hey! Ellerini çek hanımefendi! Ben O TÜR bir Kaptan değilim.
+
+#(OK_WONT_USE_HANDS)	syreen-061.ogg
+Ah, Kaptan... sana hoşuna gitmeyecek bir şey yapmayı asla düşünmem
+aslında tam tersi.
+Ama ellerimi uzak tutmamı istiyorsan... başka... şeyler kullanabilirim...
+mesela şuradaki gibi...
+ve tam buradaki gibi...
+ve hemen şuracıktaki gibi.
+
+#(why_lights_off)
+Ahh... ışıklar neden kapalı?
+
+#(LIGHTS_OFF_BECAUSE)	syreen-062.ogg
+Çünkü, tatlım, ışık açık olsaydı, şunu yapamazdım...
+ya da şunu...
+ya da şunu...
+ya da, ımm... şunu.
+
+#(evil_monster)
+Şimdi tuhaf bir uzaylı canavara dönüşüp kafamı koparmayacaksın, değil mi?
+
+#(NOT_EVIL_MONSTER)	syreen-063.ogg
+Ha!-ha!-ha! Uzaylı bir canavar mı? Ben mi?
+BEN Mİ?! AMAN KAAPTAN! NEDEN BÖYLEEE ŞEYLEER SÖYLÜYORSUUUN!!!
+RÖÖÖAAARRRR!!!!
+...sadece şaka yaptım!
+
+#(disease)
+Çok komik. Bak, ışıkları tekrar açsak kendimi daha rahat hissederdim.
+
+#(JUST_RELAX)	syreen-064.ogg
+Rahatla biraz, şapşal insan Kaptanım benim. Bırak her şeyle ben ilgileneyim.
+
+#(what_happens_if_i_touch_this)
+Hımm... peki şunu yaparsam ne olur?
+
+#(THIS_HAPPENS)	syreen-065.ogg
+...mmm
+MMMm!...
+Ohh!...
+...MMMMMmmmmmm!!!...
+bu soruna cevap oldu mu?
+
+#(are_you_sure_this_is_ok)
+Bunun sorun olmayacağına emin misin? Gerginim.
+
+#(YES_SURE)	syreen-066.ogg
+Lütfen endişelenme, sevgili insanım
+dünyalar kadar vaktimiz var
+ve kapım da sıkıca kilitli.
+
+#(boy_they_never_taught)
+Vay canına! Bize Unzervalt'ta böyle şeyler hiç öğretmemişlerdi!
+
+#(THEN_LET_ME_TEACH)	syreen-067.ogg
+O halde bilmen gerekenleri sana ben öğreteyim
+temel Syreen fizyolojisinin esaslarıyla başlayacağız...
+
+#(not_much_more_to_say)
+Hımm, şey.. eh, şey, sanırım söyleyecek pek fazla sözüm kalmadı, değil mi?
+
+#(THEN_STOP_TALKING)	syreen-068.ogg
+O zaman dudaklarını kelimelerle boşa harcamayı bırak, seni şapşal
+ve buraya gel!...
+
+#(LATER)	syreen-069.ogg
+(...birkaç saat sonra...)  
+
+#(SEX_GOODBYE)	syreen-070.ogg
+Hoşça kal Kaptan, sevgilim... ikimizin de yapması gereken işler var
+şimdi gitmelisin!
+Ama her zaman aklımda ve kalbimde kalacaksın
+ve derinlerde bir yerde biliyorum ki bir gün, tüm bu delilik sona erdiğinde
+yine böyle... birlikte olacağız.
+
+#(OUT_TAKES) syreen-071.ogg
+Beni merak ediyorsanız eğer... endişelenmeyin! Gayet iyiyim!
+Hatta tasarımcılarla az önce konuştum ve bana garanti verdiler
+devam oyunu tamamen benim hakkımda olacakmış! Harika değil mi!
+Savaşçı mitosundan uzaklaşmak istediklerini söylediler
+ve şifacı döngüsüne daha fazla yoğunlaşacaklarmış.
+Bu benim büyük fırsatım olabilir!
+Emin olmadığım tek şey bana giydirmek istedikleri yeni kostüm.
+Bu seferkinin GERÇEKTEN çok açık saçık olacağını söylediler.
+

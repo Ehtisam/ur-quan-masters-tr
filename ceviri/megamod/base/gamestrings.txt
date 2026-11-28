@@ -1,0 +1,3247 @@
+#(Vega) -- STAR_STRING_BASE
+Vega
+
+
+#(Antliae)
+Antliae
+
+
+#(Apodis)
+Apodis
+
+
+#(Aquarii)
+Aquarii
+
+
+#(Aquilae)
+Aquilae
+
+
+#(Arae)
+Arae
+
+
+#(Arietis)
+Arietis
+
+
+#(Aurigae)
+Aurigae
+
+
+#(Trianguli)
+Trianguli
+
+
+#(Caeli)
+Caeli
+
+
+#(Camelopardalis)
+Camelopardalis
+
+
+#(Cancri)
+Cancri
+
+
+#(Brahe)
+Brahe
+
+
+#(Kepler)
+Kepler
+
+
+#(Copernicus)
+Copernicus
+
+
+#(Capricorni)
+Capricorni
+
+
+#(Carinae)
+Carinae
+
+
+#(Cassiopeiae)
+Cassiopeiae
+
+
+#(Tucanae)
+Tucanae
+
+
+#(Cephei)
+Cephei
+
+
+#(Ceti)
+Ceti
+
+
+#(Crateris)
+Crateris
+
+
+#(Circini)
+Circini
+
+
+#(Columbae)
+Columbae
+
+
+#(Chandrasekhar)
+Chandrasekhar
+
+
+#(Sagittae)
+Sagittae
+
+
+#(Cygnus)
+Cygnus
+
+
+#(Corvi)
+Corvi
+
+
+#(Chamaeleonis)
+Chamaeleonis
+
+
+#(Equulei)
+Equulei
+
+
+#(Delphini)
+Delphini
+
+
+#(Doradus)
+Doradus
+
+
+#(Monocerotis)
+Monocerotis
+
+
+#(Crucis)
+Crucis
+
+
+#(Eridani)
+Eridani
+
+
+#(Fornacis)
+Fornacis
+
+
+#(Geminorum)
+Geminorum
+
+
+#(Altair)
+Altair
+
+
+#(Antares)
+Antares
+
+
+#(Horologii)
+Horologii
+
+
+#(Hydrae)
+Hydrae
+
+
+#(Andromedae)
+Andromedae
+
+
+#(Groombridge)
+Groombridge
+
+
+#(Lacertae)
+Lacertae
+
+
+#(Leonis)
+Leonis
+
+
+#(Hyades)
+Hyades
+
+
+#(Leporis)
+Leporis
+
+
+#(Librae)
+Librae
+
+
+#(Lipi)
+Lipi
+
+
+#(Lyncis)
+Lyncis
+
+
+#(Fomalhaut)
+Fomalhaut
+
+
+#(Menkar)
+Menkar
+
+
+#(Microscopii)
+Microscopii
+
+
+#(Draconis)
+Draconis
+
+
+#(Orionis)
+Orionis
+
+
+#(Normae)
+Normae
+
+
+#(Octantis)
+Octantis
+
+
+#(Ophiuchi)
+Ophiuchi
+
+
+#(Muscae)
+Muscae
+
+
+#(Pavonis)
+Pavonis
+
+
+#(Pegasi)
+Pegasi
+
+
+#(Persei)
+Persei
+
+
+#(Phoenicis)
+Phoenicis
+
+
+#(Pictoris)
+Pictoris
+
+
+#(Piscium)
+Piscium
+
+
+#(Hyginus)
+Hyginus
+
+
+#(Puppis)
+Puppis
+
+
+#(Pyxidis)
+Pyxidis
+
+
+#(Reticuli)
+Reticuli
+
+
+#(Arianni)
+Arianni
+
+
+#(Sagittarii)
+Sagittarii
+
+
+#(Scorpii)
+Scorpii
+
+
+#(Sculptoris)
+Sculptoris
+
+
+#(Scuti)
+Scuti
+
+
+#(Serpentis)
+Serpentis
+
+
+#(Sextantis)
+Sextantis
+
+
+#(Tauri)
+Tauri
+
+
+#(Telescopii)
+Telescopii
+
+
+#(Bootis)
+Bootis
+
+
+#(Olber)
+Olber
+
+
+#(Centauri)
+Centauri
+
+
+#(Ptolemae)
+Ptolemae
+
+
+#(Gorno)
+Gorno
+
+
+#(Velorum)
+Velorum
+
+
+#(Virginis)
+Virginis
+
+
+#(Volantis)
+Volantis
+
+
+#(Vulpeculae)
+Vulpeculae
+
+
+#(Lalande)
+Lalande
+
+
+#(Luyten)
+Luyten
+
+
+#(Indi)
+Indi
+
+
+#(Lacaille)
+Lacaille
+
+
+#(Giclas)
+Giclas
+
+
+#(Krueger)
+Krueger
+
+
+#(Lyrae)
+Lyrae
+
+
+#(Wolf)
+Wolf
+
+
+#(Saurus)
+Saurus
+
+
+#(Raynet)
+Raynet
+
+
+#(Zeeman)
+Zeeman
+
+
+#(Vela)
+Vela
+
+
+#(Mira)
+Mira
+
+
+#(Cerenkov)
+Cerenkov
+
+
+#(Mersenne)
+Mersenne
+
+
+#(Maksutov)
+Maksutov
+
+
+#(Klystron)
+Klystron
+
+
+#(Metis)
+Metis
+
+
+#(Mensae)
+Mensae
+
+
+#(Illuminati)
+Illuminati
+
+
+#(Vitalis)
+Vitalis
+
+
+#(Herculis)
+Herculis
+
+
+#(Gruis)
+Gruis
+
+
+#(Squidi)
+Squidi
+
+
+#(Almagest)
+Almagest
+
+
+#(Alcor)
+Alcor
+
+
+#(Algol)
+Algol
+
+
+#(Betelgeuse)
+Betelgeuse
+
+
+#(Aldebaran)
+Aldebaran
+
+
+#(Achernar)
+Achernar
+
+
+#(Procyon)
+Procyon
+
+
+#(Rigel)
+Rigel
+
+
+#(Bellatrix)
+Bellatrix
+
+
+#(Mizar)
+Mizar
+
+
+#(Hyperion)
+Hyperion
+
+
+#(Regulus)
+Regulus
+
+
+#(Organon)
+Organon
+
+
+#(Pollux)
+Pollux
+
+
+#(Capella)
+Capella
+
+
+#(Deneb)
+Deneb
+
+
+#(Canopus)
+Canopus
+
+
+#(Sirius)
+Sirius
+
+
+#(Sol)
+Sol
+
+
+#(Arcturus)
+Arcturus
+
+
+#(Lentilis)
+Lentilis
+
+
+#(UNKNOWN)
+BİLİNMEYEN
+
+
+#(To 409.1 : 774.8)
+409.1 : 774.8 (Draconis yakını)
+
+
+#(To 318.4 : 490.6)
+318.4 : 490.6 (Cassiopeiae yakını)
+
+
+#(To 921.1 : 610.4)
+921.1 : 610.4 (Arcturus yakını)
+
+
+#(To 567.3 : 120.7)
+567.3 : 120.7 (Sculptoris yakını)
+
+
+#(To 191.0 : 92.6)
+191.0 : 92.6 (Centauri yakını)
+
+
+#(To 860.7 : 15.1)
+860.7 : 15.1 (Trianguli yakını)
+
+
+#(To 5.0 : 164.7)
+5.0 : 164.7 (Olber yakını)
+
+
+#(To 611.7 : 413.1)
+611.7 : 413.1 (Metis yakını)
+
+
+#(To 565.8 : 971.2)
+565.8 : 971.2 (Lyncis yakını)
+
+
+#(To 230.2 : 398.8)
+230.2 : 398.8 (Gruis yakını)
+
+
+#(To 11.2 : 940.9)
+11.2 : 940.9 (Vega yakını)
+
+
+#(To 775.2 : 890.6)
+775.2 : 890.6 (Librae yakını)
+
+
+#(To 36.8 : 633.2)
+36.8 : 633.2 (Circini yakını)
+
+
+#(To 973.5 : 315.3)
+973.5 : 315.3 (Persei yakını)
+
+
+#(To 585.0 : 621.3)
+585.0 : 621.3 (Crateris yakını)
+
+
+#(Falayalaralfali)
+Falayalaralfali
+
+
+#(devices) -- DEVICE_STRING_BASE
+cihazlar
+
+
+#(Quasi Portal)
+Kuazi Geçit
+
+
+#(Talking Pet)
+Konuşan Hayvan
+
+
+#(Utwig Bomb)
+Utwig Bombası
+
+
+#(Sun Device)
+Güneş Cihazı
+
+
+#(Rosy Sphere)
+Pembe Küre
+
+
+#(Aqua Helix)
+Su Sarmalı
+
+
+#(Clear Spindle)
+Şeffaf İğ
+
+
+#(Broken Ultron)
+Kırık Ultron
+
+
+#(Broken Ultron)
+Kırık Ultron
+
+
+#(Broken Ultron)
+Kırık Ultron
+
+
+#(Perfect Ultron)
+Kusursuz Ultron
+
+
+#(Shofixti Maidens)
+Shofixti Kızları
+
+
+#(Umgah Caster)
+Umgah Vericisi
+
+
+#(Burvix Caster)
+Burvix Vericisi
+
+
+#(1 DataPlate)
+1 Veri Plakası
+
+
+#(2 DataPlate)
+2 Veri Plakası
+
+
+#(3 DataPlate)
+3 Veri Plakası
+
+
+#(Taalo Shield)
+Taalo Kalkanı
+
+
+#(Egg Case)
+Yumurta Kesesi
+
+
+#(Egg Case)
+Yumurta Kesesi
+
+
+#(Egg Case)
+Yumurta Kesesi
+
+
+#(Syreen Shuttle)
+Syreen Mekiği
+
+
+#(VUX Beast)
+VUX Canavarı
+
+
+#(Destruct Code)
+İmha Kodu
+
+
+#(Warp Pod)
+Büküm Kapsülü
+
+
+#(Wimbli's Trident)
+Wimbli'nin Mızrağı
+
+
+#(Glowing Rod)
+Parlayan Çubuk
+
+
+#(Moon Base)
+Ay Üssü
+
+
+#(cargo) -- CARGO_STRING_BASE
+kargo
+
+
+#(Free)
+Boş
+
+
+#(Common)
+Yaygın
+
+
+#(Corrosive)
+Aşındırıcı
+
+
+#(Base Metal)
+Temel Metal
+
+
+#(Noble Gas)
+Soy Gaz
+
+
+#(Rare Earth)
+Nadir Toprak
+
+
+#(Precious)
+Değerli
+
+
+#(Radioactive)
+Radyoaktif
+
+
+#(Exotic)
+Egzotik
+
+
+#(datalog)
+veri kaydı
+
+
+#(Complete!)
+Tamam!
+
+
+#(Uploading)
+Veri
+
+
+#(data...)
+aktarılıyor...
+
+
+#(Hydrogen) -- ELEMENTS_STRING_BASE
+Hidrojen
+
+
+#(Helium)
+Helyum
+
+
+#(Lithium)
+Lityum
+
+
+#(Beryllium)
+Berilyum
+
+
+#(Boron)
+Bor
+
+
+#(Carbon)
+Karbon
+
+
+#(Nitrogen)
+Azot
+
+
+#(Oxygen)
+Oksijen
+
+
+#(Fluorine)
+Flor
+
+
+#(Neon)
+Neon
+
+
+#(Sodium)
+Sodyum
+
+
+#(Magnesium)
+Magnezyum
+
+
+#(Aluminum)
+Alüminyum
+
+
+#(Silicon)
+Silisyum
+
+
+#(Phosphorus)
+Fosfor
+
+
+#(Sulfur)
+Kükürt
+
+
+#(Chlorine)
+Klor
+
+
+#(Argon)
+Argon
+
+
+#(Potassium)
+Potasyum
+
+
+#(Calcium)
+Kalsiyum
+
+
+#(Scandium)
+Skandiyum
+
+
+#(Titanium)
+Titanyum
+
+
+#(Vanadium)
+Vanadyum
+
+
+#(Chromium)
+Krom
+
+
+#(Manganese)
+Mangan
+
+
+#(Iron)
+Demir
+
+
+#(Cobalt)
+Kobalt
+
+
+#(Nickel)
+Nikel
+
+
+#(Copper)
+Bakır
+
+
+#(Zinc)
+Çinko
+
+
+#(Gallium)
+Galyum
+
+
+#(Germanium)
+Germanyum
+
+
+#(Arsenic)
+Arsenik
+
+
+#(Selenium)
+Selenyum
+
+
+#(Bromine)
+Brom
+
+
+#(Krypton)
+Kripton
+
+
+#(Rubidium)
+Rubidyum
+
+
+#(Strontium)
+Stronsiyum
+
+
+#(Yttrium)
+İtriyum
+
+
+#(Zirconium)
+Zirkonyum
+
+
+#(Niobium)
+Niyobyum
+
+
+#(Molybdenum)
+Molibden
+
+
+#(Technetium)
+Teknesyum
+
+
+#(Ruthenium)
+Rutenyum
+
+
+#(Rhodium)
+Rodyum
+
+
+#(Palladium)
+Paladyum
+
+
+#(Silver)
+Gümüş
+
+
+#(Cadmium)
+Kadmiyum
+
+
+#(Indium)
+İndiyum
+
+
+#(Tin)
+Kalay
+
+
+#(Antimony)
+Antimon
+
+
+#(Tellurium)
+Tellür
+
+
+#(Iodine)
+İyot
+
+
+#(Xenon)
+Ksenon
+
+
+#(Cesium)
+Sezyum
+
+
+#(Barium)
+Baryum
+
+
+#(Lanthanum)
+Lantan
+
+
+#(Cerium)
+Seryum
+
+
+#(Praseo- dymium)
+Praseodim
+
+
+#(Neodymium)
+Neodim
+
+
+#(Promethium)
+Prometyum
+
+
+#(Samarium)
+Samaryum
+
+
+#(Europium)
+Evropyum
+
+
+#(Gadolinium)
+Gadolinyum
+
+
+#(Terbium)
+Terbiyum
+
+
+#(Dyprosium)
+Disprozyum
+
+
+#(Holmium)
+Holmiyum
+
+
+#(Erbium)
+Erbiyum
+
+
+#(Thulium)
+Tulyum
+
+
+#(Ytterbium)
+İterbiyum
+
+
+#(Lutetium)
+Lutesyum
+
+
+#(Hafnium)
+Hafniyum
+
+
+#(Tantalum)
+Tantal
+
+
+#(Tungsten)
+Tungsten
+
+
+#(Rhenium)
+Renyum
+
+
+#(Osmium)
+Osmiyum
+
+
+#(Iridium)
+İridyum
+
+
+#(Platinum)
+Platin
+
+
+#(Gold)
+Altın
+
+
+#(Mercury)
+Cıva
+
+
+#(Thallium)
+Talyum
+
+
+#(Lead)
+Kurşun
+
+
+#(Bismuth)
+Bizmut
+
+
+#(Polonium)
+Polonyum
+
+
+#(Astatine)
+Astatin
+
+
+#(Radon)
+Radon
+
+
+#(Francium)
+Fransiyum
+
+
+#(Radium)
+Radyum
+
+
+#(Actinium)
+Aktinyum
+
+
+#(Thorium)
+Toryum
+
+
+#(Protactinium)
+Protaktinyum
+
+
+#(Uranium)
+Uranyum
+
+
+#(Neptunium)
+Neptünyum
+
+
+#(Plutonium)
+Plütonyum
+
+
+#(Ozone)
+Ozon
+
+
+#(Free Radicals)
+Serbest Radikaller
+
+
+#(Carbon Dioxide)
+Karbondioksit
+
+
+#(Carbon Monoxide)
+Karbonmonoksit
+
+
+#(Ammonia)
+Amonyak
+
+
+#(Methane)
+Metan
+
+
+#(Sulfuric Acid)
+Sülfürik Asit
+
+
+#(Hydrochloric Acid)
+Hidroklorik Asit
+
+
+#(Hydrocyanic Acid)
+Hidrosiyanik Asit
+
+
+#(Formic Acid)
+Formik Asit
+
+
+#(Phosphoric Acid)
+Fosforik Asit
+
+
+#(Formaldehyde)
+Formaldehit
+
+
+#(Cyano- acetylene)
+Siyano- asetilen
+
+
+#(Methanol)
+Metanol
+
+
+#(Ethanol)
+Etanol
+
+
+#(Silicon Monoxide)
+Silisyum Monoksit
+
+
+#(Titanium Oxide)
+Titanyum Oksit
+
+
+#(Zirconium Oxide)
+Zirkonyum Oksit
+
+
+#(Water)
+Su
+
+
+#(Silicon Compounds)
+Silisyum Bileşikleri
+
+
+#(Metal Oxides)
+Metal Oksitler
+
+
+#(Quantum Black Holes)
+Kuantum Kara Delikleri
+
+
+#(Neutronium)
+Nötronyum
+
+
+#(Magnetic Monopoles)
+Manyetik Tek Kutuplar
+
+
+#(Degenerate Matter)
+Dejenere Madde
+
+
+#(Super Fluids)
+Süper Akışkanlar
+
+
+#(Aguuti Nodules)
+Aguuti Nodülleri
+
+
+#(Iron Compounds)
+Demir Bileşikleri
+
+
+#(Aluminum Compounds)
+Alüminyum Bileşikleri
+
+
+#(Nitrous Oxide)
+Nitröz Oksit
+
+
+#(Radioactives)
+Radyoaktif Maddeler
+
+
+#(Hydro- carbons)
+Hidro- karbonlar
+
+
+#(Carbon Compounds)
+Karbon Bileşikleri
+
+
+#(Antimatter)
+Antimadde
+
+
+#(Charon Dust)
+Charon Tozu
+
+
+#(Reisburg Helices)
+Reisburg Sarmalları
+
+
+#(Tzo Crystals)
+Tzo Kristalleri
+
+
+#(Calcium Compounds)
+Kalsiyum Bileşikleri
+
+
+#(Nitric Acid)
+Nitrik Asit
+
+
+#(MINERAL SCAN) -- SCAN_STRING_BASE
+MİNERAL TARAMASI
+
+
+#(ENERGY SCAN)
+ENERJİ TARAMASI
+
+
+#(BIOLOGICAL SCAN)
+BİYOLOJİK TARAMA
+
+
+#((MORE))
+(DEVAMI)
+
+
+#(Oolite)
+Oolitik
+
+
+#(Yttric)
+İtriyumlu
+
+
+#(Quasi-Degenerate)
+Yarı Dejenere
+
+
+#(Lanthanide)
+Lantanit
+
+
+#(Treasure)
+Hazine
+
+
+#(Urea)
+Üre
+
+
+#(Metal)
+Metal
+
+
+#(Radioactive)
+Radyoaktif
+
+
+#(Opalescent)
+Opalesan
+
+
+#(Cyanic)
+Siyanik
+
+
+#(Acid)
+Asit
+
+
+#(Alkali)
+Alkali
+
+
+#(Halide)
+Halojenür
+
+
+#(Green)
+Yeşil
+
+
+#(Copper)
+Bakır
+
+
+#(Carbide)
+Karbür
+
+
+#(Ultramarine)
+Lacivert
+
+
+#(Noble)
+Soy
+
+
+#(Azure)
+Gök Mavisi
+
+
+#(Chondrite)
+Kondrit
+
+
+#(Purple)
+Mor
+
+
+#(Super-Dense)
+Süper Yoğun
+
+
+#(Pellucid)
+Berrak
+
+
+#(Dust)
+Toz
+
+
+#(Crimson)
+Kızıl
+
+
+#(Cimmerian)
+Karanlık
+
+
+#(Infrared)
+Kızılötesi
+
+
+#(Selenic)
+Selenik
+
+
+#(Auric)
+Altın
+
+
+#(Fluorescent)
+Floresan
+
+
+#(Ultraviolet)
+Morötesi
+
+
+#(Plutonic)
+Plütonik
+
+
+#(Rainbow)
+Gökkuşağı
+
+
+#(Shattered)
+Parçalanmış
+
+
+#(Sapphire)
+Safir
+
+
+#(Organic)
+Organik
+
+
+#(Xenolithic)
+Ksenolitik
+
+
+#(Redux)
+İndirgenmiş
+
+
+#(Primordial)
+İlksel
+
+
+#(Emerald)
+Zümrüt
+
+
+#(Chlorine)
+Klor
+
+
+#(Magnetic)
+Manyetik
+
+
+#(Water)
+Su
+
+
+#(Telluric)
+Tellürik
+
+
+#(Hydrocarbon)
+Hidrokarbon
+
+
+#(Iodine)
+İyot
+
+
+#(Vinylogous)
+Vinilog
+
+
+#(Ruby)
+Yakut
+
+
+#(Magma)
+Magma
+
+
+#(Maroon)
+Bordo
+
+
+#(World)
+Dünya
+
+
+#(Gas Giant)
+Gaz Devi
+
+#(Blue Gas Giant)
+Mavi Gaz Devi
+
+#(Cyan Gas Giant)
+Turkuaz Gaz Devi
+
+#(Green Gas Giant)
+Yeşil Gaz Devi
+
+#(Grey Gas Giant)
+Gri Gaz Devi
+
+#(Orange Gas Giant)
+Turuncu Gaz Devi
+
+#(Purple Gas Giant)
+Mor Gaz Devi
+
+#(Red Gas Giant)
+Kırmızı Gaz Devi
+
+#(Violet Gas Giant)
+Eflatun Gaz Devi
+
+#(Yellow Gas Giant)
+Sarı Gaz Devi
+
+#(The Sa-Matra)
+Sa-Matra
+
+#(Alpha) -- STAR_NUMBER_BASE
+Alpha
+
+
+#(Beta)
+Beta
+
+
+#(Gamma)
+Gamma
+
+
+#(Delta)
+Delta
+
+
+#(Epsilon)
+Epsilon
+
+
+#(Zeta)
+Zeta
+
+
+#(Eta)
+Eta
+
+
+#(Theta)
+Theta
+
+
+#(Iota)
+Iota
+
+
+#(Kappa)
+Kappa
+
+
+#(Lambda)
+Lambda
+
+
+#(Mu)
+Mu
+
+
+#(Nu)
+Nu
+
+
+#(Xi)
+Xi
+
+
+#(Mercury) -- PLANET_NUMBER_BASE
+Merkür
+
+
+#(Venus)
+Venüs
+
+
+#(Earth)
+Dünya
+
+
+#(Mars)
+Mars
+
+
+#(Jupiter)
+Jüpiter
+
+
+#(Saturn)
+Satürn
+
+
+#(Uranus)
+Uranüs
+
+
+#(Neptune)
+Neptün
+
+
+#(Pluto)
+Plüton
+
+
+#(Luna)
+Ay
+
+
+#(Io)
+Io
+
+
+#(Europa)
+Europa
+
+
+#(Ganymede)
+Ganymede
+
+
+#(Callisto)
+Callisto
+
+
+#(Titan)
+Titan
+
+
+#(Triton)
+Triton
+
+
+#(Planet I)
+Gezegen I
+
+
+#(Planet II)
+Gezegen II
+
+
+#(Planet III)
+Gezegen III
+
+
+#(Planet IV)
+Gezegen IV
+
+
+#(Planet V)
+Gezegen V
+
+
+#(Planet VI)
+Gezegen VI
+
+
+#(Planet VII)
+Gezegen VII
+
+
+#(Planet VIII)
+Gezegen VIII
+
+
+#(Planet IX)
+Gezegen IX
+
+
+#(Planet X)
+Gezegen X
+
+
+#(Planet XI)
+Gezegen XI
+
+
+#(Planet XII)
+Gezegen XII
+
+
+#(Planet XIII)
+Gezegen XIII
+
+
+#(Planet XIV)
+Gezegen XIV
+
+
+#(Planet XV)
+Gezegen XV
+
+
+#(Planet XVI)
+Gezegen XVI
+
+
+#(Sa-Matra)
+Sa-Matra
+
+#(Unzervalt)
+Unzervalt
+
+#(Charon)
+Charon
+
+#(Kyabetsu)
+Kyabetsu
+
+#(Source)
+Kaynak
+
+#(Spathiwa)
+Spathiwa
+
+#(Vlik)
+Vlik
+
+#(Gaia)
+Gaia
+
+#(Fahz)
+Fahz
+
+#(Crimson Corp)
+Ticaret Üssü
+
+#(Syra)
+Syra
+
+#(JAN) -- MONTHS_STRING_BASE
+OCA
+
+
+#(FEB)
+ŞUB
+
+
+#(MAR)
+MAR
+
+
+#(APR)
+NİS
+
+
+#(MAY)
+MAY
+
+
+#(JUN)
+HAZ
+
+
+#(JUL)
+TEM
+
+
+#(AUG)
+AĞU
+
+
+#(SEP)
+EYL
+
+
+#(OCT)
+EKİ
+
+
+#(NOV)
+KAS
+
+
+#(DEC)
+ARA
+
+
+#((In response to your statement)) -- FEEDBACK_STRING_BASE
+(Sözünüze yanıt olarak)
+
+
+#(MORE)
+DEVAMI
+
+
+#(( Star Search: F6 | Toggle Maps: F7))
+(Yıldız Ara: F6 | Haritalar: F7)
+
+
+#((Search: F6  |  Maps: F7))
+( Ara: F6  |  Harita: F7 )
+
+
+#(- War Era map from 2133 -)
+- 2133 Savaş Haritası -
+
+
+#(- Known Constellations -)
+- Bilinen Takımyıldızlar -
+
+
+#(- Known Homeworlds -)
+- Bilinen Ana Gezegenler -
+
+
+#(- Rainbow Worlds -)
+- Gökkuşağı Dünyaları -
+
+
+#(Starbase) -- STARBASE_STRING_BASE
+Yıldız Üssü
+
+
+#(Starbase Commander)
+Yıldız Üssü Komutanı
+
+
+#(Outfit Starship)
+Gemiyi Donat
+
+
+#(Shipyard)
+Tersane
+
+
+#(Depart StarBase)
+Yıldız Üssü'nden Ayrıl
+
+
+#(SCRAP)
+HURDA
+
+
+#(Remaining Crew:)
+Kalan Mürettebat:
+
+
+#(Cdr. Hayes)
+Kmt. Hayes
+
+
+#(Fleet Points: )
+Filo Puanı: 
+
+
+#(FP: )
+FP: 
+
+
+#(ships)
+gemi
+
+
+#(modules)
+modül
+
+
+#(Planet Lander)
+İniş Aracı
+
+
+#(Fusion Thruster)
+Füzyon İtici
+
+
+#(Turning Jets)
+Dönüş Jetleri
+
+
+#(Crew Pod)
+Ekip Bölmesi
+
+
+#(Storage Bay)
+Depo Bölmesi
+
+
+#(Fuel Tank)
+Yakıt Tankı
+
+
+#(High-Ef FuelSys)
+Verimli Yakıt
+
+
+#(Dynamo Unit)
+Dinamo Ünitesi
+
+
+#(Shiva Furnace)
+Shiva Fırını
+
+
+#(Ion-Bolt Gun)
+İyon-Işın Topu
+
+
+#(Fusion Blaster)
+Füzyon Blaster
+
+
+#(Hellbore Cannon)
+Hellbore Topu
+
+
+#(A.T.S. System)
+Takip Sistemi
+
+
+#(Point Defense)
+Nokta Savunma
+
+
+#(PLANET LANDER) -- For 3DO style menu
+İNİŞ ARACI
+
+
+#(ANTIMAT THRUSTER)
+ANTİMADDE İTİCİ
+
+
+#(TURNING JETS)
+|1|DÖNÜŞ JETLERİ
+
+
+#(CREW POD)
+EKİP BÖLMESİ
+
+
+#(STORAGE BAY)
+|1|DEPO |1|BÖLMESİ
+
+
+#(FUEL TANK)
+|-1|YAKIT |-1|TANKI
+
+
+#(HIGH-EF FUELSYS)
+|1|VERİMLİ YAKIT
+
+
+#(DYNAMO UNIT)
+DİNAMO |-1|ÜNİTESİ
+
+
+#(SHIVA FURNACE)
+|-1|SHIVA FIRINI
+
+
+#(ION-BOLT GUN)
+İYON-IŞIN |-1|TOPU
+
+
+#(FUSION BLASTER)
+|-1|FÜZYON BLASTER
+
+
+#(HELLBORE CANNON)
+|1|HELLBORE TOPU
+
+
+#(TRACKING SYSTEM)
+TAKİP SİSTEMİ
+
+
+#(POINT DEFENSE)
+NOKTA |-1|SAVUNMA
+
+
+#(NO ROOM FOR LANDERS)
+|-6|İNİŞ ARACINA YER YOK
+
+
+#(ESCAPE POD)
+KAÇIŞ KAPSÜLÜ
+
+
+#(ENCOUNTER IN) -- ENCOUNTER_STRING_BASE
+KARŞILAŞMA ALANI
+
+
+#(Deep Space)
+Derin Uzay
+
+
+#(ENCOUNTER AT)
+KARŞILAŞMA NOKTASI
+
+
+#(BATTLE GROUP)
+SAVAŞ GRUBU
+
+
+#(Enemy Ships)
+Düşman Gemileri
+
+
+#(Destroyed)
+Yok Edildi
+
+
+#(Debris)
+Enkaz
+
+
+#(Scavenged)
+Toplandı
+
+
+#(HyperSpace) -- NAVIGATION_STRING_BASE
+Hiperuzay
+
+
+#(QuasiSpace)
+Kuaziuzay
+
+
+#(OUT OF FUEL)
+YAKIT BİTTİ
+
+
+#(AUTO-PILOT)
+OTO-PİLOT
+
+
+#(Fuel:)
+Yakıt:
+
+
+#(Fuel Use:)
+Yakıt Tüketimi:
+
+
+#(to)
+->
+
+
+#(->)
+->
+
+
+#(ENTERING PLANETARY ORBIT...)
+|5|YÖRÜNGEYE
+|3|GİRİLİYOR . . .
+
+
+#(Enter name) -- NAMING_STRING_BASE
+İsim girin
+
+
+#(FLAGSHIP)
+AMİRAL GEMİSİ
+
+
+#(Vindicator)
+Vindicator
+
+
+#(Zelnick)
+Zelnick
+
+
+#(ISAMU)
+ISAMU
+
+
+#(KAMUI)
+KAMUI
+
+
+#(UNNAMED)
+İSİMSİZ
+
+
+#(Edit name)
+Adı düzenle
+
+
+#(Empty) -- MELEE_STRING_BASE
+Boş
+
+
+#(Slot)
+Yuva
+
+
+#(Team)
+Takım
+
+
+#(Name)
+Ad
+
+
+#(Balanced Team 1)
+Dengeli Takım 1
+
+
+#(Balanced Team 2)
+Dengeli Takım 2
+
+
+#(200 points)
+200 puan
+
+
+#(Behemoth Zenith)
+Behemoth Zirvesi
+
+
+#(The Peeled Eyes)
+Gözü Açıklar
+
+
+#(SUPER-MELEE)
+|-8|SÜPER-MELEE
+
+
+#(HUMAN CONTROL)
+|-3|İNSAN |2|OYUNCU
+
+
+#(WEAK CYBORG)
+|-2|ZAYIF |1|SİBORG
+
+
+#(GOOD CYBORG)
+|-1|İYİ SİBORG
+
+
+#(AWESOME CYBORG)
+|-1|MÜTHİŞ SİBORG
+
+
+#(LOAD)
+YÜKLE
+
+
+#(SAVE)
+KAYIT
+
+
+#(BATTLE!)
+SAVAŞ!
+
+
+#(EXIT)
+|-1|ÇIKIŞ
+
+
+#(NETWORK CONTROL)
+|-1|AĞ OYUNCU
+
+
+#(NET...)
+AĞ...
+
+
+#(LOAD)
+YÜKLE
+
+
+#(CANCEL)
+İPTAL
+
+
+#(SCROLL)
+KAYDIR
+
+
+#(PICK SHIP)
+:-3:|1|GEMİ SEÇ
+
+
+#(SHIP INFO)
+:-3:|1|BİLGİ
+
+
+#(Saving . . .) -- SAVEGAME_STRING_BASE
+Kaydediliyor . . .
+
+
+#(Loading . . .)
+Yükleniyor . . .
+
+
+#(Unable to save game!)
+Oyun kaydedilemedi!
+
+
+#(Empty Slot)
+Boş Yuva
+
+
+#(Saved Game - Date:)
+Kayıtlı Oyun
+
+
+#(Vanilla UQM Save)
+Vanilla UQM Kaydı
+
+
+#(Legacy UQM Save)
+Eski UQM Kaydı
+
+
+#(UQM HD-Mod Save)
+UQM HD-Mod Kaydı
+
+
+#(QuickSave)
+[Hızlı Kayıt]
+
+
+#(NoQuickSave)
+Yüklenecek Hızlı Kayıt yok!
+
+Hızlı Yükleme yapmadan önce
+bir Hızlı Kayıt oluşturun.
+
+
+#(Sound) -- OPTION_STRING_BASE
+Ses
+
+
+#(Music)
+Müzik
+
+
+#(Cyborg)
+Siborg
+
+
+#(OFF)
+KAPALI
+
+
+#(ON)
+AÇIK
+
+
+#(Very slow)
+Çok yavaş
+
+
+#(Slow)
+Yavaş
+
+
+#(Moderate)
+Orta
+
+
+#(Fast)
+Hızlı
+
+
+#(Very fast)
+Çok hızlı
+
+
+#(Really Quit) -- QUITMENU_STRING_BASE
+Çıkılsın mı?
+
+
+#(Yes)
+Evet
+
+
+#(No)
+Hayır
+
+
+#(Escape Unit)
+Kaçış Birimi
+
+
+#(Game Paused)
+Duraklatıldı
+
+
+#(Cr) -- STATUS_STRING_BASE
+Mü
+
+
+#(RU)
+KB
+
+
+#(UNLIMITED)
+SINIRSIZ
+
+
+#(FUEL)
+YAKIT
+
+
+#(CREW)
+EKİP
+
+
+#(CAPTAIN)
+KAPTAN
+
+
+#(minerals)
+mineral
+
+
+#(starmap)
+harita
+
+
+#(FUEL)
+YAKIT:
+
+
+#(CREW)
+EKİP:
+
+
+#(LAND.:)
+İNİŞ:
+
+
+#(CARGO)
+KARGO:
+
+
+#(Maps)
+:Harita
+
+
+#(Add->)
+:Ekle->
+
+
+#(Speed)
+Hız
+
+
+#(Search)
+:Ara
+
+
+#(Zoom)
+:Büyüt
+
+
+#(FUEL)
+YAKIT
+
+
+#(CREW)
+EKİP
+
+
+#(CAPTAIN)
+KAPTAN
+
+
+#(MIN)
+MİN
+
+
+#(DAT)
+VERİ
+
+
+#(nose:) -- FLAGSHIP_STRING_BASE
+burun:
+
+
+#(spread:)
+yayılım:
+
+
+#(side:)
+yan:
+
+
+#(tail:)
+kuyruk:
+
+
+#(maximum velocity:)
+azami      hız:
+
+
+#(turning rate:)
+dönüş     hızı:
+
+
+#(combat energy:)
+savaş enerjisi:
+
+
+#(maximum fuel:)
+azami    yakıt:
+
+
+#(gun)
+silah
+
+
+#(blaster)
+blaster
+
+
+#(cannon)
+top
+
+
+#(n/a)
+mevcut değil
+
+
+#(none)
+yok
+
+
+#(Orbit: ) -- ORBITSCAN_STRING_BASE
+Yörünge: 
+
+
+#( a.u.)
+ a.b.
+
+
+#(Atmo: )
+Atmo: 
+
+
+#(Super Thick)
+Çok Yoğun
+
+
+#(Vacuum)
+Vakum
+
+
+#( atm)
+ atm
+
+
+#(Temp: )
+Sıcaklık: 
+
+
+#(Weather: )
+Hava: 
+
+
+#(None)
+Yok
+
+
+#(Class)
+Sınıf
+
+
+#(Tectonics: )
+Tektonik: 
+
+
+#(Mass: )
+Kütle: 
+
+
+#( e.s.)
+ d.k.
+
+
+#(Radius: )
+Yarıçap: 
+
+
+#(Gravity: )
+Yerçekimi: 
+
+
+#( g.)
+ g.
+
+
+#(Day: )
+Gün: 
+
+
+#( days)
+ gün
+
+
+#(Tilt: )
+Eğim: 
+
+#(scan) -- MAINMENU_STRING_BASE
+tara
+
+
+#(starmap)
+harita
+
+
+#(devices)
+cihazlar
+
+
+#(cargo)
+kargo
+
+
+#(roster)
+filo
+
+
+#(game)
+oyun
+
+
+#(navigate)
+seyir
+
+
+#(mineral)
+mineral
+
+
+#(energy)
+enerji
+
+
+#(biological)
+biyolojik
+
+
+#(exit menu)
+geri
+
+
+#(autoscan)
+ototara
+
+
+#(dispatch)
+iniş yap
+
+
+#(save game)
+kaydet
+
+
+#(load game)
+yükle
+
+
+#(quit game)
+çıkış
+
+
+#(settings)
+ayarlar
+
+
+#(exit menu)
+geri
+
+
+#(converse)
+konuş
+
+
+#(attack!)
+saldır!
+
+
+#(game)
+oyun
+
+
+#(fuel)
+yakıt
+
+
+#(module)
+modül
+
+
+#(game)
+oyun
+
+
+#(exit menu)
+geri
+
+
+#(crew)
+mürettebat
+
+
+#(game)
+oyun
+
+
+#(exit menu)
+geri
+
+
+#(sound)
+ses
+
+
+#(music)
+müzik
+
+
+#(cyborg)
+siborg
+
+
+#(reading)
+okuma
+
+
+#(captain)
+kaptan
+
+
+#(flagship)
+ana gemi
+
+
+#(exit menu)
+geri
+
+
+#(must restart)
+Değişikliklerin geçerli olması için 
+oyunu yeniden başlatmalısınız.
+
+Oyun şimdi kapanacak -
+verdiğimiz rahatsızlık için özür dileriz!
+
+
+#(Addon not found...)
+Bu seçeneğin eklenti paketi, content
+klasörünün içindeki addons dizininde
+bulunamadı.
+
+Bu seçenek şimdi varsayılan
+değerine geri dönecek.
+
+
+#(Page of)
+Sayfa %d / %d
+
+
+#()
+
+
+
+#(scan)
+tara
+
+
+#(starmap)
+harita
+
+
+#(manifest)
+envanter
+
+
+#(game)
+oyun
+
+
+#(navigate)
+seyir
+
+
+#(cargo)
+kargo
+
+
+#(devices)
+cihazlar
+
+
+#(roster)
+filo
+
+
+#(exit menu)
+geri
+
+
+#(mineral)
+mineral
+
+
+#(energy)
+enerji
+
+
+#(biological)
+biyolojik
+
+
+#(autoscan)
+ototara
+
+
+#(dispatch)
+iniş yap
+
+
+#(exit menu)
+geri
+
+
+#(mouse_err)
+UQM'de fare girişi desteklenmez.
+Bunun yerine klavye veya oyun kolu kullanın.
+
+Dönmek için lütfen ENTER veya SPACE tuşuna basın.
+
+
+#(Difficulty)
+Zorluk:
+
+
+#(Original)
+Orijinal
+
+
+#(Easy)
+Kolay
+
+
+#(Hard)
+Zor
+
+
+#(Extended)
+ | Genişletilmiş
+
+
+#(Nomad)
+ | Göçebe
+
+
+#(Main Menu Music by)
+Ana Menü Müziği:
+
+
+#(Saibuster)
+Saibuster
+
+
+#(Rush AX)
+Rush AX
+
+
+#(Mark Vera)
+Mark Vera
+
+
+#(Error 404: Universe Not Found)
+Hata 404: Evren Bulunamadı
+
+
+#(Easy)
+Oynanışı kolaylaştıran çeşitli değişiklikler.
+
+
+#(Original)
+Oyunun ilk tasarlandığı haliyle orijinal zorluk.
+
+
+#(Hard)
+YENİ BAŞLAYANLAR İÇİN DEĞİL!
+Deneyimli UQM oyuncusu için oynanışı çok daha
+zorlaştıran bir sürü değişiklik.
+
+
+#(New Game)
+Yeni Oyun
+
+
+#(Load Game)
+Oyun Yükle
+
+
+#(Super Melee!)
+Süper Melee!
+
+
+#(Setup)
+Ayarlar
+
+
+#(Exit) - 73
+Çıkış
+
+
+#(Unconnected. Press LEFT to connect.) -- NETMELEE_STRING_BASE
+Bağlı değil. Bağlanmak için SOL tuşuna basın.
+
+
+#(Awaiting incoming connection...)
+Gelen bağlantı bekleniyor
+
+#(Attempting outgoing connection...)
+Giden bağlantı deneniyor
+
+#(Connected. Change the control method to disconnect.)
+Bağlandı. Bağlantıyı kesmek için kontrol yöntemini değiştirin.
+
+
+#(Confirmation cancelled. Press FIRE to reconfirm.)
+Onay iptal edildi. Yeniden onaylamak için ATEŞ tuşuna basın.
+
+
+#(Connection for bottom player not established.)
+Alt oyuncu için bağlantı kurulamadı.
+
+
+#(Connection for top player not established.)
+Üst oyuncu için bağlantı kurulamadı.
+
+
+#(Waiting for remote confirmation.)
+Karşı taraftan onay bekleniyor.
+
+
+#(Bottom player is connected.)
+Alt oyuncu bağlandı.
+
+
+#(Top player is connected.)
+Üst oyuncu bağlandı.
+
+
+#(Bottom player: connection failed.)
+Alt oyuncu: bağlantı başarısız.
+
+
+#(Top player: connection failed.)
+Üst oyuncu: bağlantı başarısız.
+
+
+#(Bottom player: connection closed.)
+Alt oyuncu: bağlantı kapatıldı.
+
+
+#(Top player: connection closed.)
+Üst oyuncu: bağlantı kapatıldı.
+
+
+#(Connection for bottom player not ready.)
+Alt oyuncu bağlantısı hazır değil.
+
+
+#(Connection for top player not ready.)
+Üst oyuncu bağlantısı hazır değil.
+
+
+#(Bottom player changed something -- need to reconfirm.)
+Alt oyuncu bir şeyi değiştirdi -- yeniden onay gerekiyor.
+
+
+#(Top player changed something -- need to reconfirm.)
+Üst oyuncu bir şeyi değiştirdi -- yeniden onay gerekiyor.
+
+
+#(Press SPACE to cancel)
+İptal etmek için SPACE tuşuna basın
+
+
+#(Connect to remote host)
+Uzak sunucuya bağlan
+
+
+#(Wait for incoming connection)
+Gelen bağlantıyı bekle
+
+
+#(Cancel)
+İptal
+
+
+#(Host)
+Sunucu
+
+
+#(Port)
+Port
+
+
+#(Net Delay)
+Ağ Gecikmesi
+
+
+#(Disconnect for an unspecified reason.)
+Belirtilmemiş bir nedenle bağlantı kesildi.
+
+
+#(Connection aborted due to version mismatch.)
+Sürüm uyuşmazlığı nedeniyle bağlantı sonlandırıldı.
+
+
+#(Connection aborted due to an internal protocol error.)
+Dahili bir protokol hatası nedeniyle bağlantı sonlandırıldı.
+
+
+#(Connection aborted because the remote side sent a fake signature.)
+Karşı taraf sahte bir imza gönderdiği için bağlantı sonlandırıldı.
+
+
+#(Game aborted for an unspecified reason.)
+Oyun belirtilmemiş bir nedenle sonlandırıldı.
+
+
+#(Game aborted due to loss of synchronisation.)
+Senkronizasyon kaybı nedeniyle oyun sonlandırıldı.
+
+
+#(Game aborted by the remote player.)
+Oyun karşıdaki oyuncu tarafından sonlandırıldı.
+
+
+#(Only one side at a time can be network controlled.)
+Aynı anda yalnızca bir taraf ağ üzerinden kontrol edilebilir.
+
+
+#(Netplay with a computer-controlled side is currently not possible.)
+Bilgisayar kontrollü bir tarafla ağ oyunu şu anda mümkün değil.
+
+
+#(Roto-Dendron) -- BIOLOGICAL_STRING_BASE
+Roto-Dendron
+
+
+#(Macrocillia)
+Macrocillia
+
+
+#(Splort Wort)
+Splort Otu
+
+
+#(Whackin' Bush)
+Şaplak Çalısı
+
+
+#(Slot Machine Tree)
+Kumar Ağacı
+
+
+#(Neon Worm)
+Neon Solucan
+
+
+#(Stiletto Urchin)
+Hançer Kirpi
+
+
+#(Deluxe Blob)
+Lüks Pelte
+
+
+#(Glowing Medusa)
+Parlak Medusa
+
+
+#(Carousel Beast)
+Döner Canavar
+
+
+#(Mysterious Bees)
+Gizemli Arılar
+
+
+#(Hopping Blobby)
+Zıplayan Pelte
+
+
+#(Blood Monkey)
+Kan Maymunu
+
+
+#(Yompin Yiminy)
+Yompin Yiminy
+
+
+#(Amorphous Trandicula)
+Amorf Trandikula
+
+
+#(Crazy Weasel)
+Deli Gelincik
+
+
+#(Merry Whumpet)
+Şen Whumpet
+
+
+#(Fungal Squid)
+Mantar Kalamar
+
+
+#(Penguin Cyclops)
+Penguen Kiklop
+
+
+#(Chicken)
+Tavuk
+
+
+#(Bubble Vine)
+Köpük Asması
+
+
+#(Bug-Eyed Bait)
+Patlak Gözlü Yem
+
+
+#(Goo Burger)
+Vıcık Burger
+
+
+#(Evil One)
+Kötü Olan
+
+
+#(Brainbox Bulldozers)
+Bilgiç Buldozerler
+
+
+#(Zex's Beauty)
+Zex'in Güzeli
+
+
+#(SCAN) -- TDO_MENU_STRING_BASE
+|-1|TARA
+
+
+#(STARMAP)
+|1|HARİTA
+
+
+#(DEVICES)
+|1|CİHAZLAR
+
+
+#(CARGO)
+|1|KARGO
+
+
+#(ROSTER)
+FİLO
+
+
+#(GAMES)
+|-1|OYUN
+
+
+#(NAVIGATE)
+|1|SEYİR
+
+
+#(MIN.SCAN)
+MİNERAL
+
+
+#(ENE.SCAN)
+ENERJİ
+
+
+#(BIO.SCAN)
+|1|BİYOLOJİ
+
+
+#(EXIT MENU)
+GERİ
+
+
+#(AUTOSCAN)
+OTOTARA
+
+
+#(LANDER)
+İNİŞ
+
+
+#(SAVE)
+|-1|KAYDET
+
+
+#(LOAD)
+|-1|YÜKLE
+
+
+#(QUIT)
+|-1|ÇIKIŞ
+
+
+#(SETTINGS)
+AYARLAR
+
+
+#(CONVERSE)
+KONUŞ
+
+
+#(FIGHT!)
+SAVAŞ!
+
+
+#(FUEL)
+|1|YAKIT
+
+
+#(MODULES)
+MODÜLLER
+
+
+#(FLEET)
+|1|FİLO
+
+
+#(SOUND ON)
+SESLİ
+
+
+#(NO SOUND)
+SESSİZ
+
+
+#(MUSIC ON)
+|1|MÜZİKLİ
+
+
+#(NO MUSIC)
+|1|MÜZİKSİZ
+
+
+#(COMBAT)
+|1|SAVAŞ
+
+
+#(READING)
+|1|OKUMA
+
+
+#(CAPTAIN)
+|1|KAPTAN
+
+
+#(FLAGSHIP)
+ANA GEMİ
+
+
+#(NO LIMIT) -- LABEL_STRING_BASE
+SINIRSIZ
+
+
+#(EMPTY SLOT)
+BOŞ YUVA
+
+
+#(SAVE GAME)
+OYUN KAYDET
+
+
+#(LOAD GAME)
+OYUN YÜKLE
+
+
+#(CARGO)
+|1|KARGO
+
+
+#(LANDER)
+|1|İNİŞ ARACI
+
+
+#(DEVICES)
+CİHAZLAR
+
+
+#(R.U.)
+|1|K.B.
+
+
+#(CREDITS)
+KREDİ
+
+
+#(AMPLIFIED PRECURSOR BOMB)
+|-2|GÜÇLÜ ÖNCÜL |-1|BOMBASI
+
+
+#(ESCAPE POD)
+|1|KAÇIŞ KAPSÜLÜ

@@ -1,0 +1,512 @@
+#(INIT_HELLO)	arilou-000.ogg
+Merhaba küçüğüm. Seni gördüğüme çok sevindim!
+Kendini çok iyi yetiştirmişsin.
+Bu çok sevindirici.
+
+#(confused_by_hello)
+Beni tanıyormuş gibi konuşuyorsunuz. Daha önce tanışmış mıydık?
+
+#(CONFUSED_RESPONSE)	arilou-001.ogg
+Kendimi kaptırdım. Elbette beni tanımıyorsun. Dünya'dan değil, Unzervalt'tansın.
+Yine de, nasıl desem, aramızda bir bağ var.
+Gezegenimiz Dünya'ya gitmeyeli sizin yıllarınızla çok uzun zaman oldu.
+Sizin türünüz bizi pek çok isimle tanır... bazıları övgü dolu, bazıları değil.
+En sık kullandığımız ismi bize Keltlerin çocukları vermişti. Harika bir kültür!
+Bize Arilou derlerdi... Arilou Lalee'lay.
+Daha yakın zamanda, sizin türünüzle birlikte Özgür Yıldızlar İttifakı'nın bir parçasıydık
+ta ki kendi... ah, siz nasıl dersiniz... gerçekliğimize dönmeye karar verene dek;
+çünkü halkınızın Ur-Quan köle kalkanı altında yeterince güvende olacağı anlaşılmıştı.
+
+#(happy_by_hello)
+Kim olduğunuzu biliyorum! Siz Arilou'sunuz!! Halkınıza ne olduğunu uzun zamandır merak ediyorduk.
+
+#(HAPPY_RESPONSE)	arilou-002.ogg
+Çok zekisin!
+Evet, ben Arilou Lalee'lay'ım ve sanırım benim türümle karşılaşmayalı çok uzun zaman oldu.
+Tahminimce siz İnsanlar hala çok kısa ömürlüsünüz. Ne üzücü.
+Neyse. Soruna gelirsek, Özgür Yıldızlar İttifakı'ndaki çabalarımıza son vermeyi seçtik
+çünkü artık Dünyalılarımıza yönelik bir tehdit kalmamış gibi görünüyordu.
+Köle kalkanının dışından olan senin hayatta kalmana sevindim. Sağlıklı görünüyorsun.
+
+#(miffed_by_hello)
+Vay canına. Bunlar Arilou. Özgür Yıldızlar İttifakı'nı neden yüzüstü bırakıp kaçtınız? Ne oldu?
+
+#(MIFFED_RESPONSE)	arilou-003.ogg
+Sinirlenmişsin. Ne ilginç.
+İnsanlarla muhatap olmayalı o kadar uzun zaman oldu ki nasıl bir şey olduğunu unutmuşum.
+Bakalım seni en iyi nasıl yatıştırabilirim? Evet, hatırladığım kadarıyla dürüst bir cevap işe yarardı.
+İttifak'ı tam olarak `yüzüstü bırakıp kaçmadık'.
+Kalmak için bir sebep kalmadığında ayrılmayı seçtik.
+Siz İnsanlar, Ur-Quan köle kalkanı altında yeterince güvende görünüyordunuz.
+Aslına bakarsan bu fikir oldukça hoşumuza gitti, keşke bizim aklımıza gelseydi diye düşündük.
+Elbette sizin güvenliğiniz için.
+
+#(FRIENDLY_SPACE_HELLO_1)	arilou-004.ogg
+Ah... İnsan dostumuz. Lütfen, biraz sohbet edelim.
+Dünya'nızı son ziyaret edişimden bu yana o kadar çok yıl geçti ki
+dolunay ışığı altında açık tarlalarınızda süzülmeyeli çok uzun zaman oldu.
+Bana Dünya'dan bahset. Neler kaçırdığımı... ah, kendimi kaptırdım... ne şaşkınım.
+Sen uzak bir dünya olan Unzervalt'ta doğdun.
+Orayı çok daha yakın bir zamanda ziyaret etmiştim.
+
+#(FRIENDLY_SPACE_HELLO_2)	arilou-005.ogg
+Merhaba zeki çocuğum. Tekrar karşılaştık ve bundan memnunum.
+Halkınız çok güzel... ve çok saf.
+İçgüdüleriniz bir parfüm gibi... niyetleriniz ise ışıldayan bir kristal.
+
+#(FRIENDLY_SPACE_HELLO_3)	arilou-006.ogg
+Dün gece sen uyurken yüzüne dokundum ve gülümsedin!...
+ama şimdi kaşlarını çatıyorsun. Yazık. Gülümsemek daha sağlıklıdır.
+
+#(FRIENDLY_SPACE_HELLO_4)	arilou-007.ogg
+Bu karşılaşmayı siz mi arzuladınız Kaptan, yoksa biz mi?
+
+#(FRDLY_HOMEWORLD_HELLO_1)	arilou-008.ogg
+Ha-ha! Himayemizdeki zeki çocuk *zaman* içindeki kuytu köşemizi bulmuş!
+İlk gelen sensin, cesur İnsan! Başka hiç kimse bu yolculuğu yapamadı.
+Burası ana dünyamız Falayalaralfali, bu GerçekUzay girdabının koynunda güvende.
+İçinden geçtiğin geçit nadir bir şey, boyutlar arası yorgunluğun doğal bir noktası.
+Gerçeklikler arasındaki geçişimizi hızlandırmak için bu olguları kullanırız.
+Merak ediyorduk da, son zamanlarda Umgah ile karşılaştın mı?
+Onların bakımına yaralı bir Konuşan Evcil Hayvan emanet etmiştik
+ve durumunun nasıl ilerlediğini merak ediyorduk.
+
+#(FRDLY_HOMEWORLD_HELLO_2)	arilou-009.ogg
+Falayalaralfali'ye tekrar hoş geldiniz, Kaptan.
+Belki zamanı dolduğunda dünyamızın yüzeyini ziyaret etmenize izin veririz.
+Burada hiçbir yerde eşi benzeri olmayan pek çok güzellik var... Düşünce Dağ Bulutları
+Somut Dilek... Karanlık. Ne yazık ki henüz... alışkın değilsiniz.
+Bunlara erken maruz kalmak sizi... hissizleştirir.
+
+#(FRDLY_HOMEWORLD_HELLO_3)	arilou-010.ogg
+Merhaba. Sizi tekrar gördüğümüze sevindik. Henüz bir hissizlik oluştu mu?
+Güzel. Bunun için henüz çok erken olmalı. Hem de çok erken.
+
+#(FRDLY_HOMEWORLD_HELLO_4)	arilou-011.ogg
+Evet, Kaptan? Falayalaralfali'nin Arilou Lalee'lay'ları bugün sizin için ne yapabilir?
+
+#(whats_up_1)
+Sahi, Dünya ve İnsanlarla olan bağlantınız tam olarak NEDİR?
+
+#(whats_up_2)
+İlişkimiz konusunda hala kafam karışık. Lütfen biraz daha açın.
+
+#(GENERAL_INFO_1)	arilou-012.ogg
+Meraklısınız. Bu umut verici bir özellik.
+İnsanlarla olan ilişkimizi nasıl tarif edebilirim?...
+Niyetimizden asla şüphe etmeyin, Kaptan. İyiliğiniz her Arilou için en büyük önceliktir.
+Elbette biliyorsunuzdur ki İnsanlığın Özgür Yıldızlar İttifakı'na katılmasının ertesi günü
+ilk kez açıkça ortaya çıktık. Bu bir tesadüf değildi.
+Sizi korumak istedik. Sizin... şey, güvende olduğunuzu görünce
+kısa bir süreliğine başka işlerimizle ilgilenmeye karar verdik.
+İnanın bana Kaptan, birbirimizi çok uzun zamandır tanıyoruz.
+Hatta ilk İnsanı bile tanıdığımızı söyleyebilirsiniz.
+
+#(GENERAL_INFO_2)	arilou-013.ogg
+Resimlerimizi mağara duvarlarına çizdiniz, bizim için dikilitaşlar ve piramitler diktiniz.
+Buğday tarlalarınızdaki birbirimize bıraktığımız işaretlere hayretle baktınız
+ve daha kişisel girişimlerimiz hakkında kitaplar yazdınız
+tabii muayenelerimizi hatırlamanıza izin verdiğimiz zamanlarda.
+Birlikte bir geçmişimiz var Kaptan ve çok yol katettiniz.
+Ama dikkatli adım atmalıyım. Henüz her şeye hazır değilsiniz
+ve sizin için en iyisinin ne olduğunu anlayamayacağınızdan korkuyorum.
+
+#(GENERAL_INFO_3)	arilou-014.ogg
+Bildiğiniz gibi, ana dünyamızın galaksinin neresinde bulunabileceğini asla açıklamadık.
+Bunun iyi bir sebebi vardı. Biz sizin uzayınızdan veya sizin... *zamanınızdan* değiliz.
+Daha geniş görüşlü düşünürleriniz bu tür diyarlara başka boyutlar diyor.
+Basitleştirilmiş olsa da, bu sizin zekanız için uygun bir metafor.
+Belki Orz'ları biliyorsunuzdur. Bizim gibi onlar da boyut gezginleridir
+ama benzerliğimiz burada sona erer.
+Orz'lara güvenmeyin, İnsan Kaptanım. Onlar tehlikelidir.
+Ama sorunuza gelirsek... ilişkimiz
+Türünüzle olan etkileşimimize bir deney demek fazlasıyla basit ve duygusuz olur.
+Sadece sizin... gelişiminizle yakından ilgilendiğimizi söyleyelim.
+Siz bizim... geniş ailemizin bir parçasısınız, tıpkı diğer boyutlardaki diğer akıllı varlıkların
+kendi geniş aileleri olduğu gibi.
+Çocuklarınızla gurur duyacağınız gibi biz de sizinle gurur duyuyoruz ve bir gün
+neyse, şimdiden çok fazla konuştum.
+
+#(GENERAL_INFO_4)	arilou-015.ogg
+Şimdiden uygun olandan fazlasını biliyorsunuz. Aslında talihsiz bir komplikasyon teşkil edebilirsiniz.
+Yıldızların arasında çok zaman geçirdiniz. Geçidi mi arıyorsunuz, yoksa sadece uğradınız mı?
+Unutmayın, yalnızca açık olduğu üç gün boyunca doğal yollarla karşıya geçebilirsiniz.
+Nasıl mı bulacaksınız? Ayın 17'sinden 20'sine kadar yıldız haritanıza bakın. Değişen yıldız rehberiniz olacak.
+
+#(why_you_here)
+Uzayın bu bölgesinde ne yapıyorsunuz?
+
+#(LEARN_THINGS)	arilou-016.ogg
+Biz pek çok *zamanda*, pek çok yerdeyiz. Burası kolay bir yer... on kolay yerden biri.
+Farklı zamanlarda farklı kolay yerleri keşfederiz. Bizim yolumuz budur.
+Ah! Gözlerinizdeki bakıştan kafanızı karıştırdığımı görebiliyorum. Ne şaşkınım.
+Lütfen sözlerimi dikkate almayın.
+
+#(what_things)
+Bu `kolay yerlerde' neyi keşfetmeye çalışıyorsunuz?
+
+#(THESE_THINGS)	arilou-017.ogg
+*Nnngn* yakalamaya çalışıyoruz ama hızla atılıp sıçrıyorlar.
+SİZ *Nnngn* yakalayamazsınız... denemeyin bile.
+Onlara dokunabileceğinizi bile sanmıyorum; yeterince katı değilsiniz.
+
+#(why_do_it)
+Tamam, bu nungy şeylerini yakalıyorsunuz. Sonra ne oluyor?
+
+#(DO_IT_BECAUSE)	arilou-018.ogg
+Elbette onları serbest bırakıyoruz! *Nnngn* hapsedilmeyi sevmez!
+Kaptan, bahsettiğimiz bu şeyler... sizin için önemsiz... onlar birer rüya gibi.
+Sözlerimiz sizin evreninize hitap etmeli... bizimkine değil.
+
+#(give_me_info_1)
+Ur-Quan'a karşı mücadelemiz hala sürüyor. Bize yardım edebilir misiniz?
+
+#(ARILOU_HINTS_1)	arilou-019.ogg
+Gemiler ve silahlarla... kan ve kemikle... hayır.
+Son çatışmada çok fazla mürettebatımız zorla... bedensiz bırakıldı.
+Bizim işbirliğimize gerek yok. Odak noktası sizsiniz.
+Ancak bilgi gerçeklik sınırlarını aşar ve bunu sizinle paylaşabiliriz.
+Bir örnek: kırmızı sondaların doğasını keşfetmek için
+yüzeyi olmayan bir dünyada yaşayan yaratıkları arayın.
+
+#(give_me_info_2)
+Bize biraz daha bilgi verebilir misiniz?
+
+#(ARILOU_HINTS_2)	arilou-020.ogg
+Mycon'lar Derin Çocukları ile dünyaları değiştirip yeniden şekillendirir.
+Bu değişimler ne yazık ki başkalarını etkiler.
+Dünyanızın ve kalbinizin kaderi bu meselelerle bağlantılıdır.
+
+#(ARILOU_HINTS_3)	arilou-021.ogg
+Ur-Quan ve Kohr-Ah'ın etten kemikten güçleri acı hatırasıyla birbirine dolanmıştır.
+Şu sözlere tepki verirler:
+`Durun! Bize yaptığınız şey yanlış! Bunu neden yapıyorsunuz?'
+
+#(ARILOU_HINTS_4)	arilou-022.ogg
+Düşmanınızın düşmanı dostunuzdur... en azından bir süreliğine.
+
+#(bye_friendly_space)
+Hoşça kalın Arilou.
+
+#(GOODBYE_FRIENDLY_SPACE)	arilou-023.ogg
+Elveda çocuğum.
+
+#(GOT_PART_YET_1)	arilou-024.ogg
+Kolay yolu sizinle paylaşma ihtimali bizi heyecanlandırıyor.
+Ur-Quan Büküm Kapsülü'nü bulduysanız, bu ihtimal gerçeğe dönüşebilir.
+
+#(GOT_PART_YET_2)	arilou-025.ogg
+Gerçekliği aşma yöntemimizi size vermek için sabırsızlanıyoruz.
+Büküm Kapsülü'nü henüz edindiniz mi?
+
+#(INIT_ANGRY_HWLD_HELLO)	arilou-026.ogg
+Dünyamızı buldunuz. Bunu öngöremedik
+ve artık zarar vermeden ayarlama yapmak için çok geç
+ama belki durum başka bir yolla çözülebilir.
+Cevap bir sonraki sözünüzde yatıyor.
+
+#(invaders_from_mars)
+Sizler tıpkı... Mars'tan gelen istilacılar gibisiniz! Tuhaf, kötücül canavarlar!
+
+#(HAD_OUR_REASONS)	arilou-027.ogg
+Hayır. Biz istila etmeyi değil, içinize işlemeyi amaçlarız. Arada bir fark var.
+Kötücül yaratık hikayeleriniz... bunlar sadece... yan etkiler.
+Onlara aldırış etmeyin.
+
+#(bug_eyed_fruitcakes)
+Hayır-hayır-hayır-hayır-hayır! Sizi durduracağım! Sizi patlak gözlü kaçıklar, son ineğinizi parçaladınız!
+
+#(WE_NEVER_FRIENDS)	arilou-028.ogg
+Sizinle dostane bir arkadaşlık aradık, Kaptan
+oysa aynı kolaylıkla bu deneyleri sizin üzerinizde de yapabilirdik.
+Çocuklarımızla savaşmayacağız. Elveda.
+
+#(ok_lets_be_friends)
+Bakın, özür dilerim. Bazı hatalar yaptım. Size düşman olarak değil, müttefik olarak ihtiyacımız var.
+
+#(NO_ALLY_BUT_MUCH_GIVE)	arilou-029.ogg
+Halkınız bir zamanlar öyle düşünmüş olsa da biz asla düşmanınız olmadık.
+Ama müttefikiniz de değiliz. Bu, şu an için izin verilmeyen derecede
+bu *zamana* dahil olmamızı gerektirir.
+Şimdilik sadece dostlarınızız... verecek çok şeyi olan dostlarınız.
+
+#(why_should_i_trust)
+Size neden güveneyim? Bir süre önce şu korku yazarına tuhaf şeyler yaptınız, değil mi?
+
+#(TRUST_BECAUSE)	arilou-030.ogg
+Pek çok şey yaparız, pek azı tuhaftır... en azından bizim standartlarımıza göre.
+Yaptıklarımızın bazılarını veya nedenini anlamıyorsunuz, ANLAYAMAZSINIZ.
+Bu nedenle, bizi sadece... nev-i şahsına münhasır görmeniz en iyisi olabilir.
+
+#(what_about_interference)
+Halkınıza benim halkıma müdahale etme hakkını ne veriyor?
+
+#(INTERFERENCE_NECESSARY)	arilou-031.ogg
+Size hareket etme hakkını, düşme hakkını ne veriyor?
+Bazı eylemler güdümlüdür, diğerleri otomatiktir.
+Kendiniz dışında hiç kimse için hangisinin hangisi olduğuna karar verebileceğinizi sanmayın
+yoksa... hayal kırıklığına uğrarsınız.
+
+#(i_just_like_to_leave)
+Tamam, peki, her neyse. Sadece gitmeme izin verin, tamam mı?
+
+#(SORRY_NO_LEAVE)	arilou-032.ogg
+Bu mesele çözülmeli, yoksa pek çok olay örgüsü... daha karmaşık hale gelecek.
+Varlığınız gerekli.
+
+#(what_about_war)
+Peki Savaşın sonunda tam olarak NE OLDU?
+
+#(ABOUT_WAR)	arilou-033.ogg
+Bu tür olaylara atfettiğiniz önemi unutursak bizi bağışlayın.
+Bizim... bağlamımız, hem uzay hem de *zaman* açısından sizinkinden sonsuz derecede geniştir.
+Yine de sizi memnun etmek için hatırlamaya çalışacağım.
+Evet, şimdi hatırladım. Sıralama şöyle:
+Ur-Quan filoları güneş sisteminize giriyor ve yeniliyorsunuz.
+Halkınız Ur-Quan ile ve onlar için savaşmama seçimini yapıyor.
+Dünyanızın etrafına bir kalkan örülüyor. Halkınız artık güvende. Bu bizi mutlu ediyor.
+Donanma yıldız sisteminizden ayrılıyor ve kalan İttifak üyelerine yöneliyor
+bize, Syreen'lere, Yehat'lara ve evlat edindikleri Shofixti'lere.
+Yehat ve Shofixti, <% comm.getStarName("Delta Gorno", "shofixti") %>'ya çekiliyor ama Syreen'lerin kendilerini takip etmesine izin vermiyorlar.
+Olayların akışından memnunuz; bölgeden ayrılıp buraya dönüyoruz.
+Bizim bakış açımıza göre bu olaylar dizisi burada sona eriyor.
+
+#(what_about_urquan)
+Peki ya Ur-Quan? Onlar neyin peşinde?
+
+#(ABOUT_URQUAN)	arilou-034.ogg
+Ur-Quan, Yehat'ları yenip Syreen'leri <% comm.getStarName("Betelgeuse", "syreen") %>'a hapsettikten kısa bir süre sonra...
+...kardeşleri Doktrin Çatışması'nı başlatmak üzere geldi.
+Biz konuşurken bu savaş devam ediyor.
+
+#(best_if_i_killed_you)
+Bence sizi şimdi öldürsem en iyisi olacak.
+
+#(WICKED_HUMAN)	arilou-035.ogg
+İçgüdü. İçgüdü. İçgüdü. Hep o içgüdü.
+
+#(what_did_on_earth)
+Dünya'da tam olarak ne yapıyordunuz?
+
+#(DID_THIS)	arilou-036.ogg
+Dürüstlük arzuluyorsunuz. Öyle olsun.
+Türünüzün geçmişinde binlerce yıl boyunca dünyanızı ziyaret ettik.
+Bir şeyleri değiştirdik... düzenlemeler yaptık.
+
+#(why_did_this)
+Dünya'da neyi değiştirdiniz ve düzenlediniz, VE NEDEN?!
+
+#(IDF_PARASITES)	arilou-037.ogg
+Niyetlerimiz çok yönlü, arzularımız karmaşıktır.
+Dünya'da yaptıklarımızın bir kısmı kendi güvenliğiniz içindir.
+Parazitler var. Öte'de yaşayan yaratıklar.
+İsimleri var ama siz bilmiyorsunuz. Sizi bulmak isterler
+ama varlığınıza karşı kördürler... ta ki siz kendinizi gösterene dek.
+Androsynth kendini gösterdi ve bir şey onları fark etti.
+Artık Androsynth yok. Sadece Orz var.
+
+#(tell_more)
+Kulağa ürkütücü geliyor. Lütfen devam edin.
+
+#(NOT_NOW)	arilou-038.ogg
+Hayır. Bir bakıma cehalet zırhınızdır, en iyi korumanızdır.
+Şu an sizi göremezler. Kokunuzu alamazlar.
+Halkınızla yaptığımız çalışmaların çoğu sizi görünmez kılmayı... kokunuzu değiştirmeyi içeriyordu.
+Size daha fazlasını söylersem, daha önce hiç bakamadığınız yere bakarsınız
+ve siz bakarken görülebilirsiniz ve görüleceksiniz.
+Görülmek istemezsiniz.
+
+#(umgah_acting_weird) 
+Umgah ile karşılaştık ve son derece tuhaf davranıyorlar, zombi pelte gibiler!
+
+#(learned_about_umgah) 
+Umgah hakkında henüz bir şey öğrendiniz mi?
+
+#(WELL_GO_CHECK)	arilou-039.ogg
+Hmmm... bu rahatsız edici bir haber. Normalde aşırı derecede taşkındırlar.
+Araştırmak için Umgah bölgesine gemiler göndereceğiz.
+Birkaç gün içinde elimizde bazı cevaplar olacaktır.
+
+#(NO_NEWS_YET)	arilou-040.ogg
+Keşif kayıklarımız henüz dönmedi. Endişeliyiz.
+Belki daha sonra sorarsanız o zaman bir şeyler öğrenmiş oluruz.
+
+#(UMGAH_UNDER_COMPULSION)	arilou-041.ogg
+Umgah hakkında tuhaf ve korkutucu bir şey keşfettik
+Gemilerine yaklaştığımızda anında saldırıya uğradık
+ve Umgah gemilerimizle iletişim kurmaya ya da çağrılarımıza yanıt vermeye hiç çalışmadı.
+Kendi psiyonik hassasiyetlerimizi kullanarak bir tür psişik zorlama altında olduklarını belirledik.
+Psiyonik kontrol komutlarının kaynağı Umgah'ın ana yıldızı <% comm.getStarName("Beta Orionis", "talking pet") %> gibi görünüyor.
+Bu konumu araştırmak için gemiler gönderdik ama hiçbiri dönmedi... yok edildiklerinden korkuyoruz.
+
+#(what_do_now)
+Peki psişik olarak zombileşmiş bu pelteler konusunda ne yapabiliriz?
+
+#(GO_FIND_OUT)	arilou-042.ogg
+Kendi araştırmalarımızdan hiçbir sonuç alamadık.
+Umgah'ı kontrol eden her neyse bir tehdit, ama biz onunla başa çıkmaya hazırlıksız görünüyoruz.
+Belki sen ve mürettebatın bu görev için daha uygunsunuzdur.
+Eğer <% comm.getStarName("Beta Orionis", "talking pet") %>'e gitmeyi seçersen dikkatli ol, evlat.
+Umgah'ı kontrol eden her neyse artık varlığımızdan haberdar
+ve bize karşı önlemler alabilir.
+
+#(tell_arilou_about_tpet)
+Umgah'ın zorlantısının kaynağı, Umgah'a verdiğiniz Konuşan Evcil Hayvan,
+ama artık zeki ve tuhaf güçler sergiliyor.
+
+#(BAD_NEWS_ABOUT_TPET)	arilou-043.ogg
+Bu çok kötü bir haber. Bu yaratık, süper zeki ve psişik olarak hükmedebilen bu yaratık
+20.000 yıldan daha uzun bir süre önce yok olduğu sanılan bir varlık ırkına çok benziyor.
+Onlara Dnyarri denirdi ve tarih, bu galaksinin geniş bir bölgesini
+binlerce yıl boyunca yönettiklerini anlatır. Dnyarri zalim ve sinsiydi
+ve sonunda köle ırklarından biri tarafından devrildiklerinde
+köklerinin kazındığı varsayılıyordu.
+Belki de bu Konuşan Evcil Hayvan, Dnyarri'nin yozlaşmış bir kalıntısıdır.
+
+#(what_do_about_tpet)
+Peki bu Dnyarri yaratığı hakkında ne yapmalıyız?
+
+#(DANGEROUS_BUT_USEFUL)	arilou-044.ogg
+Dnyarri, bu galaksinin tanıdığı en düşmanca ırktı.
+Başka boyutlarda, başka *zamanlarda* çok ama çok daha kötü varlıklar var
+ama şu anda seni tehdit etmiyorlar.
+Hükümdarlıkları sırasında Dnyarri, bu bölgedeki tüm zeki türler üzerinde mutlak güce sahipti.
+Kölelerini tüm sıradan işler ve pek çok sapkın eğlence biçimi için kullanırlardı.
+Eğer Umgah'a verdiğimiz Konuşan Evcil Hayvan atalarının hükmetme yeteneklerine kavuştuysa
+diğer Konuşan Evcil Hayvanların da aynısını yapabileceğini varsaymalıyız.
+Bu nedenle bu yaratık galaksideki en tehlikeli varlık olarak görülmelidir.
+Yok edilmesi şarttır... tabii eğer
+yaratık üzerinde kontrol sağlamanın bir yolunu bulursan başka!
+Bunu başarabilirsen Ur-Quan'a karşı güçlü bir silahın olur.
+Elbette, tek bir hata yaparsan sonsuza dek Dnyarri'nin kölesi olursun.
+
+#(what_give_me)
+Halkıma verecek çok şeyiniz olduğunu söylemiştiniz. Biraz daha açık olabilir misiniz?
+
+#(ABOUT_PORTAL)	arilou-045.ogg
+Bildiğin gibi, Hiperuzay'a bitişik olan ve Kuaziuzay adını verdiğimiz bir boyutta yaşıyoruz.
+Gemilerimiz bu boyutlar arasında, boyutlar arası dokudaki zayıf noktalardan geçerek hareket eder.
+Bizim boyutumuz olan Kuaziuzay'dan Hiperuzay'daki çeşitli konumlara açılan
+pek çok zayıf nokta, yani Geçit bulunsa da, bir gemiyi Hiperuzay'dan Kuaziuzay'a
+taşıyabilecek doğal olarak oluşmuş tek bir Geçit vardır.
+Bu yüzden kendi Geçitlerimizi odaklanmış boyutsal yorgunluk ışınlarıyla
+yapay olarak oluşturmayı daha uygun buluyoruz.
+Türünle olan köklü ilişkimizin bir nişanesi olarak
+gemini memnuniyetle kendi Geçit Oluşturucusu ile donatmak isteriz
+ama gemin o kadar devasa ki, bizim ünitelerimiz etkisiz kalacaktır. Yine de
+bir Geçit Oluşturucu'nun temel unsuru olan yeterince güçlü bir büküm kapsülünü
+<% comm.getStarName("Alpha Pavonis", "urquan wreck") %>'teki yedinci gezegende yatan Ur-Quan Dreadnought enkazında bulabileceğinden şüpheleniyoruz.
+O büküm kapsülünü buraya getir, biz de gemin için bir Geçit Oluşturucu hazırlayalım.
+
+#(what_about_tpet)
+Bir Konuşan Evcil Hayvan'dan bahsetmiştiniz. Onu nasıl buldunuz?
+
+#(ABOUT_TPET)	arilou-046.ogg
+Biz son derece meraklı bir türüz ve zamanımızın çoğunu
+nasıl desem, keşif görevlerinde geçiririz.
+Böyle bir yolculuk sırasında, bir Ur-Quan Dreadnought gemisinin
+<% comm.getStarName("Alpha Pavonis", "urquan wreck") %> VII yüzeyine zorunlu iniş yaptığına tanık olduk.
+Normalde bir Ur-Quan gemisi devre dışı kaldığında, diğer türlerin Ur-Quan'ın teknolojik sırlarını
+öğrenmesini önlemek için kendini imha devrelerini otomatik olarak çalıştırır.
+Ancak bu vakada bu devreler arızalanmış olmalı. Dreadnought çarpışma anında parçalanmadı.
+Enkazı incelemek için iniş yaptık ve sağ kalan birini bulunca hayrete düştük... bir Konuşan Evcil Hayvan!
+Bildiğin gibi Ur-Quan, bilinç sahibi olmayan bu yaratıkları türler arası çeviri işi için kullanır;
+Ur-Quan'ın son derece aşağılayıcı bulduğu bir görevdir bu.
+Konuşan Evcil Hayvan ağır yaralıydı ve zavallı yaratık için elimizden geleni yaptık
+ama daha üstün müdahaleler olmazsa Konuşan Evcil Hayvan'ın öleceği açıkça belli oldu.
+Yüzyıllardır tanıdığımız Umgah'a başvurduk.
+Onların biyobilim becerileri bizimkilerden çok daha üstündür.
+Umgah ellerinden geleni yapacaklarına ve Hayvan'ın durumunu bize bildireceklerine söz verdi.
+O zamandan beri Umgah'tan haber almadık.
+Belki onların yıldızlarından geçerken bizim yerimize onlara sorabilirsin.
+
+#(about_portal_again)
+Şu Geçit Oluşturucu meselesini bana tekrar anlatabilir misiniz?
+
+#(PORTAL_AGAIN)	arilou-047.ogg
+Elbette. Türünle olan köklü dostluğumuzun bir nişanesi olarak
+gemini memnuniyetle bir Geçit Oluşturucu ile donatırız;
+bu sayede aradaki mesafeyi katetmeden Hiperuzay'da bir yerden bir yere sıçrayabilirsin.
+Ancak gemin o kadar devasa ki, normal büküm kapsülü ünitelerimiz yetersiz kalıyor
+ama yeterince güçlü bir büküm kapsülünü Ur-Quan Dreadnought enkazında bulacaksın;
+enkaz <% comm.getStarName("Alpha Pavonis", "urquan wreck") %> VII'de. O büküm kapsülünü buraya getir, biz de gemin için bir Geçit Oluşturucu hazırlayalım.
+
+#(got_it)
+Ur-Quan enkazından Büküm Kapsülü ünitesini aldım.
+
+#(CLEVER_HUMAN)	arilou-048.ogg
+Ne hoş bir sürpriz!
+Her zaman dediğimiz gibi, İnsanlar SON DERECE becerikli ve zeki bir türdür.
+Seninle gurur duyuyoruz! Ama beklemen gerekecek diye endişelenme.
+
+#(GIVE_PORTAL)	arilou-049.ogg
+Hazırız. Şu anda bile teknik personelimiz gemini
+Geçit Oluşturucu cihazımızın özel bir sürümüyle donatıyor.
+Cihaz yalnızca Hiperuzay'da kullanılabilir. Etkinleştirildiğinde
+Oluşturucu, geminin hemen yanına birkaç boyutlar arası yorgunluk ışını odaklayarak
+Kuaziuzay'a geçici bir delik açacaktır. Geçitten hızla geç!
+Gemin Kuaziuzay'a geçtikten sonra, Hiperuzay'a geri dönen yakınlardaki Geçitlerden
+herhangi birini seçebilir, böylece gereksiz yolculuk süresinden tasarruf edebilirsin.
+Şunu sakın aklından çıkarma! Oluşturucu çalışmak için büyük miktarda enerji gerektirir.
+Tahminlerimize göre cihazı her kullandığında on yakıt birimi tüketecektir.
+
+#(bye_friendly_homeworld)
+Hoşça kalın Arilou dostlarım.
+
+#(GOODBYE_FRDLY_HOMEWORLD)	arilou-050.ogg
+Hoşça kal zeki evlat.
+
+#(HOSTILE_GOODBYE_1)	arilou-051.ogg
+Söylenmesi gereken her şeyi söyledik.
+Derhal ayrılmanı tercih ederiz, ama saldırına karşı hazırlıklıyız.
+
+#(HOSTILE_GOODBYE_2)	arilou-052.ogg
+Davranışların açıkça düşmanca. Bedensizleşmeye direniyoruz.
+Aramızda daha fazla temas kurulması anlamsız.
+
+#(HOSTILE_GOODBYE_3)	arilou-053.ogg
+Ölümü başka köşelerde ara. Bizi yalnız bırak.
+
+#(HOSTILE_GOODBYE_4)	arilou-054.ogg
+Ölümü başka köşelerde ara. Bizi yalnız bırak.
+
+#(ANGRY_SPACE_HELLO_1)	arilou-055.ogg
+Mantığını kavrayamıyoruz, bu yüzden basit içgüdülerinle hareket ediyor olmalısın.
+Belki de bu bizim hatamız. İçgüdüyü her zaman sevmişizdir
+kendimizde hiç bulunmasa bile.
+Sende fazla mı içgüdü var, insan? Ya türünde? Göreceğiz.
+
+#(ANGRY_SPACE_HELLO_2)	arilou-056.ogg
+İnsan. Rüzgara kılıç sallıyorsun. Şiddetine son ver.
+Evcil hayvanını incitir miydin? Evladını? Yaratığını?
+Lütfen... tutumunu yeniden gözden geçir.
+
+#(lets_fight)
+Hadi gel kapışalım... Ucube Surat!
+
+#(NO_FIGHT)	arilou-057.ogg
+Seninle savaşmayı asla seçmeyeceğiz, evlat.
+
+#(im_sorry)
+Aaaah! Özür dilerim! BEN NE DÜŞÜNÜYORDUM Kİ?!!
+
+#(APOLOGIZE_AT_HOMEWORLD)	arilou-058.ogg
+Kefaret ödemek istiyorsan... tuhaf şekilli bir kaya veya bitki ara.
+Ancak, ilişkimizin doğasını değiştirmek istersen
+Arilou'yu Kuaziuzay'da ara. Geçişi <% comm.getPoint("43.8 : 637.2", "arilou") %> koordinatında yapabilirsin...
+...ama yalnızca kapı açıkken.
+
+#(bye_angry_space)
+Hoşça kal.
+
+#(GOODBYE_ANGRY_SPACE)	arilou-059.ogg
+İç çatışmanı çözdüğünde yeniden konuşacağız.
+
+#(OUT_TAKES) arilou-060.ogg
+Project Bluebook'un Ordu Hava Birlikleri'nin bildiği HER ŞEYİ açıkladığına gerçekten inanıyor musun?
+1940'ların sonlarında Roswell, New Mexico'da GERÇEKTEN ne olduğunu biliyor musun?
+Siyah Giyen Adamlar'ı hiç duydun mu?
+`Kayıp günleri' olan hiç arkadaşın var mı?
+Pencerenin kilidini açık bırakıp mı uyursun?
+Görüşeceğiz...
+

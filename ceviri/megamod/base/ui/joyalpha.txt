@@ -1,0 +1,8 @@
+#(Joystick Alphabet)
+ ABCÇDEFGĞHIİJKLMNOÖPQRSŞTUÜVWXYZ0123456789.,-!?&()
+
+#(Joystick upper register)
+ABCDEFGHIJKLMNOPQRSTUVWXYZÇĞÖŞÜ
+
+#(Joystick lower register)
+abcdefghijklmnopqrstuvwxyzçğöşü

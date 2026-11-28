@@ -1,0 +1,711 @@
+#(NEUTRAL_SPACE_HELLO_1)	utwig-000.ogg
+Of. Sanırım nezaket gereği size uygun bir selam vermeliyim.
+Utwig Gözetmenleri adına, sizin iyiliğiniz için içtenlikle umarım ki
+gününüz bizimkinden daha iyi geçiyordur;
+gerçi bu da pek bir şey ifade etmiyor ya.
+
+#(NEUTRAL_SPACE_HELLO_2)	utwig-001.ogg
+Gidin buradan. Bizi kederimizle baş başa bırakın.
+
+#(HOSTILE_SPACE_HELLO_1)	utwig-002.ogg
+Öf! Bize karşı bu tavrınız kabul edilemez!
+Sizinle bu şekilde ilgilenmek zorunda kaldığımız için özür dileriz,
+ama Ultron'u kaybettiğimizden beri başka çaremiz kalmadı.
+Biz ölmeye hazırlanırken, siz de hazırlanmalısınız.
+
+#(HOSTILE_SPACE_HELLO_2)	utwig-003.ogg
+Bizi mahrem ve karanlık bir anımızda yakaladınız.
+Sessizliğinizi, sizi tamamen ve bütünüyle yok ederek garanti altına almalıyız.
+
+#(BOMB_WORLD_HELLO_1)	utwig-004.ogg
+Dikkat uzaylı gemisi: Bu dünya tamamen Utwig Gözetmenliği'nin yetki alanındadır.
+Size durgun ama medeni bir selam sunuyoruz.
+
+#(BOMB_WORLD_HELLO_2)	utwig-005.ogg
+Hiç de uygun olmayan bir zamanda geldiniz.
+Türümüz toplu olarak büyük bir vicdan azabıyla boğuşuyor.
+Yine de türler arası iyi niyet ruhunu beslemek adına
+kendimizi bu yoğun özeleştiri döngüsünden çekip çıkarıyor
+ve umarız yeterli olacak bu selamı size sunuyoruz.
+
+#(HOSTILE_BOMB_HELLO_1)	utwig-006.ogg
+Ah, ne keder! Buradaki varlığınızı kaygı verici buluyoruz.
+Durumu en azından bir otorite kırıntısını koruyacak şekilde ele alabilmek için
+kuvvetlerimizi donanmanıza karşı konuşlandırmak zorundayız.
+Kendinizi savaşa hazırlayın.
+
+#(HOSTILE_BOMB_HELLO_2)	utwig-007.ogg
+Bir bunalım nöbeti içinde, dinmez hüsranımı sizden çıkarmayı gerekli görüyorum.
+Normalde böylesine hararetli faaliyetlere girişmem
+ama şimdi kendimi sizi ivedilikle yok etmek için elimden geleni yapmaya hevesli buluyorum.
+
+#(NEUTRAL_HOMEWORLD_HELLO_1)	utwig-008.ogg
+Normalde varlığınızı fark etmeye bile zahmet etmezdik
+ama bizi olağan öz-yıkım eğilimleri döngümüzün yerine
+orta düzeyde bir bunalım halindeyken yakaladınız.
+
+#(NEUTRAL_HOMEWORLD_HELLO_2)	utwig-009.ogg
+Uzaylı gemisi, hem Utwig'in hem de koca Evren'in kaybı için yas tutun.
+
+#(NEUTRAL_HOMEWORLD_HELLO_3)	utwig-010.ogg
+Ebedi yas rutinimizi bozuyorsunuz
+yine de size varlığınızı kabul etme nezaketini gösteriyoruz.
+
+#(NEUTRAL_HOMEWORLD_HELLO_4)	utwig-011.ogg
+Çok bunalımdayım. İsterseniz beni neşelendirmeye çalışabilirsiniz.
+
+#(HOSTILE_HOMEWORLD_HELLO_1)	utwig-012.ogg
+Utwig ruhunu öfkelendirdiniz.
+Neredeyse hiçbir eylemde bulunamayacak kadar bunalımda olsak da
+sizinle ölümüne bir düelloya tutuşmak için gereken şevki içimizde buluyoruz.
+Gerçekten de, ya sizin ölümünüzde ya da fani yükümüzden kurtuluşumuzda teselli bulacağız.
+
+#(HOSTILE_HOMEWORLD_HELLO_2)	utwig-013.ogg
+Dikkat haddini aşan gemi! Buradaki varlığınız derin bir minnetle karşılandı!
+Bizi bunalım kaynaklı uyuşukluğumuzdan çekip çıkardınız,
+öyle ki arzumuz artık gerçek bir his olarak algılanabiliyor!
+Ya öte dünyada kişisel kurtuluşumuza kavuşmayı
+ya da sizi başarıyla yok etmeyi dört gözle bekliyoruz.
+Bu fırsat için size teşekkür ederiz!
+
+#(why_you_here)
+Ne amaçla bu konumda oyalanıyorsunuz?
+
+#(WE_GUARD_BOMB)	utwig-014.ogg
+Biz Bomba'nın muhafızlarıyız.
+Onu akılsızca kullanacak olanlardan uzak tutuyoruz.
+Ayrıca, en vahim gafımızın nihai kefaretini ödemeye karar verirsek
+Gözetmenliğin emri altında harekete geçmeye de hazırız.
+
+#(what_about_bomb)
+Hmm, hepinizin gözünü üzerinden ayırmadığına göre bu bayağı özel bir Bomba olmalı.
+
+#(ABOUT_BOMB)	utwig-015.ogg
+Haklısınız. Bu, Öncüller kökenli bir yadigardır.
+Tüm gezegensel cisimleri, hatta belki galaksileri bile yok etme gücüne sahiptir.
+Kader, bu cihazı gözetme görevini Utwig'e emanet etmiştir;
+ta ki yazgının öngördüğü şekilde kullanılacağı ana dek.
+
+#(give_us_bomb_or_die)
+Bu cihaza acil ihtiyacımız var. Bomba'yı bize verin.
+
+#(GUARDS_WARN)	utwig-016.ogg
+Bu güç aracının kontrolünü elimizden bırakamayız!
+Bomba'yı alamazsınız.
+Mevcut düzenlemeyi değiştirmeye yönelik herhangi bir girişiminiz
+korkunç bir Utwig direnişiyle karşılaşacaktır!
+
+#(demand_bomb)
+Bomba'yı şimdi alacağız. Verin onu bize.
+
+#(GUARDS_FIGHT)	utwig-017.ogg
+Istırabımız, yalnızca bu cihazın yetkisi konusundaki kararlılığımızı körüklüyor.
+Hazır bekliyoruz!
+
+#(may_we_have_bomb)
+Vay canına, bayağı havalıymış! Bomba'yı alabilir miyiz?
+
+#(NO_BOMB)	utwig-018.ogg
+Evet, GERÇEKTEN de olağanüstü bir cihaz.
+Ona kendiniz sahip olmak istemeniz anlaşılabilir bir durum.
+Ancak görevimiz, Bomba'nın tam kontrolünü elimizde tutmamızı gerektiriyor.
+
+#(please)
+Ah, lütfen alamaz mıyız? Bizi çok mutlu ederdi!
+
+#(SORRY_NO_BOMB)	utwig-019.ogg
+Hayır, üzgünüz. Bomba'yı alamazsınız.
+Emirlerimize aykırı olmasının yanı sıra, bir sebepten ötürü
+Gözetmenlerimiz uygarlığımızı yok etmek için onu kullanmaya karar verirse ne olacağını düşünün.
+Yokluğunu nasıl açıklardık?
+
+#(whats_up_bomb)
+Bize Bomba'dan bahsedin. Olayı nedir?
+
+#(GENERAL_INFO_BOMB_1)	utwig-020.ogg
+Standart keşif prosedürleri sırasında, görünüşe göre
+kadim bir Öncüller ikmal üssü olan bir yere rastladık.
+Sökülmüş ve terk edilmiş gibi görünüyordu.
+Toplanma alanında ise döküntüye benzeyen bir yığın vardı.
+Bu çeşitli eşyaların kataloglanması sırasında, hasarlı bir konteynerin içinde bu cihaz bulundu.
+Bilim insanlarımızın söyleyebildiği kadarıyla, uydu büyüklüğündeki cisimleri
+parçacıklı toz bulutlarına indirgeyebilen bir gezegen mühendisliği aracına benziyor.
+Ya yanlışlıkla unutulduğuna ya da ayrılan gemide yer kalmadığı için
+öylece bırakıldığına inanıyoruz.
+
+#(GENERAL_INFO_BOMB_2)	utwig-021.ogg
+Bomba buraya yanlışlıkla bırakılmış olabilir.
+Etkinleştirildiği takdirde, tüm bu gezegeni
+genişleyen minik toprak topakları kütlesinden başka bir şeye dönüştürmeyeceğinden şüpheleniyoruz.
+Utwig, belki de bizi bu toplu sefaletimizden kurtarmak için
+bu cihazı kullanmanın en iyisi olacağını dikkatlice değerlendirdi.
+Kulağa aşırı gelse de, Ultron'u elimize yüzümüze bulaştırmamızın
+destansı boyutlarda bir felaket olduğuna dikkat çekmek isterim.
+
+#(bye_bomb)
+Bu Bomba bayağı tehlikeli ve siz de kafayı yemişsiniz. Ben buradan toz oluyorum!
+
+#(GOODBYE_BOMB)	utwig-022.ogg
+Ha ha, endişelenmeyin. Hey! Güldüm! Bunu nasıl yapabildim?
+Şimdi dilimi tutan bir bunalımın içine gömülüyorum.
+
+#(hey_wait_got_ultron)
+Hop, yavaş olun bakalım! Şuna bir bakın! Ultron'unuz bizde!
+
+#(TAUNT_US_BUT_WE_LOOK)	utwig-023.ogg
+Bize nispet yapmak, varlığınıza son verme kararlılığımızı bilemekten başka hiçbir işe yaramaz.
+Hatta küçük oyununuzda size ayak uyduracağız.
+Elinizde her ne ıvır zıvır varsa bize göstermek için saniyeleriniz var.
+Ardından varlığınızın sona erdirilmesi işlemine başlayacağız.
+
+#(TRICKED_US_1)	utwig-024.ogg
+Daha azını beklemezdim.
+Bize, sonu gelmez bir şekilde gücümüze giden geçmiş bir hatanın hatırlatıcısından başka bir şey tutmuyorsunuz.
+Şimdi imhanızı başlatıyoruz.
+
+#(TRICKED_US_2)	utwig-025.ogg
+Öfkeden dilim tutuldu... yine de konuşmalıyım!
+Utwig'in toplu utancını gözümüze sokmaya nasıl cüret edersiniz?!
+Görgü kurallarını bu denli ağır ihlal etmenin bedelini şimdi ödeyeceksiniz!
+
+#(we_are_vindicator)
+Ben Kaptan <% state.sis.getCaptainName() %>, <% comm.getPhrase("name_" .. (state.prop.get("NEW_ALLIANCE_NAME") + 1)) %> adına konuşuyorum. Lütfen yanıt verin.
+
+#(WOULD_BE_HAPPY_BUT)	utwig-026.ogg
+Bunun ne faydası olur ki -- yani, neden yapalım?
+Saatlerce bunun zalim bir kader cilvesi mi yoksa
+sadece ciddi bir sakarlık vakası mı olduğunu merak ederek kıvrandık.
+Ah, bu aldatıcı derecede basit sorunun ele geçmez yanıtının peşinde harcanan ömürler
+birçoğumuzu öz-yıkımın karanlık yoluna sürükledi.
+Gerçekten de, bu sözler dinlemeye zahmet eden kulaklara ulaşırken bile
+asıl soru şu: Bir Önemi Var Mı? Bilemiyorum, bir çıkmazda debeleniyorum;
+Büyük Günah'taki payımın kefaretini en iyi neyin ödeyeceğini kestiremiyorum.
+Yavaş ve acılı bir öz-imhaya mı girişmeliyim?
+Kendimi acı dolu bir ömür boyu kırbaçlanmaya mı adamalıyım?
+Yoksa toplu yok oluş sorununa coşkulu bir şevkle mi atılmalıyım?
+Bilmiyorum. Şu an bile zihnim kararsızlık ıstırabıyla kıvranıyor, ya sonuç yetersiz kalırsa diye.
+
+#(why_sad)
+Hmm, son olayların pek lehinize gelişmediğini seziyorum. Neden en başından anlatmıyorsunuz?
+
+#(ULTRON_BROKE)	utwig-027.ogg
+*İç çeker* Pekala, deneyeceğim ama biliyorsunuz, gerçekten hiç önemi yok.
+Neticede meşhur bir Utwig atasözümüz vardır: Kişi varoluş sebebini yitirdiğinde
+motivasyonu da azalma eğilimi gösterir.
+Bu, acı verici derecede yerinde olan şu düsturumuzla el ele gider:
+`Biz kırdık, bedelini de biz ödüyoruz'.
+Elbette bu pek doğru sayılmaz; durum bundan çok daha korkunç!
+Düşünebiliyorsanız hayal edin, avuçlarınızın içinde Cevap'ı tutuyorsunuz!...
+...sırf eski potansiyeliyle size nispet yapsın diye!
+Ah, zalim ironi! Ultron'un kaybı hepimizi yasa boğuyor!
+
+#(what_ultron)
+Şey, evet, tabii ya, Ultron. Yas tutuyoruz. Ne acı. Peki, neydi o tam olarak?
+
+#(GLORIOUS_ULTRON)	utwig-028.ogg
+Peh! Hiç önemi yok! Sizi hiç ilgilendirmemesinin yanı sıra
+bu konuyu tartışmayı, şey, tatsız buluyorum.
+*İç çeker.* Ultron yalnızca sizin ve benim için hayatın tam ve eksiksiz anlamını temin eden şey değildi;
+o Evrensel'dir; eminim siz de efsanelerde bile olsa bundan haberdarsınızdır!
+Hepimize sınırsız güç ve bilgi bahşetmişti.
+O zamandan beri ise, şey, çalışmaz hale getirildi.
+
+#(dont_be_babies)
+Sırf şu Ultra-zımbırtınızı bozdunuz diye hemen mızmız bebekler gibi ağlamayın!
+
+#(MOCK_OUR_PAIN)	utwig-029.ogg
+Gah! Şimdi gerçekten haddinizi aştınız!
+Bu küstah ihlalleriniz beni tepeden tırnağa zıplatacak kadar çileden çıkardı!
+Zıp zıp zıp! Tamam, buraya kadar! Gardınızı alın! Kimse Ultron ile dalga geçemez!
+
+#(real_sorry_about_ultron)
+Hıçk. Bu bana evcil köpeğim Splib'in bir... kaya öğütücünün önüne atladığı günü hatırlattı!
+
+#(APPRECIATE_SYMPATHY)	utwig-030.ogg
+Çok naziksiniz. Splib'inizi diriltmek için Ultron'u kullanabilseydik, yapardık.
+Ama birdenbire bunalım dalgalarının istilasına uğradım.
+Istırap ritüellerini yerine getirmek üzere şimdi çekilmeliyim.
+Travma dalgaları şu an bile varlığımı yıkayıp geçiyor. Gitmeliyim.
+
+#(what_about_you_1)
+Sizi şu anki halinize getiren şey gerçekten eşsiz bir olaylar zinciriydi. Haklı mıyım?
+
+#(ABOUT_US_1)	utwig-031.ogg
+Hah, hem de nasıl!
+Geçmişimiz, Evren'i ta çekirdeğine kadar sarsan bir felaketle birleşmiş
+görkemli ve gururlu bir halkın geçmişidir!
+Her şey Chimt'in Bulanık Bataklık'tan yükselmesi ve Utwig'in de ortaya çıkmasıyla başladı.
+Bu ilkel zamanlarda dünyamızda herhangi bir yüce amaçtan bihaber cirit atar,
+her şeyi göründüğü gibi kabul ederdik.
+Bu sırada Chimt'in filizleri Fahz'ın engin gök kubbelerine sızdı ve sonra peçeler düştü!
+Birdenbire Utwig, kolektif bir farkındalıkla afalladı!
+Herkes derhal ve ivedilikle her türden peçeye büründü! Postlar, yapraklar, kabuklar, taşlar
+hatta ilk günlerde canlı drell'ler bile takıldı.
+Görüyorsunuz ya, yüz, bilinci engelleyen ilkel niteliklerin çoğunu dışa vuran mekanizmadır.
+Artık açgözlülük, öfke, nefret ve şehvetin sürekli hatırlatıcılarından kurtulan
+Utwig bilgeliği, ilkel dürtülerin bitmek bilmeyen anımsatıcılarıyla sekteye uğramaz oldu.
+Nesiller boyunca maske adabı, toplumumuzun sarsılmaz temeli haline gelene dek inceltildi.
+Elbette Ahlak Ayaklanmaları hem can hem de altyapı açısından pahalıya patladı
+ama sonuç daha iyi maske düzenlemeleri oldu; en temel Yorucu ama Gerekli Faaliyet Maskesi'nden
+en süslü Yıldızlararası Temsil Çehresi'ne kadar her şey açıkça tanımlandı.
+Esnekliğin önemini kavrayan, revizyon ve yeniden tasarıma yönelik kesin ve verimli prosedürler
+birkaç aykırı durumun icabına baktı. Zihinsel baskımızın kaynağını örttüğümüz o andan itibaren
+bunun kaderimizi tanımlayan yüce bir amaç olduğunu biliyorduk.
+Hala dinliyor musunuz?!
+Bilinçli bir tür olarak tüm gelişimimiz, olağanüstü bir cihazın ortaya çıkışıyla örtüşecek şekilde koordine edilmişti:
+Ultron!
+Onun trajik sonucundan bihaberdik.
+
+#(what_about_you_2)
+Vay canına! Kesinlikle büyüleyici. Ama trajik derken tam olarak neyi kastediyorsunuz?
+
+#(ABOUT_US_2)	utwig-032.ogg
+Durumu gerçekten anlayabilmeniz için Ultron ve onun eşsiz yetenekleri hakkında
+daha fazlasını bilmeniz gerekiyor.
+Görüyorsunuz ya, Druuge Ultron'u keşfettiğinde onun bize ait olduğunu biliyordu.
+Druuge, içsel bir evrensel yönlendirmeyle onu her zaman ait olduğu yere götürmeye mecbur edildi.
+Onu bize getirdiler.
+Ah, Ultron!
+Herkes için hayatın tam ve eksiksiz anlamını temin ediyordu -- Evrensel'di!
+Elimde Ultron varken yalnızca motivasyonlarınızı ve arzularınızı değil, amacınızı da sezebiliyordum.
+Bunlara yönelik olarak gizemli, hatta, şey, kaçıkça görünebilecek şekillerde hareket edebiliyordum.
+Yıllar sonra, gelişiminize katılımımızı türünüz için bir dönüm noktası olarak ilan ederdiniz.
+Druuge bu şekilde fayda sağlayan birkaç türden yalnızca biriydi.
+Ultron'u doğru yerine teslim etmelerine karşılık onları ödüllendirme biçimimize hala akıl sır erdiremiyorlar.
+Yirmi dört yıl, iki ay ve üç gün sonra hepsi Coşku dansını edecekler.
+Gerçekten de Ultron, Druuge'u sonsuza dek temelden değiştirmemize olanak tanıdı!
+Supox da Ultron'u kullanmamızdan pek çok fayda sağladı.
+Onun gücüne tanıklık edebilirler!
+
+#(what_about_you_3)
+Hmm, işler bayağı yolunda gidiyor gibiymiş. Peki ne oldu?
+
+#(ABOUT_US_3)	utwig-033.ogg
+Evet, her şey kusursuzdu. Olan şey ise, şey, ben... bundan bahsetmek çok zor.
+Ama gözlerimle gördüm. Chinz-Rahl kutlamasına bizzat tanık oldum.
+Ultron'un, içimde varlığından bile haberdar olmadığım o boşluğu doldurduğunu hissettim.
+Baş Gözetmen'in onu uzattığını gördüm, şey...
+derler ki Baş Groo bu kadar ağır ve kaygan olduğunu bilmiyormuş.
+Belki de birkaç etkenin bir araya gelmesiydi.
+Kayıtları inceleyen bazıları bunun aslında bir komplo olduğunu iddia ediyor!
+Komisyon soruşturması, Ultron'un yere düşmesiyle işlevsiz hale geldiğini resmen açıkladı
+yine de pek çok kişi hikayenin tamamının henüz anlatılmadığını düşünüyor!
+Yere çarptığı an parıltısının söndüğünü gördüm ve ardından gelen o acı verici boşluk hepimizi felç etti.
+Tüm Utwig'ler derhal Mutlak Mahcubiyet ve Utanç maskesini taktı ve onu sonsuza dek çıkarmamaya yemin etti!
+Fahz'ın dört bir yanındaki şenlik ateşleri bu maske hariç her şeyi yuttu; başka hiçbir maskeye acınmadı!
+Tüm bağlamları ve uyarlamalarıyla Tören Hitabeleri Sureti,
+eminim siz de anlıyorsunuzdur,
+zekice ve merak uyandıran Cilveli Salınış Peçesi'nden tutun da
+adı kötüye çıkmış Müstehcen Tek Gözlük'e kadar tüm kur maskeleri... hepsi aç alevlere yem oldu.
+En temel gereçlerimiz bile bu geri dönülmez kadere terk edildi.
+Doğal Bedensel Boşaltım Maskesi bir zamanlar her tuvalette asılı dururdu!
+Kamu tesislerinin çoğu tek kullanımlık maske otomatlarını kaldırdı
+ama ara sıra böyle bir hazneye hala rastlıyorum... ve her zaman boş oluyor.
+*İç çeker*. O dönem pek çok kişi Öncül yadigarını bir tür öz cezalandırma aracı olarak kullanmamızı önerdi.
+Öneri, hep birlikte <% comm.getStarName("Zeta Hyades", "bomb") %>'in altıncı gezegeninin ikinci uydusuna gidip...
+(<% comm.getPoint("850.3, 937.2", "bomb") %> koordinatlarında)
+...varlığımıza son vermek için o kadim gezegen şekillendirme cihazını kullanmaktı.
+Uzun tartışmaların ardından acı çekmeyi hak ettiğimize karar verdik.
+Zamanının geldiğine karar verirsek Bomba'yı her an kullanabiliriz
+o zamana dek, bu vahim hatamızın kefaretini ortak sefaletimizle ödüyoruz.
+Aniden derin bir bunalım uçurumuna yuvarlanıyorum. Gitmeliyim.
+
+#(what_about_urquan_1)
+Köleleştirici Ur-Quan hakkında bir şey biliyor musunuz?
+
+#(ABOUT_URQUAN_1)	utwig-034.ogg
+Bahsettiğiniz bu tür hakkında hiçbir şey bilmiyoruz.
+Ancak konu kötücül ve güçlü türlerden açılmışken
+<% comm.getConstellation("Arcturus", "burvixese") %> yönünden gelmiş gibi görünen bilhassa korkunç bir ırkla karşılaştık.
+Onlara seslendiğimizde, heyetimizi ölüme gönderen kudretli silahlarla karşılık verdiler
+şanslı aptallar.
+Bu uzaylıların karanlık, kabuklu savaş gemileri dönen mayınları neredeyse her yere yönlendirebiliyor
+ve bir düşman fazla yaklaşırsa, korkunç hasar veren ateşli bir hale ortaya çıkıyor.
+Kendilerine Kohr-Ah diyen bu ırkla girdiğimiz çatışmalarda
+kendi kalkan emilim teknolojimizi kullanarak mayınları temizleyebildiğimizi, haleyi soğurabildiğimizi
+ve ardından kara gemilere kendi paylarına düşeni verecek kadar yaklaşabildiğimizi keşfettik.
+Yine de hakikati söylemek gerekirse, son derece güçlü ve acımasızlar.
+Kohr-Ah ana gezegenimize doğru bastırmaya başladığında
+hak ettiğimiz cezanın infaz edildiğini düşünmüştük.
+Ama sonra, ne hikmetse? Aniden ilgilerini kaybedip yön değiştirdiler. Peh! Akıl sır ermez bir hüsran!
+Ultron elimde olsaydı bu konuda bilgiyle konuşabilirdim!
+Bu yetinin avuçlarımızdan koparılıp alınması, varlığımızın ne denli anlamsız olduğunu bir kez daha vurguluyor.
+İşte bu anlamsızlık duygusu, türümü hızlı bir sonu ciddi ciddi düşünmeye itiyor!
+
+#(what_about_urquan_2)
+Evet, bu gerçekten büyük talihsizlik. Peki Kohr-Ah hakkında başka neler biliyorsunuz?
+
+#(ABOUT_URQUAN_2)	utwig-035.ogg
+Aagghh! Sorun bana yine acı bir şekilde Ultron'u ve onun Evren için ne ifade ettiğini hatırlattı!
+Size her şeyi anlatabilir ve Evren'deki TÜM yanlışları düzeltebilirdim!
+Size tek söyleyebileceğim Kohr-Ah'ların öldürmek için yaşadığı.
+Açıkladıkları amaçları yeni yaşamlar ve yeni uygarlıklar aramak
+ve sonra da onları yok etmek.
+Biz de bu tanıma uyuyor gibiydik, bu yüzden bizi bir süre inatla kovaladıktan sonra
+aniden dönüp <% comm.getConstellation("Crateris", "samatra") %>'e yönelmeleri oldukça şaşırtıcı.
+Aangh! Keşke Ultron'u kurtarmış olsaydık, tüm bu tahminlere hiç gerek kalmazdı!
+Çok bir şey gerekmezdi; atlayıp yakalamak, fırlatılan bir yastık,
+tüylü bir wumpus bile düşüşünü yeterince yumuşatırdı!
+Hatta olasılıkları incelemek için toplanan bir kurul,
+hazırlıklı olsaydık Ultron'un kurtarılabilmesi için
+en az 623 yol olduğu sonucuna vardı! Aagghh!
+Bu meseleler hakkındaki konuşmamıza son verelim.
+
+#(got_ultron)
+Hey millet, bilin bakalım elimizde ne var! Bizde ULTRON VAR! Görmek ister misiniz?
+
+#(DONT_WANT_TO_LOOK)	utwig-036.ogg
+Gaaah! Gözlerimi böyle bir manzaraya dikecek olursam yıllar boyu uykusuz geceler geçirebilirim!
+O, Utwig'lerin ortak başarısızlığının bir sembolü.
+Bizim en büyük trajedimiz!
+
+#(SICK_TRICK_1)	utwig-037.ogg
+Bir zamanlar Ultron olan o boş kabuğu neden gözümüze sokuyorsunuz?
+Ne kadar acı çektiğimizi görmüyor musunuz? Bu kadarı yetmez mi?
+Elinizdeki bu şey... yitik kaderin bu kabuğu, Mutlak Utwig Istırabının sembolüdür!
+Ba - na - Böy - le - İş - ken - ce - Et - me - yin!
+
+#(SICK_TRICK_2)	utwig-038.ogg
+AAAHHH!! Durun! Bunu hak ettiğimi biliyorum ama dayanamıyorum.
+Durun, lütfen! Bu şeye bakmaktansa... yüzümü çıplak bırakıp
+tüm uzuvlarını grotesk bir öz aşağılama gösterisiyle oynatmayı yeğlerim! Derhal gidin!
+
+#(bye_neutral)
+İletişimi medeni, fakat verimli bir biçimde sonlandırıyoruz.
+
+#(GOODBYE_NEUTRAL)	utwig-039.ogg
+Biz de öyle. Şimdi ne kin ne de neşe duyarak yolunuza gidin.
+
+#(TOO_LATE)	utwig-040.ogg
+Artık çok geç.
+
+#(name_1)
+Yeni Özgür Yıldızlar İttifakı
+
+#(name_2)
+Uzaylı Uluslar Birliği
+
+#(name_3)
+Birleşik Dünyalar Federasyonu
+
+#(name_4)
+Yüce <% state.sis.getCaptainName() %> İmparatorluğu
+
+#(HAPPY_DAYS)	utwig-041.ogg
+AAAHHH!! Yüzeyindeki her çukur, her çatlak ruhuma sonsuza dek kazınmış durumda!
+Gözümün önünden kaldırın Şunu yoksa içimi dökeceğim... hey!
+bu mahvolmuş Ultron değil
+bu Ultron'un ÖNCEKİ hali!... bir oyun mu? BİR OYUN MU?!
+Oooh! Herhangi bir türün bu kadar alçalabileceğini hiç tahmin etmezdim!
+O ucuz sahne dekoruyla beni manipüle etmeye nasıl cüret edersiniz?!... ama bu hiç de
+Hey, bir saniye, şuna bakılırsa... OLABİLİR Mİ?... EVET, O!... BİR MUCİZE!!
+NE MUTLU GÜN!! NE NEŞELİ AN!!
+Sonsuz şükranlarımız sizinledir, yüce Kaptan!
+Bize geleceğimizi teslim eden kutlu şahsiyet olarak ölümsüzleştirileceksiniz!
+Suretinize bile hürmet göstereceğiz!
+Ultron'u alayım... evet, bağı hissediyorum... bilgiyi ve... Kudreti.
+Hımm, görünüşe göre yapılacak çok iş var.
+Gerçekten de, <% comm.getStarName("Zeta Hyades", "bomb") %>'in altıncı gezegeninin ikinci uydusuna gitmeli...
+...ve orada bulduğunuz şeyi almalısınız; artık ona ihtiyacımız kalmadı
+ancak Ultron, SİZİN ihtiyacınız olacağını gösteriyor!
+Büyük plandaki rolünüz için teşekkür ederim. Şimdi kaderimiz gereği bize ait olanı geri alıyor
+ve evrene karşı elzem hizmetimizi yerine getirmek üzere harekete geçiyoruz.
+
+#(OK_ATTACK_KOHRAH)	utwig-042.ogg
+AMA DURUN!!
+Ultron zonkluyor ve ıslık çalıyor! Beyinlerimize son derece mühim meseleler aktarılıyor.
+Yüce olanla bu şekilde iletişim kurmayalı o kadar uzun zaman oldu ki
+ama yavaş yavaş hakikat açığa çıkıyor... kaderimiz!!
+Supox müttefiklerimizle birleşip saldırmamız emredildi...
+SİZE!...
+...hayır durun, bu yanlış. Affedersiniz.
+Saldıracağımız kişiler... SİZİN DÜŞMANLARINIZ... Ur-Quan ve Kohr-Ah!...
+...hayır, bu da tam doğru değil... ne? Ha, tamam.
+YALNIZCA kara gemilere vurmalıyız... yalnızca Kohr-Ah'a!
+Şimdi, Kaptan, savaş filolarımızı hazırlamak için ayrılmalıyız. Bize şans dileyin!
+
+#(whats_up_after_space)
+Son görüşmemizden bu yana hangi olayların vuku bulduğunu bize anlatın.
+
+#(GENERAL_INFO_AFTER_SPACE_1)	utwig-043.ogg
+Kohr-Ah ile savaşta karşılaştık ve... şey, açıklamama izin verin.
+Başlangıçta, kuvvetlerimiz <% comm.getConstellation("Horologii", "samatra") %> yıldızlarına doğru ilerlediğinde
+Kohr-Ah silahlarına karşı etkili olduklarını kanıtladılar.
+Kalkan emilim teknolojimiz sayesinde Kohr-Ah'ın dönen bıçaklarını temizleyebildik
+ve ateşli halelerinin asıl şiddetini soğurarak Supox müttefiklerimizin doğrudan gemilere odaklanmasını sağladık.
+Ancak bedeli ağır oldu... çok ağır.
+Kaybedilen Yoldaşlar İçin Pişmanlık yüz tasvirini takmalıyım.
+
+#(GENERAL_INFO_AFTER_SPACE_2)	utwig-044.ogg
+Bildiğiniz üzere, Kohr-Ah taarruzundan geri çekilmek zorunda kaldık.
+Kendimizi iyi savunabilmiş olsak da kayıplarımız yüksekti.
+Kohr-Ah ile Ur-Quan arasındaki Doktrin Çatışmasını dengeleme çabamızda
+Ur-Quan'dan kaçındık; ancak onlar mümkün olan her fırsatta bize saldırmaya devam ettiler.
+Bize reva görülen kayıplara katlanmaktan başka çaremiz yoktu.
+Bu durum karşısında hissettiklerimi layıkıyla ifade edebilecek hiçbir maske düşünemiyorum.
+
+#(what_now_after_space)
+Öğrendiklerinize dayanarak, şimdi ne yapmamız gerektiğini düşünüyorsunuz?
+
+#(DO_THIS_AFTER_SPACE)	utwig-045.ogg
+Elimizden gelen her şeyi yaptık. Kayda değer bir müdahalede bulunabilecek başka kimse yok.
+Hepimiz için kaçınılmaz son giderek yaklaşıyor. Yas tutuyoruz.
+Ama durun!... dikkatle dinleyin! Ultron müdahale ediyor! Bir çözüm var!
+Çözüm SİZSİNİZ!
+Kohr-Ah'ın yaşam üzerindeki o kaçınılmaz görünen ilerleyişini yalnızca SİZ durdurabilirsiniz.
+Yenilebilirler ve bunu SİZ yapmalısınız!
+Oh, ruhum şahlandı! Keşke Kendinden Emin ve Mağrur Duruş maskem yakılmamış olsaydı
+tüm görgü kurallarını ve usulleri hiçe sayarak onu pervasız bir küstahlıkla takardım!
+
+#(bye_after_space)
+Yardımlarınız için teşekkür ederiz. Şimdi elimizdeki meselelerle ilgilenmeye gidiyoruz.
+
+#(GOODBYE_AFTER_SPACE)	utwig-046.ogg
+Mükemmel! Ultron'un parıltıları gelecekteki eylemlerinizin muazzam bir potansiyelle bezendiğini gösteriyor!
+En içten desteğimizle yolunuza devam edin!
+
+#(whats_up_before_space)
+Ultron'unuzun kurtarılmasında yardımcı olabildiğimiz için memnunuz.
+
+#(GENERAL_INFO_BEFORE_SPACE_1)	utwig-047.ogg
+Kesinlikle! Beyinlerimizi onun metadalga salınımlarına yeniden alıştırma sürecindeyiz.
+Şu anda bile Kohr-Ah'ın hedeflerini boşa çıkaracak bir müdahale planı uygulamaya mecburuz.
+Ultron'un etkisi aracılığıyla hissediyoruz ki bu şer yaratıklarının
+bizim varlığımızla ve sizin varlığınızla taban tabana zıt hedefleri var.
+Şu anda bile, Ultron'un elle tutulamaz rehberliği eşliğinde bir plan formüle ediyoruz
+bu plan galaksideki çeşitliliği korumaya hizmet edecek.
+Hem Utwig hem de Supox kuvvetlerinin birleşik kudretinden oluşan bir armada hazırlıyoruz
+bu armada, istilacıların kıyamet planını bozmak niyetiyle peşlerine düşecek.
+
+#(GENERAL_INFO_BEFORE_SPACE_2)	utwig-048.ogg
+Kohr-Ah'ın, sizin Ur-Quan dediğiniz türle savaşa tutuştuğunu tespit ettik.
+Bu çatışmanın sebebini belirleyemiyoruz.
+Ultron'un bu meselede titizlikle kullanılması bile yalnızca asgari düzeyde bir içgörü sağladı.
+Her halükarda, Ultron'un sunduğu yönlendirmeyi yorumladıktan sonra
+bu iki türün yıpratma savaşı yoluyla birbirini tüketmesine izin vermeliyiz.
+
+#(what_now_before_space)
+Bu olağanüstü cihaz bize olası bir hareket tarzı öneriyor mu?
+
+#(DO_THIS_BEFORE_SPACE)	utwig-049.ogg
+İsteğiniz imkanlarımız dahilinde. Bir saniye
+Mmmm, Ultron'dan yayılan ışıltılar... turuncu tüylü hava şefkatli esnemeler soluyor
+Evet, şimdi her şey netleşiyor... o büyük Bomba ile bir şey yapmalısınız
+<% comm.getStarName("Zeta Hyades", "bomb") %> VI-B'de tuttuğumuz Öncül yadigarı ile.
+Görünüşe göre bu Bomba, ah...
+yenmeli mi?... hayır. Kucaklanmalı mı?... hayır
+Ah! GELİŞTİRİLMELİ! İşte bu! Bomba, nihai kaderini gerçekleştirmek için geliştirilmeli!
+
+#(bye_before_space)
+Utwig'ler için bir zafer çağının başlayacağını öngörüyoruz! Elveda!
+
+#(GOODBYE_BEFORE_SPACE)	utwig-050.ogg
+Yapacak çok işimiz var. Ultron sizinle olsun!
+
+#(how_went_war)
+Ur-Quan ve Kohr-Ah'a karşı giriştiğiniz eylemlerin sonuçları ne oldu?
+
+#(ABOUT_BATTLE)	utwig-051.ogg
+Ah Kaptan! Kohr-Ah'a karşı verilen savaş korkunçtu.
+Biz ve müttefikimiz Supox ana kuvvete yaklaşırken
+Kohr-Ah ile sizin Ur-Quan dediğiniz türün
+temel bir doktrin çatışmasına girdiğini ve Kohr-Ah tezinin üstün göründüğünü fark ettik.
+Ultron'un rehberliğinde hareket ederek, savaşı dengelemek amacıyla Kohr-Ah'a saldırdık.
+Bir miktar başarı elde ettik. Mayınları temizliyor ve Kohr-Ah gemilerinin enerji rezervlerini tüketiyorduk.
+Ardından cesur Supox'lar hızla atılıp silahlarını kara gemilere doğrultuyordu.
+Zamanlama kritikti. Kayıplarımız yüksekti.
+Ağır hırpalanmış bir halde geri çekilmek zorunda kaldık.
+
+#(how_goes_war)
+Kohr-Ah ve Ur-Quan ile olan çatışmanız nasıl gidiyor?
+
+#(BATTLE_HAPPENS_1)	utwig-052.ogg
+Ben bu sözleri söylerken bile cesur Utwig'ler ve asil Supox'lar kendilerini Kohr-Ah'ın acımasız cephaneliğinin üzerine atıyor.
+Taktiklerimizi geliştirmeye devam ediyoruz.
+Ne yazık ki Kohr-Ah, Ur-Quan ile olan savaşını kazanıyor.
+Kohr-Ah'ın şu anda tadını çıkardığı bu başarıdan rahatsızlık duyuyoruz,
+bu yüzden Ur-Quan karşısındaki duruşlarını zayıflatmak umuduyla yalnızca Kohr-Ah ile savaşıyoruz.
+Ur-Quan ise gemilerimizi füzyon oklarıyla vurarak işleri zorlaştırıyor
+bu nedenle mümkün olan her an Ur-Quan gemilerinden kaçınmayı ilke edindik.
+
+#(BATTLE_HAPPENS_2)	utwig-053.ogg
+Kohr-Ah'ın, o zorlu savaş gemilerine ek olarak
+yakında muazzam ölçekte yıkım saçabilecek devasa bir gemiye sahip olacağını keşfettik.
+Beyan ettikleri hedeflerini gerçekleştirmek için bu aracı kullanacaklarını bilmek için Ultron'un titreşimlerini incelememe gerek yok:
+kendileri dışındaki tüm zeki yaşamın ortadan kaldırılması.
+
+#(FLEET_ON_WAY)	utwig-054.ogg
+Ben bu kelimeleri telaffuz ederken bile, hem Utwig hem de Supox'un birleşik askeri gücü
+Kohr-Ah'ı durdurmak üzere <% comm.getConstellation("Horologii", "samatra") %>'ye doğru ilerliyor.
+Çabalarımızın öneminin yanı sıra, Ultron şunu gösteriyor ki
+hayatta kalmamızı içeren tüm gelecekler, sizin şu anda atacağınız adımlara bağlı.
+
+#(learn_new_info)
+İşlerin yoluna girmesine sevindim. Yeni gelişmeler namına bir şey var mı?
+
+#(NO_NEW_INFO)	utwig-055.ogg
+Şu anda bile Ultron'un muazzam gücüne alışmaya çalışıyoruz
+ancak Ultron'un sunduğu kaynaklar karşısında adeta boğulmuş durumdayız
+aslına bakılırsa, onu kullanmakta paslanmışız.
+Yetkinliğimizi yeniden kazanır kazanmaz tüm taleplerinizi karşılayabileceğiz.
+
+#(SAMATRA)	utwig-056.ogg
+Kohr-Ah yakında Sa-Matra adı verilen, görünüşte yenilmez bir gemiye sahip olacak.
+Genel konumu dışında bu meseleye dair size kesin ayrıntılar veremiyorum
+<% comm.getConstellation("Crateris", "samatra") %> takımyıldızında bir yerlerde.
+Sa-Matra görünüşte yenilmez bir gemi; göz açıp kapayıncaya kadar koca bir gezegeni harabeye çevirebiliyor.
+Ultron, bir yolunu bulup bu şeyi yok etmeniz gerektiğini, aksi takdirde Kohr-Ah'ın bilinen tüm yaşamı yok edeceğini gösteriyor.
+
+#(what_now_homeworld)
+Güçlü nitelik yükselticiniz Ultron, şimdi bize nasıl bir hareket tarzı öneriyor?
+
+#(HOPE_KILL_EACH_OTHER)	utwig-057.ogg
+Ur-Quan ve Kohr-Ah kuvvetlerini dengeleme çabalarımızın
+birbirlerini karşılıklı olarak yok etmelerine olanak tanımasını ummaktan başka çaremiz yok.
+
+#(how_is_ultron)
+Görünüşe göre Ultron'dan iyi faydalanıyorsunuz. Öyle mi?
+
+#(ULTRON_IS_GREAT)	utwig-058.ogg
+Yanıtlamakta tereddüt ettiğim bir soru soruyorsunuz. Normalde bu noktada
+Taşkın Coşku ve Çılgınca Sevinçten Zıplama maskesini takardım.
+Bu maske nadiren takılır, zira pek az olay onun karmaşıklığına layıktır.
+Şu anda bu maskeye sahip olmadığımdan
+Ultron'un olabileceği her şey ve ÇOK DAHA FAZLASI olduğunu söyleyeyim yeter!
+Şu an bile merakınızın son raddeye ulaştığını hissediyorum.
+Daha fazla soru sormak istiyorsunuz.
+Ancak bu soruların sorulmadan kalması muhtemelen en iyisi olacaktır.
+Ultron'un o güçlü ama bir o kadar da ahenkli kudreti sayesinde
+bu konuyu tamamen kapatmanızı sağlayacağım.
+
+#(bye_allied_homeworld)
+Göksel Ultron'u ve yardımlarınızı takdir ediyoruz. Artık yolumuza koyulalım.
+
+#(GOODBYE_ALLIED_HOMEWORLD)	utwig-059.ogg
+Ultron'un iradesi böyledir. Öyle olsun. Size en içten şans dileklerimizi sunarız.
+Her ne kadar Ultron'un doğru kullanımıyla tüm ihtimaller gerçeğe dönüşebilse de
+bu yüce cihazı kullanma konusunda henüz yetersiz operatörleriz.
+Yine de size uzaktan yardım etmek için elimizden gelenin en iyisini yapacağız.
+
+#(ALLIED_HOMEWORLD_HELLO_1)	utwig-060.ogg
+Ah! Bu efsanevi Dünyalı Kaptan! Görkemli bir kutlama şart oldu!
+Şenlikler için derhal hazırlıklara başlıyoruz!
+Pek çok kişi önünüzde eğilip sonsuz şükranlarını sunacak!
+Şimdi ana uzay limanımıza, ardından da geçit törenine buyurun!
+İki haftalık büyük şükran kutlamaları başlayacak! Ne büyük sevinç!
+Ne? Çok mu meşgulsünüz? Ne yazık... belki başka bir zaman.
+
+#(ALLIED_HOMEWORLD_HELLO_2)	utwig-061.ogg
+Ziyaretiniz ruhumuzu şenlendirdi!
+Ultron'un güçleri aracılığıyla, fazlasıyla hak ettiğiniz yüz aparatınızın
+durumunu merak ettiğinizi hissediyorum. Hiç endişelenmeyin!
+Şu anda makamınıza yaraşır bir maskemiz bulunmasa da
+Ultron'un Utwig bütünlüğü içindeki yerini yeniden almasıyla birlikte
+Utwig dehasının gerçek zirvesi olacak eserin tasarım ve yapımına geçtik.
+Nihayet o nahoş suratınızı asaletle örtebileceksiniz!
+
+#(ALLIED_HOMEWORLD_HELLO_3)	utwig-062.ogg
+Ah, görüyorum ki yüce Dünyalı Kaptan hak etmediğim bir ilgiyle aciz benliğimi onurlandırıyor.
+Şu an bile utançtan derim karıncalanıyor, zira size karşı duyduğum
+derin hayranlığı ve saygıyı tam olarak yansıtan bir maske takamıyorum.
+Yine de memnuniyetle belirtmeliyim ki tüm çehre kataloğumuzu
+yeniden tanımlama ve yapılandırma sürecindeyiz.
+Ultron da bu sürece dahil edildiğinden sonuçlar çarpıcı olacak.
+Bu arada, biz bu görevi tamamlarken anlayışınıza sığınıyoruz.
+
+#(ALLIED_HOMEWORLD_HELLO_4)	utwig-063.ogg
+Yüceliğinizle karşılaşmaktan onur duyuyorum!
+Şu anda kolektif yaratıcı gücümüz sizi onurlandıracak bir projeyle meşgul.
+Konumu gizli kalacak bir gök cismini
+Büyük Bir Maskeye dönüştürme sürecindeyiz.
+Bu maskeyi tek bir kişi, YALNIZCA tek bir kişi takacak!
+Bu, yüce Kaptan'ın maskesi! Bu maskeyi SİZ takacaksınız.
+Maskeyi taktığınızda gözlerin canlandığını göreceğiz.
+Konuştuğunuzda herkes duyacak. Gülümsediğinizde sevinçten havalara uçacağız!
+Bu projeye dair heyecanınızı hissedebiliyorum!
+
+#(HELLO_BEFORE_KOHRAH_SPACE_1)	utwig-064.ogg
+Aniden büyük bir utanca kapıldım!
+Efsanevi Dünyalı Kaptan'a hitap etme gibi seçkin bir onura eriştim!
+Lütfen uygun bir yüz aparatından yoksun oluşumu mazur görün.
+Bu durum normalde Nihai Şükran İfadesini takmamı gerektirirdi.
+Iııh! Ultron'un güçlü Yayılımları beni maskenin görünümünü tarif etmeye zorluyor.
+Temeli tamamen böcek salgıları ve Trooba Eğreltiotundan oluşan
+girift ve karmaşık bir dokuya sahip bir matristen meydana geliyor.
+Bu süreç son derece zaman alıcıdır, zira en iyi eğitilmiş böcek kolonileri bile
+tek bir başarılı temel için bin adet hatalı üretim yapar.
+Ne yazık ki herhangi bir Utwig'in böyle bir maske takabilmesi uzun yıllar alacak.
+
+#(HELLO_BEFORE_KOHRAH_SPACE_2)	utwig-065.ogg
+Gözlerim beni yanıltıyor mu? Görkemli bir hayalin kurbanı mıyım yoksa?
+Sanırım karşımda efsanevi Dünyalı Kaptan'ı görüyorum!
+Tüm Utwig halkı arasında kapsamlı bir tarama yaptık
+ve Azizane Çehrenizin oluşumuna rehberlik edecek komiteyi topladık.
+Aparatın teslimatını sabırsızlıkla bekliyoruz!
+Düşünsenize, yapımı belki on yıldan kısa sürede tamamlandığında
+hayvani yönlerinizi sürekli hatırlatan o görüntüyü estetik biçimde gizleyebilecek
+ve seçkin zekaya sahip olanların arasında gururla yürüyebileceksiniz!
+
+#(HELLO_DURING_KOHRAH_SPACE_1)	utwig-066.ogg
+Ultron bu bölgeyi derhal terk etmeniz gerektiğini gösteriyor! Büyük tehlike altındasınız!
+Bu bölge şu anda ya Ur-Quan ya da Kohr-Ah kontrolünde, emin değiliz.
+Çatışmayı dengelemek amacıyla şu an Kohr-Ah ile çarpışıyoruz. Uzak durun!
+
+#(HELLO_DURING_KOHRAH_SPACE_2)	utwig-067.ogg
+Hemen yakınlarda şiddetli bir savaş sürüyor. Dikkatli olun!
+Ur-Quan ve Kohr-Ah, uç noktalardaki doktrinlerin çatışmasına tutuşmuş durumda.
+Ur-Quan'ın savı daha zayıf görünüyor.
+Ur-Quan ya da Kohr-Ah'ın kurbanı olmadan önce bölgeyi terk etmelisiniz.
+Hemen gidin! Biz çatışmayı dengelemek için burada kalacağız ki
+bu iki şer odağı birbirini daha etkili biçimde yok edebilsin.
+
+#(HELLO_AFTER_KOHRAH_SPACE_1)	utwig-068.ogg
+Utwig halkına varoluşumuzun anlamını geri kazandıran
+o olağanüstü varlığa en içten selamlarımızı sunuyoruz.
+Büyük ölçekli bir çatışmadan filomuz hırpalanmış halde döndük
+ama Yiğitlik ve Gözüpeklik maskelerimiz hala dimdik havada!
+
+#(HELLO_AFTER_KOHRAH_SPACE_2)	utwig-069.ogg
+Ah, bu en yeni atanan Ultron Azizi -- Dünya'dan gelen Kaptan!
+Hem saygı hem de şükran belirten şık bir selamla yüz aparatlarımızı hep birlikte oynatıyoruz.
+Size nasıl yardımcı olabiliriz?
+
+#(UP_TO_YOU)	utwig-070.ogg
+Ultron'un kehanet dolu armonikleri bir gerçeği açığa çıkarıyor.
+Biz Utwig'ler size yardım etmek için yapılaBİLECEK her şeyi yaptık.
+Görevlerimiz artık nedenselliğin pek çok kanalını yönlendirmekle sınırlı kalmalı.
+Ultron'u bu amaç doğrultusunda kullandığımızdan emin olabilirsiniz.
+
+#(can_you_help)
+Sizden gelecek maddi yardım, dengeyi İyilik lehine bozacaktır.
+
+#(HOW_HELP)	utwig-071.ogg
+Hım... makul bir istek. Yüce Olana danışırken bize bir saniye verin.
+
+#(DONT_NEED)	utwig-072.ogg
+Ultron, görme organlarımızın tespit ettiği kanıtı doğruluyor:
+güçlü, zeki ve yeteneklisiniz.
+Filonuz azami güçte ve ahlaki değerleriniz sağlam.
+Daha fazla yardım gereksiz olacaktır.
+
+#(HAVE_4_SHIPS)	utwig-073.ogg
+Aynen öyle. Ultron onaylarcasına uğuldadı.
+Derhal dört adet Jugger gemimizi emrinize alın!
+
+#(NO_ULTRON_AT_BOMB)	utwig-074.ogg
+Biz Bomba'nın muhafızlarıyız.
+Bize sataşmak size hiçbir şey kazandırmaz. Hemen gidin!
+
+#(OUT_TAKES)	utwig-075.ogg
+Tekrar merhaba, kahraman insansı!
+Ultron'u bize geri getirdiğinizden beri
+her şey HARİKA gidiyor... tek kelimeyle mükemmel!
+Sadece iki gün içinde fabrikalarımız uygun yüz aparatlarını seri üretmeye başlayacak
+ve ben şimdiden ilk maskemi seçtim bile:
+Eşsiz Neşe Domino Maskesi!
+Evet, hepimiz kendimizden geçmiş durumdayız... Yüce Gözetmen bile
+Vahiy Coşkusu Dansını yaparken neşeyle zıplıyor!
+Bakın Ultron'u havaya kaldırmış nasıl da sıçrıyor!
+Nasıl da dönüyor, nasıl da kıvrılıyor, nasıl da ayağı kayıp Ultron'u havaya fırlatıyor... OLAMAAaaaz!!!
+(ŞANGIR!!)
+

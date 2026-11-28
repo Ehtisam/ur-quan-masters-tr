@@ -1,0 +1,907 @@
+#(HOSTILE_SPACE_HELLO_1)	thraddash-000.ogg
+Vay, bu da neymiş? HÖNK! Bilinmeyen bir uzaylı türü mü?
+Ne harika! Dövüşecek yeni biri!
+Biz, On Dokuzuncu Kültür'ün Thraddash'ları -- meşhur Ur-Quan Savaş Köleleri
+iyi bir dövüşün kıymetini iyi biliriz.
+Ya kazanır ve üstünlüğünü kanıtlarsın...
+HÖNK! Ya da kaybeder ve ezilirsin.
+Yenilen şanslıysa, yenilgisinden önemli bir ders çıkarmak için sağ kalabilir.
+Thraddash'ın yolu budur! Dövüşür, öğrenir ve gelişiriz!
+Diğer tüm kültürel düzenler aşağılıktır. Bu kanıtlanmış bir gerçektir.
+Çarpışmaya başlamadan önce söyleyecek neyin var?
+
+#(HOSTILE_SPACE_HELLO_2)	thraddash-001.ogg
+HÖNK! Ne komik! Bir yıldız gemisine komuta eden gördüğüm en dövüşe yakışmaz yaratıksın.
+Biz On Dokuzuncu Kültür'ün Ur-Quan savaş köleleriyiz.
+Lütfen kaçma. Türünün yeni rol modelleri olmak istiyoruz!
+Ne yazık ki bunun için seni atomlarına ayırana dek patlatmamız gerekebilir.
+
+#(HOSTILE_SPACE_HELLO_3)	thraddash-002.ogg
+O çöp mavnası kılıklı gemideki zayıf, çirkin insanlar, dikkat edin, HÖNK!
+Sandığımızdan bile daha aşağılık değilseniz -- ki bunu hayal etmek zor --
+kim olduğumuzu zaten biliyorsunuzdur -- On Dokuzuncu Kültür'ün Thraddash'ları!
+Biz asıl Ur-Quan savaş köleleriyiz, seçkin kuvvetlerinin kaymağı,
+hayatın acı gerçeklerindeki eğitmenleriniziz.
+HÖNK! Sıradaki dersinizin vakti geldi.
+
+#(HOSTILE_SPACE_HELLO_4)	thraddash-003.ogg
+Aşağılık Uzaylılar. Thraddash topraklarına bir kez daha izinsiz girdiniz.
+Burası devriye gezilen bir uzay bölgesidir. Buradaki varlığınız Savaş sebebi sayılır!
+Ne harika!
+
+#(HOSTILE_HOMEWORLD_HELLO_1)	thraddash-004.ogg
+HA! Ana dünyamızda ortaya çıkan şu aptal, zayıf uzaylıya bakın!
+Ne arzuluyorsun yaratık? Dostluğumuzu mu? Boyun eğmemizi mi?!
+HARG! HARG! HARG!
+Ahmak, salak ezik! Biz, Thraddash İmparatorluğu'nun On Dokuzuncu Kültürü,
+burada sana dersini verecek devasa bir gemi filosuna sahibiz!
+Sana memnuniyetle saldıracağız -- aslında bunu yapmak zorundayız,
+çünkü biz Ur-Quan kölesiyiz, sense besbelli bağımsız birisin.
+Ama şunu bil! HÖNK! İyi kulak ver!
+Yok ettiğin gemilerimizin sayısını tuttuğumuz doğru olsa da
+ana dünyamıza saldırmayı ÖYLESİNE geri dönülmez bir aptallık sayıyoruz ki
+burada sırf şans eseri kazanacağın hiçbir zafer
+kişisel zafer çetelene EKLENMEYECEK!
+Şimdi, saldırmadan önce bizden ne dilersin?
+
+#(HOSTILE_HOMEWORLD_HELLO_2)	thraddash-005.ogg
+Dikkat, korkak uzaylı insan şeyi!
+Eğitim seansımızdan kaçtın, HÖNK! Ama bu sefer işler farklı.
+Biz, On Dokuzuncu Kültür'ün Ur-Quan köleleri,
+galip geleceğimizi garantilemek için uzun vadeli bir silahlanmaya giriştik!
+Derdin sadece çetele tutmaksa, gemilerimizi uzayda ara.
+Şimdi konuşmak mı istersin, yoksa doğrudan ateş etmeye mi başlayalım?
+
+#(HOSTILE_HOMEWORLD_HELLO_3)	thraddash-006.ogg
+Ben Korgk, On Dokuzuncu Kültür'ün savaş kölesi ustabaşısı.
+Bilmek ilgini çekebilir ki ZK-53 model bilgisayarımız
+ana dünya muhafız filomuzla yapacağın bir savaştan sağ çıkma şansını
+yalnızca %1,6 gibi uçucu bir ihtimal olarak hesapladı.
+Bu savı sınayalım mı?
+
+#(HOSTILE_HOMEWORLD_HELLO_4)	thraddash-007.ogg
+Ahmak Uzaylılar! Ana dünyamızı doğrudan saldırıyla fethetmeye çalışmanın
+beyhudeliğini hiç öğrenmeyecek misiniz?
+Bu imkansız! HÖNK! Biz Thraddash'lar ayaklarınızı kızartacağız.
+Kömürleşmiş bedenleriniz yemlik topraklarımıza gübre olacak.
+Şanlı bir Thraddash zaferiyle sonuçlanacak büyük bir dövüş sizi bekliyor!
+
+#(whats_up_hostile_1)
+On Dokuzuncu Kültür'ün Thraddash'ları: Burada BİRAZ düşmanlık seziyoruz. Neden?
+
+#(whats_up_hostile_2)
+Sizi bu hale getiren ne? Neden bu kadar acımasızsınız?
+
+#(GENERAL_INFO_HOSTILE_1)	thraddash-008.ogg
+Düşmanlık mı!
+HARG! HARG! HARG!
+Biz `düşmanca' değiliz. Düşmanlık sebepsiz saldırganlıktır! HÖNK! 
+Düşmanlığın ne olduğunu öğrenmek istiyorsanız size On İkinci Kültür'ü anlatalım!
+On İkinci Kültür O KADAR düşmancaydı ki ilk büyük savaşlarına giderken
+savaş ustası Jugkah, taktisyen Gnusko'nun ayağına basıp ona büyük acı verdi.
+Sinirlenen Gnusko savaş ustası Jugkah'ya dönüp vücudunu ortadan ikiye biçti!
+Buna bozulan Jugkah'nın birlikleri de Gnusko ile seçkin askerlerini katletmeyi kendilerine vazife bildi.
+ASIL bela ise artık ölü olan Jugkah'nın başçavuşları Muuhd ve Pudt'un
+Gnusko'nun nasıl öldürüleceği -- basit çarmıha germe mi, yoksa daha yavaş olan `Kurşun Dövme' tekniği mi -- konusunda tartışmasıyla başladı.
+Tartışma, Muuhd ve beş yüz askerinin Pudt ile çetesi tarafından katledilmesiyle çözüldü.
+Aslında tüm bunlar On İkinci Kültür için büyük bir ders günü olarak tarihe geçebilirdi;
+tabii On İkinci Kültür'ün asıl düşmanı olan Yajag ve yandaşları aniden çıkagelip
+On İkinci Kültür'ün ordusunu silip süpürerek uzun ve şanlı On Üçüncü Kültür'ü başlatmasaydı.
+HÖNK! İşte DÜŞMANLIK buna denir!
+Biz ise sadece sizi öldürmek istiyoruz.
+
+#(GENERAL_INFO_HOSTILE_2)	thraddash-009.ogg
+Acımasız mı!? Üçüncü Kültür'ün hikayesini duymadan acımasızlığın ANLAMINI bilemezsin!
+Üçüncü Kültür ne kadar acımasızdı diye mi soruyorsun?
+Üçüncü Kültür ÖYLESİNE acımasızdı ki sakat bıraktıkları, işkence ettikleri, köleleştirdikleri ve genel olarak vahşet uyguladıkları kişiler
+KENDİLERİYDİ!
+Bilirsin, İkinci Kültür acıya metanetle dayanmayı, inatçı dirayeti falan erdem haline getirmişti.
+Bu yüzden Üçüncü Kültür ortaya çıktığında bir sorunları vardı.
+Herkesi DAHA DA SERT olduklarına nasıl ikna edeceklerdi?
+Çözümleri ne miydi? Savaşa gelir, herkesin görebileceği yüksek bir tepeye çıkar
+ve kendi uzuvlarından birini kesip koparırlardı! Sonra onu havada sallar, düşmanlarına bağırıp sallayarak meydan okurlardı.
+İşe de yaradı! Rakiplerinin ödünü kopardı! Deli gibi kaçtılar!
+O zamanlar kimin gerçek savaş kahramanı olduğunu geriye ne kadar az kolu ya da bacağı kaldığından anlardın.
+Savaş geçit törenleri de bambaşkaydı. İhtiyar, gürbüz savaşçıların şeref tribününün önünden ağır ağır yürümesi yerine
+genelde yuvarlanırlardı, hem de epey hızlı bir tempoyla.
+Aşağılık bir uzaylı olan sana bu düpedüz aptalca görünebilir -- hasta, ilkel bir toplumun ürünü gibi.
+HÖNK! Daha haklı olamazdın!
+Anlayacağın üzere Üçüncü Kültür yalnızca üçüncü Thraddash Kültürüydü
+ve bu nedenle burada, şu an karşılaştığın o tavlanmış kusursuzluktan çok uzaktı.
+
+#(GENERAL_INFO_HOSTILE_3)	thraddash-010.ogg
+HAYIR! Aptalca sorularına artık cevap vermeyeceğiz!
+Bunun yerine sen BİZİM sorularımıza cevap vereceksin, mesela
+gemilerimize sürekli saldıran şu çılgın kırmızı sondalardan kim sorumlu?
+Bu cihazlar senin robot ölüm elçilerin mi? Hı?
+Hayır! Cevap verme, gözlerinden okuyabiliyorum. Her şeyi ele verdin! HÖNK! Artık gerçeği biliyorum.
+Aklımı karıştıran tek şey sondaların NEDEN <% comm.getConstellation("Vega", "slylandro") %> yönünden yaklaştığı!
+
+#(GENERAL_INFO_HOSTILE_4)	thraddash-011.ogg
+Sondalar konusuna geri dönelim!
+<% comm.getStarName("Epsilon Draconis", "rainbow 5") %> sistemindeki tuhaf bir gezegenin yörüngesinde bir tane bulduk.
+Gezegen tarayıcılarımızın arızalanmasına yol açıp çılgın renklerde bir görüntü üretiyor.
+Sonda gezegeni inceliyor gibiydi. Bu doğru mu?
+KONUŞ İNSAN! GERÇEĞİ AÇIKLA! SUÇLARINI İTİRAF ET!
+Pekala, işbirliği yapmayacaksan
+bilgiyi senden daha acı verici yollarla söküp almamız gerekecek.
+
+#(what_about_you_1)
+Bize türünüzden bahsedebilir misiniz?
+
+#(ABOUT_US_1)	thraddash-012.ogg
+Konuşmak mı! Peh, konuşmak hanım evlatları içindir, On Dördüncü Kültür'deki ezikler gibi.
+On bin yıldır biz Thraddash'lar savaştık ve öldük, öğrendik ve geliştik.
+Derken On Dördüncü Kültür çıkageldi ve tüm bunların -- bu kusursuz yöntemin...
+...yanlış olduğunu iddia etti! -- şiddet yoluyla her yeni Kültüre dönüştüğümüzde
+kendimizi gelişimde kaçınılmaz olarak en az beş yüz yıl geriye patlattığımızı söyledi.
+Hıh! Bazıları ilerlemenin bedelini kabullenemiyor işte.
+Nitekim On Dördüncü Kültür'ün barışçıl sızlanmalarının AHMAKLIĞI
+sadece on yıllık hükümranlığın ardından On Beşinci Kültür tarafından fethedildiklerinde ortaya çıktı.
+Peki On Beşinci Kültür'e geçiş bizi beş yüz yıl geriye mi attı?
+HAYIR! HÖNK!
+İki, bilemedin üç yüz yıl, en fazla.
+On Dördüncü Kültür'ün kısa süren saltanatı, bir yaşam biçimi olarak
+barışın başarısızlık olduğunun nesnel kanıtıdır.
+
+#(what_about_you_2)
+Pek şiddet yanlısısınız, Gergedan-Dostlar! Bize On Dokuzuncu Kültürünüzden daha ne anlatabilirsiniz?
+
+#(ABOUT_US_2)	thraddash-013.ogg
+Ne!?! HÖNK! DAHA MI konuşma?
+Ana gezegeninizin yörüngesinden çıkabilmiş olmanıza hayret ediyorum!
+Vır! Vır! Vır! -- Dır! Dır! Dır!
+Of... pekala, konuşacağız... bir anlığına.
+On Dokuzuncu Kültürümüz, Thraddash uzayında bugüne dek ortaya çıkanların en heybetlisidir.
+İtiraf edelim, On Sekizinci Kültür için de benzer bir şey söylemiştik, AMA BU SEFER DOĞRU!
+Ur-Quan'lara oldukça hızlı yenilmemiz ve ardından köleleştirilmemizle
+bir değişim vaktinin geldiğini fark ettik! Yeni bir Kültür kurulmalıydı!
+Dolayısıyla, elbette, bu yeni kültüre kimin liderlik edeceğine karar vermek için termonükleer bir çatışma başlattık.
+Ana dünyamızın yörüngesindeki Ur-Quan'lar dalga dalga avcı gemileri kaldırıp
+tüm füzelerimizi havada imha edince hepimiz epey hayal kırıklığına uğradık.
+Ur-Quan'lar kölelerin böylesine yıkıcı çatışmalara girmesine izin verilmediğini açıkladı,
+bunun üzerine halkım, üstün olduğu için, rakiplerimizin suyuna ve havasına süper ölümcül bir zehir karıştırdı
+ve böylece çatışmayı bitirdi, HARG! HARG! HARG!
+Ur-Quan'lar bu çözümden pek hoşnut kalmadı ve tüm liderlerimizi öldürdü;
+bu normal şartlarda daha büyük bir Thraddash içi savaş başlatırdı
+ama Ur-Quan'lar görünüşe göre rastgele seçilmiş yeni liderler atadı
+ve daha fazla itaatsizliğin türümüzün yok edilmesiyle sonuçlanacağını açıkladı.
+Sinir bozucu, değil mi?
+
+#(what_about_urquan_1)
+Ur-Quan'lardan bahsettiniz. Onlarla ilişkiniz nedir?
+
+#(ABOUT_URQUAN_1)	thraddash-014.ogg
+Aptalca bir soru! Onların kölesiyiz, mankafa! Başka ne olacaktık?
+Ur-Quan'lar elli yılı aşkın süre önce uzayımızda ilk belirdiğinde
+Ophiuchi yıldızları yönünden gelirken
+onlara şevkle saldırdık; Mark 6 blasterlarımızı sıkmak için hızla dalıyor
+ve teoride yeni bir saldırı turuna hazırlanmak için hızla geri çekiliyorduk.
+HÖNK! Ne yazık ki biz geri çekilemeden
+gemilerimiz ya Ur-Quan'ların füzyon ışınlarıyla paramparça edildi
+ya da Ur-Quan avcı gemisi sürüleri tarafından didik didik edildi.
+Kaçmak için neden art yakıcılarımızı kullanmadığımızı merak edebilirsin. Cevabı basit.
+Elli yıl önce gemilerimiz henüz bu geliştirmeye göre modifiye edilmemişti!
+Art yakıcı etkisini Bakım Mühendisi Reeunk ancak 2143 yılında icat etti;
+üzerinde çalıştığı geminin kıç yakıt valfine yanlışlıkla purosunu soktuğunda.
+GÜMBÜR!!! Gemi cehennemden fırlamış farg gibi fırladı, Reeunk da çıtır çıtır kızardı.
+Evet, Reeunk'u büyük bir sevgiyle anarız. Elbette cihazı geliştirdik
+ve artık tüm filomuz Reeunk Art Yakıcıları ile donatıldığına göre
+belki ŞİMDİ Ur-Quan'lar yanlarında GERÇEK savaş köleleri olarak dövüşmemize izin verir.
+
+#(what_about_urquan_2)
+İttifak'a karşı neden savaşmadınız ve Ur-Quan'lar NEREDE?
+
+#(ABOUT_URQUAN_2)	thraddash-015.ogg
+İstedik, AH nasıl da istedik!
+Ne de olsa uzayın bu bölgesinde Ur-Quan'ların köleleştirdiği ilk savaş köleleri bizdik,
+önceliğimiz var sanıyorduk!...
+ama Ur-Quan'lar yaklaşan savaşlarda tutunamayacak kadar zayıf olduğumuzu düşündü
+ve kanadı korumamız için... bizi burada bıraktı.
+Keşke daha VİYAK! güçlü ve daha az... HIRLT! belalı olsaydık.
+Ur-Quan'ların bizi yanlarında götürmemesinin bir diğer sebebi de
+yeni savaş köleleriyle sürekli kavga çıkarmamızdı;
+şu pelte Umgah'lar ya da o dinci ahmaklar, Ilwrath'lar gibi.
+Nereye mi gittiler diyorsun? Bu bir sır elbette! Sana söyleyemeyiz!
+Gizemli bir istilacıya karşı gizli bir savaş yürüttüklerini sana söyleseydik
+bu bilgiyi efendilerimize karşı kullanmanın bir yolunu bulabilirdin.
+O yüzden unut gitsin! Sır yok!
+
+#(got_idea)
+Hey, bir fikrim var! Neden Ur-Quan'ın düşmanına saldırıp hem Ur-Quan efendilerinizi etkilemiyor HEM DE Art Yakıcı modifikasyonunuzla hava atmıyorsunuz!?
+
+#(GOOD_IDEA)	thraddash-016.ogg
+NE AHMAKÇA BİR APTALLIK! HARG! HARG! HARG!
+YAHU BU O KADAR APTALCA BİR FİKİR Kİ -- ne dedin sen?
+Ur-Quan'ın düşmanına saldırmak mı? Savaşı kazanmalarına yardım etmek mi?
+Yahu bu... bu... BU MÜKEMMEL BİR FİKİR!
+İyi ki bu fikir aklıma geldi!
+Kuvvetlerimizi toplayıp derhal yola çıkacağız!
+Aptal, zavallı ezik insan köpeği, faydan dokundu, bu yüzden ödül olarak
+canlı gitmene izin veriyoruz ve şanlı seferimizden döndüğümüzde
+kesinlikle kazanacağımız nice büyük savaşı sana anlatarak seni onurlandırabiliriz bile.
+O zamana dek, kaybol.
+
+#(WE_GO_TO_IMPRESS_URQUAN_1)	thraddash-017.ogg
+Düşmanlarını uzaydan silip süpürdüğümüzde
+Ur-Quan'lar savaş hünerimizden feci şekilde etkilenecek!
+Hücum öfkemiz kabarıyor! Yolumuzdan çekilin!
+
+#(WE_GO_TO_IMPRESS_URQUAN_2)	thraddash-018.ogg
+Bireysel becerilerimiz, üstün savaş gemilerimiz
+ve nesnel olarak doğru siyasi görüşlerimiz
+Ur-Quan Efendilerimizi kesinlikle çok etkileyecek!
+Silah başına! HÖNK! Silah başına!
+
+#(WE_IMPRESSING_URQUAN_1)	thraddash-019.ogg
+Ah! O Silahlar!! Saf enerjiden oluşan o yıkıcı yıldırımlar! HÖNK!
+Karanlık gemiler -- Ur-Quan'ların düşmanları, üstün teknolojilerimiz önünde diz çöküyor!
+Yürek hoplatan yıkıcılığın o marazi, amansız çarkları
+ufak bir pürüzden başka bir şey değil!
+Oh, evet! Ur-Quan'lara mükemmel On Dokuzuncu Kültürümüzün
+değerini kanıtladığımızdan eminim!
+
+#(WE_IMPRESSING_URQUAN_2)	thraddash-020.ogg
+Başarıyı dört gözle bekliyoruz!
+Yol çetin ama Turbo-İticilerimiz %200'de ve toplarımız hazır!
+Karanlık gemilerle çarpıştık ve zafere ulaştık!
+Ur-Quan'lar burada olduğumuzu biliyor! HÖNK! Yiğitliğimizi görüyorlar!...
+...ne yazık ki bize de saldırıyor gibiler.
+Her zamanki HiperDalga bantlarından onlarla temas kurmaya çalıştık ama nafile.
+Yine de onları ÇOK etkilediğimizden hala son derece eminim!
+
+#(WE_IMPRESSED_URQUAN_1)	thraddash-021.ogg
+O devasa alev sütunları! HÖNK! Atışlarımızdaki o isabet!
+BİNLERCESİNİ öldürdük... en azından YÜZLERCESİNİ!
+Harikaydı! Baş döndürücüydü!
+Hayatta kalan birkaçımızın yıllarca anlatacak hikayeleri olacak.
+Muhteşemdik! HÖNK! Geldiğimizi görünce tir tir titrediler!
+Bizden o kadar korktular ki oldukları yerde donakaldılar.
+İşte o derece ödleri koptu!
+Ah, ne dövüştü ama! HÖNK! Bir daha böylesini kolay kolay göremeyiz!
+
+#(WE_IMPRESSED_URQUAN_2)	thraddash-022.ogg
+Oh Evet! Ur-Quan'ları feci şekilde etkiledik!
+Düşmanlarının o korkunç kara gemilerinden birkaçını yok ettik
+ve çok daha fazlasına ağır hasar verdik.
+Kayıplarımız mı? Şey, evet, birkaç kayıp oldu.
+Ama hala çok güçlüyüz!
+Bundan hiç şüpheniz olmasın!
+
+#(HOSTILE_HELIX_HELLO_1)	thraddash-023.ogg
+UYARI! Thraddash Güvenlikli Uzayına girdiniz!
+Burada değerli hiçbir şey yok!
+Defolun!
+
+#(HOSTILE_HELIX_HELLO_2)	thraddash-024.ogg
+Çekilin Aptal, Çirkin Yaratıklar!
+HÖNK!
+Nöbet yerlerimizden ayrılıp size iyi bir Thraddash dayağı atmadan önce terk edin burayı!
+
+#(submit_1)
+Kuru sıkı tehditleriniz beni etkilemiyor. Yerine getirmeniz gereken taleplerimiz var, HEMEN!
+
+#(NO_SUBMIT_1)	thraddash-025.ogg
+Hı?
+Hınyarg?!
+NE?!
+HIRL! SEN NE DEDİN?!!!
+Aptal, acınası, küçük kafalı yaratık
+SENİ VE GEMİNDEKİ HERKESİ YOOOK EDECEĞİİİZ!!
+
+#(submit_2)
+Elimde muazzam güçte gizli silahlar var. Boyun eğ, yoksa gezegenini buharlaştırırım.
+
+#(NO_SUBMIT_2)	thraddash-026.ogg
+HARG! HARG! HARG!
+Gizli silahları severiz!
+Şimdi onları bize vermen için sana bir fırsat tanıyacağız.
+
+#(be_friends_1)
+Dostluğunuz dışında sizden hiçbir şey istemiyoruz.
+
+#(NO_FRIENDS_1)	thraddash-027.ogg
+Belki sizi kölemiz yaptıktan sonra dileklerinizi yerine getirebiliriz.
+O zamana kadar...
+
+#(be_friends_2)
+Siz güçlüsünüz! Biz güçlü severiz! Biz şimdi dost olmak, tamam?
+
+#(NO_FRIENDS_2)	thraddash-028.ogg
+Biz güçlüyüz. Sen zayıfsın. Ve HARG! HARG!...
+biz zayıf NEFRET ederiz.
+Zayıf dostlara ihtiyacımız yok! Biz sadece köle ve öğretmen isteriz.
+Bize öğretecek hiçbir şeyin olmadığına ve kölemiz olmayı reddettiğine göre
+o halde düşmanımızsın.
+Böyle bir mantık senin gibi aptal bir yaratığa bile apaçık görünmelidir.
+
+#(how_impressed_urquan_1)
+Ur-Quan'ları etkileme işi nasıl sonuçlandı?
+
+#(IMPRESSED_LIKE_SO_1)	thraddash-029.ogg
+Görkemliydi, gerçekten görkemliydi!... büyük ölçüde.
+İki etken olmasaydı tamamen görkemli olacaktı.
+Birinci Etken: İki haftalık kapışma sırasında savaş filomuzun yarısından fazlasını kaybettik.
+İkinci Etken: Kayıplarımızın yalnızca yüzde 60'ı Ur-Quan'ların düşmanı olan karanlık gemiler yüzündendi.
+HÖNK! Kalan yüzde 40 ise bizzat Ur-Quan'lara yazılabilir.
+Onları en azından bir başarımızla etkilediğimizden emin olabiliriz
+Art Yakıcı modifikasyonu sayesinde bizi öldürmeleri
+ilk fethettikleri zamankine kıyasla biraz daha zor oldu.
+
+#(how_impressed_urquan_2)
+Ur-Quan'ların düşman gemilerini tarif eder misin?
+
+#(IMPRESSED_LIKE_SO_2)	thraddash-030.ogg
+Uzayın kendisi kadar kara idiler, yalnızca ateş etmek için döndüklerinde gövdelerinden ara sıra bir parıltı yansıyordu.
+Silahları son derece ilkeldi, hızla dönen yoğun metal disklerden başka bir şey değildi
+yine de savunma kalkanlarımızı delip geçtiler ve ağır hasar verdiler
+sırf muazzam kinetik enerjileri sayesinde.
+Kara geminin gizli silahı ateş çemberi
+ki yakın mesafede ÇOK etkili.
+Hey! Bir dakika! Ben ne diye SENİN sorularını yanıtlıyorum?
+Cılız insan, vaktin dolmak üzere. Yenilgiye hazırlan!
+
+#(bye_hostile_1)
+Barış içinde ayrılıyoruz.
+
+#(GOODBYE_HOSTILE_1)	thraddash-031.ogg
+Ne? Daha ders başlamadan gidiyor musun? Sana öğretecek çok şeyimiz var!
+Sana tek bir şey gösterelim, adına `Sürpriz Saldırı' deniyor.
+
+#(bye_hostile_2)
+Sanırım artık gitsek iyi olacak.
+
+#(GOODBYE_HOSTILE_2)	thraddash-032.ogg
+O zaman sanırım biz de artık sana saldırsak iyi olacak.
+
+#(why_you_here_hostile)
+Buradaki varlığınızı açıklayın, Thraddash.
+
+#(NONE_OF_YOUR_CONCERN)	thraddash-033.ogg
+Seni hiç ilgilendirmez, insan, HÖNK!
+Şimdi biz GERÇEKTEN sinirlenmeden bu dünyayı terk et!
+
+#(demand_to_land)
+Aşağıda ne saklıyorsunuz? İniş yapmayı talep ediyorum!
+
+#(NO_DEMAND)	thraddash-034.ogg
+Hiçbir talepte bulunamazsın, aptal kaptan insan köpeği!
+Onun yerine öleceksin!
+
+#(what_about_this_world)
+Peki bu dünyayı bu kadar özel kılan ne? Bütün bu muhafızlar neden?
+
+#(BLUE_HELIX)	thraddash-035.ogg
+Pekala, burada çok sayıda gemimiz olduğuna göre
+bunu sana açıklamanın pek bir zararı olmasa gerek
+İŞİMİZ BİTTİĞİNDE GİTMEN ŞARTIYLA!
+O yüzden dikkatle dinle.
+Altımızda
+bu gezegenin yüzeyinde
+karanlık Funt kıtasında
+yüksek bir dağın tepesinde
+kadim bir tapınakta
+özel bir tören beşiğinde duran
+büyülü mavi ışığıyla parıldayan şey
+HAYIR! Fikrimi değiştirdim! Cevabı öğrenemeyeceksin.
+Üzgünüm.
+
+#(whats_helix_hostile)
+Yapma ama, hadi ya. Bu HAKSIZLIK!
+
+#(HELIX_IS_HOSTILE)	thraddash-036.ogg
+Tamam, tamam. Sanırım haklısın, biraz acımasızcaydı. Söyleyeceğim.
+Bakalım, nerede kalmıştım? Ha, doğru
+karanlık Funt kıtasında
+yüksek bir dağın tepesinde
+kadim bir tapınakta
+özel bir tören beşiğinde duran
+büyülü mavi ışığıyla parıldayan şey
+SU SARMALI!
+...tüm Thraddash yadigarlarının en kutsalı
+her Kültürün otoritesinin simgesi.
+
+#(i_need_to_land_lie)
+Şey... Geçen hafta yüzeyde önemli bir şeyimi unutmuşum. Aşağı inip alabilir miyim?
+
+#(CAUGHT_LIE)	thraddash-037.ogg
+Tamam. Buyur git.
+Hey, BİR DAKİKA!
+En kadim ve en önemli yadigarımızın peşindesin, DEĞİL Mİ?
+Onu çalacaktın, DEĞİL Mİ? HIRL!
+Tıpkı o alçak Kültür On Altılılar gibi sinsi ve düzenbazsın!
+Onlarla aynı kaderi paylaşacaksın -- YOK OLUŞ!
+
+#(bye_hostile_helix)
+Ayrılmaya karar verdik. Hoşça kalın.
+
+#(GOODBYE_HOSTILE_HELIX)	thraddash-038.ogg
+Acele edersen seni öldürmeyiz. Hoşça kal.
+
+#(DIE_THIEF_1)	thraddash-039.ogg
+Demek sensin! Hırsız! Sinsi küçük insan gelinciği!
+HÖNK! Su Sarmalı Gezegeni'ni korumasız bırakmamalıydık!
+Bize kendi içimizdeki bir zayıflığı gösterdin, bunun için sana teşekkür ederiz.
+Ama Sarmal'ın iadesini istiyoruz ve onu gönüllü vermeyeceğinden şüphelendiğim için
+HÖNK! Alevli Ölümü Tadacaksın Seni Yağ Emici Domuz!
+
+#(DIE_THIEF_2)	thraddash-040.ogg
+Hey aptal insan. Kibirli ve saçmasın!
+Harika, kadim, kutsal Su Sarmalı'mızı aldın ve geri vermeyi reddediyorsun!
+Bu bizi kızdırıyor, AŞIRI kızdırıyor!
+Kıyametinle yüzleşmeye hazırlan, uzaylı Hırsız!
+
+#(AMAZING_PERFORMANCE)	thraddash-041.ogg
+Takdire şayan! Takdire şayan! Böylesine muazzam savaş kabiliyetlerine hiç tanık olmamıştık!
+Çok fazla gemimizi yok ettin! Huzurunda boynumuz kıldan ince!
+Seni zayıf, korkak, acınası sümüklü bir sünepe sanmıştık.
+Yanılmışız, hem de çok yanılmışız! VİYAK!
+Kendini bizden, hatta Ur-Quan'lardan bile üstün kanıtladın!
+Senden öğrenmek ve böylece Kültürümüzü geliştirmek istiyoruz.
+Bize bilgeliğini bahşet, yüce Öğretmen! Başarının sırrı nedir?
+Dur! Buldum! Her karşılaştığımızda selamlama çağrılarımıza verdiğin yanıt!
+Dedikleri gibi, ilk izlenimler ÇOK önemlidir!
+Öyleyse söyle bize, lütfen! BİZ kendimizi nasıl tanıtmalıyız?
+
+#(IMPRESSIVE_PERFORMANCE)	thraddash-042.ogg
+Eh, İnsanların da biraz omurgası varmış ama Ur-Quan'lar kadar değil.
+Bir İnsan gemisi, Ur-Quan Dreadnought'unun yanında sönük bir ikinci kalır.
+Silahlarınız bir Ur-Quan füzyon patlamasının öldürücü gücüne sahip değil.
+HÖNK! Ur-Quan'lar hala sizden üstün.
+
+#(ADEQUATE_PERFORMANCE)	thraddash-043.ogg
+Raporlarımız doğruysa İnsanlar yine de savaşabiliyormuş demek.
+Bu hipotezi hayatın laboratuvarında test edeceğiz -- GÖRKEMLİ SAVAŞTA!
+Cılız, yetersiz silahların Thraddash Mark 6 Blaster ile boy ölçüşemez
+4 Megavatlık enerji boşalımı karşısında hiç şansı yok.
+Hantal, şişko tekneleriniz de Flaş Turbo-Takviyeli savaş gemilerimizle kıyaslanamaz!
+Korkacak hiçbir şeyimiz yok!
+
+#(HELLO_POLITE_1)	thraddash-044.ogg
+Merhaba ve iyi günler! Bugün nasılsınız?
+Biz gayet iyiyiz, teşekkür ederiz! Eşleriniz ve yavrularınız iyiler mi?
+Ne kadar da fevkalade!
+
+#(HELLO_POLITE_2)	thraddash-045.ogg
+Biz nazik ve kibar Thraddash halkıyız!
+Sizi en uygun tebriklerle selamlıyoruz.
+
+#(HELLO_POLITE_3)	thraddash-046.ogg
+Size en bilgece selamlarımızı sunarız.
+Her zamanki gibi, yüce şahsınızla anlamlı bir sohbete girmekten büyük memnuniyet duyarız.
+
+#(HELLO_POLITE_4)	thraddash-047.ogg
+Selamlar ve hürmetler! Her şeyin yolunda olduğunu umuyor
+ve ziyaretinizin keyifli ve faydalı geçmesini diliyoruz.
+
+#(HELLO_RHYME_1)	thraddash-048.ogg
+Biziz kafiye ustaları
+portakal ile uyar muhallebi
+uzay bizim saray
+yörüngedeki yıldızlar
+atları yakalayamazlar?
+HÖNK! Bu iş zormuş!
+
+#(HELLO_RHYME_2)	thraddash-049.ogg
+Kan kırmızıdır, çürükler mor
+Buraya gelen yabancının işi zor!
+HARG! HARG! HARG!
+İyiydi, değil mi?
+
+#(HELLO_RHYME_3)	thraddash-050.ogg
+Bir zamanlar bir Thraddash vardı, adı Mak-Roni
+Gemisi baştan aşağı tam bir kakofoni
+Kayboldu Apodis'te
+Can verdi Draconis'te
+Çünkü tek yediği şeydi pepperoni!
+HARG! HARG! HARG!
+
+#(HELLO_RHYME_4)	thraddash-051.ogg
+Durmadan hareket eder
+uzay, yıldızlar, zaman
+HÖNK!
+işlev değil biçim
+ölümde buluşur
+hatırlanır.
+
+#(HELLO_PIG_LATIN_1)	thraddash-052.ogg
+İzbay uşkay iliday onuşankay Addashthray'ız! Önkhay!
+
+#(HELLO_PIG_LATIN_2)	thraddash-053.ogg
+Avaşsay! Ilgınçay esaretcay! Uşkay iliday onuşmakkay!
+İzbay ubay üzdenyay ükemmelizmay!
+
+#(HELLO_PIG_LATIN_3)	thraddash-054.ogg
+Erhabamay İnsanyay! Ekrartay oşhay eldingay! Enisay ekliyordukbay.
+
+#(HELLO_PIG_LATIN_4)	thraddash-055.ogg
+Üyükbay Öğretmenimizeyay aygısay unuyoruzsay!
+
+#(HELLO_LIKE_YOU_1)	thraddash-056.ogg
+Burası Sıcak Atımlı İticiler yıldız gemisinden Grah.
+
+#(HELLO_LIKE_YOU_2)	thraddash-057.ogg
+Selamlar! Ben Görkemli Alevli Toplar gemisinin komutanı Kaptan Chudd!
+
+#(HELLO_LIKE_YOU_3)	thraddash-058.ogg
+Dikkat! Burası Ezip Geçen yıldız gemisi.
+
+#(HELLO_LIKE_YOU_4)	thraddash-059.ogg
+Ben komutan Dthunk.
+
+#(WELCOME_SPACE0)	thraddash-060.ogg
+Biz 
+#(WELCOME_SPACE1)	thraddash-061.ogg
+ olarak burada, uzayda sizinle tanıştığımıza memnunuz, ey Dünyalı bilge Öğretmen!
+
+#(WELCOME_HOMEWORLD0)	thraddash-062.ogg
+Ana dünyamızdaki varlığınız biz 
+#(WELCOME_HOMEWORLD1)	thraddash-063.ogg
+ halkını huşuyla dolduruyor. Onur duyduk, bilge insan.
+
+#(WELCOME_HELIX0)	thraddash-064.ogg
+Hoy-yo-HO! Süper güçlü insan en önemli gezegenimize geri döndü.
+Biz, 
+#(WELCOME_HELIX1)	thraddash-065.ogg
+, size hoş geldiniz diyoruz.
+
+#(why_you_here_ally)
+Bu gezegeni bu kadar özel kılan ne?
+
+#(GUARDING_HELIX_ALLY)	thraddash-066.ogg
+Yadigarlarımızın en değerlisini, en çok kıymet verdiğimizi korumak için burada yörüngedeyiz
+tüm Kültürlerimizin kalbinde yer alan o şeyi
+(Dokuzuncu Kültür hariç, zaten onlar pek sayılmaz)
+Ölümlü alemlerin ötesine geçen o nesneyi koruyoruz
+Su Sarmalı'nı!
+
+#(whats_helix_ally)
+Peki bu `Su Sarmalı' denen şey ne işe yarıyor? Numaraları falan var mı?
+
+#(HELIX_IS_ALLY)	thraddash-067.ogg
+Su Sarmalı bizim en değerli yadigarımızdır.
+Tarihsel hafızamızın tamamı boyunca Sarmal hep bizimleydi.
+Yol gösterir, motive eder ve ödüllendirir. Binlerce gemiyi yola çıkaran o kıvrımlı şeydir!
+Tüm kültürlerimizin en çok değer verdiği yadigardır... ha evet, bunu zaten söylemiştim.
+Su Sarmalı'nın harika olduğunu biliyoruz
+büyük ölçüde önceki on dokuz kültürümüzün tamamı bunun doğru olduğunu bildiği için!
+Su Sarmalı özel bir şey olmasaydı
+NEDEN bu ufaklık uğruna bunca kan ve tutku harcayalım ki?
+Bu devasa bir israf olurdu! Saçma sapan bir maskaralık!...
+...aslında Dokuzuncu Kültür tam olarak bunu söylemişti
+Onuncu Kültür köklerini kazımadan önceki iki haftalık hakimiyet dönemlerinde.
+Her neyse, biz ikna olmuş durumdayız!...
+...biz Thraddash'ız ve tüm Thraddash'lar Su Sarmalı'nın önemini bilir.
+Dolayısıyla Su Sarmalı HARİKADIR! Konu kapanmıştır.
+
+#(may_i_land)
+Kulağa gerçekten havalı geliyor! Aşağı inip şöyle bir baksam sorun olmaz, değil mi?
+
+#(SURE_LAND)	thraddash-068.ogg
+Elbette, buyurun gezegene inin ve tüm yadigarlarımızın en değerlisine bir göz atın
+tüm Kültürlerimizin yaptığı gibi en çok kıymet verdiğimiz o yadigara...
+
+#(whats_up_ally)
+Burada Yüce Öğretmeniniz olarak bilmem gereken herhangi bir gelişme oldu mu?
+
+#(GENERAL_INFO_ALLY_1)	thraddash-069.ogg
+Evet, Öğretmen, kayda değer en az bir olay var.
+Takla atan kırmızı sondalarla karşılaşmalarımızdan daha önce bahsetmiş olabiliriz
+hani şu tuhaf barış teklifleri saçarken amansızca saldıranlardan.
+Başlangıçta onların <% comm.getConstellation("Vega", "slylandro") %> yıldız sistemi yönünden geldiklerine inanıyorduk.
+Şimdi ise tam tersine inanıyoruz.
+Şey.. hayır, Kaptan, <% comm.getConstellation("Vega", "slylandro") %> yönünün tersi neresidir bilmiyoruz, onu kastetmedik.
+Artık sondaların <% comm.getConstellation("Vega", "slylandro") %> yönüne GERİ DÖNDÜĞÜNE inanıyoruz.
+Görevlerinin mahiyetini henüz bilmiyoruz.
+
+#(GENERAL_INFO_ALLY_2)	thraddash-070.ogg
+Evet, bilge insan, ayrıntıları anlatalım.
+İki yıl önce bölgemize iki geminin giriş yaptığını tespit ettik.
+Biri açıkça bir Dreadnought idi, eski efendilerimiz Ur-Quan'ların gemisi.
+Diğer gemi ise en az Dreadnought kadar devasa, karanlık ve uğursuz bir gemiydi.
+Gemiler ölümcül bir çarpışmaya tutuştu. Yiğitçe savaştılar!
+Sonunda Ur-Quan kara gemiyi yok etti ama kendisi de ölümcül yaralar almadan kurtulamadı.
+Gemiyi en son gördüğümüzde kontrolsüzce takla atarak <% comm.getStarName("Alpha Pavonis", "urquan wreck") %> yıldızına doğru sürükleniyordu.
+Nihai akıbetini bilmiyoruz.
+
+#(GENERAL_INFO_ALLY_3)	thraddash-071.ogg
+Artık yeni rol modelimiz olduğunuza göre, sanırım Ur-Quan'lar hakkında baklayı ağızdan çıkarma vakti geldi.
+Ne yazık ki elimizde pek bakla -- yani gizli bilgi kırıntısı -- yoktu.
+Yine de Ur-Quan'ları en son ne zaman gördüğümüzü bilmek isteyebilirsiniz.
+Sanırım 2140 yılıydı. Birdenbire bir Dreadnought filosu fırtına gibi bölgemize daldı
+hızla yakıt ikmali yaptı ve ardından kayıtlı bir mesaj yayınlayarak ayrıldı
+mesajda eski etki alanımızda kalmamız, köle yasalarına uymamız ve dönüşlerini beklememiz söyleniyordu.
+Dreadnought filosu <% comm.getConstellation("Crateris", "samatra") %> takımyıldızı yönüne doğru ayrıldı
+ama şu an nerede oldukları bilinmiyor.
+
+#(GENERAL_INFO_ALLY_4)	thraddash-072.ogg
+Bu pek Haber sayılmaz, Öğretmen
+ama Savaş gerçekten muhteşem bir şey değil mi?
+Erimiş savaş gemilerinin o iç burkan görüntüsü!
+Basıncı boşalmış askerlerin kaynayan kanı!
+Buna bayılıyorum!...
+...siz bayılmıyor musunuz?
+
+#(HOW_SHOULD_WE_ACT)	thraddash-073.ogg
+Sizden öğrenecek çok şeyimiz var, mesela
+Yeni Kültürümüzde nasıl davranmalıyız? Yönümüz, ahlaki temelimiz ne olmalı?
+
+#(friendly)
+Her zaman ve her yerde nazik olun. Karşılaştığınız her yabancıya en yakın dostunuzmuş gibi davranın.
+
+#(OK_FRIENDLY)	thraddash-074.ogg
+Dost canlısı? Nazik? Hikmeti aklıma yatmadı.... ha evet! Şimdi anladım!
+Nazik olmak, dost canlısı olmak... bu davetsiz misafirlerin gardını düşürmesini sağlayacak
+ve onları öldürdüğümüzde tepki veremeyecek kadar şaşkın olacaklar!
+Ne harika bir plan, insan! Gerçekten yüce bir Öğretmensiniz!
+
+#(wacky)
+Biraz rahatlayın! Şey gibi olun... bilirsiniz işte... Uçuk kaçık! Alın şu videoları izleyin: Monty Python ve Marx Kardeşler.
+
+#(OK_WACKY)	thraddash-075.ogg
+Uçuk kaçık!...Uçuk kaçık? Anlamıyorum. Bu videolarınızı izleyeceğiz.
+Uçuk kaçık olmayı öğrenmek için onları inceleyeceğiz.
+Sonra, yeterince uçuk kaçık olduğumuzda, yeni uçuk kaçıklığımızı savaşta test edeceğiz
+bize sağladığı o büyük avantajı keşfetmek için, hiç şüphesiz.
+Teşekkürler, Yüce Öğretmen.
+
+#(just_like_us)
+Bakın, Kültürünüz için gerçekten bir model istiyorsanız, o zaman tıpkı bizim gibi olun!
+
+#(OK_JUST_LIKE_YOU)	thraddash-076.ogg
+Aha! Şimdi anladım. Dikkatle ilerliyoruz
+gereksiz risk almıyoruz. Gücümüzü yavaş yavaş artırıyoruz
+ve yalnızca ezici üstünlük bizdeyken saldırıyoruz!
+Diğer ırklarla ilişkilerimizde onları acımasızca sorguya çekeceğiz
+en ufak bilgi kırıntısını bile söküp almaya çalışacağız ve işbirliği yapmazlarsa
+onları anında ölümle tehdit edeceğiz!
+Tıpkı sizin gibi olacağız!
+
+#(WORK_TO_DO)	thraddash-077.ogg
+Bu köklü kültürel değişimleri hayata geçirmek için yapacak çok işimiz var.
+Bir kültürün bağlılıklarından ve törelerinden bir diğerine geçmek
+zor ve zaman alan bir görev.
+Size yalvarıyoruz, Dünyalı yüce savaşçı, önerdiğiniz değişiklikleri yapmamız için bize zaman verin.
+Cesur yeni dünyamızı görmek için daha sonra geri dönün.
+
+#(contemplative)
+Daha derin düşünceli olmayı deneyin. Tek bir mücevherin birçok yönünü düşünün... ve onun gibi şeyler işte.
+
+#(OK_CONTEMPLATIVE)	thraddash-078.ogg
+Aha! Tefekkür, evet! Yeni düşünceler ve aydınlanmalar! Bu yeni çalışkan tarzımızla
+yeni yöntemler, icatlar ve planlar keşfedeceğiz,
+böylece koca uygarlıkları kolaylıkla fethedebileceğiz!
+Dahiyane, insan, dahiyane!
+
+#(how_goes_culture)
+Peki yeni Kültür nasıl gelişiyor?
+
+#(CONTEMP_GOES_1)	thraddash-079.ogg
+Öf! Dünyalı yüce Öğretmenimiz, sizin bilgeliğinize olan inancımız olmasaydı
+bir günden fazla `Tefekkür' kültürü olarak kalamazdık.
+Şu halimize bakın; stratejilerimiz, taktiklerimiz, silahlarımız, yıldızlar,
+gezegenler ve hatta göbek deliklerimiz üzerine bile derin derin düşündük;
+ki bu bir Thraddash için çok rahatsız edicidir ve en az iki ayna gerektirir.
+
+#(CONTEMP_GOES_2)	thraddash-080.ogg
+Çok çalışkanız! Çok sessiziz! Çok düşünceliyiz! HÖNK!
+Biz buna göre yaratılmamışız. Her yerimizde benekler çıkmaya başladı!
+
+#(FRIENDLY_GOES_1)	thraddash-081.ogg
+Açık konuşmak gerekirse Yüce Öğretmenim, dost canlısı olmak biz Thraddash'lara pek yakışmıyor.
+Örneğin, biz Thraddash'lar önerdiğiniz gibi `gülümsemek' için gereken kaslara sahip değiliz,
+bu yüzden dudaklarımızı istenen konumda tutmak için küçük plastik protezler kullanıyoruz.
+Çok rahatsız edici.
+
+#(FRIENDLY_GOES_2)	thraddash-082.ogg
+Ne kadar uğraşsak da bu dostluk işini bir türlü kıvıramıyoruz, Öğretmenim.
+Geleneksel hediyeleşme fikriniz olan `Meyveli Kek' işinde bile sorunlar çıktı.
+Görünüşe göre kimse o Meyveli Kekleri yemek istemiyor;
+ancak iyi tarafından bakarsak, yoğunlukları ve diğer fiziksel özellikleri sayesinde
+harika birer fırlatma silahı oluyorlar!
+
+#(WACKY_GOES_1)	thraddash-083.ogg
+Bize bıraktığınız videoları defalarca inceledik ey Yüce Öğretmenim,
+ama korkarım ki kaçık olmanın temel gerçeğini ve gücünü kavrayamıyoruz.
+Örneğin geçen ay, anlık bir saçmalık yapma girişimiyle
+astıma dönüp tiz ve inişli çıkışlı bir ses tonuyla
+ekranın üzerinde bir penguen oturduğunu söyledim.
+Penguenin ne olduğunu bilmeyen astım hızla ekrana döndü
+ve hidrolik kılıfı silahını eline fırlattı.
+BAM! BAM! BAM!
+Penguen, ekran ve duvarın büyük bir bölümü yok oldu.
+Görüyorsunuz ya Kaptan. Belki de biz kaçık olmaya uygun değilizdir
+ve HIÇK!... o benim tek penguenimdi.
+
+#(WACKY_GOES_2)	thraddash-084.ogg
+Bu kaçıklık işini daha iyi kavramaya başladık.
+Sırrı neymiş? Kaba komedi!
+Biz Thraddash'lar kaçık olmanın yolunu, tarzını, üslubunu bulduk.
+Gergin parmaklarla gözlere dürtmek!
+Kafaya kalaslarla vurmak!
+HARG! HARG! HARG! Bunu çok sevdik ve kusursuzca anladık, Kaptan.
+Kendi yerel unsurlarımız olan yüksek patlayıcılar ve mide bulandırıcı gazı da ekleyince
+Thraddash uzayı tam bir Şapşallar Şehri'ne döndü!
+
+#(LIKE_YOU_GOES_1)	thraddash-085.ogg
+İşler yolunda gidiyor, Kaptan.
+İlginizi çekebilecek bir şey keşfettik.
+<% comm.getStarName("Epsilon Draconis", "rainbow 5") %> yıldızının yakın yörüngesinde dönen sıra dışı bir dünya var.
+Sensörlerimizi bozan enerjiler yaymasına rağmen
+yüzeyinde çok sayıda radyoaktif madde tespit edebiliyoruz.
+Bunun `Öncül Çöplükleri' denen yerlerden biri olduğundan şüpheleniyoruz;
+Çöplüklerden <% comm.getStarName("Alpha Apodis", "melnorme 7") %> sisteminde bulduğumuz bazı kadim metin parçalarında söz ediliyor.
+Metnin devamında bu Çöplüklerin belirli bir düzene göre dizildiği yazıyor,
+ancak bu düzenin ne olduğu hala bir gizem.
+Şimdilik hepsi bu kadar.
+
+#(LIKE_YOU_GOES_2)	thraddash-086.ogg
+<% comm.getConstellation("Lyncis", "vux beast") %> takımyıldızındaki yıldızları keşfetmesi için uzun menzilli bir keşif ekibi gönderildi.
+<% comm.getStarName("Delta Lyncis", "vux beast") %> sisteminin birinci gezegeninde o kadar tehlikeli, o kadar saldırgan bir yaşam formuyla karşılaştılar ki
+neredeyse tüm iniş ekibi ölüyordu.
+Yaşam formları hakkında bilgi aradığınızı biliyoruz, Yüce Öğretmenim
+ve bu bilginin işinize yaradığını umuyoruz.
+
+#(bye_ally)
+Hoşça kalın, Thraddash öğrencilerim.
+
+#(GOODBYE_ALLY_1)	thraddash-087.ogg
+Dönüşünüzü sabırsızlıkla bekliyoruz, Yüce Öğretmenim.
+
+#(GOODBYE_ALLY_2)	thraddash-088.ogg
+Dönüşünüzü ve bizleri daha da aydınlatmanızı büyük bir heyecanla bekleyeceğiz.
+
+#(GOODBYE_ALLY_3)	thraddash-089.ogg
+Öldürülmemeye çalışın, Öğretmenim.
+
+#(GOODBYE_ALLY_4)	thraddash-090.ogg
+Elveda Yüce Öğretmenim.
+
+#(be_polite)
+Selamlaşmalarınızda kibar ve dost canlısı olmayı deneyin.
+
+#(OK_POLITE)	thraddash-091.ogg
+Tamam, kibar olacağız.
+Bu sayede ziyaretçiler gardlarını düşürecek,
+sonra da onlara saldıracağız!
+Evet, bu harika bir plan!
+
+#(speak_pig_latin)
+Yıldızlararası Diplomatik Protokol'ün ruhunu gerçekten yakalamak için kuş dili konuşmalısınız.
+
+#(OK_PIG_LATIN)	thraddash-092.ogg
+Kuş dili mi? Hani kelimenin ilk bir iki harfini alıp sona koyduğumuz
+ve en sonuna da `ay' eklediğimiz dil değil mi? Hmm... bir deneyeyim:
+`Talapay Ratıkyaay! Meyeölay Zırlanhaay!'
+Hey! Bu hoşuma gitti! Tüm o sıkıcı derslere çalışmadan
+insana zeki ve eğitimliymiş havası veriyor!
+Tek bir sorum var, Yüce Öğretmenim. Bu dilde `örnek' nasıl söyleniyor?
+
+#(use_rhymes)
+Tanışmalarda kafiye yapmanın büyük puan kazandırdığını kesin olarak biliyorum.
+
+#(OK_RHYMES)	thraddash-093.ogg
+Kafiye mi? Şiirdeki gibi mi? HÖNK!
+Bu biraz... şey değil mi... sertlikten uzak bir iş?
+HÖNK! Ne diyorum ben! Siz Yüce Öğretmensiniz! En iyisini siz bilirsiniz!
+Kafiye şartsa eğer, Öğretmenim, kafiye yapacağız sabahtan akşamcağız!
+
+#(just_the_way_we_do)
+İnsanları tıpkı bizim selamladığımız gibi selamlayın.
+
+#(OK_WAY_YOU_DO)	thraddash-094.ogg
+Hmmm... tamam. Anladım.
+Gerektiğinde el pençe divan durup yerlere kadar eğileceğiz,
+geri kalan zamanlarda ise esip gürleyip tehditler savuracağız!
+Ne kadar basitmiş!
+
+#(WHAT_NAME_FOR_CULTURE)	thraddash-095.ogg
+Artık tanışma inceliklerini anladığımıza göre, Yüce Öğretmenim,
+çok daha önemli bir sorumuz var.
+Savaş güçlerimizi yerle bir etmeniz bize gösterdi ki
+On Dokuzuncu Kültürümüz sizinkinden daha aşağıda;
+bu nedenle yöntemlerinizi ve tekniklerinizi benimseyeceğiz,
+peki yeni Kültürümüze ne ad vereceğiz?
+
+#(alliance_name)
+Peki ya 
+
+#(OK_ALLIANCE_NAME)
+Pekala, 
+
+#(NAME_TAIL)
+ 
+
+#(you_decide)
+Bence bu yeni yönelimle birlikte, yeni adınıza kendiniz karar vermeniz önemli.
+
+#(OK_CULTURE_20)	thraddash-096.ogg
+Çok bilgesiniz, Yüce Öğretmenim. Bu konu üzerinde uzun uzun düşüneceğim.
+HOMURT!
+Toplumsal düzenimizdeki köklü değişimleri yansıtmalı.
+HOMURT!
+Uygarlığımızın doğasını açıkça ortaya koymalı!
+HOMURT!
+Evet! Buldum! En mükemmel isim:
+Yirminci Kültür!
+
+#(fat)
+`Şişko Yaygaracı Dangalaklar'a ne dersiniz?
+
+#(OK_FAT)	thraddash-097.ogg
+Sevdim bunu! Gerçek doğamızla böylesine bariz bir tezat oluşturan bu isim
+düşmanlarımızı zararsız olduğumuza inandırarak kandıracak;
+çünkü ancak gerçek aptallar kendilerinin böyle bir isimle anılmasına izin verir!
+Bir kez daha bilgeliğinizi gösterdiniz, Yüce Öğretmenim. Teşekkür ederiz.
+Bugünden itibaren bizler Şişko Yaygaracı Dangalaklar'ız!
+
+#(the_slave_empire)
+Adı `Görkemli <% state.sis.getCaptainName() %> Köle İmparatorluğu' olacak!
+
+#(OK_SLAVE)	thraddash-098.ogg
+Gulp! Şey... kocaman yıldız gemisi olan sizsiniz.
+Öyle olsun bakalım.
+
+#(FAT_JERKS)	thraddash-099.ogg
+Şişko Yaygaracı Dangalaklar
+
+#(CULTURE)	thraddash-100.ogg
+Yirminci Kültür
+
+#(SLAVE_EMPIRE)	thraddash-101.ogg
+Görkemli Köle İmparatorluğu
+
+#(name_1)
+Yeni Özgür Yıldızlar İttifakı 
+
+#(name_2)
+Uzaylı Uluslar Birliği 
+
+#(name_3)
+Birleşik Dünyalar Federasyonu 
+
+#(name_4)
+Yüce <% state.sis.getCaptainName() %> İmparatorluğu 
+
+#(HAVING_FUN_WITH_ILWRATH_1)	thraddash-102.ogg
+Ah! Bu sayısız savaşların görkemi!
+Aptal Ilwrath'lar yiğit savaşçılarımız için kolay birer av, HÖNK!
+Bizden ölen her bir kişiye karşılık onlardan tam iki kişi öldürüyoruz!
+Elbette savaş gemisi sayıları bizimkinin iki katı,
+ama bunun pek bir önemi yok!
+Tüm bunları mümkün kılan sizin bilgeliğiniz ve rehberliğinizdi, Yüce Öğretmenim!
+Teşekkürler! Teşekkürler! Teşekkürler!
+
+#(HAVING_FUN_WITH_ILWRATH_2)	thraddash-103.ogg
+Patlayan yıldız gemileri! Çığlık atan mürettebat!
+Tam isabetler, kurnazca kaçışlar!
+İşte uğruna yaşadığımız anlar bunlar!
+Şimdi o büyük savaşlara geri dönmeliyiz!
+Elveda, Yüce Öğretmenim.
+
+#(GO_AWAY_FIGHTING_ILWRATH_1)	thraddash-104.ogg
+Demek aptal, hantal bir insan.
+Seni öldürdüğümüzü sanıyordum... boş ver. Artık önemi yok.
+Büyük ve şanlı bir savaşın ortasındayız.
+Ilwrath dini fanatikleri bize saldırmayı seçti
+ve muhteşem savunmamız onları kırıp geçiriyor!
+Elbette küçük kayıplar veriyoruz ama bu kabul edilebilir.
+Burada seninle neden vaktimi harcıyorum ki?
+Şu an dışarıda o aptal örümceklerle savaşıp onur ve zafer kazanıyor olabilirdim.
+Defol insan, ölümün harcayacağım cephaneye bile değmez.
+
+#(GO_AWAY_FIGHTING_ILWRATH_2)	thraddash-105.ogg
+Bizi rahatsız etmeyi kes, insan!
+On Dokuz Kültürümüzün en kusursuz savaşını verdiğimizi görmüyor musun?
+Ilwrath'ları dizlerinin eşdeğerine getirdik!
+Geriye sadece son darbe kaldı -- nihai yok oluşları!
+O yüzden yolumdan çekil uzaylı köpek, yoksa kendim ateş açıp temizlerim!
+
+#(OUT_TAKES) thraddash-106.ogg
+HÖNK! Öfkeden kuduruyorum ve ÖLDÜRMEYE hazırım!
+Bütün oyun boyunca esip gürlemek ve tehdit savurmaktan başka hiçbir şey yapmadım!
+Bir aktör olarak gerçek yeteneklerimi, derinliğimi ve yelpazemi gösterme fırsatım hiç olmadı.
+Kimse hassasiyetimi... nazik iç dünyamı bilmiyor.
+HÖNK! Ya bundan sonra üzerime hep kötü adam rolleri yapışırsa?!
+VİYAK! Artık Spielberg beni ASLA aramayabilir!
+

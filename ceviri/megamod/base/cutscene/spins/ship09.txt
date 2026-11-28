@@ -1,0 +1,153 @@
+#(Load font to use later)
+FONT1X 0 base/fonts/micro.thin.fon
+#(Load font to use later)
+FONT1X 1 base/fonts/tiny.cond.fon
+
+#(Load font to use later)
+FONT4X 0 addons/mm-hd/fonts/micro.thin.fon
+#(Load font to use later)
+FONT4X 1 addons/mm-hd/fonts/tiny.cond.fon
+
+#(Set color)
+TC 55FF55
+
+#(Set color)
+TBC FFFFFF
+
+#(Load movie)
+ANI1X base/cutscene/spins/mmrnmhrm.ani
+
+#(Load movie)
+ANI4X addons/mm-hd/cutscene/spins/mmrnmhrm.ani
+
+#(Take up entire screen)
+DIMS 320 200
+
+#(Set font to use)
+FONT 0
+
+#(Ditty)
+DITTY mmrnmhrm
+
+#(Draw ship frame)
+DRAW 0
+
+#(Get the bounds of the last frame drawn)
+GETRECT
+
+#(Wait for ditty)
+WAITDITTY
+
+#(Text for spin)
+TEXTSPIN 62 128 MMRNMHRM
+
+#(Text for spin)
+TEXTSPIN 152 128 TRANSFORMER
+
+#(Wait)
+SPINWAIT 1000
+
+#(Text for spin)
+TEXTSPIN 95 64 Dönüşüm
+
+#(Text for spin)
+TEXTSPIN 112 73 Bağlantıları
+
+#(Line for spin)
+LINESPIN 94 72 41 89
+
+#(Line for spin)
+LINESPIN 192 68 245 68
+
+#(Wait)
+SPINWAIT 1000
+
+#(Text for spin)
+TEXTSPIN 44 91 Lazer topu
+
+#(Line for spin)
+LINESPIN 43 112 84 99
+
+#(Wait)
+SPINWAIT 1000
+
+#(Text for spin)
+TEXTSPIN 207 112 Füze rampası
+
+#(Line for spin)
+LINESPIN 238 88 260 110
+
+#(Wait)
+SPINWAIT 1000
+
+#(Text for spin)
+TEXTSPIN 142 100 Art Yakıcı
+
+#(Line for spin)
+LINESPIN 175 98 200 73
+
+#(Wait)
+SPINWAIT 1000
+
+#(Statbox)
+STATBOX 3 2
+
+#(Set font to use)
+FONT 1
+
+#(Draw stat)
+SPINSTAT 4 0 EKİP SAYISI
+
+#(Draw stat)
+SPINSTAT 2 0 BAT. KAPASİTESİ
+
+#(Draw stat)
+SPINSTAT 8 0 BAT. YENİLENME
+
+#(Draw stat)
+SPINSTAT 6 0 İVME
+
+#(Draw stat)
+SPINSTAT 7 0 DÖNÜŞ HIZI
+
+#(Draw stat)
+SPINSTAT 1 0 AZAMİ HIZ
+
+#(Draw stat)
+SPINSTAT 1 0 SİLAH MENZİLİ
+
+#(Draw stat)
+SPINSTAT 6 0 SİLAH HASARI
+
+#(Wait)
+SPINWAIT 1000
+
+#(Statbox)
+STATBOX 182 2
+
+#(Draw stat)
+SPINSTAT 4 0 EKİP SAYISI
+
+#(Draw stat)
+SPINSTAT 2 0 BAT. KAPASİTESİ
+
+#(Draw stat)
+SPINSTAT 5 0 BAT. YENİLENME
+
+#(Draw stat)
+SPINSTAT 9 0 İVME
+
+#(Draw stat)
+SPINSTAT 1 0 DÖNÜŞ HIZI
+
+#(Draw stat)
+SPINSTAT 9 0 AZAMİ HIZ
+
+#(Draw stat)
+SPINSTAT 9 0 SİLAH MENZİLİ
+
+#(Draw stat)
+SPINSTAT 2 0 SİLAH HASARI
+
+#(Wait for five minutes, or keypress)
+WAIT 300000

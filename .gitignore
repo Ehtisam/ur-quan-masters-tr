@@ -1,0 +1,9 @@
+# hazir paketler Releases sayfasinda, depoda degil
+*.uqm
+dagitim/
+
+# yerel calisma
+*.pyc
+__pycache__/
+.venv/
+*.log

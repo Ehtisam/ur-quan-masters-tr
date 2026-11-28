@@ -1,0 +1,415 @@
+#(HWLD_PRE_ZOMBIE_HELLO_1)	umgah-000.ogg
+Vay MERHABA insan Dünyalı! Hah! Hah! Hah!
+Söylemek lazım, burada görünmen bize büyük sürpriz!
+Ur-Quan efendilerimiz türünüzü köle kalkanı altına aldıktan sonra
+bir daha hiçbirinizi göreceğimizi hiç sanmıyorduk!
+
+#(HWLD_PRE_ZOMBIE_HELLO_2)	umgah-001.ogg
+Hey herkes baksın! İnsan Dünyalı geri gelmiş!
+Hah! Hah! Hah! Acaba bu sefer onu öldürmek biz?
+Hah! Hah! Hah!
+
+#(HWLD_PRE_ZOMBIE_HELLO_3)	umgah-002.ogg
+Geri mi döndün? Hah! Hah! Hah! Daha çok eğlence! Daha çok eğlence!
+
+#(HWLD_PRE_ZOMBIE_HELLO_4)	umgah-003.ogg
+Selam insan Dünyalı! Daha fazla eğlence için mi döndün?
+
+#(SPACE_PRE_ZOMBIE_HELLO_1)	umgah-004.ogg
+Vay göbeğim şişsin! Bu bir insan Dünyalı!
+Hah! Hah! Hah! Şeyden beri insan Dünyalı görmemiş biz... şeyden beri
+aman canım! HİÇ insan Dünyalı görmemiş biz!
+Ne tesadüf ama!
+
+#(SPACE_PRE_ZOMBIE_HELLO_2)	umgah-005.ogg
+Selam insan! Bugün emektar sıvı keseler nasıl olmak?
+Ne?! Sıvı keselerin YOK MU?
+Hah! Hah! Hah! O zaman eşine ne diyorsun ki?!! Hah! Hah! Hah!...
+eşin de mi YOK?
+BU DAHA DA KOMİK! Hah! Hah! Hah!
+
+#(SPACE_PRE_ZOMBIE_HELLO_3)	umgah-006.ogg
+Selam sana, insan Dünyalı! Bugün neye geldin?
+Ne? Seni pek duyamıyorum? Biraz yüksek sesle konuşman gerekecek!
+Hey! Sorun ne burada?
+İnsan Dünyalı benimle dalga geçmek mi?
+BU APTAL İNSAN DÜNYALI NUMARASI MI? ÇÜNKÜ EĞER ÖYLE
+Hah! Hah! Hah!... kandırdım seni, değil mi?
+
+#(SPACE_PRE_ZOMBIE_HELLO_4)	umgah-007.ogg
+Yo! İnsan Dünyalı! N'aber?!  Hah! Hah! Hah!
+
+#(UNKNOWN_ZOMBIE_HELLO_1)	umgah-008.ogg
+MERHABA. İNSAN. DÜNYALI.
+HAH.  HAH.  HAH.
+
+#(UNKNOWN_ZOMBIE_HELLO_2)	umgah-009.ogg
+MUTLU. SELAMLAR. VE. HOŞ. GELDİN. DÜNYALI. İNSAN.
+HAH.  HAH.  HAH.
+
+#(UNKNOWN_ZOMBIE_HELLO_3)	umgah-010.ogg
+BU. KADAR. KOMİK. OLAN. NE. İNSAN. DÜNYALI. SENİN. YÜZÜN. KOMİK. ŞEY.
+HAH.  HAH.  HAH.
+
+#(UNKNOWN_ZOMBIE_HELLO_4)	umgah-011.ogg
+BİZ. KOMİK. UMGAH. ÇOK. KOMİK.
+HAH.  HAH.  HAH.
+
+#(DESTROY_INTERFERER_1)	umgah-012.ogg
+İNSAN. PLANA. MÜDAHALE. EDİYOR.
+ONU. ÖLDÜRÜN.
+
+#(DESTROY_INTERFERER_2)	umgah-013.ogg
+İNSANI. DURDURUN. GEMİYİ. YOK. EDİN.
+
+#(DESTROY_INTERFERER_3)	umgah-014.ogg
+PLANDA. HİÇBİR. GECİKMEYE. TAHAMMÜL. EDİLEMEZ.
+İNSANI. ORTADAN. KALDIRIN.
+
+#(DESTROY_INTERFERER_4)	umgah-015.ogg
+İNSANI. DERHAL. YOK. EDİN.
+
+#(REVEALED_ZOMBIE_HELLO_1)	umgah-016.ogg
+İNSAN. ÇOK. FAZLA. ŞEY. BİLİYOR. KAÇMAMALI.
+
+#(REVEALED_ZOMBIE_HELLO_2)	umgah-017.ogg
+İNSAN. DÜNYALI. HAREKETİ. KES. VE. HEDİYE. VEREBİLMEMİZ. İÇİN. GEMİNİN. ENERJİSİNİ. KAPAT.
+
+#(REVEALED_ZOMBIE_HELLO_3)	umgah-018.ogg
+ÇATIŞMAYI. KESİN. FİKRİMİZİ. DEĞİŞTİRDİK. SİZİ. SEVDİK. YAKLAŞIN.
+
+#(REVEALED_ZOMBIE_HELLO_4)	umgah-019.ogg
+DİRENİŞ. FAYDASIZDIR. İNSAN. DÜNYALI.
+
+#(HOSTILE_HELLO_1)	umgah-020.ogg
+Merhaba insan Dünyalı kurtarıcı!
+Bizim adımıza gösterdiğin çabaları takdir etsek de
+`Sonsuz Minnettarlık' işlerinden gerçekten nefret ederiz, bu yüzden şimdi seni öldürmeye karar verdik.
+Hah! Hah! Hah! Biz bayağı çılgın pelte yığını, değil mi?!
+
+#(HOSTILE_HELLO_2)	umgah-021.ogg
+Vay pupalarım patlasın! Yine insan Dünyalı!
+Hiç ders almıyor, değil mi? Kolları sıvayın! Kolları sıvayın!... bir dakika! Hiç kolumuz YOK Kİ!
+Aİİİ!! KOLLARIM!! KOLLARIM!! KOLLARIMI KİM ÇALDI!!! Aİİİ!! KOL HIRSIZI!!!
+Hah! Hah! Hah!... Hiç kolumuz OLMADI Kİ! Hah! Hah! Hah!
+
+#(HOSTILE_HELLO_3)	umgah-022.ogg
+Bak, hepimiz sana bu şekilde davranmamızın,
+sana her seferinde acımasızca saldırmamızın,
+yani, karar verdik: düpedüz haksızlık.
+GERÇEKTEN, halkımız için yaptığın onca şeyden sonra!
+Bu yüzden seni onursal KRALIMIZ yapmaya karar verdik! Tebrikler!
+Braankk!!
+O ses ne, subay Flubbo? Öyle mi? Emin misin? Kral Öldürme Borusu mu?
+Hah! Hah! Hah! Ne acıklı bir tesadüf, ha, Kaptan Kral?
+
+#(HOSTILE_HELLO_4)	umgah-023.ogg
+Ho-ho! İnsan Dünyalı ödülünü almaya geri dönmüş!
+Ne ödülü mü? Tabii ki bu ödül!
+
+#(REWARD_AT_HOMEWORLD_1)	umgah-024.ogg
+Yaşasın! Yaşasın! Bu insan Dünyalı! Kurtarıcımız!!
+Ah acele et, insan Dünyalı, ACELE ET! Ödülün ana gezegenimizde seni bekliyor!
+Unutmuşsan diye, orası <% comm.getStarName("Beta Orionis", "talking pet") %>!
+Acele et, insan Dünyalı, ACELE ET!
+
+#(REWARD_AT_HOMEWORLD_2)	umgah-025.ogg
+Çabuk! Çabuk! Acele etmelisin, insan Dünyalı!
+<% comm.getStarName("Beta Orionis", "talking pet") %> yıldızındaki ana gezegenimize ne kadar çabuk gidersen
+ödülünü de o kadar çabuk alırsın!
+
+#(POST_ZOMBIE_HWLD_HELLO)	umgah-026.ogg
+SELAM OLSUN! SELAM OLSUN! İnsan Dünyalı! BÜYÜK KAHRAMAN GERİ DÖNDÜ!
+Ah, onu ekranda görünce bile yağlarım titremek!
+Ne gülüş ama! Ne ışıl ışıl gözler! Ne hoş kemik yapısı!
+Bizi kötü Konuşan Evcil Hayvan'ın zihinsel zorlamasından kurtaran kişi o!
+SELAM OLSUN! SELAM OLSUN! SELAM OLSUN!
+Ey Büyük Kahraman! Biz minnettar tür! Konuş bizimle! Seni nasıl ödüllendirmek biz?!
+
+#(owe_me_big_time)
+Evet! Aynen öyle! Bana ÇOK şey borçlusunuz.
+
+#(our_largesse)
+Nazik pelte yığınları, lütfen sakin olun. Biz yalnızca cömertliğimizden hareket ederiz. Ödüle gerek yok.
+
+#(GIVE_LIFEDATA)	umgah-027.ogg
+Cesur eylemlerini ödüllendirmeliyiz!
+Konuşan Evcil Hayvan'ı öldürmek türümüzden kimsenin başaramayacağı bir işti!
+Sen üstün! Sen Kahraman!
+SELAM OLSUN! SELAM OLSUN! SELAM OLSUN!
+Seni MUTLAKA ödüllendirmeliyiz!... ama verecek neyimiz var ki?
+Protoplazma?... hayır, hayır, pek kıymeti bilinmez.
+Dinç esterler?... hayır, fazla sıradan.
+BULDUM! BULDUM! GENETİK MODİFİKASYON!! EVET! MÜKEMMEL HEDİYE!!
+Dinle insan Dünyalı! Sana birkaç fazladan göz eklemek biz! Birkaç dokunaç!
+İstediğin boyut ve şekilde başka organlar!!
+Ne?! Sen daha fazla organ istemiyor?... Emin misin?... Ne tuhaf... ne üzücü.
+En iyi hediye buydu. Biz Umgah'ın engin biyolojik beceri ve veriden başka hiçbir şey yok.
+Ha? Ne demek sen?
+Biyolojik Veri mi istiyorsun?! Sadece düz ham Biyolojik Veri mi?
+Onunla ne yapmak sen?
+Ah, neyse, sen Kahraman. Ne istersen onu alırsın.
+
+#(THANKS)	umgah-028.ogg
+SELAM OLSUN! SELAM OLSUN! SELAM OLSUN!
+Sen haklı! Sana gerçekten borçluyuz! Seni MUTLAKA ödüllendirmeliyiz!... ama verecek neyimiz var ki?
+Protoplazma?... hayır, hayır, pek kıymeti bilinmez.
+Dinç esterler?... hayır, fazla sıradan.
+BULDUM! BULDUM! GENETİK MODİFİKASYON!! EVET! MÜKEMMEL HEDİYE!!
+Dinle insan Dünyalı! Sana birkaç fazladan göz eklemek biz! Birkaç dokunaç!
+İstediğin boyut ve şekilde başka organlar!!
+Ne?! Sen daha fazla organ istemiyor?... Emin misin?... Ne tuhaf... ne üzücü.
+En iyi hediye buydu. Biz Umgah'ın engin biyolojik beceri ve veriden başka hiçbir şey yok.
+Ha? Ne demek sen?
+Biyolojik Veri mi istiyorsun?! Sadece düz ham Biyolojik Veri mi?
+Onunla ne yapmak sen?
+Ah, neyse, sen Kahraman. Ne istersen onu alırsın.
+
+#(what_do_with_tpet)
+Peki o Konuşan Evcil Hayvan türünüzün kontrolünü nasıl ele geçirdi?
+
+#(TRICK_URQUAN)	umgah-029.ogg
+Ah, şey, sayılır komşumuz olan Arilou Lalee'lay bize Konuşan Evcil Hayvan'ı getirdi
+umdu ki daha ağır yaralarını iyileştirebiliriz, biz de iyileştirdik.
+Üzerinde çalışırken rutin beyin yapısı taraması yapmak biz
+ve keşfettik ki yaratık sahip aşırı karmaşık sinir ağlarına
+bizimkinden bile daha karmaşık!
+İleri analiz gösterdi ki küçük genetik müdahalelerle
+Konuşan Evcil Hayvan zekası büyük ölçüde genişlemek, belki bilinç bile kazanmak!
+Nereden bilmek nasıl bir canavar yarattığımızı.
+Değişim programlı nanobotları enjekte ettikten sadece birkaç saat sonra yaratık uyanmak.
+Neredeyse anında ele geçirmek Hastaneyi... sonra şehri... sonra tüm gezegeni.
+Direnmeye çalışmak biz ama yaratık, ilaçlı ve zayıf halinde bile çok güçlü olmak.
+O günden beri biz sadece Konuşan Evcil Hayvan'a ve `Büyük Plan'a hizmet etmek için yaşayan akılsız köleler.
+Ne `Büyük Plan'?
+`Büyük Plan'ın ayrıntılarından hiçbir zaman tam emin olmamak biz, intikam almakla ilgili olması dışında
+hem de ÇOK BÜYÜK intikam...
+Ur-Quan efendilerinden.
+
+#(any_jokes)
+Neden Ur-Quan'lar? Onlara karşı derdi neydi?
+
+#(SURE)	umgah-030.ogg
+Bilmiyoruz ama her neyse bayağı kötü şey olmak lazım
+çünkü Konuşan Evcil Hayvan öfkeli... HEM DE NASIL öfkeli! Ne kadar öfkeli mi diyorsun?
+Gezegenleri havaya uçurup yavruları yiyecek kadar öfkeli! İşte o kadar öfkeli.
+Ur-Quan'ların Konuşan Evcil Hayvan'a, hatta belki de tüm türüne korkunç bir şey yaptığı izlenimine kapıldık.
+Her neyse, kölelikten bile beter
+belki ölümden bile beter.
+
+#(what_before_tpet)
+Peki Konuşan Evcil Hayvan'la ne yapmalıyım?
+
+#(TRKD_SPATHI_AND_ILWRATH)	umgah-031.ogg
+Konuşan Evcil Hayvan'ın CESEDİ demek istiyorsun, değil mi Kaptan?!
+Onu öldürdün, değil mi?!
+
+#(where_caster)
+Şey... evet! Doğru. Tamamen öldü. Peki cesedini ne yapayım?
+
+#(SPATHI_TOOK_THEM)	umgah-032.ogg
+Hmmm... genel kural olarak cesetler pek eğlenceli değildir.
+Beyniyle ilk oynamaya başladığımızda
+niyetimiz onu bizden emir alacak kadar akıllandırmak
+sonra da bu emirleri meşru Ur-Quan komutlarıymış gibi tekrarlatmak.
+Hah! Hah! Hah! Hah! Biz bu yolla küçük şaka yapacak!
+Konuşan Evcil Hayvan'ı kullanıp Spathi'lere `VUX'lara saldır!' diye emir verecek biz!
+Hah! Hah! Hah! Harika olurdu! ZAP! ZAP! KABUM!!! Hah! Hah! Hah!...
+...birkaç yıl önce Ilwrath'lara yaptığımız o eski Dogar ve Kazon numarasından bile iyi olurdu,
+tabii o oyunbozan Spathi'ler süper havalı HiperDalga Vericisi'ni çalmadan önce.
+
+#(so_what_for_now)
+Öyleyse, sizin Büyük Kahramanınız olduğuma göre, bana tüm sırlarınızı anlatın.
+
+#(DO_THIS_NOW)	umgah-033.ogg
+Sırlar, ha? Sır mı istiyorsun? BİZİM SIRLARIMIZI MI!? ÖLÜMCÜL BİR HATA YAPTIN, İNSAN!!
+... Hah! Hah! Hah! İyi şakaydı, ha? Korkuttum seni!
+Olur! Sırlarımızı anlatırız. Şimdi dur bakayım... sırlarımız NEYDİ?
+Ah, evet!... hatırladım! Mycon'larla ilgili!
+Görüyorsun ya, Mycon'lar bildiğimiz tek diğer ırk
+Umgah'larla aynı tür biyoteknik becerilere sahip olan.
+Ama şaşırtıcı şey, her şeyi kendi vücutlarıyla yapmak onlar, alet lazım değil.
+Genetik modifikasyonu sadece DÜŞÜNMEK onlar, ve olmak!
+Bunu anlamak epey zor geldi, o yüzden kimse bakmazken birinin kafasına vurup bayıltmak
+buraya, ana gezegene getirmek ve ayrıntılı inceleme için dilimlemek.
+O tipler HİÇBİR doğal evrim sürecinin ürünü değil
+onlar yapay varlıklar!... bir çeşit çok amaçlı biyolojik alet.
+Onları kimin ya da ne amaçla yaptığını bilmiyoruz
+ama şimdiye dek duyduğumuz her şeyin ÇOK ötesinde.
+Doku örnekleri iyice iğrenç olmadan önce bundan fazlasını çözememek biz
+o yüzden büyük sırrın tamamı aşağı yukarı bu, sanmak biz.
+Ah... bize iyilik yapmak sen? Lütfen kimseye Mycon'un kafasına vurmak söyleme.
+Bir nevi Ur-Quan Yasalarına aykırı, hem Mycon'ları kendimize kızdırmak istememek.
+
+#(bye_post_zombie)
+Pekala, Büyük Kahramanınız şimdi ayrılmalı ama emin olun geri döneceğim.
+
+#(FUNNY_IDEA)	umgah-034.ogg
+Biliyor musun, Büyük Kahraman... içime tuhaf his doğmak.
+Bu his ne, bilmek istemek? Güzel, ben söylemek.
+Benim his: bu Büyük Kahraman muhabbeti... şey, sıkıcı... hiç komik değil.
+Ancak belli sayıda SELAM OLSUN! SELAM OLSUN! SELAM OLSUN! demek sen, sonra cazibesi kaçmak,
+bu yüzden... ilişkimizin rotasında ufak bir sapma başlatmak.
+Özellikle de, sönük ve cansız bir Büyük Kahraman olmak yerine
+artık göz alıcı ve heyecan verici bir... Büyük Düşman!
+İşi daha da ilginç yapmak için sana birkaç Drone gemimizi vermek biz!
+Evet! Bu ÇOK daha eğlenceli olmak!
+Al... sana göstereyim.
+
+#(whats_up_pre_zombie)
+Umgah! Sırlarınızı açıklayın!
+
+#(GENERAL_INFO_PRE_ZOMBIE)	umgah-035.ogg
+Tamam, madem bu kadar nazikçe sordun, sana bir iki şey anlatırız.
+Mesela, biliyor muydun, şu anda bile biz Konuşan Evcil Hayvan üzerinde ameliyat yapmak?
+Arilou'lar onu <% comm.getStarName("Alpha Pavonis", "urquan wreck") %> sistemindeki bir Ur-Quan Dreadnought'u enkazında tek başına ve ölmek üzereyken bulmuş.
+İyileştiremeyince bize getirmişler.
+Hayvanın yüksek zeka potansiyeline sahip olduğunu keşfettik
+tabii birkaç ufak genetik modifikasyon yapmamız şartıyla.
+
+#(evil_blobbies_give_up)
+Kötü pelte yığınları. Ezici gücümüze boyun eğmelisiniz!
+
+#(NOT_EVIL_BLOBBIES)	umgah-036.ogg
+Hah! Hah! Hah! İYİ ŞAKA!!
+Bunu yakında başkasının üzerinde kullanırız.
+
+#(evil_blobbies_must_die)
+Hayır! Ciddiydim. Siz kötü pelte yığınlarısınız. ÖLMELİSİNİZ.
+
+#(OH_NO_WE_WONT)	umgah-037.ogg
+Hah! Hah! Hah! Bu daha da komik!
+
+#(can_we_be_friends)
+Bakın, geçmişte aramızda anlaşmazlıklar olduğunu biliyorum ama dost olamaz mıyız?
+
+#(SURE_FRIENDS)	umgah-038.ogg
+Olur! Olur! Kesinlikle dostuz!
+Sıkıcı eski Ur-Quan'ları ve köle yasalarını kim takar? Hah! Hah! Hah!
+Yeni dostlarımıza merhaba demeye geliyoruz işte!
+
+#(want_to_defeat_urquan)
+İşte ilkemiz: Ur-Quan'lardan Özgürlük! Ne dersiniz?
+
+#(FINE_BY_US)	umgah-039.ogg
+Hah! Hah! Hah! Özgürlük çok iyi şey!
+Sıkıcı eski Ur-Quan köle yasaları olmadan iyi şakalar yapmak çok daha kolay!
+Uzun zamandır <% comm.getConstellation("Draconis", "thraddash") %> yıldızlarındaki o aptal burunlulara gerçekten iyi bir şaka yapmak istemek biz
+ama onlar da savaş kölesi, biz onlara ufak eşek şakası bile yapmak yasak
+mesela, diyelim ki... okyanuslarına bir gezegenimsi düşürmek gibi.
+Büyük dalgalar! Büyük dalgalar! Hah! Hah! Hah!
+
+#(bye_pre_zombie)
+Pekala Umgah. Çok ilginçti ama gitmeliyim.
+
+#(GOODBYE_PRE_ZOMBIE)	umgah-040.ogg
+Hah! Hah! Hah! Hey bekle insan Dünyalı! Şimdi en iyi kısım!
+
+#(threat)
+Kötü pelte yığınları, korkak doğanız açığa çıktı! Teslim olun!
+
+#(NO_THREAT)	umgah-041.ogg
+GERÇEK. DOĞAYI. ANLIYORSA. ORTADAN. KALDIRILMALI.
+
+#(whats_up_zombies)
+Ee Umgah, son yirmi yıldır neler yapıyorsunuz?
+
+#(GENERAL_INFO_ZOMBIE)	umgah-042.ogg
+SON. YİRMİ. YILDA. HİÇBİR. ŞEY. OLMADI. ÇOK. SIKICI.
+
+#(how_goes_tpet)
+Peki şu Konuşan Evcil Hayvan üzerindeki çalışmalarınız nasıl gidiyor?
+
+#(WHAT_TPET)	umgah-043.ogg
+NE. KONUŞAN. EVCİL. HAYVANI. GÖNDERME. ANLAŞILMADI.
+
+#(you_told_us)
+Bize bir Konuşan Evcil Hayvan'ı modifiye ettiğinizi söylemiştiniz, değil mi?
+
+#(SADLY_IT_DIED)	umgah-044.ogg
+MAALESEF. ÖLDÜ.
+ARTIK. BUNUN. HAKKINDA. KONUŞULMAYACAK.
+
+#(dont_believe)
+Biliyor musunuz, size hiç inanmıyorum. Ne saklıyorsunuz?
+
+#(THEN_DIE)	umgah-045.ogg
+İNSAN. YASAK. BİLGİYE. SAHİP.
+PLANA. HİÇBİR. MÜDAHALEYE. TAHAMMÜL. EDİLEMEZ.
+İNSAN. ORTADAN. KALDIRILMALI.
+
+#(bye_unknown)
+Ayrılmaya çalışırsam bana saldıracak mısınız?
+
+#(GOODBYE_UNKNOWN)	umgah-046.ogg
+HAYIR. AYRILIN.
+
+#(evil_blobbies)
+Siz kötü pelte yığınlarısınız, diyorum! Alarga!
+
+#(YES_VERY_EVIL)	umgah-047.ogg
+EVET. BİZ. ÇOK. KÖTÜYÜZ.
+EN. İYİ. PLANINIZ. AYRILMAK. VE. BİR. DAHA. ASLA. DÖNMEMEKTİR.
+
+#(give_up_or_die)
+BURADA ve ŞİMDİ bana teslim olun yoksa sizi buharlaştırırım!
+
+#(NOT_GIVE_UP)	umgah-048.ogg
+İNSAN. MÜDAHALESİ. TAHAMMÜL. EDİLEMEZ. DÜZEYE. ULAŞTI.
+PLAN. GECİKTİRİLMEMELİ.
+İNSANI. ORTADAN. KALDIRIN.
+
+#(we_vindicator)
+Ben Kaptan <% state.sis.getCaptainName() %>, yıldız gemisi <% state.sis.getShipName() %> komutanı. Yanıtınız nedir?
+
+#(GOOD_FOR_YOU_1)	umgah-049.ogg
+UYGUN. BİR. HAYRANLIK. VE. SAYGIYLA. YANIT. VERİYORUZ.
+ŞİMDİ. DEFOLUN.
+
+#(come_in_peace)
+Mesajımız Tüm Türler Arasında Barış!... pelte yığınları da dahil.
+
+#(GOOD_FOR_YOU_2)	umgah-050.ogg
+EVET. BARIŞ. İYİDİR. BİZ. DE. BARIŞ. İSTİYORUZ.
+DERHAL. UZAYIMIZDAN. AYRILARAK. BARIŞI. ŞİMDİ. GÖSTERİN. 
+
+#(know_any_jokes)
+Umgah mizahı uzayın dört bir yanında ünlüdür, o halde... hiç iyi şaka biliyor musunuz?!
+
+#(JOKE_1)	umgah-051.ogg
+ŞAKA. EVET. ŞAKA. İŞTE. ŞAKA.
+BİR. KÖLE. NE. ZAMAN. KÖLE. DEĞİLDİR.
+CEVAP.
+KÖLE. EFENDİSİ. OLDUĞU. ZAMAN.
+HAH.  HAH.  HAH.
+
+#(better_joke)
+Şey... bu pek komik değildi. Daha iyisini yapamaz mısınız?
+
+#(JOKE_2)	umgah-052.ogg
+DAHA. İYİ. ŞAKA. EVET. DAHA. İYİ. ŞAKA. İŞTE. GELİYOR
+DÖTERYUM. KAPSÜLÜ. TERAVAT. LAZERİ.
+VE. ASYA. BOZKIRLARINDAN. İLKEL. DÜNYA. LİDERİNİ. BİRLEŞTİRİRSEN. NE. OLUR.
+CEVAP.
+HAN. FÜZYONU.
+HAH.  HAH.  HAH.
+
+#(not_very_funny)
+Öf! Bu da pek iyi bir şaka değildi. Bence siz hiç komik değilsiniz.
+
+#(YES_WE_ARE)	umgah-053.ogg
+UMGAH'LAR. KOMİKTİR. BİZ. UMGAH'IZ. BİZ. KOMİĞİZ.
+BAŞKA. ALTERNATİF. YOKTUR.
+
+#(what_about_tpet)
+Peki şu Konuşan Evcil Hayvan nasıl gidiyor?
+
+#(arilou_told_us)
+Arilou'lar onu size verdiklerini söylemişti... verdiler, değil mi?
+
+#(bye_zombie)
+Hoşça kalın Umgah. Keşke eğlenceliydi diyebilseydim.
+
+#(GOODBYE_ZOMBIE)	umgah-054.ogg
+HOŞÇA. KAL. İNSAN. DÜNYALI. BİR. DAHA. DÖNME.
+

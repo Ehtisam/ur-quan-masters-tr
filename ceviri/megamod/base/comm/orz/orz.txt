@@ -1,0 +1,614 @@
+#(INIT_HELLO)	orz-000.ogg
+BU, GEMİ BİLGİSAYARI ÇEVİRİ ALT SİSTEMİNDEN BİR SİSTEM MESAJIDIR:
+GELEN MESAJ YAPI BAKIMINDAN SON DERECE OLAĞANDIŞI.
+ÇEVİRİ ÇOK SAYIDA DİLSEL ANOMALİ İÇERİYOR.
+ÇEVİRİNİN GENEL DOĞRULUK ORANI: BİLİNMİYOR
+
+#(who_you)
+Siz kimsiniz? Bize kendinizden biraz bahsedebilir misiniz?
+
+#(WE_ARE_ORZ)	orz-001.ogg
+Siz kim? Siz Orz değil! Biz Orz! Orz dışarıdan gelen mutlu *insan enerjisi*.
+İçerisi iyi. O kadar iyi ki Orz hep *filizlenmek*.
+Siz *partiler* için Orz ile bir araya gelmek?
+
+#(why_here)
+Pekala, tamam. Şey... belki de neden burada olduğunuzu söyleyebilirsiniz.
+
+#(HERE_BECAUSE)	orz-002.ogg
+Burası *parlak* ve *pürüzsüz*. Diğer yer Orz çok *acıtmış* bir arada tutmak için yorgun.
+Diğer yer *Hırpık*. Orz şimdi burada, ama neredeyse henüz değil.
+Yakında Orz gerçekten burada! Siz *partiler* ile Orz yardım etmek.
+Orz sizi aramak, ve sizi bulmak. Çok fazla neşe!!
+Şimdi her zaman *pürüzsüz* yer, ve şimdiden sonra asla dışarıya geri dönmemek.
+Asla!!
+
+#(ALLIED_HOMEWORLD_HELLO_1)	orz-003.ogg
+Bizim *eve* merhaba. Henüz *daha iyi* hissetmek mi?
+Eğer siz *kampçılar* ise siz *değişimden* zevk almak, ama belki henüz değil.
+En iyisi birçok mutlu Orz sizin *eve* gelmek.
+Hadi birkaç *parça* boyunca eğlenceli kelimeler *tükürmek* ve sonra şaşırtıcı şeyler!!!
+
+#(ALLIED_HOMEWORLD_HELLO_2)	orz-004.ogg
+Burası benim *evim*. Bir *sır* bilmek istemek? Onun *kampçılar olmadığını* *düşünmemek*.
+Siz çok fazla *yalnız* *sulu* *baloncuklar*. Bu çok üzücü.
+Şimdi siz *kampçılar* olduğuna göre daha çok *partileriniz* olacak...
+...ve artık *üzgün* *yalnız* *baloncuklar* yok.
+İşte *sır* bu.
+
+#(ALLIED_HOMEWORLD_HELLO_3)	orz-005.ogg
+Benim *evime* biraz daha kez gelmek mutlu. Ben Orz.
+Benim adım yok çünkü ben Orz. Orz isim.
+Siz *fışkırtmak* istemek?
+Eğer istemek, o zaman yapmak. En iyisi bu, biliyorum.
+
+#(ALLIED_HOMEWORLD_HELLO_4)	orz-006.ogg
+Benim *evime* biraz daha kez gelmek mutlu. Ben Orz.
+Benim adım yok çünkü ben Orz. Orz isim.
+Siz *fışkırtmak* istemek?
+Eğer istemek, o zaman yapmak. En iyisi bu, biliyorum.
+
+#(ALLIED_SPACE_HELLO_1)	orz-007.ogg
+Oh, *ittifak* *parti* *kampçıları* *şimdi uzayında*.
+Bu *mutlu baharatlar*. Neden oradasınız?
+Elbette çünkü Orz da *şimdi uzayında*.
+Bu yüzden sizin *tükürmenizi* bekliyorum. Bu bir zevk.
+
+#(ALLIED_SPACE_HELLO_2)	orz-008.ogg
+*Kampçılar* Orz *kokladıklarında* `merhaba' demeyi sevmek.
+Bunu öğrendik. Bu *işlevsiz* ama Orz *kampçıları* her gün mutlu etmek istemek.
+Tamam... Merhaba!! Şimdi mutlusunuz eminim.
+
+#(ALLIED_SPACE_HELLO_3)	orz-009.ogg
+Ben *genişliyorum*! Sizi *koklamak* çok fazla *yumuşacık*!
+*Kampçılar* en iyisi! Bende *beklenti* var ve sonra ne?
+Kesinlikle *ortada* daha iyi partiler.
+
+#(ALLIED_SPACE_HELLO_4)	orz-010.ogg
+Ben *genişliyorum*! Sizi *koklamak* çok fazla *yumuşacık*!
+*Kampçılar* en iyisi! Bende *beklenti* var ve sonra ne?
+Kesinlikle *ortada* daha iyi partiler.
+
+#(whats_up_ally)
+Şey..... Selam. Sizi tekrar görmek güzel.... sanırım.
+
+#(GENERAL_INFO_ALLY_1)	orz-011.ogg
+Bu *komik*. Siz Orz *gördüğünüzü* sanmak ama Orz *ışık yansımaları* değil.
+Belki siz Orz da *birçok baloncuk* sanmak. Ne büyük şaka.
+Orz *kampçılar* gibi *birçok baloncuk* değil. Orz sadece Orz.
+Ben Orz. Ben birçok *parmaklı* tekim.
+Benim *parmaklarım* *ağır uzaya* uzanmak ve siz *Orz baloncukları* *görmek*
+ama o aslında *parmaklar*.
+Belki siz *koklamıyorsunuz* bile? Bu üzücü.
+*Güzel renkleri* *koklamak* en iyi *oyun*.
+
+#(GENERAL_INFO_ALLY_2)	orz-012.ogg
+Belki siz *Oyun Alanı*'na gitmediniz.
+*Oyun Alanı* Taalo için ve Orz için, ama *Kampçılar* gidebilir.
+O birkaçtan daha fazla eğlence.
+*Oyun Alanı* sizin *aptal* sayılarınızla <% comm.getPoint("372.1, 261.9", "taalo protector") %>.
+Çok fazla eğlence için oraya gidebilirsiniz.
+
+#(GENERAL_INFO_ALLY_3)	orz-013.ogg
+Merhaba! Ekstra keyif için tekrar söyleyeceğim. Çok fazla eğlence oyun.
+Merhaba! Merhaba! Sonra daha iyi *dans* için size *yavaş zaman* kelimeleri *tüküreceğim*.
+Biliyor musunuz? Orz çok iyi *dans edebilir*.
+Şimdi siz bir *mutlu kampçı* ve Orz *dans* için *ağır uzay* gemileri verebilir.
+Orz verecek. Orz gemilerinde HAYDİ! HAYDİ! var. Biliyor musunuz?
+Bunlar *ağır uzay* gezegen cisimleri yakınında bırakmak için en iyisi.
+Sonra HAYDİ! HAYDİ! *ötekinin* gemilerine girmek için en hızlı gitmek olabilir.
+O zaman *mutlu zaman* olur.
+
+#(GENERAL_INFO_ALLY_4)	orz-014.ogg
+Daha da *hoş kombinasyonlar*. En çok ben *başarılıyım*.
+Belki en büyük *partiden* sonra siz Orz anlamak olacak
+ve ben size diğer *seviyeleri* göstermek olabilir.
+Çok fazla var, ama siz sadece bunda *oynuyorsunuz*.
+Bir tanesi yeterli değil.
+Şimdi *arkadaşız*. Yeterince *açılmaktan* ve *balmumunu yaymaktan* asla korkmayın.
+
+#(more_about_you)
+Korkarım kim olduğunuzu ve nereden geldiğinizi hala tam anlayamadım.
+
+#(ABOUT_US_1)	orz-015.ogg
+Siz *aptal* bir *kampçısınız*. Ben her zaman Orz.
+Ben Orz olmasaydım, o zaman olmazdım, ama elbette ben Orz.
+Biz *dışarıdanız*. Ayrıca Arilou *hızlı bebekleri* de *dışarıdan*.
+Aynı şey, ama değil.
+Orz *aşağıdan*, Arilou *yukarıdan*.
+Orz Arilou sevmemek. Arilou çok fazla bela.
+Arilou hep *öne atladığında* biz *partiler* yapamamak.
+Bu Orz'u çok fazla *hırpık* yapmak.
+Bunlar *şişman* kelimeler. Bunu biraz daha oynamak ister misiniz?
+
+#(ABOUT_US_2)	orz-016.ogg
+Birçok *parçayı* tekrar anlatacağım. Siz *özel şeyleri* bilmemek.
+İşte birazı. *Zaman* bir değil ama birçok.
+*Uzay* birçok. *Renkler* birçok. Siz çok *yapışkansınız*.
+Siz Orz gibi *dışarıdan* *içeriye* ve *araya* *kayamazsınız*.
+Bu üzücü, ama Orz *bağlandıktan* sonra *kampçıları* *çekebilir*.
+Bu yakında.
+Orz Androsynth'leri *çekmeye* çalışmak, ama onlar çok *aptal*, istemiyorlar.
+Arilou *kayabilir*. Taalo da. Birçokları *kayabilir*, ama Orz daha iyi elbette.
+
+#(ABOUT_US_3)	orz-017.ogg
+İşte *iyi haberler*!
+Altı ya da dokuz *parça* önce, kendim Orz sizin *seviyenizi* *koklamamıştı* bile.
+İnanabiliyor musunuz? Çok aptalca! Orası çok *mutlu bir kasaba*.
+Sonra Androsynth bazı *kaygan yerler* yaptı ve sonra Orz onu *koklayabildi*.
+O kadar güzel *kokuyor* ki Orz şaşırdı!
+Ben, kendim *parmakları* *yeni kasabaya* ittim ve çok fazla *kampçı* var.
+Önce VUX, ama onlar öyle *saçma inekler* ki
+Androsynth hakkında o kadar çok soruyorlar ki onlarla *dans etmeliyiz*.
+Sonra Arilou *koklayabildik*. Yine *öne atlıyorlar*.
+Hep böyle! Nnnnggaaahhhhh!
+*Meyve suyu sıkma* var ve sonra o kadar *hırpık* değiliz.
+Sonunda sizi, *mutlu kampçıları* ve içinden kaymak için Taalo *oyun alanını* bulduk.
+Taalo nerede? İşte oradalar. Çok fazla eğlenceli.
+Bu *yavaş zaman* *ağır uzayda* çok mutluyuz. Oyunlar için daha iyi bir *seviye*.
+Bu her şey hikayesi. Artık biliyorsunuz.
+
+#(ABOUT_US_4)	orz-018.ogg
+Ben zaten her şey hikayesini anlatıyorum. Bu çok fazla.
+Siz bize çokları sormamak.
+Sırada *parti* var ve siz *olacaksınız*.
+En iyisi bu.
+Bundan sonra o kadar *mutlusunuz* ki çok sorular sormuyorsunuz.
+Beklenti içinde misiniz? Evet! Öylesiniz!
+Ben *aptal* kelime *oyunu* çok *yorgun*.
+
+#(where_androsyn)
+Haritalarımız burayı Androsynth bölgesi olarak gösteriyor. Onlara ne olduğunu biliyor musunuz?
+
+#(DISEMBLE_ABOUT_ANDROSYN)	orz-019.ogg
+Androsynth burada değil. Orz burada.
+Siz Androsynth gibi çok aynı değilsiniz. Siz *mutlu kampçılarsınız*.
+Şaşırtıcı *oyuncaklarımızı* görmek ister misiniz? Hayır!! İstemeyin!!
+Androsynth çok aptal. Onlar hakkında çok *hikaye anlatmıyoruz*.
+Artık Androsynth *hikayeleri* yok.
+
+#(must_know_about_androsyn)
+Ne oldu?? Lanet olsun, Androsynth'lere ne yaptınız?!!
+
+#(KNOW_TOO_MUCH)	orz-020.ogg
+Nnnnnngaaaa!!!! *Meyve suyunu* *sıkıyorum*.
+Çok fazla yaklaştınız. Son kez *hastalandınız*!
+Nnnnnnggggaaaaaa!! *Mutlu günler* için yeterli değil eminim.
+Daha fazla ve daha fazla *meyve suyu*!
+Hikaye Androsynth değil!!
+
+#(dont_really_care)
+Şey, sorun değil. Zaten onları pek de umursamıyordum.
+
+#(YOU_ARE_OUR_FRIENDS)	orz-021.ogg
+Ahaa! Ben diğer Orz *kuzenlere* sizin *kamp* için *bağlı* olduğunuzu söylemek.
+Çok haklıyım!
+Androsynth hiçbir şeyi umursamamak en mutlu günler.
+Bu yüzden şimdi dostça *tatlı* için *birlikte* olabiliriz.
+Çok haklıyım. Onlara tekrar söyleyeceğim.
+
+#(about_andro_1)
+Şimdi lütfen bunu yanlış anlamayın ama Androsynth'lere tam olarak ne oldu?
+
+#(FORGET_ANDRO_1)	orz-022.ogg
+Ben en iyi kelime *hırpık* demek. Belki bilmiyorsunuz.
+*Hırpık* *yuvarlak* ama *topaklı* olmak. Çok kötü!!!
+Androsynth hakkında sormak o kadar *hırpık* ki mutlu değiliz.
+Bunu bu kadar çok sormamak.
+*Hırpık* olmamak daha iyi yoksa çok fazla sorun çıkar.
+Artık Androsynth olmaması daha iyi.
+
+#(about_andro_2)
+Bana sadece şunu söyleyin. Bizi de onlarla aynı kader mi bekliyor?
+
+#(FORGET_ANDRO_2)	orz-023.ogg
+Siz aynı değilsiniz. Siz *mutlu kampçılarsınız*, ama zaten biliyorsunuz.
+Ben *aptal* Androsynth hakkında konuşmamak, şimdi sormayı bırakmak.
+Eğer soruyu bir kez daha söylemek
+çok fazla *hırpık* olur ve Orz *kampçıları* *eritmek* için *dans eder*.
+Ben netim!!
+Siz o kadar *aptal* değilsiniz!
+
+#(about_andro_3)
+Tamam, tamam. Şimdi bu tam bir soru sayılmaz ama diyelim ki Androsynth hakkında konuşacak OLSAYDINIZ, ne söylerdiniz?
+
+#(BLEW_IT)	orz-024.ogg
+Nnnnnggggaaaahhhhh!!!!!! Şimdi *dans etmek* zamanı!!!!
+
+#(NEUTRAL_HOMEWORLD_HELLO_1)	orz-025.ogg
+Burası benim *evim*. *Oynamaya* mı geldiniz?.
+Eğer *öteki* iseniz üzülmeyin. Yine de bir *parti* yapabiliriz.
+Asla yeterli *kampçı* yoktur.
+
+#(NEUTRAL_HOMEWORLD_HELLO_2)	orz-026.ogg
+*Yavaş zamanda* *aptal* kelimeler *almak* istiyorsunuz. Sorun değil.
+Kelimeler *tüküreceğim* ve sonra belki *parti* olur.
+Benim *evime* veya *diğer eve* hoş geldiniz.
+Bu bir şaka! Sadece benim *evim*.
+
+#(NEUTRAL_HOMEWORLD_HELLO_3)	orz-027.ogg
+Yine benim *evime* geldiniz. Aynı zaman.
+Neden geliyorsunuz? Siz hep *yavaş zaman* mı?
+Şaşırdım!
+Her neyse. Şimdi *eğlence zamanı*, endişelenmek değil.
+
+#(NEUTRAL_HOMEWORLD_HELLO_4)	orz-028.ogg
+Yine benim *evime* geldiniz. Aynı zaman.
+Neden geliyorsunuz? Siz hep *yavaş zaman* mı?
+Şaşırdım!
+Her neyse. Şimdi *eğlence zamanı*, endişelenmek değil.
+
+#(NEUTRAL_SPACE_HELLO_1)	orz-029.ogg
+Aşırı merhaba! Umarım *oynamayı* seversiniz.
+Bazı *kampçılar* *oyunlar* için o kadar iyi değil.
+Henüz *oynama* zamanı geldi mi?
+
+#(NEUTRAL_SPACE_HELLO_2)	orz-030.ogg
+Hoş *kombinasyonlar*! Sizin hakkınızda *beklenti* içindeydik.
+*Partileri* sever misiniz? Biz birkaç kez yaparız, ve çok daha iyi olur.
+
+#(NEUTRAL_SPACE_HELLO_3)	orz-031.ogg
+Çok fazla *sulu*! Hadi daha erken *parti zamanı* yapalım.
+
+#(NEUTRAL_SPACE_HELLO_4)	orz-032.ogg
+Selam. İyi *kampçılara* benziyorsunuz.
+Belki sizinle her zaman *hızlı eğlence* yapabiliriz.
+
+#(hostile_1)
+Herhangi bir düşmanlığa kalkışmayın, yoksa derhal yok edilirsiniz.
+
+#(HOSTILITY_IS_BAD_1)	orz-033.ogg
+Eğer *hastaysanız* bir *parti* yapmalısınız.
+Sizin *evinize* gelip *oynayabiliriz*.
+
+#(hostile_2)
+Çocukça saçmalıklara ayıracak vaktimiz yok. Bilgiye ihtiyacımız var. Derhal itaat edin.
+
+#(HOSTILITY_IS_BAD_2)	orz-034.ogg
+*Ekstra hasta balıklar* ekstra *eğlence* için *özel eğitime* ihtiyaç duyar.
+Şimdi *mutlu bir parti* yapacağız.
+
+#(we_are_vindicator)
+Selamlar. Ben Kaptan <% state.sis.getCaptainName() %>, yıldız gemisi <% state.sis.getShipName() %> komutanı. Mesajlarınızı çevirmekte biraz zorluk yaşıyoruz.
+
+#(NICE_TO_MEET_YOU)	orz-035.ogg
+Evet, elbette. Zorluk. Sorunlar zordur.
+Hadi birlikte *özel* olalım. *Baharatlı oyunlar* her zaman eğlencelidir.
+
+#(seem_like_nice_guys)
+Dost canlısı tiplere benziyorsunuz. Belki görevimizde bize yardımcı olabilirsiniz?
+
+#(ARE_NICE_WANT_ALLY)	orz-036.ogg
+Evet. Evet. Biz fazla dost canlısıyız.
+Aşırı mutlu *kız kardeşler* *kutlama* için birbirini düzeltmeli.
+Çok fazla keyif!
+*Akraba* olabilmemiz için sizin *evinize* gelelim mi?
+
+#(talk_about_alliance)
+Halklarımız arasında bir ittifak kurma fikrini yeniden değerlendirdik.
+
+#(OK_TALK_ALLIANCE)	orz-037.ogg
+Çok daha iyi! Orz *ittifak* zamanını bekliyordu.
+Size *içeriyi* göstereceğim.
+O kadar iyi ki asla ayrılmayacaksınız.
+Oh, *ittifak partileri* beklemekten çok heyecanlıyım.
+Evet! Evet! Yeniden değerlendirmek en iyisi.
+
+#(yes_alliance)
+Şey.... Sanırım bir ittifaktan bahsediyorsunuz. Evet, çok ilgileniyoruz.
+
+#(GREAT)	orz-038.ogg
+Zıplayan *biberler*!! Bu gülümseme zamanı!
+Sonuçta siz *kampçılarsınız*!!
+Daha iyi keyif için *ittifak* *partileri* başlatacağız!
+
+#(no_alliance)
+Tam olarak emin değilim ama sanırım cevabım hayır.
+
+#(MAYBE_LATER)	orz-039.ogg
+Hayal kırıklığı yaratan *sonuçlar*.
+Belki başka mutlu bir gün *ittifak* oynarız.
+*Orz yavrularına* *kamp* için beklemelerini söyleyeceğim.
+
+#(decide_later)
+Herhangi bir şey için acele etmenin anlamı yok. Bunu biraz daha düşünelim.
+
+#(OK_LATER)	orz-040.ogg
+Evet! Düşün ve sonra yap! Bize yakında söyleyeceksiniz. Yakında şimdidir.
+*Partiler* başka sebeplerle çok eğlenceli olabilir.
+*İttifak* iyidir.
+
+#(why_so_trusting)
+Çok... şey, güven dolu görünüyorsunuz. Bunun sebebi nedir?
+
+#(TRUSTING_BECAUSE)	orz-041.ogg
+Biz güven dolu değiliz. Biz *birlikte* olmayı severiz.
+Bizimle *birlikte* olmak ister misiniz?
+Her zaman diğer *üzgün hayvanlar* gider, ama önce çok eğleniriz.
+Çok fazla eğlence yeterli değil!! Katılıyor musunuz?
+Bence katılır gibi *kokuyorsunuz*.
+Güvenmekle ilgili hikaye bu.
+Bu üzücü ve birçok Orz'un *erimesine* ya da birkaça patlamasına yol açıyor.
+Neden güven dolusunuz? Ne komik bir soru.
+Ben yorgunum.
+
+#(bye_neutral)
+Pekala, güzeldi.... şey... korkarım artık gitmem gerekiyor. Anlıyor musunuz?
+
+#(GOODBYE_NEUTRAL)	orz-042.ogg
+Gitmek. Evet. Orz *parti* için sizinle aynı yere gitmek.
+Kimse unutmamak.
+Sırada *ittifak* *partisi* var. Her zaman sözü tutmak iyidir.
+Çok fazla zevk geliyor, *kamp* başlar başlamaz Orz ve siz birlikte değişmek.
+Farkında bile değilsiniz, ve sonra herkes çok mutlu.
+Siz unutmamak. İttifak sözdür.
+Orz beklemek.
+
+#(ANGRY_SPACE_HELLO_1)	orz-043.ogg
+Orz sizi bulmak! Siz Orz ile *oynamıyorsunuz* bu yüzden *mutlu kasaba* bile değil.
+Orz *erimenin* sizin için daha iyi bir şans olduğunu düşünmek.
+Bu iyi bir plan. Orz bunu daha iyi *oyunlar* için başarmak.
+Şimdi *erime* zamanı.
+
+#(ANGRY_SPACE_HELLO_2)	orz-044.ogg
+Orz çok kez `Merhaba, biz Orz' demek, ama sonrası hep aynı.
+Kesinlikle siz *saçma ineklersiniz*.
+Şimdi *eritmek* için tekrar denemek. Elbette ekstra eğlence için en iyisi bu.
+Eridikten sonra, *saçma inekler* *hırpık* olmayacak
+ve Orz'un *meyve suyu* değil *özel sosu* olacak.
+
+#(ANGRY_HOMEWORLD_HELLO_1)	orz-045.ogg
+Bizim *evimize* geldiniz ama sizinle eğlenceli *oyunları* *oynayamıyoruz*.
+Nnnnngggaaahhh!!
+Siz *kampçı* bile değilsiniz. Neden bizim *evimize* geliyorsunuz?
+Sizi biraz bile *koklayamıyoruz*.
+*Yavaş zamanda* bu kadar çok sorun en iyisi değil.
+
+#(ANGRY_HOMEWORLD_HELLO_2)	orz-046.ogg
+Siz *bağlı* değilsiniz! Çok kez *yavaş zamanda* *aptal* kelimeler konuştum.
+Artık konuşmak yok.
+Sırada ikinci kez *erimeniz* ve *olmanız* var.
+Orz *erimenize* yardım edecek.
+
+#(whats_up_angry)
+Üzgün görünüyorsunuz. Sizi bir şekilde gücendirdim mi?
+
+#(GENERAL_INFO_ANGRY_1)	orz-047.ogg
+Orz üzgün! Bir değil birçok!
+*Meyve suyunu* *sıkıyoruz*!
+Siz *mutlu kampçılar* olmadığınızı gösteriyorsunuz
+ve bu yüzden Orz *parti* yapamıyor.
+Orz'un *partiye* ihtiyacı var yoksa eğlence olmaz ve her gün *hırpık* oluruz.
+Bu çok üzücü, Orz üzgün elbette.
+
+#(GENERAL_INFO_ANGRY_2)	orz-048.ogg
+Çok fazla kez saçma kelimeleri açıklamak.
+Kaç kez? Bir? İki? Üç? Yedi?
+Orz yeni *arkadaşlar* bulmaya hazır. Siz *oynamak* istememek.
+Bizim *evimize* gelmemek.
+
+#(were_sorry)
+Yanlış ne söylediğimden emin değilim ama her halükarda özür dilerim.
+
+#(APOLOGY_ACCEPTED)	orz-049.ogg
+*Özür* güzel eğlence. Evet, biz görmek bunun *oyun* olduğunu.
+Siz en tuhaf *kampçılar* olmak, ama Orz şimdi anlamak.
+Biz sizin *evinize* gelmek ve biz de *özür* olmak.
+Sonra *parti zamanı* olmak.
+Oh, komik *şaka* *özür* olmak. Artık *saçma inekler* yok.
+Burası *mutlu kasaba* ne de olsa!
+
+#(insult_1)
+Tehlikeli bir türsünüz. Sizinle hiçbir işimiz olsun istemiyoruz.
+
+#(insult_2)
+Eğer buralarda birileri `eriyip gidecekse' o siz olacaksınız!
+
+#(insult_3)
+Bu kadar! Sabrım taştı! İşiniz bitti.
+
+#(insult_4)
+Bu kadar! Sabrım taştı! İşiniz bitti.
+
+#(insult_5)
+Bu kadar! Sabrım taştı! İşiniz bitti.
+
+#(insult_6)
+Bu kadar! Sabrım taştı! İşiniz bitti.
+
+#(insult_7)
+Bu kadar! Sabrım taştı! İşiniz bitti.
+
+#(insult_8)
+Bu kadar! Sabrım taştı! İşiniz bitti.
+
+#(INSULTED_1)	orz-050.ogg
+*Tehlikeli* yol değil! Orz her zaman mutlu *eğlence* günleri olmak.
+*Saçma inek* çok tuhaf diye Orz düşünmek.
+Sonra *saçma inek* *erimek* ve *yavaş zamanda* kelime yapmak bitmek.
+Sonra *mutlu günler* yine gelmek.
+
+#(INSULTED_2)	orz-051.ogg
+Orz *erimek* değil! Neden *saçma inek* Orz *eriyor* demek?
+Çok fazla deli belki. Bir *parti* için bile çok hastasınız.
+Yine ben *meyve suyunu sıkmak*. Nnnggaaaahhh!!
+Bu işe bile yaramamak.
+
+#(INSULTED_3)	orz-052.ogg
+Biz *ölü* değil. Orz asla *ölü* olmamak.
+Orz düşünmek *saçma inek* *dans etmek* istemek.
+Orz *arada* çok iyi *dans etmek* yapabilmek...
+...ama *partiler* kadar eğlenceli değil.
+
+#(INSULTED_4)	orz-053.ogg
+Biz *ölü* değil. Orz asla *ölü* olmamak.
+Orz düşünmek *saçma inek* *dans etmek* istemek.
+Orz *arada* çok iyi *dans etmek* yapabilmek
+ama *partiler* kadar eğlenceli değil.
+
+#(bye_angry)
+Fazlasıyla tuhafsınız. Ben gidiyorum buradan.
+
+#(GOODBYE_ANGRY)	orz-054.ogg
+Orz *tuhaf* olamamak. Orz Orz'dur. Tuhaf başka şey.
+Siz daha da *en saçma inek* olmak.
+En azından Orz ile *dans etmek* yapabilirsiniz.
+*Dans* sonrası Orz sizden iyi *özel sos* olacağını düşünmek.
+Belki başka Orz *partisi* için bile, o yüzden üzülmemek.
+
+#(ANGRY_TAALO_HELLO_1)	orz-055.ogg
+Kim o? Onlar *Kampçı olmayanlar*.
+Belki Taalo *oyun alanına* *Piknik* için gelmek.
+Hayır!!! Durum bu değil! *Saçma İnekler* asla *piknik* yapamamak.
+Elbette. Parti bile yapamamak.
+Eğer siz gitmek, Orz biraz daha eğlenebilmek.
+
+#(ANGRY_TAALO_HELLO_2)	orz-056.ogg
+Ben beklememek, ve sonra ne? Yine *Saçma İnekler*.
+Siz *Oyun Alanı* *eğlenceli* bir yer mi sanmak?
+Ben açıklamak. Değil.
+Şimdi açıklandı. Elbette siz anlamak.
+Kelime konuşmak yetmek. Siz gitmek.
+
+#(FRIENDLY_ALLIED_TAALO_HELLO_1)	orz-057.ogg
+Mutlu *parçalar*! Ben *güzel renkler fışkırtmak*!
+Neden? Sebep.
+*Kampçı arkadaşlar* Taalo *Oyun Alanına* gelmek.
+Neden buraya gelmek?
+
+#(FRIENDLY_ALLIED_TAALO_HELLO_2)	orz-058.ogg
+Sizi çok *koklamak*. *Kampçılar* hoş.
+*Oyun Alanına* yeniden gelmek.
+*Hızlı zamanda* gelecek *partiler* için ekstra eğlenebilmek.
+
+#(demand_to_land)
+Yüzeye inebilmemiz için geçişimize izin vermenizi talep ediyorum.
+
+#(NO_DEMAND)	orz-059.ogg
+NNNNgggggaaahhhhh!!!!!! Siz *hırpık* olmak! Siz saçma olmak!!
+Bu mutlu mu? HAYIR!!! Ben *İneklerle* kelime *tükürememek*!
+Talep etmek yok!
+Şimdi birkaç *parça* boyunca *dans etmek* yapacağız.
+
+#(ASK_NICELY)	orz-060.ogg
+Siz mutlu kelimeler *tükürmemek*. Talep etmek mutlu değil.
+Eğer *Oyun Alanına* gitmek istemek o zaman *mutlu kelimeler* en iyisi.
+Siz en çok anlamak mı?
+Bu çok basit.
+
+#(why_you_here)
+Bu gezegende ne arıyorsunuz?
+
+#(ANGRY_EXPLANATION)	orz-061.ogg
+Bu cevap *Saçma İnekler* için değil.
+Siz Taalo bilmemek. Taalo *arkadaşlar* değil.
+Siz *Oyun Alanına* gelmek ve sonra kelime yapmak.
+Her zaman Orz'a *meyve suyunu* *sıktırmak*. Bizde yeterince yok.
+Ben şimdi sizi *koklamak* istememek.
+
+#(FRIENDLY_EXPLANATION)	orz-062.ogg
+Ben söylemek. Burası Taalo *Oyun Alanı*. Siz bilmek mi?
+Taalo artık *ağır uzay* değil. Onlar burada değil.
+Taalo ile *oynamak* için Orz *Güzel Uzaya* *yayılmak* zorunda.
+Burada bunun için çok iyi yerler var, Orz mutlu.
+Elbette siz Taalo bilmemek. Siz *Kampçılar* olmak.
+Siz *Güzel Uzaya* gidememek, ne yazık.
+
+#(what_is_this_place)
+`Oyun Alanı' derken neyi kastediyorsunuz? Biraz daha açıklayabilir misiniz?
+
+#(FRIENDLY_PLACE)	orz-063.ogg
+Evet. Evet. Siz kelime söylemek, sonra ben söylemek.
+*Arada* eğlenceli olmak. *Dans etmekten* daha eğlenceli.
+*Ağır uzaydaki* birçok *kütleçekim merkezi* iyi *parti yerleri* yapmak.
+Bu yüzden biz *Yeni Kasabayı* sevmek. Çok fazla *Kampçı* ve sonra ne?
+*Oyun Alanları* bile! Ne büyük sürpriz!
+Bu *Oyun Alanında*, Taalo *Zaman şakaları* yapmak. Orz için çok komik.
+Taalo *ağır uzayda* olmak ve sonra ne?
+Onlar *Güzel Uzaya* yayılmak çünkü Dnyarri onları kovalamak.
+Şimdi Dnyarri uyumak, bu yüzden Orz onları *kovalayabilmek*.
+Sonra biz *parti* yapabilmek. Onlar sizden bile daha iyi *kampçılar*.
+Kötü hissetmemek. Siz yeterince iyi *kampçılar* olmak, ama henüz değil.
+
+#(ANGRY_PLACE)	orz-064.ogg
+Neden açıklamak? Siz *kampçı* değil! Siz çok *sert* olmak!
+Eğer *akışkan kelimeler* istemek o zaman *kampçılar* olmalısınız!
+Elbette siz çok saçmasınız. Bu çok fazla. *Oyun alanları* hakkında sormamak.
+Eğer *kampçı* olmak istemek benim *evime* gidebilirsiniz.
+Saçma adı <% comm.getStarName("Gamma Vulpeculae", "orz") %>.
+
+#(may_we_land)
+Gezegenin yüzeyinde biraz keşif yapmamızın bir sakıncası var mı?
+
+#(SURE_LAND)	orz-065.ogg
+Siz Orz üzüldü mü diye sormak? Orz üzülmemek.
+Siz *mutlu kampçılar* olmak. Elbette siz sadece *yavaş zaman* *yürüyücüleri* olmak.
+*Yavaş zamanda* yüzeyde eğlenceli değil.
+Eğer gitmek istemek, sorun değil.
+
+#(ALLIES_CAN_VISIT)	orz-066.ogg
+Sadece *kampçılar* *oyun alanına* gidebilmek.
+*İttifak partileri* daha iyi *partiler* için sıkça iyi fikir olmak.
+*Piknikler* için bile.
+*Dostça günler* için *kampçılar* olmak istemek mi?
+
+#(make_alliance)
+Pekala, pekala. `Kampçı' olacağız. Bunu nasıl yapıyoruz?
+
+#(CANT_ALLY_HERE)	orz-067.ogg
+*Zıplayan Biberler!* Ben daha fazla *güzel renkler* *fışkırtmak*.
+Bu en iyi yol!
+Siz çok mutlu *kampçılar* olmak. *Dehşete kapılmamak*.
+*Kampçılar* olarak daha iyi.
+*Kamp yapmaya* başlamak için benim *evime* gitmelisiniz.
+Orası <% comm.getPoint("371.3, 253.7", "orz") %> konumu.
+Biz burada *kampçıları* başlatmak için çok meşgulüz!
+
+#(why_busy)
+Neyle meşgulsünüz?
+
+#(BUSY_BECAUSE)	orz-068.ogg
+Meşgul olmak çünkü Orz'un sebebi var. *Kampçılar* için sır.
+Hemen benim *evime* gitmelisiniz.
+Oraya *HYUIVBHJHG* yapamamanız çok kötü
+ama *ağır* gemiyi uçurmak sorun değil.
+Belki sonra size oyuncaklarımızı göstermek. Ama bakmamak!!!
+Şimdi benim *evime* gideceksiniz.
+
+#(bye_taalo)
+Pekala, harikaydı ama artık gerçekten gitmem gerekiyor.
+
+#(bye_ally)
+Bütün gün kalıp konuşabilirdim ama korkarım gitmeliyim. Hoşça kalın, müttefikler!
+
+#(GOODBYE_ALLY)	orz-069.ogg
+Evet! Biz yapmak! Hoşça kal *Oyun* olmak. Merhaba!! Ben sadece şaka.
+Yeterince komik. *Sosun tadını çıkarmayı* unutmamak!!!
+
+#(FRIENDLY_TAALO_GOODBYE)	orz-070.ogg
+Ben kendim çok üzülmek. Siz burada olmamak ve sonra ben *partileri* düşünmemek.
+Neyse. Bir dahaki sefere çok heyecan var.
+Şimdi gitmelisiniz, böylece sonra geri gelmelisiniz.
+Evet. Ben çok iyi anlamak.
+
+#(ANGRY_TAALO_GOODBYE)	orz-071.ogg
+Sonunda siz *emmek*. Ben anlam *tükürmekten* yorulmak.
+Gidin. Siz gittikten sonra *mutlu günler* olmak.
+O zaman benim yeterince *meyve suyum* olacak.
+Çok daha iyi.
+
+#(HOSTILE_HELLO_1)	orz-072.ogg
+Nnnnnngaaaa!!!! *Meyve suyunu* *sıkıyorum*.
+Daha fazla ve daha fazla *meyve suyu*!
+Son kez *hastalandınız*!
+
+#(HOSTILE_HELLO_2)	orz-073.ogg
+Nnnnnggggaaaahhhhh!!!!!! Şimdi *dans etmek* zamanı!!!!
+
+#(OUT_TAKES) orz-074.ogg
+*Mutlu kampçılar* en iyisi. Bu *mutlu*
+DURUN BİRAZ! Bu aptalca diyalogdan bıktım artık!
+Kim yazdı bunları -- beş yaşında bir çocuk mu?
+Tamam, tamam. Tekrar deneyeceğim *iç çeker*...
+...*Mutlu* kampçılar en iyisi. Sizi tekrar *koklamak* güzel...
+

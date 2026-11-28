@@ -1,0 +1,680 @@
+#(SORRY_ABOUT_THAT)	spathi-000.ogg
+Tepemizde açıkça saldırı düzeninde süzülen koca, zalim, düşman uzaylı gemisi, dikkat:
+Ben Spathi Kaptan Fwiffo.
+Bana işkence edeceğinizi biliyorum, o yüzden gelin şu işi hemen aradan çıkaralım.
+Ana gezegenim Spathiwa'nın koordinatları <% comm.getPoint("241.6, 368.7", "spathi") %>...
+...ve sadece benimle diğer birkaç milyar Spathi'nin bildiği o aşırı gizli Spathi Şifresi de
+`Huffi-Muffi-Guffi'.
+İniş aracınızla ilgili o ufak yanlışlık için kusura bakmayın!
+Gemime tehditkar bir şekilde yaklaştığında o kadar ürktüm ki
+şey
+otomatik savunma sistemlerim çok yaklaşınca ona ateş açtı.
+Umarım kimse yaralanmamıştır!
+
+#(identify)
+Dikkat yabancı gemi: Kimliğini bildir yoksa yok edileceksin!
+
+#(I_FWIFFO)	spathi-001.ogg
+Elbette, elbette!
+Dediğim gibi, ben Spathi uzay gemisi StarRunner'ın Kaptanı Fwiffo.
+Sensörlerimiz bu sisteme girişinizi tespit etti
+ki hiç şüphesiz burayı fethetmeye geldiniz
+ve bunu yapmakta elbette serbestsiniz ama gerçekten çok minnettar kalırız
+eğer lütfen çekip gider ve bu yıldız sisteminin varlığını unutursanız.
+Gitmezseniz, bu durum Ur-Quan'larla olan efendi-köle ilişkimizi fena halde zora sokacak
+zira Dünyalılara göz kulak olmamız için bizi buraya onlar yerleştirdi.
+
+#(hi_there)
+Selam dostum! Barış için geldik, sana zarar vermek gibi bir niyetimiz yok.
+
+#(ARE_YOU_SURE)	spathi-002.ogg
+Emin misiniz?
+Çünkü bu sözünüz çoğu zaman şunu söylemenin daha kibar bir yoludur da:
+`Dikkat yabancı gemi: Kimliğini bildir yoksa yok edileceksin.'
+Her neyse, ben uzay gemisi StarRunner'dan Spathi Kaptan Fwiffo;
+kudretli Dünya Muhafızı yıldız gücünün bir parçası olarak bu gezegen sistemine yerleştirildim,
+ki bu gücü efendilerimiz Ur-Quan'lar, Dünyalıların sinsice bir iş çevirmemesi için kurdu.
+
+#(dont_kill)
+Bizi öldürmeyin!
+
+#(we_fight_1)
+İniş aracımıza saldırdın -- mürettebatımızı öldürdün! Ölmeye hazırlan.
+
+#(we_fight_2)
+Sümüklü zırvaların yeter artık. Savaşıyoruz!
+
+#(OK_WONT)	spathi-003.ogg
+Şey, tamam... olur, öldürmeyiz!
+Yalnız unutmayın -- bu teklif her an geri çekilebilir.
+
+#(do_cultural)
+Türünüzde ölüm öncesi adet olan kültürel uygulamalar her neyse derhal yerine getirmenizi öneririz.
+
+#(WEZZY_WEZZAH)	spathi-004.ogg
+Elbette, ey lütufkar yok edici; bilindiği üzere bu ölümlü sarmaldan göçmeden önce
+her Spathi, güvenli bir ahiret için kısa ve dokunaklı Wezzy-Wezzah ayinini tamamlamalıdır
+ve bu gerekliliği yerine getirmemize izin vererek, güzel öte dünyamızda siz de ölümsüzlüğe kavuşacaksınız
+ki oranın, aksi halde ikimizi de yiyecek olan aynı şekilde ölümsüz canavarlardan tamamen arınmış olduğu kesinlikle garantidir.
+
+#(die_slugboy)
+Öl seni sümüklü!
+
+#(begin_ritual)
+Ayinine başlayabilirsin, naçizane bir de önerim var: 2 dakikadan kısa sürede bitir.
+
+#(MUST_DO_RITUAL_AT_HOME)	spathi-005.ogg
+Eyvahlar olsun -- sizin gibi çok gezmiş bir masumlar katili elbette
+biliyordur ki Wezzy-Wezzah usulleri geçersiz sayılır, eğer
+ana gezegenimiz Spathiwa'nın yörüngesindeki büyük uyduda yapılmazsa;
+orası sadece 143 ışık yılı uzakta ve yanlış hatırlamıyorsam
+yılın bu zamanında özellikle çok güzel olur.
+Hemen oraya gidelim mi?
+
+#(you_wont_die_yet)
+Merhametli biri olduğum için, işe yararlılığını tüketene kadar ölmeyeceksin.
+
+#(ETERNAL_GRATITUDE)	spathi-006.ogg
+Sonsuz minnetim sizinledir, ey çaresiz varlıkların mahvedicisi.
+İşte böyle zamanlarda kendimi neredeyse, tam olarak olmasa da, üzgün hissetmeye mecbur kalıyorum
+Ur-Quan'ların türünüzü böylesine yerle bir edip aşağılamış olmasına.
+
+#(we_fight)
+Savaşıyoruz!
+
+#(pay_for_crimes)
+Şimdi korkak efendilerin olan o kötücül Ur-Quan'ların suçlarının bedelini ödemelisin.
+
+#(CLUTCH_MAVEN)	spathi-007.ogg
+Bu zor durumda aklıma, ilk kabuk değiştirmemden önce kuluçka bilgemin bana söylediği söz geliyor.
+`Bazen düşman o kadar hızlı, yol da o kadar haindir ki daha fazla kaçamazsın.
+İşte o an dönüp savaşmaya karar vermen gerekir
+ve büyük olasılıkla korkunç bir şekilde ölürsün
+ama şansının ne zaman yaver gideceğini asla bilemezsin, o yüzden dal gitsin!'
+
+#(you_may_live)
+Ayinlerine ve atalarının yoluna duyduğun derin bağlılık beni duygulandırdı. Yaşayabilirsin.
+
+#(HONEST_AND_FRIENDLY)	spathi-008.ogg
+Tamamdır, artık dürüst ve dost canlısı bir varlık olduğunuzdan eminim;
+tamamen talihsiz koşullar -yani Evrenin akıl almaz düşmanlığı- yüzünden
+galakside öyle bir gemiyle gezmek zorunda kalmışsınız ki, sensörlerime göre
+en çok gezegen çapında soykırım yapmaya elverişli.
+
+#(what_are_coordinates)
+Ana gezegenine sana eşlik etmekten memnuniyet duyarız. Hiperuzay koordinatları nedir?
+
+#(COORDINATES_ARE)	spathi-009.ogg
+Harikulade gezegenim Spathiwa, <% comm.getColor("turuncu", "spathi") %> dev yıldız Yuffo'dan güvenli bir mesafede döner
+o yıldızın Hiperuzay koordinatları da
+hey -- bir dakika!
+Bu, ana gezegenimin yerini öğrenip
+orayı yerle bir etmek için kurduğunuz bir tür Homosap tuzağı mı yoksa?!
+
+#(tell_me_coordinates)
+Bana koordinatları söyle yeter, seni uzaylı köpek sümüğü!
+
+#(FAKE_COORDINATES)	spathi-010.ogg
+Hmmm... anlıyorum
+Pekala o zaman, tehditleriniz beni bu sırrı açıklamaya ikna etti.
+Spathiwa, Hiperuzay <% comm.getPoint("(570.4, 979.5)", "vux beast") %> koordinatındaki yıldızın 1. gezegenidir.
+
+#(TOO_SCARY)	spathi-011.ogg
+Filonuzda o kadar çok gemi var ki, size katılmak yerine
+sanırım sadece kaçıp gideceğim.
+
+#(youve_got_me_all_wrong)
+Hayır, hayır, hayır! Beni tamamen yanlış anladın. Söz veriyorum uslu duracağım.
+
+#(SORRY_NO_COORDS)	spathi-012.ogg
+Şey... hiç bilemiyorum.
+Size inanmak istiyorum, gerçekten istiyorum ama halkım için risk çok büyük.
+Zaten sanırım koordinatları unuttum -- durun bir hatırlamaya çalışayım
+yok!
+Korkarım sonsuza dek gitmişler, o yüzden bana işkence etmeniz sadece zaman kaybı olur.
+
+#(what_doing_on_pluto_1)
+Burada, Plüton'da ne yapıyorsun?
+
+#(ABOUT_20_YEARS_AGO)	spathi-013.ogg
+Yaklaşık 20 yıl önce uzayın bu bölgesi, Özgür Yıldızlar İttifakı olarak bilinen gevşek bir konfederasyonun egemenliğindeydi;
+bu birlik, köleleştirilmek istemeyen buraların yerlisi uzaylılardan oluşuyordu.
+Üstün Ur-Quan güçlerine karşı yiğitçe bir mücadele verdiler
+ve hatta birleşik Ur-Quan armadasını mucizevi bir şekilde yenebilecek gibi bile göründüler
+ta ki Ur-Quan'ların onları tamamen yenilgiye uğrattığı - hatta yok ettiği ana kadar.
+
+#(what_doing_on_pluto_2)
+Peki, burada Plüton'da ne YAPIYORSUN?
+
+#(WHEN_URQUAN_ARRIVED)	spathi-014.ogg
+Ur-Quan armadası Dünyalıları resmen boyunduruk altına almak için bu sisteme girdiğinde,
+Ur-Quan'lar İnsanlara standart kölelik seçeneklerini sundu:
+Hiyerarşiye savaş kölesi olarak katılıp uzayda seyahat hakkı dahil bir miktar özerkliği korumak
+ya da `nadasa bırakılmış' bir tür olup ana gezegenlerinin yüzeyinde atom öncesi vahşete geri dönmek
+ve sonsuza dek aşılamaz bir güç kalkanının altına hapsedilmek.
+İnsanlar ikinci seçeneği seçti ve böylece derhal Dünya'nın yüzeyine hapsedildiler
+ama Ur-Quan'lar onların kısıtlamalara uyacağına güvenmedi... bu yüzden
+Ilwrath ve Spathi filolarından küçük bir grup Hiyerarşi savaş yıldız gemisi seçerek
+Dünya Muhafızları denen grubu kurup onları Dünya'nın uydusundaki bir üsse konuşlandırdılar.
+
+#(where_are_urquan)
+Ur-Quan'lar şimdi nerede?
+
+#(URQUAN_LEFT)	spathi-015.ogg
+Efendilerimiz yaptıkları işler hakkında bizi pek de iyi bilgilendirmezler
+bu yüzden bildiğimiz tek şey, son İttifak ırkını boyunduruk altına aldıktan hemen sonra
+sanırım Yehat'lardı
+Ur-Quan'ların Dreadnought'larını toplayıp galaksinin kıyısına doğru yola çıktıkları
+ve bize köle yasalarına uymamızı, yoksa döndüklerinde gazaplarıyla yüzleşeceğimizi emrettikleri.
+
+#(what_about_other_races)
+Diğer uzaylı ırklar hakkında bir şey biliyor musun?
+
+#(ABOUT_OTHER_RACES)	spathi-016.ogg
+Her ırkın başına gelenlerin sadece ufak tefek parçalarını biliyoruz; söz gelimi,
+yenildiklerinde Yehat'lar Hiyerarşiye savaş kölesi olarak katıldı,
+Syreen'ler ise <% comm.getConstellation("BugSquirt", "syreen") %> yıldız sistemindeki bir gezegende köle kalkanı altına girmeyi seçti.
+Yok, bu doğru değil -- adını unuttum, neyse nerede kalmıştım?
+Hah evet, Shofixti'ler! Devasa bir `zafer alevi' içinde tamamen silinip gittiler.
+
+#(what_doing_on_pluto_3)
+BANA Plüton'da ne yaptığını SÖYLE, HEMEN!
+
+#(what_about_yourself)
+Peki ya sen, Fwiffo?
+
+#(ABOUT_MYSELF)	spathi-017.ogg
+Ben mi? Yani şahsen ben mi? Sormanız ne büyük incelik!
+18.487 kişilik bir ailenin en küçük çocuğu, zavallı, yeşil bir kabukçuk olarak doğdum.
+Erkek ebeveynim bizi geçindirmek için çok çalışmak zorundaydı, hem de çok
+ama her bir erkek ve kız kardeşimle birlikte ben de geçinmemize yardım etmeye çalışırdık.
+Dişi ebeveynimiz hepimize karşı nazik ve tatlıydı.
+Hatta bir keresinde bana İSMİMLE bile seslenmişti; şöyle demişti
+`Fwiffo! Fwiffo tatlım! Lütfen kapıya bakar mısın? Galiba birisi geldi.'
+Ne büyük bir lütuf! Altın değerinde bir hatıra.
+Çabucak türümün seçkin bir örneğine dönüştüm ve ebeveynlerimin yardımıyla bağımsızlığımı kazandım.
+Açıkçası beni kapı sövesinden kanırtıp sokağa yuvarladılar.
+Böylece hazırlıklarımı tamamlayıp servetimi kazanmak için yola çıktım.
+O günlerde büyük hayallerim vardı, evet, büyük hayaller!
+Bir gün çok zengin olacağımı, büyük ve iyi tahkim edilmiş bir malikane alacak kadar varlıklı olacağımı biliyordum.
+Malikanemin etrafında istediğim her an içinde kayabileceğim uçsuz bucaksız araziler olacaktı!
+Elbette bir sonraki çalının hemen arkasında canavarların saklanmadığından asla tam emin olunamaz
+bu yüzden tırmanmak için düzenli, kolay erişilebilir aralıklarla ağaçlar dikecektim.
+Ve görmüş geçirmiş bir Spathi olarak, bazı canavarların da -- genelde pek iyi olmasa da -- ağaçlara tırmanabildiğini bilirdim
+bu yüzden hizmetkarlarıma her ağaca mükemmel taşlarla dolu birer sepet koyduracaktım
+ne çok ağır, ne çok hafif -- tam canavarlara fırlatmalık boyutta.
+Tam taşların hangi renge boyanacağını düşünüyordum (turkuaz, leylak ya da eflatun)
+ki evimin dışındaki sokaktan yalpalayarak hızla gelen bir sebze arabası bana çarpıp beni bayılttı.
+Uyandığımda Dünya'ya doğru yol alan StarRunner uzay gemisindeydim.
+Görünüşe göre kazadan sonra epey bir süre kendimde değilmişim
+ve bazı iyi kalpli yabancıların yardımıyla
+bütün paramdan kurtarılmış ve donanmaya katılmaya ikna edilmişim
+ve son 25 yıldır orada pek de hoş olmayan şartlarda görev yapmaktayım.
+
+#(STATIONED_ON_EARTH_MOON)	spathi-018.ogg
+Başlangıçta Dünya'nın uydusunda konuşlanmıştık ki bu da biz Spathi'leri biraz huzursuz ediyordu
+çünkü geçen her günle birlikte sinsi Dünyalıların sürpriz bir saldırı yapmasından daha da çok endişelenir olduk
+gerçi Ilwrath'lar bunun imkansız olduğunu söyleyip duruyordu
+zira Dünyalıların hiçbir gemisi ya da silahı yoktu.
+Bu bizi biraz rahatlattı ama Ilwrath'lar gidince yeniden korkuya kapıldık
+ve Mars'a stratejik bir yeniden konuşlanma yapmaya karar verdik.
+Sonrasında Jüpiter'in uydusu Ganymede'e taşınmanın ihtiyatlı olacağına karar verdik
+ardından daha sonra Satürn'ün uydusu Titan'a
+ve nihayet buraya, Plüton'a.
+
+#(what_blaze_of_glory)
+Ne demek, `zafer alevi'? Shofixti'lere ne oldu?
+
+#(BLAZE_IS)	spathi-019.ogg
+Shofixti'ler bildiğiniz gibi yarı yabanıldı; Yehat'lar tarafından uygarlaştırılmışlardı
+savaşın başlamasından sadece birkaç on yıl önce.
+Çatışmada o intiharvari `Zafer Cihazı' denen şeyleri patlatma alışkanlıkları düşünüldüğünde
+Ur-Quan ana görev gücü onların ana gezegenine vardığında beni pek de şaşırtmadı;
+Shofixti'ler güneşlerinin devasa bir süpernovayla patlamasına sebep oldu
+ve tüm gezegen sistemini, tabii bu arada düzinelerce Ur-Quan Dreadnought'unu da yok etti!
+(Hıhk-hıhk-hıhk!)
+
+#(what_about_moonbase)
+O halde Luna'daki üste neler oluyor?
+
+#(SET_UP_BASE)	spathi-020.ogg
+Dünyalıların Luna'daki üssü terk ettiğimizi anlamaları halinde
+sinsi bir şeyler denemeye kalkışabileceklerine karar verdik.
+Bu yüzden eski hizmet androidlerini ayarlayıp Luna yüzeyinde buldozerlerle gezmelerini emrettik,
+aynı toprak yığınlarını durmaksızın oradan oraya itip duruyorlar.
+Ayrıca üssün yerel radyo vericisini `Winky'nin Mutlu Gecesi' adlı
+sesli bir Melnorme FunRom'una bağladık, hala orada olduğumuzu sansınlar diye.
+
+#(what_about_ilwrath)
+Bu sistemde konuşlu Ilwrath'lara ne oldu?
+
+#(ABOUT_ILWRATH)	spathi-021.ogg
+Ilwrath birliğinin en sağlam sırt çıkıntısı, şey
+en sert yüzgeci, hayır
+ah evet - Dünya Muhafız gücünün BELKEMİĞİ olması gerekiyordu; ama sistemi topluca terk ettiler
+son Ur-Quan Dreadnought'u uzayın bu bölgesinden kaybolduktan hemen sonra.
+Kötülük ve Karanlık Tanrılarından doğrudan emir aldıklarını iddia ettiler,
+tanrıları Ilwrath'ların pasifliğinden pek hoşnut kalmamış
+ve yakında birilerini öldürmelerini ya da en azından işkence etmelerini istemiş.
+Şahsen ben, sırf canları sıkıldığı için biraz eğlenmeye gittiklerine inanıyorum.
+
+#(what_about_other_spathi)
+Diğer Spathi gemilerine ne oldu?
+
+#(really_thousands)
+Yüzlerce mi? Hadi canım.
+
+#(SPATHI_ARE)	spathi-022.ogg
+Geçen yıllarda Dünya Muhafızı güçlerimizin bir kısmını stratejik olarak ana dünyamıza çekmemiz gerekti,
+biz Spathi'lerin şöyle adlandırdığı gaddar ve amansız bir uzaylı ırkın ani sürpriz saldırısına karşı:
+Nihai Kötülük!
+
+#(what_enemy)
+Bu `Nihai Kötülük' de kim ya da ne oluyor?
+
+#(ENEMY_IS)	spathi-023.ogg
+Şimdilik Nihai Kötülük büyük ölçüde görünmez durumda; güçleri ve kesin niyetleri de hala biraz belirsiz
+çünkü en hassas, uzun menzilli dedektörlerin bile menzilinin hemen dışında pusuda bekliyor
+ki bu da bizce Nihai Kötülük'ün hain niyetinin kesin bir kanıtı niteliğinde.
+
+#(when_ilwrath)
+Ilwrath'ların ne zaman dönmesini bekliyorsun?
+
+#(THEN_ILWRATH)	spathi-024.ogg
+Şey, 18 yıl önce Hiperuzay'a yükselirken onlara tam da bu soruyu sormuştuk
+ve sanırım şöyle bir şeyler söylemişlerdi:
+`Çok Yakında'.
+
+#(why_you_here)
+Neden hala buradasın, Kaptan Fwiffo?
+
+#(DREW_SHORT_STRAW)	spathi-025.ogg
+Bizi buraya yerleştirenler en kudretli ve merhametsiz efendilerimiz Ur-Quan'lar olduğu için
+onlara tamamen itaatsizlik etmenin feci bir aptallık olacağını biliyorduk
+ama sadece tek bir gemiyi eve göndermenin sakıncası olmayacağına karar verdik.
+Şanslı gemiyi seçmek için en kadim ve ciddi ritüellerimizden biri olan Puun-Taffy'yi kullandık.
+Sonra... birkaç ay geçince, bir gemi daha göndermekten GERÇEKTEN zarar gelmeyeceğine karar verdik
+derken bir tane daha gönderdik, sonra bir tane daha... eh, anlamışsınızdır işte.
+Heyhat, kaderin cilvesine bakın ki, son ritüel gerçekleştirildiğinde
+ben, Fwiffo, burada yapayalnız kaldım; zira en toy kabuklu yavrunun bile bildiği üzere
+kısa Ta Puun çubuğunu çeken bir Spathi her zaman olmak zorundadır.
+
+#(how_many_crew)
+Gemide kaç kişilik mürettebatın var?
+
+#(JUST_ME)	spathi-026.ogg
+Mahvoldum! Benim gibi zavallı bir Spathi için fazlasıyla zekisiniz
+ve şimdi üstün, uzaylı zekanıza boyun eğmek zorundayım.
+Sanırım size şöyle desem çok da önemli bir sırrı ifşa etmiş sayılmam:
+Türümün Eluder sınıfı Boşluk Gemilerinin her biri normalde 30 Spathi mürettebat alır
+ancak şu anda gemim StarRunner tam kadro değil
+ana dünyamızın Nihai Kötülük'e karşı direnişindeki ihtiyaçlar sebebiyle
+hatta açıkçası gemimde şu an biraz personel eksikliği var
+malum gemideki tek Spathi benim, ki takdir edersiniz ki bu biraz ürkütücü bir durum.
+
+#(THOUSANDS)	spathi-027.ogg
+Düzinelerce -- yani onlarca, hatta belki de yüzlerce kardeşim arşınlıyor koridorlarını
+bu özel olarak modifiye edilmiş, süper verimli, kitle imha odaklı yıldız gemisinin;
+ki eğer seçersek koskoca bir gezegen sistemini kuşatabilecek bir gemi bu,
+gerçi sizin şansınıza, bugün bunu yapmamaya karar verdik.
+
+#(full_of_monsters)
+Galaksi tehditkar canavarlarla kaynıyor. Burada mutlu musun -- yalnız ve savunmasız?
+
+#(HOW_TRUE)	spathi-028.ogg
+Ne kadar doğru, Kaptan, ne kadar doğru!
+Doğrusu, aramızda kalsın, son yedi yıldır kendimi pek bir huzursuz hissediyordum
+ama şimdi sohbetinizden, bu nüktedan diyaloğumuzdan keyif aldığımı fark ediyorum
+ve o devasa, kudretli, ölüm saçan yıldız geminizin varlığından; ki dostum olarak
+beni kurtarmak için onu kullanmaya elbette mecbur hissedeceksinizdir kendinizi,
+beni ölümle tehdit eden her türlü düşman yaşam formunun elinden.
+
+#(join_us)
+Bizimle olsan kendini çok daha güvende hissederdin, eminim. Hadi Fwiffo, filomuza katıl!
+
+#(WILL_JOIN)	spathi-029.ogg
+Ne mutlu günler, ne büyük sevinç!
+Tüm önyargı ve tereddütlerimi bir kenara atıyor, koruma teklifinizi
+ve iyiliğime olan sarsılmaz bağlılığınızı coşkuyla kabul ediyorum!
+Yine de bir anlığına hüzünlü bir gerçekçiliğe bürünmeli
+ve şunu anlamanızı sağlamalıyım ki, galakside karşılaşacağımız diğer Spathi gemileri
+dostane jestlerinize benim kadar sıcak karşılık vermeyecektir
+zira onlar Ur-Quan esaretinin boyunduruğunu çok daha ağır hissediyorlar
+ve hiç tanımadıkları bir uzaylıyla ittifak kurmaktan kendi kendilerini vazgeçirmeye pek meyilliler
+ki benim, burada yapayalnız bırakılmış biri olarak, böyle bir şansım yok.
+Beni geminize buyur edin, Kaptan!
+
+#(WONT_JOIN_1)	spathi-030.ogg
+Şey... Aslında çok isterdim
+ama mevcut koşullar altında
+heyecanlı ve bir o kadar da tehlikeli uzay maceralarınıza katılmanın şu an en doğru hareket olacağından emin değilim
+çünkü Ur-Quan'lar her an geri dönebilir ve böyle bir ihanet için bana verecekleri ceza
+yanında diğer tüm korkunç ölümleri eğlenceli bir oyun gibi bırakacaktır.
+Yine de teklifiniz için teşekkürler.
+
+#(give_ship_or_die)
+Gemini bize ver yoksa yok edilirsin!
+
+#(WONT_JOIN_2)	spathi-031.ogg
+Sağlam bir gerekçe sunuyorsunuz, Kaptan.
+İşte buradayım; düşmanca bir uzaylı dünyanın yüzeyinde, yapayalnız ve savunmasız.
+Tepemde, yörüngede asılı duruyorsunuz; üzeriniz ışın topları, füze rampaları ve daha da korkunç silahlarla kaplı.
+Ben de kendi kendime soruyorum: Fwiffo, tavadaki kabuksuz bir yavru gibi savunmasız kalıp burada beklemek akıllıca mı?
+`HAYIR', diye yanıtlıyorum kendimi, `İNSANA KATIL - O İYİ VE MERHAMETLİDİR!'
+Ama sonra içimden kötücül bir ses fısıldıyor:
+`dikkat et... insan seni kandırıyor! Ona katılırsan uzayın soğuğunda yapayalnız öleceksin.'
+Ve aklımın almadığı nedenlerle, Kaptan, bu ses diğerini bastırıyor
+bu yüzden burada kalmak zorundayım... büyük ölçüde istemeye istemeye.
+
+#(WONT_JOIN_3)	spathi-032.ogg
+Bu soruyu daha önce iki kez sordunuz, Kaptan. Üçüncüde şeytanın bacağını kırabilecek misiniz?
+Maalesef, korkarım hayır.
+
+#(GEE_THANKS)	spathi-033.ogg
+Aman, sağ olun.
+
+#(changed_mind)
+Fikrimi değiştirdim. Size saldıracağız.
+
+#(youre_forgiven)
+Bazen böyle talihsiz yanlış anlaşılmaların yaşanabileceğini anlıyoruz. Kederleniyoruz ama kin gütmüyoruz.
+
+#(THANKS_FOR_FORGIVENESS)	spathi-034.ogg
+Oh be, teşekkürler! Bir an için beni öldüreceksiniz sandım!
+
+#(HATE_YOU_FOREVER_SPACE)	spathi-035.ogg
+Sizinle çarpışmaya girmekten korkuyorum ama bunu yapmazsam geçen her haftayla daha da güçleneceğinizi biliyorum.
+Bu yüzden karşınıza şimdi çıkmalıyım.
+İticileri sonuna kadar açıyor, gözümü kapatıyor ve ateş düğmesine çılgınca basmaya başlıyorum.
+
+#(INIT_ANGRY_HELLO_SPACE)	spathi-036.ogg
+Kötü, acımasız ve düzenbazsınız. Maymun kılığına girmiş bir Ilwrath olduğunuzdan şüpheleniyorum.
+Ne istiyorsunuz?
+
+#(SUBSEQUENT_ANGRY_HELLO_SPACE)	spathi-037.ogg
+Ah, Bay Kötü geri dönmüş. Acaba bugün ne istiyor? Barış, Mutluluk, herkes için Neşe mi?
+Hayır, korkarım ölüm ve katıksız yıkım onun geleneksel menüsü.
+Haklı mıyım?
+
+#(INIT_NEUTRAL_HELLO_SPACE)	spathi-038.ogg
+Şaşkınlık ve Dehşet!
+Karşımda eski düşmanımızın pürüzsüz ve düşmanca yüzü var: İnsafsızlar
+yok... İri-bezliler, yok, hatırladım, İsnanlar!
+
+#(SUBSEQUENT_NEUTRAL_HELLO_SPACE)	spathi-039.ogg
+Merhaba İsnan, bugün beni neyle tehdit etmek istersiniz?
+
+#(INIT_FRIENDLY_HELLO_SPACE)	spathi-040.ogg
+Merhaba dost İsnan! Sizi yeniden görmek ne güzel. Bugün kimseyi öldürdünüz mü?
+
+#(SUBSEQUENT_FRIENDLY_HELLO_SPACE)	spathi-041.ogg
+...Hayır! Hayır! Silah Subayı, ateş etme! Yine o İsnan gelmiş, seni aptal!
+Ne! Görüş ekranı mı? Ne diyorsun... ha.
+Merhaba Dost İsnan! Nasılsınız? Biz harikayız, keyfimiz tıkırında.
+Hiçbir sorun yok! Gayet iyiyiz. Hiçbir sorun yok!
+
+#(INIT_ALLIED_HELLO_SPACE)	spathi-042.ogg
+Merhaba Kaptan Müttefik İsnan! Tam şu anda bu noktada bulunuyoruz
+tıpkı sizin gibi -- ne harika.
+
+#(SUBSEQUENT_ALLIED_HELLO_SPACE)	spathi-043.ogg
+Ah, İsnan! Tam da merak ediyordum... Tuffa-Yuf hala hayatta mı?
+Kendisini gördünüz mü, durumu iyi mi?
+Bir süre önce Dünya Yıldız Üssü'nüze gönderilmişti
+karşılıklı yardımlaşma paktımız gereği bir Eluder gemisine kaptanlık etmek üzere.
+İçiniz rahat olsun, seçkin kuvvetlerinize mükemmel bir katkı sağlayacaktır.
+O haftalar süren yoğun eğitimler her zaman en üst düzeyde bir subay yetiştirir.
+Onu görürseniz, lütfen kendisine iletin;
+borcunu hala geçerli sayıyorum ve derhal ödenmesini bekliyorum.
+Teşekkür ederim.
+
+#(give_info_space)
+Spathi - aramız pek iyi olmasa da bana biraz bilgi verebilir misiniz?
+
+#(HERES_SOME_INFO)	spathi-044.ogg
+Memnuniyetle, işte geliyor - şimdi dikkatle dinleyin çünkü bir kez söyleyeceğim.
+Sürekli pusu kurup katlettiğiniz kişilerden iyilik istemeyin.
+
+#(we_sorry_space)
+Bak şimdi. Hatalar yaptık, kabul ediyorum! Ama dost olalım, olmaz mı?
+
+#(APOLOGIZE_AT_HOMEWORLD)	spathi-045.ogg
+Samimi ve içten sözleriniz ruhumu ısıttı.
+Karar verilmiştir -- sonsuza dek dost kalacağız.
+Ancak yakında görevimin başına dönmeliyim ve ne yazık ki bir daha hiç görüşemeyebiliriz.
+Sizi sonsuza dek hatırlayacağım, Kaptan.
+Ve yeni dostunuz olarak size şunu fısıldayabilirim ki, eğer Spathi halkına daha genel bir af dileğinde bulunmaya karar verirseniz
+örneğin geçmişteki zorbalıklarınız için
+Spathiwa'daki Yüksek Yönetim Konseyi'ne başvurmanız çok yerinde olur.
+Hoşça kalın... dostum.
+
+#(we_fight_again_space)
+Bu savaş işi çok eğlenceliymiş! Hadi biraz daha yapalım!
+
+#(OK_FIGHT_AGAIN_SPACE)	spathi-046.ogg
+Öğhk! Siz sapkın ve hastalıklısınız! Ölmeyi hak ediyorsunuz.
+
+#(bye_angry_space)
+Kızıp gitme, Spathi. Sadece git.
+
+#(GOODBYE_ANGRY_SPACE)	spathi-047.ogg
+Size yeni bir plan önermek istiyorum, İsnan:
+uzayın bu bölgesinden ayrılın ve bir daha asla geri dönmeyin.
+
+#(look_weird)
+Vay canına! Çok acayip görünüyorsun -- o kadar kıskaç ve vıcık vıcık göz küresi. Iyy!
+
+#(YOU_LOOK_WEIRD)	spathi-048.ogg
+Güzellik bakanın gözündedir.
+
+#(no_look_really_weird)
+Hayır, değildir. Sen düpedüz, su katılmamış çirkinsin.
+
+#(NO_YOU_LOOK_REALLY_WEIRD)	spathi-049.ogg
+Öyle mi? ÖYLE Mİ!?
+Şey...
+Siz de öylesiniz.
+
+#(come_in_peace)
+Kozmos'ta barışçıl bir görevle dolaşıyoruz.
+
+#(AGAINST_NATURE)	spathi-050.ogg
+Son cümlenizin iki yönü, bildiğim doğa kanunlarına tamamen aykırı.
+Birincisi
+Sizin deyiminizle `Barış', bir yanılsamadan ibarettir.
+Eğer `Barış' içindeyseniz, sizi öldürmeye çalışan şeyi henüz görmemişsiniz demektir.
+İkincisi
+Kozmos'taki barışçıl görevler, nadiren küçük bir uyduda delik açacak kadar büyük silahlar gerektirir.
+
+#(prepare_to_die)
+Bugün ölmeye hazır mısın, Spathi?
+
+#(ALWAYS_PREPARED)	spathi-051.ogg
+Biz Spathi'ler ölmeye her zaman hazırızdır, tam olarak ne yapacağımızı biliriz.
+Şöyle bir şey olur
+AYİİİİ! Hayır! Lütfen merhamet edin! Kıskacımı değil! Lütfen, hayır! Yalvarırım! Bu Acı! HAYIR!
+
+#(since_friendly_give_stuff)
+Artık dost olduğumuza göre, bize bir şeyler vermeniz adettendir.
+
+#(GIVE_ADVICE)	spathi-052.ogg
+Elbette, belki de biraz öğütle başlayabiliriz.
+Bizi aptal sanmayın.
+
+#(whats_up_space_1)
+Dost Spathi, ne gibi önemli bilgiler aktarabilirsiniz?
+
+#(GENERAL_INFO_SPACE_1)	spathi-053.ogg
+Sanırım bildiğim tek önemli olay, o aşağılık ve aptal Umgah'larla ilgili;
+şakalarına düzenli olarak katlanmak zorunda kalıyoruz.
+En azından sinir bozucu esprilerinin bir kaynağını ortadan kaldırdık -- olağandışı güçte bir HiperDalga Vericisi'ni;
+bunu pek çok kez şu korkunç karakterlerin kılığına girmek için kullanmışlardı:
+Büyük Usta Gezegen Yiyiciler,
+Tarifsiz Vug Jud
+ve Ölüm Ustası 18.
+Söylemeye gerek yok, bu şaklabanlıklarının hiçbirine kanmadık.
+Hatta Umgah'ların o kıymetli Vericisi'ni ellerinden almayı başardık,
+böylece o hastalıklı şaka girişimlerine son verdik.
+
+#(bye_friendly_space)
+Hoşça kalın Spathi, umarım hep iyi kalırsınız.
+
+#(GOODBYE_FRIENDLY_SPACE)	spathi-054.ogg
+Hoşça kalın İsnan, umarım canavarlara yem olmazsınız.
+
+#(looking_for_a_few_good_squids)
+Açık konuşayım. Müttefik arıyoruz.
+
+#(URQUAN_SLAVES)	spathi-055.ogg
+Unutmadıysanız hatırlatayım, biz Ur-Quan'lara köle olarak bağlıyız.
+Önerdiğiniz bu planın cezası ise `Ölüm' olarak tanımlanabilir.
+
+#(why_slaves)
+Güzel bir noktaya değindiniz. Madem bu kadar korkaksınız, neden Ur-Quan'lar için savaşıyorsunuz?
+
+#(UMGAH_TRICK)	spathi-056.ogg
+Bu acıklı bir hikaye, o yüzden gözyaşlarınızı tutmaya hiç çalışmayın.
+Ur-Quan'lar, Ilwrath'ları yerle bir ettikten sonra Donanmalarının gücünü biz Spathi'lere çevirdiler.
+Sonrasında olanları en iyi `hızla boyunduruk altına alınma' terimi tanımlar.
+Ur-Quan'lar Spathiwa'ya vardığında büyük bir tören düzenlendi.
+Törenin bir parçası olarak gezegenimizin yüzeyinin bir kısmını radyoaktif toza çevirdiler;
+bu kısımdan pek hoşlanmadık.
+Ama en kötüsü henüz gelmemişti.
+Liderlerimiz, Ur-Quan Lordu 1'in Dreadnought'unun komuta odasına çağrıldı;
+orada kendilerine yeni kölelere tanınan seçenekleri açıklayan uzun ve karmaşık bir belge okundu.
+Liderlerimiz `sonsuza dek hapsedilme' ve `aşılmaz kalkan' ifadelerini duyunca
+korkarım aşırı heyecanlandılar ve ölümcül bir hata yaptılar.
+Karar, Ur-Quan'lara biri siyah diğeri beyaz iki çubuktan biriyle iletilecekti.
+Liderimiz, `Nadas Köleliği' anlamına gelen beyaz çubuğu Ur-Quan hizmetkarlarından birine verdi,
+ama hizmetkar nasılsa çubukları değiştirip Ur-Quan Lordu'na siyah çubuğu verdi;
+yani savaşan köleler olma arzumuzu gösteren çubuğu!
+Değişikliği öğrendiğimizde artık çok geçti -- Ur-Quan'lar statü değişikliğine izin vermedi.
+O en trajik günden sonra bir Ur-Quan yıldız-haydutu rolünü üstlenmek zorunda kaldık.
+Çatışmadan kaçınmaya çalıştık ama Ur-Quan'lar bize her biri bir öncekinden daha sert üç uyarı verdi.
+Dördüncü bir uyarı olmayacağını, doğrudan yok edileceğimizi öğrenince
+yeni rolümüze daha bir şevkle sarıldık.
+Ha, belki de zaten tahmin etmişsinizdir -- çubukları değiştiren o Ur-Quan hizmetkarı
+bir Umgah'tı.
+
+#(tell_us_about_you)
+Türünüz hakkında bize neler anlatabilirsiniz?
+
+#(ABOUT_US)	spathi-057.ogg
+Kendimizi en iyi `Meta-Yumuşakçalar' olarak tanımlayabiliriz;
+hem midyenin hem de dünyanıza özgü olmayan Dravatz'ın en iyi özelliklerine sahibiz.
+Zeki ve akıllıyızdır, gerçi kimse bize kurnaz demez.
+Her gün uyandığımızda geleneksel Spathi duasını ederiz:
+`Tanrım... Lütfen bugün ölmeme izin verme! Yarın çok daha iyi olur!'
+
+#(what_you_really_want)
+Peki `Yaşam' denen bu büyük gizemden gerçekte ne istiyorsunuz?
+
+#(WANT_THIS)	spathi-058.ogg
+Hiç acı çekmeden sonsuza dek yaşamak, uçsuz bucaksız kişisel mülklere ve bir bölük körpe güzele sahip olmak istiyorum.
+Eğer bunu vermek elinizden geliyorsa, yalvarırım verin.
+
+#(how_about_alliance)
+Bu koşullar altında, derhal Dünya ile ittifak kurmanızın en iyisi olacağını düşünüyorum.
+
+#(SURE)	spathi-059.ogg
+Tabii, olmuş bilin. Acı sona kadar müttefikiz.
+YERSEN!
+
+#(part_in_peace)
+Geldiğimiz gibi, barış içinde ayrılıyoruz.
+
+#(KEEP_IT_SECRET)	spathi-060.ogg
+Bakın, bunu ikimizin arasında bir sır olarak tutabilir miyiz?
+Gerçekten biraz utanç verici de.
+
+#(heard_youre_cowards)
+Korkak bir ırk olduğunuzu duyduk. Bu doğru mu?
+
+#(DARN_TOOTIN)	spathi-061.ogg
+Evet, kesinlikle, hem de kayıtsız şartsız.
+Bu sistem bizi binlerce yıl hayatta tuttu, şimdi değiştirmek için hiçbir sebep görmüyoruz.
+
+#(wanna_fight)
+Dövüşmek ister misiniz?
+
+#(YES_WE_DO)	spathi-062.ogg
+Şey... Evet, isteriz.
+
+#(so_lets_fight)
+Öyleyse dövüşelim.
+
+#(OK_LETS_FIGHT)	spathi-063.ogg
+Tamam, dövüşelim. Hadi bakalım. Dövüşmek için can atıyoruz.
+
+#(so_lets_fight_already)
+E hadi dövüşelim artık!
+
+#(DONT_REALLY_WANT_TO_FIGHT)	spathi-064.ogg
+Ay! Şey... fikrimizi değiştirdik. İstemiyoruz. Özür dileriz.
+(Pwappy, seni aptal! Sana bunun işe yaramayacağını söylemiştim!)
+
+#(attack_you_now)
+Kötücül kalamar -- Ölmeye Hazır Ol!
+
+#(YIPES)	spathi-065.ogg
+İnanamıyorum buna!
+Bu İsnan uzaylısı nedensiz yere düşmanca davranmakla kalmıyor, biyolojik benzerlerini bile bilmiyor!
+Biz Dünya midyelerine çok daha yakınız ve
+ne dedin, Silah Subayı? Gemisi kalkanları açık ve silahları ateşlemeye hazır yaklaşıyor...
+Eyvah!
+
+#(whats_up_space_2)
+Selam millet, ne var ne yok?
+
+#(GENERAL_INFO_SPACE_2)	spathi-066.ogg
+Korkarım pek bir şey yok. Sadece yıldızları izliyorduk.
+Gerçi, aslında bir şey oldu;
+geçen ayın 17'sinde, <% comm.swapIfSeeded("tam ", "hemen ") %><% comm.getConstellation("Circini ve Chandrasekhar", "arilou") %><% comm.swapIfSeeded(" yıldız kümelerinin arasında", " yıldız sisteminin yanında") %> yeni bir yıldızın belirdiğini gördük.
+İzledik de izledik -- üç gün boyunca sadece onu izledik;
+Sonra gitti, öylece yok olup gitti.
+Umarım geri gelir.
+
+#(give_us_info_from_space)
+Müttefikler, bize bilgeliğinizin lütfunu bahşedin.
+
+#(GET_INFO_FROM_SPATHIWA)	spathi-067.ogg
+Böyle derin uzayda mahsur kalmışken ilginç pek bir şey öğrenemiyoruz.
+Spathiwa'daki daha ilginç ahaliye danışmanızı öneririm.
+
+#(give_us_resources_space)
+Lütfen müttefik olarak maden zenginliğinizi bizimle paylaşın.
+
+#(GET_RESOURCES_FROM_SPATHIWA)	spathi-068.ogg
+Nasıl isterseniz. Atık geri dönüşüm ünitemiz emrinizdedir.
+Orada bolca metan, kükürtlü gaz ve bazı ilginç organik bileşikler bulacaksınız.
+Çekinmeyin, istediğiniz kadar alın.
+
+#(what_do_for_fun)
+Burada derin uzayda eğlenmek için neler yapıyorsunuz?
+
+#(DO_THIS_FOR_FUN)	spathi-069.ogg
+Eskiden çok sıkılırdık ama sonra şu havalı eğlence ürününü aldık.
+Düşman dolu uzayda bin parseklik büyük bir macerayı canlandırıyordu;
+ilginç uzaylılarla tanışıp yitip gitmiş üstün bir ırkın sırlarını çözüyorduk
+ve sonunda, dünyamızı yıkımdan kurtarmak için o korkunç...
+boş verin, pek ilgilenmediğinizi görebiliyorum.
+
+#(bye_ally_space)
+Hoşça kal, Dost Spathi. Umarım yolculuğun güvenli geçer.
+
+#(GOODBYE_ALLY_SPACE)	spathi-070.ogg
+Size de öyle.
+
+#(OK_WE_FIGHT_AT_PLUTO)	spathi-071.ogg
+Özsularım vücudumda alışılmadık bir hiddetle zonkluyor!
+Kibriniz beni şiddetli bir öfke nöbetine soktu
+ve size karşı önleyici-savunma harekatına girişmek zorunda kalıyorum.
+Artık benim önemli sırlarımı asla öğrenemeyeceksiniz
+ana gezegenimin yörüngesinde döndüğü <% comm.getColor("Turuncu", "spathi") %> Dev yıldızının yeri gibi
+eyvah -- kahretsin! -- bunu ağzımdan kaçırttınız!
+Kaptan, saldırımdan bir şekilde sağ kurtulursanız tek bir içten dileğim var:
+o da yakında çirkin, düz dişli bir otçul tarafından yavaş yavaş yenmeniz!
+
+#(join_us_nomad)
+Bizimle olsan kendini çok daha güvende hissederdin, eminim. Hadi, filomuza katıl!
+

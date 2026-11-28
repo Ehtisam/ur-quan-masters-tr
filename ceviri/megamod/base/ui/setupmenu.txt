@@ -1,0 +1,2175 @@
+#(TITLE)
+Ur-Quan Masters MegaMod Ayarları
+
+#(SUBTITLES)
+
+Grafik Ayarları
+Ses Ayarları
+PC/3DO Ayarları
+Hile Ayarları
+Kontrol Ayarları
+Gelişmiş Ayarlar
+Uçuş Kontrolleri
+Müzik Ayarları
+Görsel Ayarlar
+Kolaylık Ayarları
+Cihaz Ayarları
+Yükseltme Ayarları
+ 
+Eksen Ölü Bölgeleri
+
+#(CHOICES)
+Grafik
+İşleyici
+Ölçekleme
+Çizgi Efekti
+Menü Tarzı
+Yazı Tipi
+Tarama Bilgisi
+Kaydırma Tarzı
+Altyazılar
+3DO Remiksleri
+Görüntü Modu
+Ara Sahne
+FPS Göster
+Savaş Kamerası
+Konumsal Ses
+Ses Sürücüsü
+Ses Kalitesi
+Köle Kalkanları
+1. Oyuncu
+2. Oyuncu
+Kontrol Seti
+Precursors Remiksleri
+Konuşma
+En Boy Oranı
+Kohr-Dur
+Tanrı Modu
+Zaman Akışı
+Işınlanma
+Gemileri Aç
+Önde Başla
+Simgeleri Algıla
+Sınırsız KB
+Girişi Atla
+Menzil Göstergeleri
+Menü Müziği
+Bulutsular
+Dönen Gezegenler
+Dokulu Gezegenler
+Tarih Biçimi
+Sınırsız Yakıt
+Kısmi Toplama
+Oyun İçi Yardım
+Çözünürlük
+Sınırsız Kredi
+Tehlike Rengi
+Özel Çerçeve
+Uzaylı Ortam Müziği
+Volasaurus Remiksleri
+Tam Yakıt Değeri
+Yönlü Oyun Kolu P1
+Savaş Kamerası
+Ambar Boyutu
+Ekran Geçişleri
+Zorluk
+Ek Hikayeler
+Göçebe Modu
+Oyun Sonu Sahneleri
+NPC Gemi Yönü
+Farklı Orz Yazısı
+Tuş Simgeleri
+Akıllı Otopilot
+Küre Tarama Katmanı
+Gezegen Tarzı
+Yıldız Fonu
+Tarama Tarzı
+Kesintisiz Osiloskop
+Osiloskop Tarzı
+HD Animasyon
+İniş Görünümü
+Harita Dokuları
+Amiral Gemisi Motoru
+Karşılaşmasız Hiperuzay
+Arındırmayı Ertele
+Engelsiz Melee
+Gidilen Yıldızlar
+Ölçeksiz (HD)
+Küre Tarzı
+Katliam Modu
+Gelişmiş Otopilot
+Süper Melee Gemi Bilgisi
+Müzik Devamı
+Arayüz Tarzı
+Harita Tohumu
+Küre Renkleri
+Kargo Saçılması
+Araç Yükseltmeleri
+Filo Puan Sistemi
+Geçit Oluşturucu
+Konuşan Hayvan
+Utwig Bombası
+Güneş Cihazı
+Pembe Küre
+Su Sarmalı
+Şeffaf İğ
+Ultron (Kırık)
+Ultron (Yarı Kırık)
+Ultron (Yarı Sağlam)
+Ultron (Sağlam)
+Shofixti Kızları
+Umgah HiperDalga Vericisi
+Burvix HiperDalga Vericisi
+Taalo Kalkanı
+Yumurta Kesesi 1
+Yumurta Kesesi 2
+Yumurta Kesesi 3
+Syreen Mekiği
+VUX Canavarı
+Slylandro İmha Kodu
+Büküm Kapsülü
+Wimbli'nin Mızrağı
+Parlayan Çubuk
+Ay Üssü
+Araç Hızı
+Araç Kargosu
+Araç Seri Atışı
+Araç Biyo Kalkanı
+Araç Deprem Kalkanı
+Araç Yıldırım Kalkanı
+Araç Isı Kalkanı
+Nokta Savunma Modülü
+Füzyon Blaster Modülü
+Verimli Yakıt Modülü
+Takip Modülü
+Hellbore Topu Modülü
+Shiva Fırını Modülü
+Gemi Tohumu
+Gemi Depolama
+Tersane Kaptan Adları
+DOS Yan Menü
+Hiperuzay Rengi
+Yönlü Oyun Kolu P2
+
+#(CAT_0_OPTS)
+Orijinal
+HD
+
+#(CAT_0_OPT_0_DESC)
+Düşük çözünürlük: 320x240.
+SDL Çerçeve Tamponu veya OpenGL ile.
+&!Değişince UQM yeniden yüklenir.
+
+#(CAT_0_OPT_1_DESC)
+Yüksek çözünürlük: 1280x960.
+`Hires' paketi kurulu olmalı.
+&!Değişince UQM yeniden yüklenir.
+
+#(CAT_1_OPTS)
+SDL Framebuffer
+OpenGL
+
+#(CAT_1_OPT_0_DESC)
+Mümkünse SDL Çerçeve Tamponu modunu,
+aksi halde OpenGL kullanır.  Çerçeve Tamponu
+modu 320x240 ve 640x480 için kullanılabilir.
+
+#(CAT_1_OPT_1_DESC)
+Her zaman OpenGL kullan.
+OpenGL her çözünürlüğü üretebilir ve
+genellikle donanımla hızlandırılır.
+
+#(CAT_2_OPTS)
+Yok
+Bilinear
+Biadapt
+Biadv
+Triscan
+HQ
+
+#(CAT_2_OPT_0_DESC)
+Ölçekleme yok.
+Orijinal 320x240 ekranı taklit eder.
+En hızlı ama görsel olarak en zayıf seçenek.
+
+#(CAT_2_OPT_1_DESC)
+Bilinear ortalama ölçekleme.
+Basit ve hızlı bir harmanlama tekniği.
+OpenGL modunda donanımla hızlandırılır.
+
+#(CAT_2_OPT_2_DESC)
+Uyarlanabilir bilinear ölçekleme.
+Daha yavaş, daha az bulanık harmanlama tekniği.
+
+#(CAT_2_OPT_3_DESC)
+Gelişmiş bilinear ölçekleme.
+Daha pürüzsüz eğriler üreten özel ağırlıklı harmanlama.
+En ağır işlem yüküne sahip ölçekleyici.
+
+#(CAT_2_OPT_4_DESC)
+Ara değerlemeli bir ölçekleyici.
+Daha yüksek çözünürlükte keskin kenarlar üretir.
+Scale2x algoritmasına dayanır.
+
+#(CAT_2_OPT_5_DESC)
+Yüksek kaliteli, çok ağır işlem yüküne sahip ölçekleyici.
+Daha yüksek çözünürlükte keskin kenarlar üretir.
+HQ2X algoritmasına dayanır.
+
+#(CAT_3_OPTS)
+Kapalı
+Açık
+
+#(CAT_3_OPT_0_DESC)
+Taramalı ekran görüntüsünü taklit etme.
+
+#(CAT_3_OPT_1_DESC)
+Taramalı ekran görüntüsünü taklit et.
+
+#(CAT_4_OPTS)
+Metin
+Piktografik
+
+#(CAT_4_OPT_0_DESC)
+Oyun içi menüler Orijinal PC sürümüne benzer.
+
+#(CAT_4_OPT_1_DESC)
+Oyun içi menüler 3DO sürümüne benzer.
+
+#(CAT_5_OPTS)
+Gradyanlı
+Düz
+
+#(CAT_5_OPT_0_DESC)
+Bazı menü metinleri ve diyaloglar orijinal PC
+sürümündeki gibi renk geçişleri kullanır.
+Daha hoş görünür.
+
+#(CAT_5_OPT_1_DESC)
+Tüm metin ve menüler 3DO sürümündeki gibi `düz' bir renk
+şeması ve daha büyük 3DO yazı tipi kullanır.
+Okunması daha kolaydır.
+
+#(CAT_6_OPTS)
+Metin
+Piktogram
+P6014 Metin
+P6014 Piktogram
+
+#(CAT_6_OPT_0_DESC)
+Gezegen tarama bilgilerini orijinal PC
+sürümündeki gibi metin olarak gösterir.
+
+#(CAT_6_OPT_1_DESC)
+Gezegen tarama bilgilerini piktogramla gösterir,
+3DO sürümündeki gibi.
+
+#(CAT_6_OPT_2_DESC)
+Tarama bilgilerini metin olarak gösterir,
+PC sürümündeki gibi, ama Project 6014 renklerini kullanır.
+Okunması daha kolaydır.
+
+#(CAT_6_OPT_3_DESC)
+Tarama bilgilerini piktogramlarla gösterir,
+3DO sürümündeki gibi, ama Project 6014 renklerini kullanır.
+Okunması daha kolaydır.
+
+#(CAT_7_OPTS)
+Sayfalı
+Akıcı
+
+#(CAT_7_OPT_0_DESC)
+Oyun içi konuşmaları ileri veya geri sararken
+altyazıları birer ekran ilerletir.
+Orijinal PC sürümünü taklit eder.
+
+#(CAT_7_OPT_1_DESC)
+Oyun içi konuşmaları ileri veya geri sararken
+doğrusal bir hızda ilerletir.
+3DO sürümünü taklit eder.
+
+#(CAT_8_OPTS)
+Kapalı
+Açık
+
+#(CAT_8_OPT_0_DESC)
+Uzaylı konuşmalarına altyazı ekleme.
+
+#(CAT_8_OPT_1_DESC)
+Uzaylı konuşmaları için altyazıları göster.
+
+#(CAT_9_OPTS)
+Kapalı
+Açık
+
+#(CAT_9_OPT_0_DESC)
+Orijinal PC sürümündeki müzikleri kullanır.
+Eklenti paketleri yine de değiştirebilir.
+&!Değişince UQM yeniden yüklenir.
+
+#(CAT_9_OPT_1_DESC)
+PC müzikleri yerine 3DO müzikleri çalar.
+Eklenti paketleri bunu da değiştirebilir.
+&!Değişince UQM yeniden yüklenir.
+
+#(CAT_10_OPTS)
+Pencere
+Özel Tam Ekran
+Çerçevesiz Tam Ekran
+
+#(CAT_10_OPT_0_DESC)
+Her şeyi bir pencerede göster.
+(pencere modu kullanılabiliyorsa)
+
+#(CAT_10_OPT_1_DESC)
+Oyun tüm ekranı kaplar.
+Ekran çözünürlüğünü oyun çözünürlüğüne uydurur
+(kullanılabiliyorsa)
+
+#(CAT_10_OPT_2_DESC)
+Oyun tüm ekranı kaplar.
+Oyun çözünürlüğünü ekran çözünürlüğüne uydurur
+&!SDL1 sürümlerinde kullanılamaz
+
+#(CAT_11_OPTS)
+Slayt
+Video
+
+#(CAT_11_OPT_0_DESC)
+İkisi de mevcutsa videolar yerine slaytları tercih et.
+PC girişini zorunlu kılar.
+
+#(CAT_11_OPT_1_DESC)
+Slaytlar yerine videoları tercih et.
+Mevcutsa 3DO içeriğini kullanır.
+
+#(CAT_12_OPTS)
+Hayır
+Evet
+
+#(CAT_12_OPT_0_DESC)
+Konsol penceresinde FPS değerini gösterme.
+
+#(CAT_12_OPT_1_DESC)
+Konsol penceresinde FPS değerini göster.
+
+#(CAT_13_OPTS)
+Kademeli
+Akıcı
+
+#(CAT_13_OPT_0_DESC)
+Çatışmada üç yakınlaştırma seviyesi arasında geçiş yapar.
+PC çatışmasına benzer.
+
+#(CAT_13_OPT_1_DESC)
+Çatışma görünümünü kesintisiz ölçeklendirir.
+3DO çatışmasına benzer.
+
+#(CAT_14_OPTS)
+Kapalı
+Açık
+
+#(CAT_14_OPT_0_DESC)
+Ses efektleri merkez kanaldan verilir.
+&!Değişince UQM yeniden yüklenir.
+
+#(CAT_14_OPT_1_DESC)
+Mümkünse konumsal ses kullanır.
+Şu an yalnızca OpenAL'de desteklenir.
+&!Değişince UQM yeniden yüklenir.
+
+#(CAT_15_OPTS)
+Yok
+MixSDL
+OpenAL
+
+#(CAT_15_OPT_0_DESC)
+Sessiz oyna.
+&!Değişince UQM yeniden yüklenir.
+
+#(CAT_15_OPT_1_DESC)
+Varsayılan ses mikserini kullan.
+&!Değişince UQM yeniden yüklenir.
+
+#(CAT_15_OPT_2_DESC)
+Creative Labs OpenAL sürücüsünü kullan.
+&!Değişince UQM yeniden yüklenir.
+
+#(CAT_16_OPTS)
+Düşük
+Orta
+Yüksek
+
+#(CAT_16_OPT_0_DESC)
+Düşük ses kalitesi.
+&!Değişince UQM yeniden yüklenir.
+
+#(CAT_16_OPT_1_DESC)
+Orta ses kalitesi.
+&!Değişince UQM yeniden yüklenir.
+
+#(CAT_16_OPT_2_DESC)
+En yüksek ses kalitesi.
+&!Değişince UQM yeniden yüklenir.
+
+#(CAT_17_OPTS)
+Sabit
+Nabızlı
+
+#(CAT_17_OPT_0_DESC)
+Köle kalkanları sabit bir parıltı yayar.
+PC sürümünü taklit eder.
+&!Yalnızca UQM Küre Tarzını etkiler
+
+#(CAT_17_OPT_1_DESC)
+Köle kalkanları nabız gibi atar.
+3DO sürümünü taklit eder.
+&!Yalnızca UQM Küre Tarzını etkiler
+
+#(CAT_18_OPTS)
+Yer Tutucu
+Yer Tutucu
+
+#(CAT_18_OPT_0_DESC)
+Süper Melee'de 1. Oyuncuyu ve
+Ana Oyunun tamamını kontrol eder.
+
+#(CAT_18_OPT_1_DESC)
+Süper Melee'de 1. Oyuncuyu ve
+Ana Oyunun tamamını kontrol eder.
+
+#(CAT_19_OPTS)
+Elle
+Otomatik
+
+#(CAT_19_OPT_0_DESC)
+Tuş simgelerini elle ayarla
+
+#(CAT_19_OPT_1_DESC)
+Tuş simgelerini otomatik ayarla
+
+#(CAT_20_OPTS)
+1. Oyuncu (Alt)
+2. Oyuncu (Üst)
+
+#(CAT_20_OPT_0_DESC)
+
+
+Düzenlenecek kontrol şablonunu seçin.
+
+#(CAT_20_OPT_1_DESC)
+
+
+Düzenlenecek kontrol şablonunu seçin.
+
+#(CAT_21_OPTS)
+Kapalı
+Açık
+
+#(CAT_21_OPT_0_DESC)
+Precursors Remiks Paketini yükleme.
+
+&!Değişince UQM yeniden yüklenir.
+
+#(CAT_21_OPT_1_DESC)
+PC veya 3DO müzikleri yerine The Precursors
+tarafından bestelenen modern müzikleri çalar.
+&!Değişince UQM yeniden yüklenir.
+
+#(CAT_22_OPTS)
+Kapalı
+Açık
+
+#(CAT_22_OPT_0_DESC)
+3DO Konuşma Paketini yükleme.
+PC sürümüne yakın metni kullanır.
+
+#(CAT_22_OPT_1_DESC)
+3DO seslerini kullan. Farklı olan yerlerde
+metin 3DO sürümüne daha yakındır.
+
+#(CAT_23_OPTS)
+Herhangi
+4:3 Zorla
+
+#(CAT_23_OPT_0_DESC)
+Her en boy oranına izin ver. Oyun, 4:3
+olmayan pencerelerde esneyebilir.
+&!Şu an yalnızca OpenGL modunda anlamlıdır.
+
+#(CAT_23_OPT_1_DESC)
+Pencere 4:3 olmasa bile oyunu 4:3 en boy
+oranıyla görüntüle.
+&!Şu an yalnızca OpenGL modunda anlamlıdır.
+
+#(CAT_24_OPTS)
+Kapalı
+Açık
+
+#(CAT_24_OPT_0_DESC)
+Kohr-Ah'ları kelimenin tam anlamıyla durdurur.
+Açıkken Kohr-Ah etki alanı hiç ilerlemez.
+Süre sınırına ulaşılsa bile.
+
+#(CAT_24_OPT_1_DESC)
+Kohr-Ah'ları kelimenin tam anlamıyla durdurur.
+Açıkken Kohr-Ah etki alanı hiç ilerlemez.
+Süre sınırına ulaşılsa bile.
+
+#(CAT_25_OPTS)
+Kapalı
+Sınırsız Enerji
+Sınırsız Can
+Tam Tanrı Modu
+
+#(CAT_25_OPT_0_DESC)
+Hiçbir tanrı modu uygulanmaz, zarar görebilirsiniz
+
+#(CAT_25_OPT_1_DESC)
+Melee'de oyuncunun kullandığı gemi, Silah ve/veya
+Özel tuşlarına basınca enerjisini yeniler.
+&!(Yalnızca yapay zekaya karşı ve Hikaye modunda çalışır)
+
+#(CAT_25_OPT_2_DESC)
+Oyuncunun kullandığı gemi ve iniş aracı hiç hasar almaz.
+
+&!(Yalnızca yapay zekaya karşı ve Hikaye modunda çalışır)
+
+#(CAT_25_OPT_2_DESC)
+Sınırsız Can ve Sınırsız Enerji birleşimi; Melee'de ve
+dışında tam Tanrı Modu verir.
+&!(Yalnızca yapay zekaya karşı ve Hikaye modunda çalışır)
+
+#(CAT_26_OPTS)
+Normal
+Yavaş
+Hızlı
+
+#(CAT_26_OPT_0_DESC)
+Zaman normal akar.
+
+#(CAT_26_OPT_1_DESC)
+Zaman 6 kat yavaş akar.
+Hiperuzay = 30 saniye
+Sistem içi =  3 dakika
+
+#(CAT_26_OPT_2_DESC)
+Zaman 5 kat hızlı akar.
+Hiperuzay = 1 saniye
+Sistem içi =  6 saniye
+
+#(CAT_27_OPTS)
+Kapalı
+Açık
+
+#(CAT_27_OPT_0_DESC)
+Yıldız haritasında istenen yere anında git.
+Yakıt yine her zamanki gibi harcanır.
+
+#(CAT_27_OPT_1_DESC)
+Yıldız haritasında istenen yere anında git.
+Yakıt yine her zamanki gibi harcanır.
+
+#(CAT_28_OPTS)
+Kapalı
+Açık
+
+#(CAT_28_OPT_0_DESC)
+Hikayede normalde alınamayan tüm gemilerin kilidini açar.
+
+#(CAT_28_OPT_1_DESC)
+Hikayede normalde alınamayan tüm gemilerin kilidini açar.
+
+#(CAT_29_OPTS)
+Kapalı
+Açık
+
+#(CAT_29_OPT_0_DESC)
+Filonuzda Fwiffo, Depo Bölmesi'nde 1 birim radyoaktif
+ve önceden keşfedilmiş Ay Üssü ile başlayın.
+Böylece Yıldız Üssü her zamankinden çabuk açılır.
+
+#(CAT_29_OPT_1_DESC)
+Filonuzda Fwiffo, Depo Bölmesi'nde 1 birim radyoaktif
+ve önceden keşfedilmiş Ay Üssü ile başlayın.
+Böylece Yıldız Üssü her zamankinden çabuk açılır.
+
+#(CAT_30_OPTS)
+Kapalı
+Açık
+
+#(CAT_30_OPT_0_DESC)
+Gösterilecek tuş simgelerini elle seç.
+
+#(CAT_30_OPT_1_DESC)
+Gösterilecek tuş simgelerini otomatik algıla.
+
+&!Bu ayar kayıtlarda korunur.
+
+#(CAT_31_OPTS)
+Kapalı
+Açık
+
+#(CAT_31_OPT_0_DESC)
+Hikaye modunda neredeyse sınırsız KB verir.
+
+Kayıtlı oyunlarda korunmaz.
+
+#(CAT_31_OPT_1_DESC)
+Hikaye modunda neredeyse sınırsız KB verir.
+
+Kayıtlı oyunlarda korunmaz.
+
+#(CAT_32_OPTS)
+Kapalı
+Açık
+
+#(CAT_32_OPT_0_DESC)
+Logoyu, açılış ekranını ve giriş sahnesini atlar.
+
+#(CAT_32_OPT_1_DESC)
+Logoyu, açılış ekranını ve giriş sahnesini atlar.
+
+#(CAT_33_OPTS)
+Ek Gösterge Yok
+Hedefte Kalan Yakıt
+Sol'a Menzil
+Tüm Göstergeler Açık
+
+#(CAT_33_OPT_0_DESC)
+Yalnızca tek, temel yakıt menzili göstergesi.
+
+#(CAT_33_OPT_1_DESC)
+Hedefe vardığınızda kalacak yakıtı gösteren
+ek bir yakıt çemberi çizer.
+(Noktalı açık gri bir çember olarak)
+
+#(CAT_33_OPT_2_DESC)
+Sol'a geri dönebileceğiniz son noktayı gösteren
+ek bir yakıt elipsi çizer.
+(İçi dolu, daha açık gri bir elips olarak)
+
+#(CAT_33_OPT_3_DESC)
+Hem varılacak hedefteki yakıt menzilini hem de
+Sol'a dönüş sınırı elipsini gösterir
+
+#(CAT_34_OPTS)
+Kapalı
+Açık
+
+#(CAT_34_OPT_0_DESC)
+Ana Menü, Ayarlar Menüsü ve Süper Melee menüsünde
+müzik çalar.
+
+#(CAT_34_OPT_1_DESC)
+Ana Menü, Ayarlar Menüsü ve Süper Melee menüsünde
+müzik çalar.
+
+#(CAT_35_OPTS)
+Kapalı
+Açık
+
+#(CAT_35_OPT_0_DESC)
+Açıkken yıldız sistemlerinin arka planında
+bulutsular gösterir.
+
+#(CAT_35_OPT_1_DESC)
+Açıkken yıldız sistemlerinin arka planında
+bulutsular gösterir.
+
+#(CAT_36_OPTS)
+Kapalı
+Açık
+
+#(CAT_36_OPT_0_DESC)
+Açıkken gezegenler ve uydular zamanla
+yörüngelerinde hareket eder.
+
+#(CAT_36_OPT_1_DESC)
+Açıkken gezegenler ve uydular zamanla
+yörüngelerinde hareket eder.
+
+#(CAT_37_OPTS)
+Kapalı
+Açık
+
+#(CAT_37_OPT_0_DESC)
+Açıkken gezegenler tam dokulu gösterilir
+
+#(CAT_37_OPT_1_DESC)
+Yıldız sistemlerinde güzel, dokulu gezegenler göster.
+
+#(CAT_38_OPTS)
+Orijinal (AAA GG.YYYY)
+AA.GG.YYYY
+GG AAA.YYYY
+GG.AA.YYYY
+
+#(CAT_38_OPT_0_DESC)
+Tarihi şöyle gösterir: 
+
+ŞUB 17.2155
+
+#(CAT_38_OPT_1_DESC)
+Tarihi şöyle gösterir: 
+
+02.17.2155
+
+#(CAT_38_OPT_2_DESC)
+Tarihi şöyle gösterir: 
+
+17 ŞUB.2155
+
+#(CAT_38_OPT_3_DESC)
+Tarihi şöyle gösterir: 
+
+17.02.2155
+
+#(CAT_39_OPTS)
+Kapalı
+Açık
+
+#(CAT_39_OPT_0_DESC)
+Hikaye modunda neredeyse sınırsız yakıt verir.
+
+#(CAT_39_OPT_1_DESC)
+Hikaye modunda neredeyse sınırsız yakıt verir.
+
+#(CAT_40_OPTS)
+Kapalı
+Açık
+
+#(CAT_40_OPT_0_DESC)
+İniş aracı ambarında kalan yerden büyük olan 
+mineraller kısmen toplanır.
+Biyolojik veri ambardan büyükse hiç toplanmaz.
+
+#(CAT_40_OPT_1_DESC)
+İniş aracı ambarında kalan yerden büyük olan 
+mineraller kısmen toplanır.
+Biyolojik veri ambardan büyükse hiç toplanmaz.
+
+#(CAT_41_OPTS)
+Kapalı
+Açık
+
+#(CAT_41_OPT_0_DESC)
+Gezegenleri tararken ve gezerken mineral değerlerini,
+yıldız haritasında da harita tuşlarını gösterir.
+
+#(CAT_41_OPT_1_DESC)
+Gezegenleri tararken ve gezerken mineral değerlerini,
+yıldız haritasında da harita tuşlarını gösterir.
+
+#(CAT_42_OPTS)
+Varsayılan
+640x480
+960x720
+1280x960
+1600x1200
+1920x1440
+Özel
+
+#(CAT_42_OPT_0_DESC)
+Orijinal ve HD grafik için varsayılan çözünürlük.
+Orijinal için 320x240 çözünürlük
+HD için 1280x960 çözünürlük
+
+#(CAT_42_OPT_1_DESC)
+Grafiği 640x480 çözünürlüğe ölçekle.
+
+#(CAT_42_OPT_2_DESC)
+Grafiği 960x720 çözünürlüğe ölçekle.
+
+#(CAT_42_OPT_3_DESC)
+Grafiği 1280x960 çözünürlüğe ölçekle.
+HD'nin doğal çözünürlüğü.
+
+#(CAT_42_OPT_4_DESC)
+Grafiği 1600x1200 çözünürlüğe ölçekle.
+
+#(CAT_42_OPT_5_DESC)
+Grafiği 1920x1440 çözünürlüğe ölçekle.
+
+#(CAT_42_OPT_6_DESC)
+Özel çözünürlük kullanılıyor.
+
+#(CAT_43_OPTS)
+Kapalı
+Açık
+
+#(CAT_43_OPT_0_DESC)
+Neredeyse sınırsız Melnorme Kredisi verir.
+
+#(CAT_43_OPT_1_DESC)
+Neredeyse sınırsız Melnorme Kredisi verir.
+
+#(CAT_44_OPTS)
+Kapalı
+Açık
+
+#(CAT_44_OPT_0_DESC)
+Gezegen taramalarında sıcaklık, hava ve tektonik tehlikeleri 
+şiddetine göre renkli metinle gösterir.
+
+#(CAT_44_OPT_1_DESC)
+Gezegen taramalarında sıcaklık, hava ve tektonik tehlikeleri 
+şiddetine göre renkli metinle gösterir.
+
+#(CAT_45_OPTS)
+Kapalı
+Açık
+
+#(CAT_45_OPT_0_DESC)
+Clay'in `SC2 Redo' konsept çizimlerinden esinlenen bir arayüz
+
+#(CAT_45_OPT_1_DESC)
+Clay'in `SC2 Redo' konsept çizimlerinden esinlenen bir arayüz
+
+#(CAT_46_OPTS)
+Kapalı
+Spoiler Yok
+Spoiler
+
+#(CAT_46_OPT_0_DESC)
+Uzaylı bir ırkın etki alanındaki yıldız
+sistemlerinde çalan müzik
+
+#(CAT_46_OPT_1_DESC)
+Uzaylı bir ırkın etki alanındaki yıldız
+sistemlerinde çalan müzik; ama yalnızca
+o ırkı keşfettikten sonra
+
+#(CAT_46_OPT_2_DESC)
+Uzaylı bir ırkın etki alanındaki yıldız
+sistemlerinde çalan müzik; o ırkla hiç
+karşılaşmamış olsanız bile
+
+#(CAT_47_OPTS)
+Kapalı
+Açık
+
+#(CAT_47_OPT_0_DESC)
+Volasaurus'un yaptığı eksiksiz bir remiks seti.
+PC, 3DO veya Precursors müziklerinin yerine geçer
+&!Değişince UQM yeniden yüklenir.
+
+#(CAT_47_OPT_1_DESC)
+Volasaurus'un yaptığı eksiksiz bir remiks seti.
+PC, 3DO veya Precursors müziklerinin yerine geçer
+&!Değişince UQM yeniden yüklenir.
+
+#(CAT_48_OPTS)
+Kapalı
+Açık
+
+#(CAT_48_OPT_0_DESC)
+YAKIT değerinin tamamını ondalıklı gösterir.
+
+#(CAT_48_OPT_1_DESC)
+YAKIT değerinin tamamını ondalıklı gösterir.
+
+#(CAT_49_OPTS)
+Normal Kontrol
+Sol Çubuk Yönlü
+Sağ Çubuk Yönlü
+Sol Çubuk Oto-İtki
+Sağ Çubuk Oto-İtki
+
+#(CAT_49_OPT_0_DESC)
+Normal kontrol
+
+#(CAT_49_OPT_1_DESC)
+Gemiler ve iniş aracı sol analog çubuğun yönüne döner
+
+#(CAT_49_OPT_2_DESC)
+Gemiler ve iniş aracı sağ analog çubuğun yönüne döner
+
+#(CAT_49_OPT_3_DESC)
+Gemiler ve iniş aracı sol analog çubuğun yönüne döner
+Dönüş bitince de kendiliğinden itki verir
+
+#(CAT_49_OPT_4_DESC)
+Gemiler ve iniş aracı sağ analog çubuğun yönüne döner
+Dönüş bitince de kendiliğinden itki verir
+
+#(CAT_50_OPTS)
+Kademeli
+En Yakın
+Bilinear
+Trilinear
+
+#(CAT_50_OPT_0_DESC)
+Savaşta üç yakınlaştırma düzeyi arasında geçer.
+
+PC çatışmasına benzer | Sadece Android
+
+#(CAT_50_OPT_1_DESC)
+Çatışma görünümünü En Yakın ölçekleyiciyle sürekli ölçekler.
+
+3DO çatışmasına benzer | Sadece Android
+
+#(CAT_50_OPT_2_DESC)
+Çatışma görünümünü Bilinear ölçekleyiciyle sürekli ölçekler.
+
+3DO çatışmasına benzer | Sadece Android
+
+#(CAT_50_OPT_3_DESC)
+Çatışma görünümünü Trilinear ölçekleyiciyle sürekli ölçekler.
+
+3DO çatışmasına benzer | Sadece Android
+
+#(CAT_51_OPTS)
+PC Ambarı
+3DO Ambarı
+
+#(CAT_51_OPT_0_DESC)
+İniş aracının toplayabileceği en fazla mineral
+PC sürümündeki gibi: yükseltmeden önce 64 birim
+
+#(CAT_51_OPT_1_DESC)
+İniş aracının toplayabileceği en fazla mineral
+3DO sürümündeki gibi: yükseltmeden önce 50 birim
+
+#(CAT_52_OPTS)
+DOS
+3DO
+
+#(CAT_52_OPT_0_DESC)
+Ekran geçişleri anında olur.
+Kararmalar Çıkarma/Ekleme karışımı kullanır.
+&!SDL1 sürümlerinde kararma hep Alpha karışımıdır
+
+#(CAT_52_OPT_1_DESC)
+Ekranlar birbirine karışarak geçer.
+Kararmalar Alpha karışımı kullanır.
+&!SDL1 sürümlerinde kararma hep Alpha karışımıdır
+
+#(CAT_53_OPTS)
+Orijinal
+Kolay
+Zor
+Başta Seç
+
+#(CAT_53_OPT_0_DESC)
+Orijinal zorluk, ilk tasarlandığı gibi.
+
+#(CAT_53_OPT_1_DESC)
+UQM oyununu kolaylaştıran çeşitli değişiklikler.
+
+#(CAT_53_OPT_2_DESC)
+&!YALNIZCA USTALARA! ACEMİLERE DEĞİL!
+Deneyimli UQM oyuncuları için oyunu çok daha
+zorlaştıran bir sürü değişiklik.
+
+#(CAT_53_OPT_3_DESC)
+Ana Menüden yeni oyuna başlarken istediğiniz
+zorluğu seçin.
+
+#(CAT_54_OPTS)
+Kapalı
+Açık
+
+#(CAT_54_OPT_0_DESC)
+Oyundaki olayları genişleten ek hikayeler.
+0xDEC0DE'nin Extended Mod'una dayanır.
+&!Eklemelerin tam listesi için readme'ye bakın.
+
+#(CAT_54_OPT_1_DESC)
+Oyundaki olayları genişleten ek hikayeler.
+0xDEC0DE'nin Extended Mod'una dayanır.
+&!Eklemelerin tam listesi için readme'ye bakın.
+
+#(CAT_55_OPTS)
+Kapalı
+Kolay
+Normal
+
+#(CAT_55_OPT_0_DESC)
+&!YALNIZCA USTALARA! ACEMİLERE DEĞİL!
+Usta oyuncular için zorunlu `Yıldız Üssü Yok' 
+modu; en uç zorluğu isteyenlere.
+
+#(CAT_55_OPT_1_DESC)
+&!YALNIZCA USTALARA! ACEMİLERE DEĞİL!
+Usta oyuncular için zorunlu `Yıldız Üssü Yok' 
+modu; birkaç kolaylık sunar.
+
+#(CAT_55_OPT_2_DESC)
+&!YALNIZCA USTALARA! ACEMİLERE DEĞİL!
+Usta oyuncular için yalın, acımasız `Yıldız Üssü Yok' 
+modu; hiçbir ek kolaylık yok.
+
+#(CAT_56_OPTS)
+Kapalı
+Açık
+
+#(CAT_56_OPT_0_DESC)
+Çeşitli oyun sonu anları için sinematik slaytlar.
+
+#(CAT_56_OPT_1_DESC)
+Çeşitli oyun sonu anları için sinematik slaytlar.
+
+#(CAT_57_OPTS)
+Kapalı
+Açık
+
+#(CAT_57_OPT_0_DESC)
+NPC gemi simgeleri sistem içi görünümde
+gittikleri yöne bakar.
+Karşılaşabileceğiniz gizemli Sondalar da `takla atar'
+
+#(CAT_57_OPT_1_DESC)
+NPC gemi simgeleri sistem içi görünümde
+gittikleri yöne bakar.
+Karşılaşabileceğiniz gizemli Sondalar da `takla atar'
+
+#(CAT_58_OPTS)
+Kapalı
+Açık
+
+#(CAT_58_OPT_0_DESC)
+Orz konuşmasının *çevrilemez* kısmı 
+için farklı bir yazı tipi kullanır
+
+#(CAT_58_OPT_1_DESC)
+Orz konuşmasının *çevrilemez* kısmı 
+için farklı bir yazı tipi kullanır
+
+#(CAT_59_OPTS)
+Klavye
+Xbox
+PlayStation
+Switch Pro
+
+#(CAT_59_OPT_0_DESC)
+Menü ve arayüzde klavye tuşlarını göster.
+
+#(CAT_59_OPT_1_DESC)
+Menü ve arayüzde Xbox tuşlarını göster.
+
+#(CAT_59_OPT_2_DESC)
+Menü ve arayüzde PlayStation DualSense tuşlarını göster.
+
+#(CAT_59_OPT_3_DESC)
+Menü ve arayüzde Switch Pro tuşlarını göster.
+
+#(CAT_60_OPTS)
+Kapalı
+Açık
+
+#(CAT_60_OPT_0_DESC)
+Akıllı Otopilot, bulunduğunuz yıldız sisteminden en kısa
+çıkış yolunu bulur ve hiperuzaya girdiğinde zaten
+hedef koordinatlara dönük olur.
+
+#(CAT_60_OPT_1_DESC)
+Akıllı Otopilot, bulunduğunuz yıldız sisteminden en kısa
+çıkış yolunu bulur ve hiperuzaya girdiğinde zaten
+hedef koordinatlara dönük olur.
+
+#(CAT_61_OPTS)
+Gölgeli
+Sade
+
+#(CAT_61_OPT_0_DESC)
+Gezegenler, orijinal PC sürümündeki gibi o anki
+taramanın rengiyle gölgelenir.
+
+#(CAT_61_OPT_1_DESC)
+Gezegenler, 3DO sürümündeki gibi o anki
+taramanın rengiyle gölgelenmez.
+
+#(CAT_62_OPTS)
+PC
+3DO
+
+#(CAT_62_OPT_0_DESC)
+Sistem içindeki gezegenler, DOS sürümünün 
+renk ve gölgelendirmesine benzer
+&!(Yalnızca Dokulu Gezegenler kapalıysa geçerli)
+
+#(CAT_62_OPT_1_DESC)
+Sistem içindeki gezegenler, 3DO sürümünün 
+renk ve gölgelendirmesine benzer
+&!(Yalnızca Dokulu Gezegenler kapalıysa geçerli)
+
+#(CAT_63_OPTS)
+PC
+3DO
+UQM
+HD-mod
+
+#(CAT_63_OPT_0_DESC)
+Sistem içinde oluşturulan yıldızlı arka plan
+DOS tarzı dizilime benzer
+
+#(CAT_63_OPT_1_DESC)
+Sistem içinde oluşturulan yıldızlı arka plan
+3DO tarzı dizilime benzer
+
+#(CAT_63_OPT_2_DESC)
+Sistem içinde oluşturulan yıldızlı arka plan
+varsayılan UQM tarzı dizilime benzer
+
+#(CAT_63_OPT_3_DESC)
+Sistem içinde oluşturulan yıldızlı arka plan
+varsayılan HD-mod tarzı dizilime benzer
+
+#(CAT_64_OPTS)
+PC
+3DO
+
+#(CAT_64_OPT_0_DESC)
+Tarama sabittir, nesneler rastgele sırayla belirir;
+PC sürümüne benzer.
+
+#(CAT_64_OPT_1_DESC)
+Tarama, haritada aşağı inerek nesneleri sırayla
+gösterir; 3DO sürümüne benzer.
+
+#(CAT_65_OPTS)
+Kapalı
+Açık
+
+#(CAT_65_OPT_0_DESC)
+Osiloskop ekranı ya o anki uzaylı konuşmasını ya da müziği
+gösterir, Konuşma ayarına bağlı olarak.
+
+#(CAT_65_OPT_1_DESC)
+Uzaylı konuşmayı bitirince osiloskop müziğe geçer.
+Konuşma açıkken.
+
+#(CAT_66_OPTS)
+PC
+3DO
+
+#(CAT_66_OPT_0_DESC)
+Osiloskop ekranı PC sürümüne benzer
+
+#(CAT_66_OPT_1_DESC)
+Osiloskop ekranı 3DO sürümüne benzer
+
+#(CAT_67_OPTS)
+Sabit
+Hareketli
+
+#(CAT_67_OPT_0_DESC)
+HD hiperuzay yıldızları, çekim kuyuları, kuaziuzay geçitleri
+ve sistem güneşleri orijinallerine sadakatle benzer
+ama hareketli değildir.
+
+#(CAT_67_OPT_1_DESC)
+HD hiperuzay yıldızları, çekim kuyuları, kuaziuzay geçitleri
+ve sistem güneşleri hareketlidir.
+
+#(CAT_68_OPTS)
+PC
+3DO
+
+#(CAT_68_OPT_0_DESC)
+İniş aracı görüntüsü ekranın sağ alt kısmında, araç
+bilgileri de gezegen haritasının solunda görünür.
+PC sürümünü taklit eder.
+
+#(CAT_68_OPT_1_DESC)
+İniş aracı görüntüsü gezegen haritasının üstünde,
+araç bilgileri de ekranın sağ altında görünür.
+3DO sürümünü taklit eder.
+
+#(CAT_69_OPTS)
+3DO
+UQM
+
+#(CAT_69_OPT_0_DESC)
+Tarama ekranındaki gezegen dokuları, mineral ve enerji yerleri
+3DO sürümüne benzer.
+&!Özel Tohum bu ayarı geçersiz kılar
+
+#(CAT_69_OPT_1_DESC)
+Tarama ekranındaki gezegen dokuları, mineral ve enerji yerleri
+UQM sürümüne benzer.
+&!Özel Tohum bu ayarı geçersiz kılar
+
+#(CAT_70_OPTS)
+Yeşil
+Kırmızı
+
+#(CAT_70_OPT_0_DESC)
+Amiral gemisinin motoru PC sürümündeki gibi yeşil olur.
+
+#(CAT_70_OPT_1_DESC)
+Amiral gemisinin motoru 3DO sürümündeki gibi kırmızı olur.
+
+#(CAT_71_OPTS)
+Kapalı
+Açık
+
+#(CAT_71_OPT_0_DESC)
+Hiperuzayda hiçbir uzaylı ırkla karşılaşmazsınız.
+
+#(CAT_71_OPT_1_DESC)
+Hiperuzayda hiçbir uzaylı ırkla karşılaşmazsınız.
+
+#(CAT_72_OPTS)
+Kapalı
+Açık
+
+#(CAT_72_OPT_0_DESC)
+Kohr-Ah Ölüm Yürüyüşü 2155'ten 100 yıl sonra başlar.
+Ölüm Yürüyüşü başladıktan sonra işe yaramaz.
+O durumda bunun yerine Kohr-Dur'u kullanın.
+
+#(CAT_72_OPT_1_DESC)
+Kohr-Ah Ölüm Yürüyüşü 2155'ten 100 yıl sonra başlar.
+Ölüm Yürüyüşü başladıktan sonra işe yaramaz.
+O durumda bunun yerine Kohr-Dur'u kullanın.
+
+#(CAT_73_OPTS)
+Kapalı
+Açık
+
+#(CAT_73_OPT_0_DESC)
+Süper Melee'de gezegen ve asteroit yok.
+
+&!Yalnızca yerel oyunda.
+
+#(CAT_73_OPT_1_DESC)
+Süper Melee'de gezegen ve asteroit yok.
+
+&!Yalnızca yerel oyunda.
+
+#(CAT_74_OPTS)
+Kapalı
+Açık
+
+#(CAT_74_OPT_0_DESC)
+Gidilen yıldızlar yıldız haritasında soluk
+görünür; imleçle üzerlerine geldiğinizde
+adları parantez içinde gösterilir.
+
+#(CAT_74_OPT_1_DESC)
+Gidilen yıldızlar yıldız haritasında soluk
+görünür; imleçle üzerlerine geldiğinizde
+adları parantez içinde gösterilir.
+
+#(CAT_75_OPTS)
+Kapalı
+Açık
+
+#(CAT_75_OPT_0_DESC)
+Sistem görünümünde yörünge noktaları ve yıldızlar
+orijinalin tam 4 katı ölçekte olur.
+Orijinal görünümü taklit eder, ama HD.
+
+#(CAT_75_OPT_1_DESC)
+Sistem görünümünde yörünge noktaları ve yıldızlar
+ölçeksiz olur, Team 6014'ün 2012'de çıkan
+HD-mod Beta'sına benzer.
+
+#(CAT_76_OPTS)
+PC
+3DO
+UQM
+
+#(CAT_76_OPT_0_DESC)
+Tarama küresi DOS tarzına benzer
+
+#(CAT_76_OPT_1_DESC)
+Tarama küresi 3DO tarzına benzer
+
+#(CAT_76_OPT_2_DESC)
+Tarama küresi UQM tarzına benzer
+
+#(CAT_77_OPTS)
+Kapalı
+Açık
+
+#(CAT_77_OPT_0_DESC)
+Belirli uzaylı ırkların etki alanını, gemilerini savaşta
+yok ederek etkileyebilmenizi sağlar.
+&!UYARI: Kapatılsa bile etkilenen alanlar kayıtlarda kalır
+
+#(CAT_77_OPT_1_DESC)
+Belirli uzaylı ırkların etki alanını, gemilerini savaşta
+yok ederek etkileyebilmenizi sağlar.
+&!UYARI: Kapatılsa bile etkilenen alanlar kayıtlarda kalır
+
+#(CAT_78_OPTS)
+Kapalı
+Açık
+
+#(CAT_78_OPT_0_DESC)
+Gelişmiş Otopilot, hiperuzay ya da kuaziuzayda en ucuz 
+rotayı bulur ve gemiyi bu rotada sizin için yönetir.
+
+#(CAT_78_OPT_1_DESC)
+Gelişmiş Otopilot, hiperuzay ya da kuaziuzayda en ucuz 
+rotayı bulur ve gemiyi bu rotada sizin için yönetir.
+
+#(CAT_79_OPTS)
+Kapalı
+Açık
+
+#(CAT_79_OPT_0_DESC)
+Filonuz için gemi seçerken Süper Melee ana menüsünün altında
+Star Control 1 tarzı kısa gemi açıklamaları göster.
+
+#(CAT_79_OPT_1_DESC)
+Filonuz için gemi seçerken Süper Melee ana menüsünün altında
+Star Control 1 tarzı kısa gemi açıklamaları göster.
+
+#(CAT_80_OPTS)
+Kapalı
+5 Dakika
+Süresiz
+
+#(CAT_80_OPT_0_DESC)
+Müzik Devamı kapalı
+
+#(CAT_80_OPT_1_DESC)
+UQM'de müziği en son kaldığı yerden sürdürür.
+Ama 5 dakikalık bir sayaçla: bu sürede duyulmayan parçalar
+başa döner.
+
+#(CAT_80_OPT_1_DESC)
+UQM'de müziği en son kaldığı yerden sürdürür.
+Ama müziği bir süre sonra başa saran 
+bir sayaç olmadan.
+
+#(CAT_81_OPTS)
+DOS
+3DO
+UQM
+
+#(CAT_81_OPT_0_DESC)
+Arayüz ölçeğini DOS'a sadık bir görünüm ve his için değiştirir.
+16:10 en boy oranına sığar.
+&!Açıkken uyumsuz olan birçok özelliği kapatır
+
+#(CAT_81_OPT_1_DESC)
+Pencerenin her yanına kenar boşluğu ekleyerek son derece
+sadık bir 3DO sunumu sağlar. 4:3 en boy oranına sığar.
+&!Açıkken uyumsuz olan birçok özelliği kapatır
+
+#(CAT_81_OPT_2_DESC)
+Varsayılan UQM sunumu.
+4:3 en boy oranına sığar.
+
+#(CAT_82_OPTS)
+Orijinal
+Gezegen
+MRQ
+StarSeed
+
+#(CAT_82_OPT_0_DESC)
+Görkemli kurucuların yazdığı haliyle orijinal oyun. (Varsayılan)
+
+#(CAT_82_OPT_1_DESC)
+Gezegen kaynaklarını ve yıldız sistemlerini tohuma göre üret.
+
+#(CAT_82_OPT_2_DESC)
+Melnorme tüccarları, Gökkuşağı dünyaları,
+kuaziuzay geçitleri, gezegen kaynakları ve
+yıldız sistemlerinin yerleşimini tohuma göre belirle.
+
+#(CAT_82_OPT_3_DESC)
+Tüm hikaye olaylarının yerini haritada tohuma göre belirle:
+ana gezegenler, filo konumları, diyaloglar ve cihazlar,
+gezegen kaynakları ve kuaziuzay da dahil.
+
+#(CAT_83_OPTS)
+Varsayılan
+Özel
+
+#(CAT_83_OPT_0_DESC)
+Uzaylı etki alanları için varsayılan renkler. (Varsayılan)
+
+#(CAT_83_OPT_1_DESC)
+Uzaylı etki alanları için ayırt edici özel renkler.
+
+#(CAT_84_OPTS)
+Kapalı
+Açık
+
+#(CAT_84_OPT_0_DESC)
+İniş aracı patladığında ambarındaki elementlerin bir
+kısmı gezegen yüzeyine saçılır
+
+#(CAT_84_OPT_1_DESC)
+İniş aracı patladığında ambarındaki elementlerin bir
+kısmı gezegen yüzeyine saçılır
+
+#(CAT_85_OPTS)
+Kapalı
+Açık
+
+#(CAT_85_OPT_0_DESC)
+Gezegen keşfederken iniş aracı yükseltmelerini göster.
+
+#(CAT_85_OPT_1_DESC)
+Gezegen keşfederken iniş aracı yükseltmelerini göster.
+
+#(CAT_86_OPTS)
+Kapalı
+Açık
+
+#(CAT_86_OPT_0_DESC)
+Filonuzdaki gemi sayısını Melee puanlarına göre sınırlar.
+En fazla puan 60'tır (Kolay 90, Zor 30), artı her müttefik
+ırkın gemi değerinin 2 katı ek puan (Kolay 3x, Zor 1x).
+
+#(CAT_86_OPT_1_DESC)
+Filonuzdaki gemi sayısını Melee puanlarına göre sınırlar.
+En fazla puan 60'tır (Kolay 90, Zor 30), artı her müttefik
+ırkın gemi değerinin 2 katı ek puan (Kolay 3x, Zor 1x).
+
+#(CAT_87_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_87_OPT_0_DESC)
+
+#(CAT_87_OPT_1_DESC)
+
+#(CAT_87_OPT_2_DESC)
+
+#(CAT_88_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_88_OPT_0_DESC)
+
+#(CAT_88_OPT_1_DESC)
+
+#(CAT_88_OPT_2_DESC)
+
+#(CAT_89_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_89_OPT_0_DESC)
+
+#(CAT_89_OPT_1_DESC)
+
+#(CAT_89_OPT_2_DESC)
+
+#(CAT_90_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_90_OPT_0_DESC)
+
+#(CAT_90_OPT_1_DESC)
+
+#(CAT_90_OPT_2_DESC)
+
+#(CAT_91_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_91_OPT_0_DESC)
+
+#(CAT_91_OPT_1_DESC)
+
+#(CAT_91_OPT_2_DESC)
+
+#(CAT_92_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_92_OPT_0_DESC)
+
+#(CAT_92_OPT_1_DESC)
+
+#(CAT_92_OPT_2_DESC)
+
+#(CAT_93_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_93_OPT_0_DESC)
+
+#(CAT_93_OPT_1_DESC)
+
+#(CAT_93_OPT_2_DESC)
+
+#(CAT_94_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_94_OPT_0_DESC)
+
+#(CAT_94_OPT_1_DESC)
+
+#(CAT_94_OPT_2_DESC)
+
+#(CAT_95_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_95_OPT_0_DESC)
+
+#(CAT_95_OPT_1_DESC)
+
+#(CAT_95_OPT_2_DESC)
+
+#(CAT_96_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_96_OPT_0_DESC)
+
+#(CAT_96_OPT_1_DESC)
+
+#(CAT_96_OPT_2_DESC)
+
+#(CAT_97_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_97_OPT_0_DESC)
+
+#(CAT_97_OPT_1_DESC)
+
+#(CAT_97_OPT_2_DESC)
+
+#(CAT_98_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_98_OPT_0_DESC)
+
+#(CAT_98_OPT_1_DESC)
+
+#(CAT_98_OPT_2_DESC)
+
+#(CAT_99_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_99_OPT_0_DESC)
+
+#(CAT_99_OPT_1_DESC)
+
+#(CAT_99_OPT_2_DESC)
+
+#(CAT_100_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_100_OPT_0_DESC)
+
+#(CAT_100_OPT_1_DESC)
+
+#(CAT_100_OPT_2_DESC)
+
+#(CAT_101_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_101_OPT_0_DESC)
+
+#(CAT_101_OPT_1_DESC)
+
+#(CAT_101_OPT_2_DESC)
+
+#(CAT_102_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_102_OPT_0_DESC)
+
+#(CAT_102_OPT_1_DESC)
+
+#(CAT_102_OPT_2_DESC)
+
+#(CAT_103_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_103_OPT_0_DESC)
+
+#(CAT_103_OPT_1_DESC)
+
+#(CAT_103_OPT_2_DESC)
+
+#(CAT_104_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_104_OPT_0_DESC)
+
+#(CAT_104_OPT_1_DESC)
+
+#(CAT_104_OPT_2_DESC)
+
+#(CAT_105_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_105_OPT_0_DESC)
+
+#(CAT_105_OPT_1_DESC)
+
+#(CAT_105_OPT_2_DESC)
+
+#(CAT_106_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_106_OPT_0_DESC)
+
+#(CAT_106_OPT_1_DESC)
+
+#(CAT_106_OPT_2_DESC)
+
+#(CAT_107_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_107_OPT_0_DESC)
+
+#(CAT_107_OPT_1_DESC)
+
+#(CAT_107_OPT_2_DESC)
+
+#(CAT_108_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_108_OPT_0_DESC)
+
+#(CAT_108_OPT_1_DESC)
+
+#(CAT_108_OPT_2_DESC)
+
+#(CAT_109_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_109_OPT_0_DESC)
+
+#(CAT_109_OPT_1_DESC)
+
+#(CAT_109_OPT_2_DESC)
+
+#(CAT_110_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_110_OPT_0_DESC)
+
+#(CAT_110_OPT_1_DESC)
+
+#(CAT_110_OPT_2_DESC)
+
+#(CAT_111_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_111_OPT_0_DESC)
+
+#(CAT_111_OPT_1_DESC)
+
+#(CAT_111_OPT_2_DESC)
+
+#(CAT_112_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_112_OPT_0_DESC)
+
+#(CAT_112_OPT_1_DESC)
+
+#(CAT_112_OPT_2_DESC)
+
+#(CAT_113_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_113_OPT_0_DESC)
+
+#(CAT_113_OPT_1_DESC)
+
+#(CAT_113_OPT_2_DESC)
+
+#(CAT_114_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_114_OPT_0_DESC)
+
+#(CAT_114_OPT_1_DESC)
+
+#(CAT_114_OPT_2_DESC)
+
+#(CAT_115_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_115_OPT_0_DESC)
+
+#(CAT_115_OPT_1_DESC)
+
+#(CAT_115_OPT_2_DESC)
+
+#(CAT_116_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_116_OPT_0_DESC)
+
+#(CAT_116_OPT_1_DESC)
+
+#(CAT_116_OPT_2_DESC)
+
+#(CAT_117_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_117_OPT_0_DESC)
+
+#(CAT_117_OPT_1_DESC)
+
+#(CAT_117_OPT_2_DESC)
+
+#(CAT_118_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_118_OPT_0_DESC)
+
+#(CAT_118_OPT_1_DESC)
+
+#(CAT_118_OPT_2_DESC)
+
+#(CAT_119_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_119_OPT_0_DESC)
+
+#(CAT_119_OPT_1_DESC)
+
+#(CAT_119_OPT_2_DESC)
+
+#(CAT_120_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_120_OPT_0_DESC)
+
+#(CAT_120_OPT_1_DESC)
+
+#(CAT_120_OPT_2_DESC)
+
+#(CAT_121_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_121_OPT_0_DESC)
+
+#(CAT_121_OPT_1_DESC)
+
+#(CAT_121_OPT_2_DESC)
+
+#(CAT_122_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_122_OPT_0_DESC)
+
+#(CAT_122_OPT_1_DESC)
+
+#(CAT_122_OPT_2_DESC)
+
+#(CAT_123_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_123_OPT_0_DESC)
+
+#(CAT_123_OPT_1_DESC)
+
+#(CAT_123_OPT_2_DESC)
+
+#(CAT_124_OPTS)
+Dokunma
+Kaldır
+Ekle
+
+#(CAT_124_OPT_0_DESC)
+
+#(CAT_124_OPT_1_DESC)
+
+#(CAT_124_OPT_2_DESC)
+
+#(CAT_125_OPTS)
+Kapalı
+Açık
+
+#(CAT_125_OPT_0_DESC)
+Uzaylılar kendi gemilerini uçurur.
+
+#(CAT_125_OPT_1_DESC)
+Uzaylılara, özel tohuma göre üç gemi sınıfından
+gemiler atanır.
+
+#(CAT_126_OPTS)
+Kapalı
+Açık
+
+#(CAT_126_OPT_0_DESC)
+Gemiler Yıldız Üssü'nde saklanıp sonra geri alınabilir; hediye
+gemiler filoya katılamazsa doğrudan Yıldız Üssü'ne gider.
+
+#(CAT_126_OPT_1_DESC)
+Gemiler Yıldız Üssü'nde saklanıp sonra geri alınabilir; hediye
+gemiler filoya katılamazsa doğrudan Yıldız Üssü'ne gider.
+
+#(CAT_127_OPTS)
+Kapalı
+Açık
+
+#(CAT_127_OPT_0_DESC)
+Açıkken tersanede gemilerin üstünde kaptan adları görünür.
+
+#(CAT_127_OPT_1_DESC)
+Açıkken tersanede gemilerin üstünde kaptan adları görünür.
+
+#(CAT_128_OPTS)
+Kapalı
+Açık
+
+#(CAT_128_OPT_0_DESC)
+Tersane alımlarında SIS ekranı yerine yan menü
+penceresi çıkar; yalnızca DOS platformunda (varsayılan).
+
+#(CAT_128_OPT_1_DESC)
+Tersane alımlarında SIS ekranı yerine DOS tarzı yan
+menü penceresi çıkar; tüm platformlarda.
+
+#(CAT_129_OPTS)
+DOS
+3DO
+
+#(CAT_129_OPT_0_DESC)
+Hiperuzaydaki kırmızının tonunu seçilen sürüme göre değiştir.
+DOS rengi daha açık bir kırmızıdır.
+3DO rengi daha koyu bir kırmızıdır.
+
+#(CAT_129_OPT_1_DESC)
+Hiperuzaydaki kırmızının tonunu seçilen sürüme göre değiştir.
+DOS rengi daha açık bir kırmızıdır.
+3DO rengi daha koyu bir kırmızıdır.
+
+#(CAT_49_OPTS)
+Normal Kontrol
+Sol Çubuk Yönlü
+Sağ Çubuk Yönlü
+Sol Çubuk Oto-İtki
+Sağ Çubuk Oto-İtki
+
+#(CAT_49_OPT_0_DESC)
+Normal kontrol
+
+#(CAT_49_OPT_1_DESC)
+Melee gemileri sol analog çubuğun yönüne döner
+
+#(CAT_49_OPT_2_DESC)
+Melee gemileri sağ analog çubuğun yönüne döner
+
+#(CAT_49_OPT_3_DESC)
+Melee gemileri sol analog çubuğun yönüne döner
+Dönüş bitince de kendiliğinden itki verir
+
+#(CAT_49_OPT_4_DESC)
+Melee gemileri sağ analog çubuğun yönüne döner
+Dönüş bitince de kendiliğinden itki verir
+
+#(SLIDERS)
+Müzik Sesi
+Efekt Sesi
+Konuşma Sesi
+Gama Ayarı
+Bulutsu Parlaklığı
+Sol Çubuk Ölü Bölge P1
+Sağ Çubuk Ölü Bölge P1
+Sol Çubuk Ölü Bölge P2
+Sağ Çubuk Ölü Bölge P2
+
+#(SLIDER_0_DESC)
+Müzik ses düzeyini ayarlar.
+
+#(SLIDER_1_DESC)
+Ses efektleri düzeyini ayarlar.
+
+#(SLIDER_2_DESC)
+Konuşma ses düzeyini ayarlar.
+
+#(SLIDER_3_DESC)
+Gama düzeltmesini ayarlar.
+Tüm donanımlarda çalışmayabilir.
+
+#(SLIDER_4_DESC)
+Bulutsular açıkken bulutsu parlaklığını ayarlar.
+Varsayılan değer: 16
+
+#(SLIDER_5_DESC)
+1. Oyuncu: sol çubuk ölü bölgesini ayarla
+Varsayılan değer: %20
+
+#(SLIDER_5_DESC)
+1. Oyuncu: sağ çubuk ölü bölgesini ayarla
+Varsayılan değer: %20
+
+#(SLIDER_5_DESC)
+2. Oyuncu: sol çubuk ölü bölgesini ayarla
+Varsayılan değer: %20
+
+#(SLIDER_5_DESC)
+2. Oyuncu: sağ çubuk ölü bölgesini ayarla
+Varsayılan değer: %20
+
+#(BUTTONS)
+Ayarlardan Çık
+Ayarlara Dön
+Grafik
+PC / 3DO
+Ses
+Hileler
+Kontroller
+Gelişmiş
+Uçuş Kontrolleri
+Kontrollere Dön
+Müzik
+Görsel
+Kolaylıklar
+Cihazlar
+Yükseltmeler
+Hilelere Dön
+Menü Kontrolleri
+Tuşları Kaydet
+İptal
+Varsayılanlar
+Eksen Ölü Bölgeleri
+
+#(BUTTON_0_DESC)
+
+
+Değişiklikleri kaydet ve ana menüye dön.
+
+#(BUTTON_1_DESC)
+
+
+Ayarlar menüsüne dön.
+
+#(BUTTON_2_DESC)
+UQM için görüntü seçeneklerini yapılandır.
+Grafik sürücüleri, çözünürlük ve ölçekleyiciler.
+
+#(BUTTON_3_DESC)
+UQM'nin davranışını PC ya da 3DO
+davranışına daha çok benzeyecek şekilde ayarla.
+
+#(BUTTON_4_DESC)
+UQM için ses ve işitsel seçenekleri yapılandır.
+
+#(BUTTON_5_DESC)
+Bazı hileler yeni oyuncular için değildir; size uygun olup
+olmadıklarını anlamak için açıklamaları okuyun.
+
+#(BUTTON_6_DESC)
+Klavye ve oyun kolu kontrollerini ayarla.
+
+Şu anda kısmen uygulanmıştır.
+
+#(BUTTON_7_DESC)
+Başka hiçbir yere sığmayan seçenekler.
+Bu seçenekler görünümü, hissi ve oynanışı etkileyebilir
+
+#(BUTTON_8_DESC)
+Tuş kontrol setlerini düzenle.
+
+#(BUTTON_9_DESC)
+
+
+Kontrol seti seçim ekranına dön.
+
+#(BUTTON_10_DESC)
+UQM müzik ayarlarını yapılandır.
+
+#(BUTTON_11_DESC)
+MegaMod'un görünümünü ve hissini yapılandır.
+
+#(BUTTON_12_DESC)
+MegaMod'daki kolaylık eklemelerini yapılandır.
+
+#(BUTTON_13_DESC)
+Yeni veya kayıtlı oyuna cihaz ekle ya da çıkar.
+
+#(BUTTON_14_DESC)
+Yeni veya kayıtlı oyuna yükseltme ekle ya da çıkar.
+
+#(BUTTON_15_DESC)
+
+
+Hile ayarları menüsüne dön.
+
+#(BUTTON_16_DESC)
+Menüde gezinme ve eylem tuş atamalarını düzenle.
+
+#(BUTTON_17_DESC)
+Mevcut menü tuş atamalarını override.cfg'ye kaydet.
+
+#(BUTTON_18_DESC)
+Değişiklikleri at ve son kaydedilen menü atamalarına dön.
+
+#(BUTTON_19_DESC)
+Varsayılan menü tuş atamalarını yükle.
+
+#(BUTTON_20_DESC)
+Eksen ölü bölgelerini düzenle
+
+#(LABELS)
+Tamamlanmamış
+Tuş ayarı başlığı
+Tuş düzenleme başlığı
+Tuş düzenleme penceresi
+Boşluk
+Arayüz
+Melee
+Sistem
+Tarama
+
+#(LABEL_0)
+Yapılandırmanın bu bölümü
+henüz uygulanmamıştır.
+
+Gelecek bir sürümde bekleyin.
+
+#(LABEL_1)
+Tuş kontrollerini görüntülemek veya
+düzenlemek için aşağıdaki seçeneği seçin:
+
+#(LABEL_2)
+Düzenlemek için Enter'a, kaldırmak için Delete'e basın
+
+#(LABEL_3)
+Lütfen bu eyleme atamak istediğiniz
+tuşa, düğmeye veya oyun kolu
+yönüne basın.
+
+#(LABEL_4)
+
+
+#(LABEL_5)
+&_Arayüz Ayarları
+
+#(LABEL_6)
+&_Konuşma Ekranı Ayarları
+
+#(LABEL_7)
+&_Yıldız Sistemi Ayarları
+
+#(LABEL_8)
+&_Yörünge Ekranı Ayarları
+
+
+#(TEXT_ENTRIES)
+Özel Tohum
+Özel Çözünürlük
+
+#(TEXT_ENTRIES_INITIAL)
+16807
+Yer Tutucu
+
+#(TEXT_ENTRY_0_DESC)
+Rastgele gezegen üretiminin tohumunu değiştir.
+Sadece yeni oyunda işler.
+Varsayılan değer: 16807
+
+#(TEXT_ENTRY_1_DESC)
+
+
+Çözünürlüğü özel bir değere ayarla.
+
+#(CONTROL_ENTRIES)
+Yukarı
+Aşağı
+Sol
+Sağ
+Silah
+Özel
+Çıkış
+İtki
+
+#(MENUCONTROL_ENTRIES)
+Duraklat
+Çıkış
+Kapat
+Debug 1
+Tam Ekran
+Yukarı
+Aşağı
+Sol
+Sağ
+Seç
+İptal
+Özel
+Page-Up
+Page-Down
+Home
+End
+Yakınlaş
+Uzaklaş
+Delete
+Backspace
+Vazgeç
+Yıldız Ara
+Tab / İleri
+Hedef Seç
+Görüntü Al
+Hızlı Kayıt
+Hızlı Yükle
+Debug 2
+Debug 3
+Debug 4

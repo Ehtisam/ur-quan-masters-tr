@@ -1,0 +1,615 @@
+#(HELLO_1)	slylandro-000.ogg
+Merhaba ziyaretçi!
+Biz Slylandro'larız. Ben Süzülmekten Hoşnut,
+bir Slylandro Sözcüsü.
+Buradaki varlığın bizi heyecanla dolduruyor!
+Bunca Drahn boyunca çok az ziyaretçimiz oldu.
+Umarız bir süre kalıp bizimle sohbet edersin.
+
+#(HELLO_2)	slylandro-001.ogg
+Çok hızlı geri döndün.
+Son beş Drahn içinde yalnızca bir ziyaretçimiz olmuştu.
+ve şimdi sen tek bir Drahnasa içinde iki kez geldin.
+Ne harika!
+
+#(HELLO_3)	slylandro-002.ogg
+Tekrar hoş geldin insan Gezgin!
+Umarız yolculukların sana bizimle paylaşacağın
+yeni bilgiler kazandırmıştır.
+
+#(HELLO_4)	slylandro-003.ogg
+Tekrar hoş geldin insan Gezgin!
+Umarız yolculukların sana bizimle paylaşacağın
+yeni bilgiler kazandırmıştır.
+
+#(RECALL_PROGRAM_1)	slylandro-004.ogg
+Ah! İnsan Gezgin. Haberlerimiz var.
+Sondalarımızdan biri sonunda eve döndü
+ve onu diğer sondaları bulup imha kodu dizisini
+yayınlayacak şekilde yeniden yapılandırdık.
+Sonda sayısının hızla azalmasını bekliyoruz.
+Hatamızı bize gösterdiğin için çok teşekkür ederiz.
+Başkalarına verdiği rahatsızlıktan dolayı çok üzgünüz.
+
+#(we_are_us0)
+Ben 
+#(we_are_us1)
+, Dünya yıldız gemisi 
+#(we_are_us2)
+ kaptanı. Siz de nesiniz böyle?
+
+#(TERRIBLY_EXCITING)	slylandro-005.ogg
+Ah, bu müthiş heyecan verici!
+Sen de lütfen, ama lütfen aynısını yaparsan
+sana kendimizden bahsetmekten mutluluk duyarız.
+Bak, biz Slylandro'lar galaksiyi öğrenmeye her zaman çok meraklı olduk
+ama fiziksel yapımız gaz devi yuvamızdan ayrılmamıza izin vermiyor.
+Bu nedenle, bu gezegen sisteminin dışındaki olaylardan haberdar olmak için
+tamamen seyrek gelen ziyaretçilerimize bağımlıyız.
+Ziyaretçiler de genellikle birkaç Drahn'da bir uğruyor.
+Yeni gönderdiğimiz keşif sondası filomuzun
+bize yalnızca bilgi toplamakla kalmayıp
+buradaki varlığımızı da diğer ırklara duyurmasını umuyoruz!
+
+#(happy_to_tell_more)
+Bir `Drahn' tam olarak ne kadar sürer?
+
+#(TELL_MORE)	slylandro-006.ogg
+Drahn bizim temel zaman birimimizdir.
+Gezegenimizin dört milyon dönüşüne
+eşdeğer bir süre boyunca devam eder.
+Bir Drahn iki bin Drahnasa'ya bölünmüştür.
+Şimdi lütfen... sıra bizde! Bize kendinizden bahseder misiniz?!
+
+#(would_you_like_to_know_more)
+Halkımız hakkında daha fazla bilgi vermekten mutluluk duyarız.
+
+#(YES_TELL_MORE)	slylandro-007.ogg
+Evet! Evet! Lütfen anlat!
+Sen KİMSİN?! Nereden geldin? Buraya neden geldin?
+Başka akıllı ırklar tanıyor musun?
+Lütfen! Bize her şeyi anlat, HER ŞEYİ!
+
+#(we_come_from_earth)
+Çoğumuz Dünya adında büyük, kayalık bir gezegenden geliyoruz.
+
+#(OK_EARTH)	slylandro-008.ogg
+Evet! Genelde durum böyle görünüyor.
+Buraya uğrayan hemen hemen herkes
+buna çok benzeyen bir dünyada geliştiğini söylüyor.
+Bildiğimiz kadarıyla bir gaz devinin atmosferinde
+evrimleşmiş tek bilinçli tür biziz.
+Elbette bildiğimiz kadarıyla sizin gibi çoğu Gezgin
+gaz devlerine pek ilgi duymuyor
+bu yüzden belki dışarıda bir yerlerde bizim gibi başka Slylandro'lar da vardır.
+
+#(we_explore)
+Bilgi edinmek ve diğer bilinçli türlerle temas kurmak için yıldız gemileriyle galaksiyi geziyoruz.
+
+#(OK_EXPLORE)	slylandro-009.ogg
+Bu harika olmalı! Gezegeninden ayrılmak ve yıldızların arasında dolaşmak!
+Üç dört Drahn boyunca bir gaz devinde yaşamanın ne kadar tekdüze olabileceğini bilemezsin.
+Bulutlar, bulutlar, bulutlar. Rüzgar. Şimşek. Bulutlar, bulutlar, bulutlar. Hepsi bu!
+Bulutlar hakkında ÇOK şey biliyoruz. Bulutlarla ilgili sorun varsa bize sor.
+Sadece onları tarif etmek için sekiz yüzden fazla sembolik ifademiz var!
+Çoğu zaman, yemek yemediğimiz anlarda
+etrafta süzülüp bulutların neye benzediği hakkında konuşuruz.
+Tabii bildiğimiz tek şeyler bulutlar, yiyecekler ve diğer Slylandro'lar olduğu için
+genelde bulutların da bunlara benzediğini düşünürüz.
+
+#(we_fight_urquan)
+Şu anki birincil amacımız kendimizi Kötü Ur-Quan'lardan kurtarmak.
+
+#(URQUAN_NICE_GUYS)	slylandro-010.ogg
+Ur-Quan'lar mı?! Çevre'den gelen şu uzun, kahverengimsi, bir sürü gözlü ve kollu tipler mi?
+Yaklaşık üç Drahn önce bizi düzenli olarak ziyarete gelirlerdi.
+Keşif görevlerinde buldukları tüm ilginç şeyleri bize anlatırlardı.
+Gerçekten çok iyi tiplerdi! Onlarla neden savaşıyorsunuz ki?
+
+#(not_same_urquan)
+Sanırım karıştırıyorsun. Bahsettiğimiz Ur-Quan'lar onlar değil. Bizimkiler yeşil.
+
+#(PERSONALITY_CHANGE)	slylandro-011.ogg
+Ama Ur-Quan'lar çok iyi adamlardı!
+Bize anlatacak bir sürü ilginç şeyleri olurdu
+ve sorularımız karşısında hiç sabırsızlanmazlardı.
+Hmmm. Eh, sanırım üç Drahn içinde bir türün başına çok şey gelebilir
+mesela yeşile dönüp kötüleşmek gibi.
+
+#(we_gather)
+Özellikle sıra dışı gezegenleri ve yaşam formlarını incelemekle ilgileniyoruz.
+
+#(MAYBE_INTERESTED)	slylandro-012.ogg
+Oh! O halde buradan pek uzak olmayan mavi bir yıldızın yörüngesindeki gezegene bakmalısın.
+Sanırım hemen yanında başka bir mavi yıldız daha var.
+Tam olarak nerede olduğunu tarif edemeyiz ama bize bundan bahseden kişiler
+sanırım Ur-Quan'lardı, onun uzaydaki en nadir dünyalardan biri olduğunu
+ve bildikleri kadarıyla
+galaksinin bu bölgesinde bu gezegenlerden sadece on tane bulunduğunu söylemişlerdi.
+
+#(enough_about_me)
+Şimdilik bizden bu kadar bahsetmek yeter.
+
+#(OK_ENOUGH_YOU)	slylandro-013.ogg
+Tamam, ama lütfen daha sonra senin hakkında biraz daha konuşabilir miyiz?
+
+#(what_other_visitors)
+Sondalar mı? Hangi sondalardan bahsediyorsun?
+
+#(VISITORS)	slylandro-014.ogg
+Biliyor musun, çok komik. Tam bir Drahnasa boyunca dış galaksiden hiç haber almamıştık
+derken Melnorme çıkagelip bize bir sonda sattı
+ve sadece birkaç yüz dönüş sonra SEN ortaya çıktın!
+Ah! Sondalar mı? Doğru.
+Şey, dediğimiz gibi, kısa bir süre önce Melnorme denen bir ırk uğradı.
+Varlığımızı ortaya çıkaran bazı bilgilere ulaştıklarını
+ve sakıncası yoksa bizi incelemek istediklerini söylediler.
+Hatta Melnorme bu hak karşılığında bize ÖDEME yapacaklarını bile söyledi.
+Sanırım biyoloji delisi falanlar
+her neyse, bilgilerimize karşılık bize bir sonda gemisi verdiler.
+
+#(any_other_visitors)
+Yıllar boyunca sizi ziyaret eden diğer ırklardan bahset bana.
+
+#(LONG_AGO)	slylandro-015.ogg
+Yıllar mı? Ah... Drahn demek istiyorsun.
+Şey, bakalım... sadece birkaç dönüş önce Melnorme vardı
+sonra üç Drahn'dan fazla geriye, Ur-Quan'lara
+ve diğer Çevre üyelerine gidiyoruz... sanırım Yuli ve Drall'dı.
+
+#(what_about_sentient_milieu)
+Çevre mi? Bu Çevre nedir ve Yuli ile Drall kimdir?
+
+#(MET_TAALO_THEY_ARE_FROM)	slylandro-016.ogg
+Hmmm... hatırlamaya çalışayım... çok ama çok uzun zaman önceydi... o zamanlar henüz bir nimftim
+ah, evet... tamam!
+Bilinçli Çevre, bilinçli uzaylı türlerin kurduğu bir işbirliği topluluğuydu
+Galaksinin geniş bir bölümünde yaşayan
+Yuli, Drall, Taalo, Mael-Num, Faz ve Ur-Quan türlerinden oluşuyordu.
+Neredeyse yarım Drahn boyunca bizimle oldukça sık konuştular
+sonra ziyaretler aniden kesildi ve o zamandan beri onlardan hiç haber almadık.
+
+#(who_else)
+Melnorme ve Çevre ırkları dışında buraya gelen başka ziyaretçiler oldu mu?
+
+#(PRECURSORS)	slylandro-017.ogg
+Evet, başka bir ırk daha vardı... birkaç Drahn boyunca dünyamıza
+tekrar tekrar seferler düzenleyen, son derece gelişmiş, tüylü devlerden oluşan bir tür.
+Hatta dünyamızın yörüngesine bir yayın uydusu bile yerleştirdiler
+bu sayede istediğimiz zaman onlarla konuşabiliyorduk. Adları
+şeydi...
+Üzgünüm, adlarını hatırlayamıyorum. Çok ama çok uzun zaman önceydi.
+
+#(precursors_yow)
+Vay canına! Kulağa Öncüller gibi geliyor! Bu ırk hakkında bize başka ne anlatabilirsin?
+
+#(ABOUT_PRECURSORS)	slylandro-018.ogg
+Aradığın bilgilerden daha fazlasını bilmeyi çok isterdim Gezgin
+ama Tüylü Olanlar'ı en son 39 Drahn kadar önce gördük
+ve o dönemden tarih ezgilerimizde pek az şey bozulmadan kalabildi.
+Bir dakika bekle, dostlarım Neşeli Yükseliş ve Somurtkan Dalış'a danışayım.
+Benden daha iyi bir hafızaya sahip olan Neşeli Yükseliş
+Tüylü Olanlar'ın... endişeli olarak tarif edildiğini hatırlıyor.
+Her zaman bilgi arayışı içinde bir yerden bir yere koşturuyorlardı
+sanki önemli bir sırrın, bizimle asla paylaşmadıkları
+bir sorunun cevabının umutsuz bir arayışı içindeymiş gibiydiler.
+Somurtkan Dalış, Tüylü Olanlar'ın dünyamızı son ziyaret edişlerinde
+seninkinden bile daha büyük, devasa dairesel bir yıldız gemisiyle geldiklerini hatırlıyor.
+Cevaplarını bulmuşlardı ve bir yerlere gitmek üzere ayrılıyorlardı
+ve bize `bir yerler'in tam olarak neresi olduğunu söylemediler.
+
+#(must_know_more)
+Bu bizim için SON DERECE önemli! Daha fazlasını bilmiyor musunuz?
+
+#(ALL_WE_KNOW)	slylandro-019.ogg
+Hayır, sana anlattım... bir dakika, Neşeli Yükseliş aktarıyor.
+  
+Neşeli Yükseliş başka bir şey daha hatırladı
+ancak bunun Tüylü Olanlar'ın Sorusu, Cevabı veya Gidiş Yeri ile ilgisi yok.
+Dostumun aktardığı şey, diğer tüm dünyalardan farklı on dünyalık bir kümenin tarifi.
+Tüylü Olanlar bu gezegenleri ya keşfetmiş ya da... burası karışık.. bir araya getirmiş?
+Gezegenlerin... yine burası kafa karıştırıcı... bir tür düzen (?) içinde yerleştirildiği söylenmişti
+ki bu düzen bir şekilde Tüylü Olanlar'ın nihai kaderine işaret ediyordu.
+Dünyalardan birinin, buradan pek uzak olmayan mavi bir yıldız çiftinden birinin yörüngesinde olduğu tarif edilmişti.
+Bu dünyalardan bir diğeri ise büyük beyaz bir güneşin etrafında dönüyordu.
+Hatırlayabildiğimiz tek şey bu.
+
+#(who_are_you)
+Affedersiniz ama siz tam olarak kimdiniz tekrar?
+
+#(WE_ARE_SLY)	slylandro-020.ogg
+Biz Slylandro'larız, nazik ve meraklı gaz torbası halkından bir ırkız.
+
+#(like_more_about_you)
+Hmmm. Kulağa ilginç geliyor! Bize daha fazlasını anlatın.
+
+#(SURE_KNOW_WHAT)	slylandro-021.ogg
+Elbette, bizimle benzer bilgiler paylaşmanız şartıyla.
+Ne bilmek istersiniz?
+
+#(what_about_home)
+Bize yuvanızdan... bu gaz devi gezegenden bahsedin.
+
+#(ABOUT_HOME)	slylandro-022.ogg
+Kaynak adını verdiğimiz gezegenimizin sizinki gibi katı bir yüzeyi yoktur.
+Bizim `dünyamız' hayatta kalabildiğimiz beş yüz kilometrelik atmosfer kuşağıdır.
+Bunun altında Derinlikler yer alır... karanlık, düşmanca bir bölge
+ve insan ne kadar aşağı inerse orası giderek daha karanlık ve daha düşmanca bir hal alır.
+Genç Slylandro'lar için tipik bir cesaret gösterisi, genç bireyin gaz torbası
+basınçtan neredeyse patlayacak hale gelene dek Derinlikler'e dalmaktır.
+Bu yolculuktan kalan doku yaraları birçok dönüş boyunca kalır
+ve alımlı eşleri cezbettiğine inanılır.
+Dünyamızın yukarısında ise Boşluk vardır. Boşluk'a fazla yükseldiğimizde
+başımız döner ve uygunsuz davranışlar sergileriz.
+
+#(what_about_culture)
+Kültürünüz hakkında bize ne anlatabilirsiniz?
+
+#(ABOUT_CULTURE)	slylandro-023.ogg
+Burada eşitlikçi bir toplumumuz var. Herkes eşittir.
+Tabii bu durum bazılarının aptal ahmaklar veya pislikler olmasını engellemiyor.
+Ama yolculuğunu kısıtlayacak hiçbir engelin bulunmadığı Kaynak kadar devasa bir dünyada
+biri seni rahatsız ediyorsa basitçe başka bir yere gidersin.
+Tahmin edebileceğin gibi fiziksel bir teknolojimiz yok.
+Uzun tarihimiz boyunca halkımızdan bazıları nesnelerle çalışmayı denedi
+ölü yaratıkların leşlerinden silahlar ve başka aletler yaptılar
+ama sonunda yaptıkları şey her neyse fazla ağırlaştı
+ve onları aşağıya, Derinlikler'e sürükledi.
+
+#(what_about_history)
+Peki ya tarihiniz?
+
+#(ABOUT_HISTORY)	slylandro-024.ogg
+Teknolojimiz olmadığı için olayların geçişini kaydetmenin kalıcı bir yolu da yok.
+Bunun yerine Tarih Ezgileri'ni kullanırız... ritimleri ve kalıpları
+kayıtlara hata karışmasını önlemeye yardımcı olan uzun şarkılar.
+Tüylü Olanlar 41 Drahn'dan fazla zaman önce ilk kez geldiklerinde
+uzaylılar veya gemiler, yıldızlar veya gezegenler için kelimelerimiz yoktu.
+Gökyüzümüz opak bir renk girdabıdır. Kaynak dışındaki evrene dair hiçbir şey bilmiyorduk.
+Tüylü Olanlar bize Yeni Sözcükler'in çoğunu öğretti
+ve onlar ayrıldıktan sonra Bilinçli Çevre gemileri gelene dek
+uzun Drahn'lar boyunca bunları unutmadık.
+
+#(what_about_biology)
+Bize biyolojinizden bahsedin.
+
+#(ABOUT_BIOLOGY)	slylandro-025.ogg
+Kaynak adını verdiğimiz dünyamız binlerce Drahn boyunca türümüze yuva olmuştur.
+Atmosferik konveksiyon hücrelerinde gelişen daha basit, tek modüllü varlıklardan evrimleştik.
+Başlangıçta rüzgar duvarlarının kıyısında süzülüp havadaki küçük hayvancıkları süzen
+akılsız tüketicilerden pek de fazlası değildik.
+Ama o zamanlar bile sosyal yaratıklardık ve yiyecekleri yoğun kümelere sürerken
+daha iyi işbirliği yapabilmek için dili icat ettik.
+Burada Kaynak'ta yüzlerce tür var
+üreticiler, tüketiciler, avcılar ve parazitler, ama şimdiye dek
+burada zekaya ulaşan tek tür biziz.
+
+#(enough_info)
+Teşekkürler. Şimdilik bu kadarı yeterli.
+
+#(OK_ENOUGH_INFO)	slylandro-026.ogg
+Memnuniyetle. Şimdi senden ve halkından bahsedelim.
+
+#(where_are_you)
+İçinizdeki şu parlayan şeyler de ne?
+
+#(DOWN_HERE)	slylandro-027.ogg
+AMAN TANRIM! Unutmuşum! Siz yaratıklar görünür ışığı görebiliyorsunuz ve bizim...
+şey bizim, ıı... şey, BİZ onları göremiyoruz
+Eee... Öhöm... Demek istediğim... onlar...
+şey biz onları erkek ve dişi şey yaptığında kullanıyoruz... öhöm
+Bak, onlar hakkında soru sormasan daha iyi olur, tamam mı?
+(özellikle de Somurtkan Dalış'ın önünde... kendisi utangaçtır.)
+
+#(thats_impossible_1)
+Dedim ki... İÇİNİZDEKİ ŞU PARLAYAN ŞEYLER DE NE?!
+
+#(NO_ITS_NOT_1)	slylandro-028.ogg
+Harika. Şimdi yaptın yapacağını! Şu Somurtkan Dalış'a bir bak.
+Onu o kadar utandırdın ki dengesini bile ayarlayamıyor.
+
+#(thats_impossible_2)
+Bak, şeyiniz... parlayan kısımlarınız hakkında sorduğum için özür dilerim.
+
+#(NO_ITS_NOT_2)	slylandro-029.ogg
+Sorun değil. Aslında açık sözlü soruların
+Somurtkan Dalış'ı sıra dışı ve ilgi çekici bir ruh haline soktu.
+Bu konuşma bittiğinde bu değişimi daha etraflıca inceleyeceğim.
+
+#(bye)
+Hoşça kalın Slylandro gaz torbaları.
+
+#(GOODBYE_1)	slylandro-030.ogg
+Hoşça kal insan sıvı kesesi!
+
+#(GOODBYE_2)	slylandro-031.ogg
+Hoşça kal insan sıvı kesesi!
+
+#(what_are_probes)
+Bana sondalarınız hakkında ayrıntılı bilgi verebilir misiniz?
+
+#(PROBES_ARE)	slylandro-032.ogg
+Elbette, ilgini çekiyorsa. Kaynak'taki yaşamla ilgili bilgiler karşılığında
+Melnorme bize uzak menzilli bir keşif sondası vermeyi teklif etti.
+Galaksiyi dolaşıp bilgi toplayacak ve uzaylı ırklarla temas kuracaktı
+ve veri depolama birimlerini doldurduğunda buraya geri dönüp
+öğrendiği her şeyi bize açıklayacaktı!
+
+#(know_more_probe)
+Hepsi bu mu? Sonda başka bir şey yapamıyor mu?
+
+#(OK_WHAT_MORE_PROBE)	slylandro-033.ogg
+Ah evet! Nasıl unuturum... burası GERÇEKTEN harika kısmı!
+Sonda kendi kendini kopyalayabiliyordu!
+Veri kaydetmediği zamanlarda kayaları falan toz haline getirip
+enkazı içine çekecekti. Yeterli ham maddeye ulaştığında
+kendi kendini kopyalayabilen bir kopyasını daha üretecekti!
+İlk sondanın birkaç yüz dönüş içinde dönmesini bekliyoruz
+ve ondan sonra sayılarının giderek arttığını göreceğiz.
+
+#(where_probes_from)
+Sondanızı tam olarak nereden aldığınızı söylemiştiniz?
+
+#(PROBES_FROM_MELNORME)	slylandro-034.ogg
+Melnorme Gezgin-Tüccarlarından.
+Katalog ürünü 2418'di... Uzak Menzilli Kendini Kopyalayan Robot Kaşif Sondası
+ekonomi modeli.
+
+#(why_sell)
+Melnorme onu size neden sattı?
+
+#(SELL_FOR_INFO)	slylandro-035.ogg
+Melnorme bunu bize Kaynak'taki yaşamla ilgili veriler karşılığında takas etti.
+Bilginin eşsiz olduğunu ve değerinin de...
+şey, onların takas birimlerinden pek anlamam ama
+10.000 Gree-dot falan... işte öyle bir şey olduğunu söylediler.
+Neyse ki bu, kataloglarındaki 2418 numaralı ürün olan
+Uzak Menzilli Kendini Kopyalayan Robot Kaşif Sondası'nın TAM fiyatına denkti.
+
+#(how_long_ago)
+Sondayı ne kadar zaman önce aldınız?
+
+#(FIFTY_THOUSAND_ROTATIONS)	slylandro-036.ogg
+İki ya da üç yüz dönüş önce sanırım.
+
+#(whats_probes_mission)
+Sondanın programı neydi?
+
+#(SEEK_OUT_NEW_LIFE)	slylandro-037.ogg
+500 dönüşlük bir göreve gönderildi!...
+...yeni yaşamlar ve yeni uygarlıklar aramak... 2418 numaralı katalog ürünü
+Uzak Menzilli Kendini Kopyalayan Robot Kaşif Sondası'nın
+daha önce hiç gitmediği yerlere cesurca gitmek üzere!
+
+#(if_only_one)
+Sondanın kendini kopyalama yeteneğini açıklayabilir misiniz?
+
+#(THEY_REPLICATE)	slylandro-038.ogg
+Şey, biz donanımcı değiliz, o yüzden sadece teorisini biliyoruz.
+Olay şu: Sonda uzayı keşfederken
+daha önemli bir işle uğraşmadığı her an
+asteroitleri ve benzeri uzay çöplerini avlıyor
+onları parçalara ayırıp enkazı içine çekiyor
+ve içeride yeterince ham madde biriktirdiğinde
+kendisinin kusursuz bir kopyasını üretiyor.
+Yani tek bir sonda satın almış olmamıza rağmen
+şimdiye dek yüzlerce, hatta belki binlerce sonda olmuş olmalı!
+
+#(enough_probe)
+Bu kadar bilgi yeter, teşekkürler.
+
+#(OK_ENOUGH_PROBE)	slylandro-039.ogg
+Tamam, başka ne hakkında konuşabiliriz?
+
+#(why_probe_always_attack)
+O zaman sondalarınız neden gemilerimize saldırıyor?
+
+#(ONLY_DEFEND)	slylandro-040.ogg
+Sondalarımız ASLA saldırmaz!
+Yalnızca savunma yetenekleri vardır.
+Saldırgan davranışlar, sondaya programladığımız komutların bir parçası DEĞİLDİR.
+Böyle bir şey yapmak yüz kızartıcı olurdu!
+
+#(talk_more_probe_attack)
+Sondanın programı hakkında biraz daha konuşabilir miyiz?
+
+#(NO_PROBLEM_BUT_SURE)	slylandro-041.ogg
+Elbette. Ne bilmek istersiniz?
+
+#(tell_me_about_basics)
+Sondanın programının genel hatlarını açıklar mısınız?
+
+#(BASIC_COMMANDS)	slylandro-042.ogg
+Tabii. Daha önce hiç böyle bir şey yapmadığımız için bizim için zor bir işti
+ama çoğunlukla standart programını şöyle düzenledik:
+    TARA (Hedef Listesi'nde tanımlanan hedefler için).
+    EĞER (mevcut hedef yoksa).
+    O ZAMAN (belirlenen önceliklere göre Mevcut Hedefler listesinden Yeni hedef seç).
+    EĞER (Mevcut Konum, Mevcut Hedef'in ÜZERİNDEYSE).
+    O ZAMAN (Davranış Öncelik Ayarları'na göre Mevcut Davranışı Yeni Davranış olarak ata).
+    UYGULA (Mevcut Davranış).
+Tamam, temel program bu... Basit olduğunu söylemiştim
+işte programın kullandığı tablolar da bunlar:
+    HEDEF LİSTESİ (ilgili Hedef Önceliği ile).
+        Uzay Gemisi (5).
+        Sinyal Kaynağı (4).
+        Astronomik Anomali (3).
+        Yaşam İzi Taşıyan Gezegen (2).
+        Kopyalama Ham Maddeleri (1).
+    SONDA DAVRANIŞLARI (Atanan önceliklerle).
+        İletişim Kur (5).
+        Veri Kaydet (4).
+        Veri Analiz Et (3).
+        Kopyalama Maddesi Ara (999).
+        Mevcut Hedefe İlerle (1).
+Hepsi bu kadar.
+
+#(tell_basics_again)
+Sondanın programının genel hatları neydi tekrar?
+
+#(OK_BASICS_AGAIN)	slylandro-043.ogg
+Program şöyleydi:
+    TARA (Hedef Listesi'nde tanımlanan hedefler için).
+    EĞER (mevcut hedef yoksa).
+    O ZAMAN (belirlenen önceliklere göre Mevcut Hedefler listesinden Yeni hedef seç).
+    EĞER (Mevcut Konum, Mevcut Hedef'in ÜZERİNDEYSE).
+    O ZAMAN (Davranış Öncelik Ayarları'na göre Mevcut Davranışı Yeni Davranış olarak ata).
+    UYGULA (Mevcut Davranış).
+Tamam, temel program bu... Basit olduğunu söylemiştim
+işte programın kullandığı tablolar da bunlar:
+    HEDEF LİSTESİ (ilgili Hedef Önceliği ile).
+        Uzay Gemisi (5).
+        Sinyal Kaynağı (4).
+        Astronomik Anomali (3).
+        Yaşam İzi Taşıyan Gezegen (2).
+        Kopyalama Ham Maddeleri (1).
+    SONDA DAVRANIŞLARI (Hedef gereksinimleri ile - Varsayılan öncelikler).
+        İletişim Kur (Uzay Gemisi VEYA Sinyal Kaynağı) - (5).
+        Veri Kaydet (Herhangi bir hedef) - (4).
+        Veri Analiz Et (Kuyrukta analiz edilmemiş veri) - (3).
+        Kopyalama Maddesi Hazırla (Herhangi bir Hedef) - (2).
+        Mevcut Hedefe İlerle (Herhangi bir hedef) - (1).
+
+#(what_effect)
+Öncelik Ayarlarının Davranış üzerindeki etkisi nedir?
+
+#(AFFECTS_BEHAVIOR)	slylandro-044.ogg
+Eminim ki çalışma şekli şöyle: Bir davranış her tamamlandığında veya kesintiye uğradığında
+program, tanımlanan Davranış Hedef Önceliklerine ve o an seçili olan
+Hedefin türüne göre yeni bir davranış seçiyor... sanırım.
+Çok yüksek bir öncelik, sondanın dikkatini o davranışa yoğunlaştırmasına yol açar.
+
+#(how_does_probe_defend)
+Sondanın savunma yeteneklerinden bahsettiniz. Biraz açar mısınız?
+
+#(ONLY_SELF_DEFENSE)	slylandro-045.ogg
+O davranış Melnorme tarafından koda sabitlenmişti.
+Ona müdahale edemedik.
+Özünde sonda, yalnızca kendisine saldırılmışsa
+ve saldırganla iletişim kuramıyorsa silahlarını ateşler.
+
+#(combat_behavior)
+Peki kendini savunurken yıldırım silahını mı kullanıyor?
+
+#(MISSILE_BATTERIES)	slylandro-046.ogg
+Hayır. Sonda füze bataryalarıyla donatılmıştır.
+Çatışmada elektrik boşaltım cihazını kullanmaz.
+
+#(what_missile_batteries)
+Ne füze bataryası? Bize hep yıldırımlarla saldırdı!
+
+#(LIGHTNING_ONLY_FOR_HARVESTING)	slylandro-047.ogg
+Bu imkansız! Akıl almaz bir şey!
+Elektrik boşaltım cihazı yalnızca kopyalama ham maddelerini
+kolayca toplanabilmeleri için bileşenlerine ayırmakta kullanılır.
+
+#(tell_me_about_rep_1)
+Bana `Kopyalama' davranışından bahseder misiniz?
+
+#(ABOUT_REP)	slylandro-048.ogg
+Memnuniyetle! Bak, sondanın ham maddeleri arama
+ham maddeleri işleyerek bileşenlerine ayırma
+bu bileşenleri toplama ve yeterli miktara ulaştığında
+kendisinin bir kopyasını üretme yeteneği var.
+Elimizde tek bir sonda olduğu için Kopyalama önceliğini değiştirmeye
+ve daha kısa sürede daha çok sonda olsun diye ayarı yükseltmeye karar verdik.
+
+#(what_set_priority)
+Şey... kopyalamaya hangi önceliği atadınız?
+
+#(MAXIMUM)	slylandro-049.ogg
+Aslında fabrika ayarı ikiydi, yani bir olan İlerleme ile
+üç olan Veri Analiz Et'in arasındaydı. Neşeli Yükseliş'e biraz yükseltmesini söyledim
+dur ona kaça ayarladığını sorayım...
+Aman! Tanrım! Bu biraz aşırı olmuş, değil mi?
+Neşeli Yükseliş ayarı dokuz yüz doksan dokuza çektiğini söyledi
+yani kadrandaki en yüksek ayara.
+
+#(enough_problem)
+Bu konuyu daha sonra tekrar konuşalım.
+
+#(OK_ENOUGH_PROBLEM)	slylandro-050.ogg
+Tamam.
+
+#(probe_has_bug)
+Sondanız gemileri YOK EDİYOR ve bunu kanıtlayabilirim!
+
+#(NO_IT_DOESNT)	slylandro-051.ogg
+Hayır! Edemez! Düşmanca davranışlara programlı değil!
+Dayanağın nedir?!
+
+#(tell_me_about_attack)
+Bir sondanın bir gemiyle karşılaştığında ne yaptığını düşünün.
+
+#(ATTACK_NO_PROBLEM)	slylandro-052.ogg
+Uzay gemileri sondanın en yüksek önceliğidir
+çünkü uzaylı ırklarla dostane temas kurmayı her şeyden çok istiyoruz.
+
+#(tell_me_about_rep_2)
+Bir sondanın Kopyalama davranışını düşünün.
+
+#(REP_NO_PROBLEM)	slylandro-053.ogg
+Sonda ham madde arar ve onları Kopyalamaya hazırlık olarak işler.
+
+#(what_about_rep_priorities)
+Kopyalama davranışının önceliğini değiştirmenin etkisini düşünün.
+
+#(MAXIMUM_SO_WHAT)	slylandro-054.ogg
+Cevap basit... kopyalama süreci için ham madde aramaya
+daha fazla zaman ayırır. Ne olmuş yani?
+
+#(think_about_rep_priorities)
+Şimdi, Kopyalama önceliği en yükseğe ayarlıyken bir gemiye ne yapar?
+
+#(UH_OH)	slylandro-055.ogg
+Nereye varmaya çalıştığını anlamıyorum ama sana ayak uyduracağım.
+Dediğim gibi, uzaylı gemileri EN yüksek öncelikli hedeftir.
+Sonda bir gemiyi taradığı anda derhal ona doğru ilerler.
+Sonra gemiye ulaştığında otomatik olarak iletişim başlatır.
+İletişim sonlandığında yeni bir davranış seçilir ve...
+Eyvah.
+Yeni bir davranış seçilir ve Kopyalama ayarı en yükseğe ayarlandığı için
+sonda yeni bir hedef seçmeye fırsat bulamaz... mevcut hedefi
+yani gemiyi
+kopyalama ham maddesi olarak kullanır
+gemiyi işler
+elektrik boşaltımlarıyla
+onu bileşenlerine ayırır.
+Olamaz!
+Biz ne yaptık?
+Gezgin! Bize ne yapabileceğimizi söylemelisin!
+Sondaların galaksideki tüm yaşamı yok etmesini nasıl durdurabiliriz?!
+
+#(hunt_them_down)
+Birilerinin hepsini tek tek avlayıp yok etmesi gerekecek.
+
+#(GROW_TOO_FAST)	slylandro-056.ogg
+Hayır, bu asla işe yaramaz!
+Sondalar çok hızlı çoğalacaktır!
+Sen birini yok eder etmez yerini ikisi alır!
+
+#(sue_melnorme)
+Başlangıç olarak, yerinizde olsam Melnorme'ye dava açardım.
+
+#(SIGNED_WAIVER)	slylandro-057.ogg
+Maalesef. Melnorme böyle bir durum yaşanması ihtimaline karşı
+bize resmi bir Zarar Feragatnamesi imzalattı.
+
+#(recall_signal)
+Bir tür geri çağırma sinyali yayınlayamaz mısınız?
+
+#(NOT_THIS_MODEL)	slylandro-058.ogg
+Hayır, 2418 numaralı katalog ürününde yok
+(Uzak Menzilli Kendini Kopyalayan Robot Kaşif Sondası).
+Geri çağırma vericisi olan model 2419 numaralı katalog ürünüydü
+ve Melnorme onun stokta kalmadığını söyledi.
+
+#(mega_self_destruct)
+Elinizde bir tür Mega-Kendi-Kendini-İmha Kodu falan da yoktur herhalde?
+
+#(WHY_YES_THERE_IS)	slylandro-059.ogg
+EVET, ASLINDA VAR!
+Sen bir dahisin, Gezgin! Bu bizim aklımıza neden gelmedi ki!?
+Ah... ama bir sorun var! Kodu nasıl ileteceğiz?
+Neyse, biz bu sorunu düşünürken en azından sana kod dizisini verebiliriz.
+Böylece bir sondayla karşılaşırsan ateş altında kalmadan onu yok edebilirsin.

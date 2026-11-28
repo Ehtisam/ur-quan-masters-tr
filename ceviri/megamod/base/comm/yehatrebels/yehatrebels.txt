@@ -1,0 +1,218 @@
+#(REBEL_HELLO_1)	yehatrebels-000.ogg
+Hoş geldun, insan dostumuz ve müttefikimiz!
+Devrim başladı ve klanlar davamıza akın ediyor!
+
+#(REBEL_HELLO_2)	yehatrebels-001.ogg
+Selamlar Dünyalı dostum!
+Devrimimizin lideri Cheep-Guava, bizi nice büyük zaferlere taşıdı.
+Beş yıldız sistemini Kraliyetçi hainlerden temizledik!
+
+#(REBEL_HELLO_3)	yehatrebels-002.ogg
+Sana selam olsun, Kaptan!
+Umarız savaşlarun çetin geçmiş, düşmanlarun yerle bir olmuştur.
+Şimdi senun için ne yapabiliruz?
+
+#(REBEL_HELLO_4)	yehatrebels-003.ogg
+Merhaba Kaptan. Bugün bizden ne dilersin?
+
+#(how_goes_revolution)
+Devrim nasıl gidiyor?
+
+#(REBEL_REVOLUTION_1)	yehatrebels-004.ogg
+Beş sistemi Kraliyetçi hainlerden temizledik
+ve sahte Kraliçe'ye karşı Veep-Kreep Klanı bile saflarımıza katılıyor!
+
+#(REBEL_REVOLUTION_2)	yehatrebels-005.ogg
+Klanı klana, gemiyi gemiye düşüren bu savaş ne acı bir şey
+Ben bizzat üç Kraliyetçi Terminator'ü ve cesur mürettebatını Öte Alem'e yolladım!
+Ne büyük kayıp.
+Bu mücadelenin bir an önce bitmesi için dua ediyoruz.
+
+#(REBEL_REVOLUTION_3)	yehatrebels-006.ogg
+Ağır kayıplar vermiş olsak da -- cesur ve sadık yoldaşlarımızı yitirsek de
+düşman -- o sahte Kraliçe ve dalkavukları, çok daha beterini yaşadı.
+
+#(REBEL_REVOLUTION_4)	yehatrebels-007.ogg
+Zaferimiz ufukta göründü, hemen bir sonraki savaşın ardında
+ya da belki ondan sonrakinin.
+
+#(any_ships)
+Filomuza katılabilecek hazır geminiz var mı?
+
+#(NO_ROOM)	yehatrebels-008.ogg
+Filonda bu gemilere yer bile yokken bu soruyu sormak anlamsız, değil mi ha?
+
+#(HAVE_ALL_SHIPS)	yehatrebels-009.ogg
+Sana yardım etmekten onur duyarız, Kaptan!
+Senun filona derhal dört Terminator bağlayacağuz.
+
+#(HAVE_FEW_SHIPS)	yehatrebels-010.ogg
+Sana destek olmaktan mutluluk duyarız, Kaptan.
+Filonu tamamlamana yetecek kadar Terminator gemisi sağlayacağuz.
+Onlarla iyi savaş, Kaptan. Onlar en seçkin ve en parlak savaşçılarımızdır.
+
+#(NO_SHIPS_YET)	yehatrebels-011.ogg
+Maalesef şu an sana verebileceğimiz hiç gemimiz yok.
+Lakin daha sonra tekrar uğrarsan, belki o zaman senun için bir şeyler bulabiliruz.
+
+#(give_info_rebels)
+Bizimle biraz bilgi paylaşır mısınız?
+
+#(WHAT_INFO)	yehatrebels-012.ogg
+Elbette! Hangi bilginin peşindesun?
+
+#(what_about_royalty)
+Bana Kraliyet Ailenizden bahsedebilir misiniz?
+
+#(ABOUT_ROYALTY)	yehatrebels-013.ogg
+SAHTE Kraliyet Ailesi demeliydun, Kaptan!
+Veep-Neep Kraliçeleriyle ilişkimizi anlamak için önce biraz tarihimizi öğrenmelisun.
+Kadim geçmişte biz Yehat'lar, birbiriyle savaşan klanlar topluluğundan ibarettik.
+O tarih kanlıdır, Kaptan... korkunçtur. O zamanlar barbardık, he... hepimiz katildik.
+Yeşil anayurdumuzun tepelerinden ve ormanlarından klanları birleştirmek ve
+tüm Yehat Klanlarının Kralı olmak için nice büyük savaş lordu çıktı. Hepsi başarısız oldu.
+Büyük ödülü, Caer Zeep-Reep'in Yüksek Tüneği'ni sonunda kazanan bir erkek değildi!
+Hayır, Kaptan, bir dişiydi!... bilge ve kudretli bir Kraliçe... Veep-Neep Hanedanı'nın ilki.
+Klanların sadakati karşılığında basit ama ikna edici bir söz verdi.
+Kanatları altında birleştikleri sürece Klanların ASLA yenilgi tatmayacağını garanti etti!
+Ve sözünü tuttu. Nihayet dünyamıza barış gelmişti.
+Soyu yirmi yüzyılı aşkın süre bu söze sadık kaldı
+kabaran tüyleri yatıştırdı, adalet dağıttı, fitneyi bastırdı
+ta ki şimdiki Kraliçe gelene dek... tam bir cadaloz!
+Onun hükmünde Yıldız Gemisi Klanlarının gücü elinden alınıp
+dalkavuk Anayurt züppelerine... hiç gerçek savaş yüzü görmemiş `savaş lordlarına' verildi.
+Biz, Yehat İmparatorluğu'nun gagası ve pençesi, onun kararlarına etki edemez olduk.
+Kraliçe gerçek rengini belli edip o şer yuvası Ur-Quan solucanlarıyla ittifak kurduğunda
+atasının sözünü tutuyormuş yanılsamasını sürdürmek uğruna...
+...her şeyi, AMA HER ŞEYİ yapacağını anladık
+bu uğurda onurumuzu ve temsil ettiğimiz her değeri yok etmek pahasına bile olsa.
+Şimdi biz, gerçek Yehat Klanları, o sahte Kraliçe'yi Yüksek Tünek'ten indirmeye ant içtik.
+Belki bir gün Klanları yeniden bir araya getirecek yeni bir Kraliçe buluruz.
+Ya da korkarım ki Veep-Neep Kraliçelerinin yerini asla dolduramayacağız
+ve geriye sadece kanlı tüyler kalana dek klan klana savaşacağız.
+
+#(what_about_war)
+Bana Savaş'ın sonundan bahset.
+
+#(ABOUT_WAR)	yehatrebels-014.ogg
+O olayları sana anlatacağım, Kaptan.
+Bu, hüzünle... kahramanlıkla!... ve ihanetle örülü bir hikayedur, Kaptan.
+Chenjesu, Mmrnmhrm ve senun türun yenilgiye uğratıldıktan sonra
+Shofixti'lerin ana yıldızı <% comm.getStarName("Delta Gorno", "shofixti") %> etrafında bir savunma hattı kurduk.
+Evlatlık çocuklarımız olan Shofixti'lerle omuz omuza, Ur-Quan donanmasının saldırısını bekledik.
+Büyük bir şevkle, savaşın yakıcı heyecanıyla bekledik!
+Derken Kraliçemizden inanılmaz bir mesaj aldık... `Geri çekilin'.
+İnanamadık! Taktiksel geri çekilmeler tamam da... tüm filoyu geri çekmek mi?
+Bir yanlışlık yoktu... emirler gayet netti.
+İtaat ettik.
+Ah, Kaptan! Shofixti'lerin gözleri! O parlak ve cesur gözleri!... biz uzaklaşırken.
+Biz olmadan... taktiksel kama düzeni kurma şansları hiç yoktu.
+Hiyerarşi filosunu ancak biraz yavaşlatabilirlerdi.
+Ur-Quan'lar geldiğinde, Shofixti'ler ölümsüz kahramanlar gibi savaştı!...
+Dreadnought dizilişlerinin arasına dalıp çıkıyor
+ve sonra aniden PARLIYORLARDI!... ölen yıldızlar gibi.
+Fakat... sadece birkaç saat içinde... Shofixti filosu yok oldu
+ve Dreadnought'lar ana gezegene doğru ilerledi.
+
+#(what_about_urquan)
+Shofixti'ler nasıl yenildi?
+
+#(ABOUT_URQUAN)	yehatrebels-015.ogg
+Biz Shofixti'leri yaklaşan Ur-Quan donanmasının insafına terk ederken
+durumu uzun menzilli sensörlerimizin ruhsuz ekranlarından izliyorduk.
+Aniden ekranlar parladı ve karardı... yanmışlardı! Pencerelere koştuk
+tam o sırada Shofixti güneşinin inanılmaz bir ışıkla yandığını gördük
+normal parlaklığının katbekat üzerinde bir ışıkla!
+Milyonlarca füzyon ateşi dili yıldız sistemine yayıldı
+iç sistemdeki gezegenleri mahvetti ama TÜM Ur-Quan gemilerini yakıp kül etti!
+O anda Hiyerarşi'nin savaş filosu neredeyse yüzde otuz oranında azaldı.
+Sonradan hatırladık ki, Ur-Quan'ların ortaya çıkmasından birkaç yıl önce
+Shofixti'ler bize `bir şey' bulduklarını söylemişlerdi.
+İlk uçuşunu yapan bir yavrunun gururuyla buldukları şeyi sergilediler
+yüzey nakliye aracı boyutlarında, silindirik ve tamamen siyah bir cisimdi.
+Yüzeyinde uzaylı bir alfabeyle kazınmış milyonlarca karakter vardı.
+Mesaj açıktı... TEHLİKE! DOKUNMAYIN!
+Shofixti'lerin uyarıya saygı duyacağına güvendik ve cihazı onlara bıraktık.
+En sonunda, Ur-Quan'lar gezegenlerine yaklaşırken
+Shofixti'ler kazanamayacaklarını anlamış olmalılar
+ama en azından iki tarafın da kaybetmesini sağlayabilirlerdi.
+Cihazı güneşlerinin dış katmanında patlatmış olmalılar.
+Güneşin yüzey katmanlarının bir kısmının aniden yok olması
+içerideki basınçlı plazmanın dışarı fışkırmasına yol açtı
+tıpkı minyatür bir süpernova gibi.
+
+#(what_about_vux)
+VUX'lar hakkında bir şey biliyor musunuz?
+
+#(ABOUT_VUX)	yehatrebels-016.ogg
+Şu ucube canavarlar mı? Onlar yozlaşmış ve bağnaz bir ırk, değersiz birer av
+tek bir istisna dışında... General ZEX.
+Büyük Savaş sırasında tüm VUX filosuna komuta etti
+ve bizim yüksek savaş becerisi standartlarımıza göre bile o bir dahi.
+Kale Karesi ve Dinamik Üçgen gibi parlak taktikler onun eseridir.
+ZEX olmasaydı, VUX'lar haftalar içinde İttifak filolarımıza yenik düşerdi
+ama ZEX her zaman kendi zayıflığını avantaja çevirmenin bir yolunu buldu.
+Savaştan sonra öğrendik ki Primat ve VUX Yüksek Konseyi
+ZEX'i denklemden çıkarmaya karar vermiş ve onu <% comm.getStarName("Alpha Cerenkov", "maidens") %> I gezegeninde `lüks bir emekliliğe' yollamış.
+Vaktini hobisiyle uğraşarak geçirdiğini duyduk ama bundan fazlasını bilmiyoruz.
+
+#(what_about_clue)
+Ur-Quan'ları nasıl yenebiliriz? 
+
+#(ABOUT_CLUE)	yehatrebels-017.ogg
+Senun yerinde olsam cesur insan, Ur-Quan gücünün odak noktasını arar
+ve onu yok etmek için ne gerekiyorsa yapardım.
+O zayıf noktanın ne olduğuna dair bir ipucumuz olabilir.
+Biz Hiyerarşi'nin savaş köleleriyken
+Ur-Quan'ların bir tür süper silaha sahip olduğunu öğrendik
+tüm bir yıldız filosunu yok edecek ateş gücüne sahip `Sa-Matra' dedikleri devasa bir savaş gemisi.
+Nedense Ur-Quan'lar bu gemiyi kullanmakta isteksizdi.
+Ta ki donanmaları nihayet merkez cephesinde durdurulana dek
+ancak o zaman Sa-Matra'nın gücünü İttifak'ın üzerine saldılar.
+Kaptan, sana tavsiyem şu... breegler eve dönene dek Dreadnought yok edebilirsun
+ama Sa-Matra'yı ortadan kaldırmadıkça Ur-Quan Hiyerarşisini asla yenemeyeceksun.
+
+#(enough_info)
+Şimdilik bu kadar bilgi yeterli.
+
+#(OK_ENOUGH_INFO)	yehatrebels-018.ogg
+Daha fazlasını öğrenmek istersen sorman yeterli.
+
+#(bye_rebel)
+Hoşça kalın cesur asiler. Yaşasın Devrim!
+
+#(GOODBYE_REBEL)	yehatrebels-019.ogg
+Hoşça kal insan yoldaş. İyi savaş!
+
+#(YEHAT_CAVALRY)	yehatrebels-020.ogg
+Selamlar insan dostum! Sa-Matra'ya saldırmak üzere olduğunu biliyoruz
+ve muhtemelen rahatsız edilmekten hoşlanmazsun ama önemli haberlerimiz var!...
+İsyan KAZANILDI! ZAFER BİZİM!
+Veep-Neep cadaloz Kraliçesi'ni ve dalkavuklarını Yüksek Tünek'ten indirdik!
+Dahası da var... yeni bir Kraliçe bulduk!...
+...Klanları daha önce hiç olmadığı kadar barış ve uyum içinde birleştirecek bir Kraliçe!
+Kim olduğunu asla tahmin edemezsin, Kaptan!
+Bir PKUNK! Evet! GERÇEK bu!
+Kültürümüzün bünyesinde erimekten kurtulmuşlar
+ve şimdi bize kendimiz hakkında hayal bile edemeyeceğimiz içgörüler kazandırıyorlar!
+Biz sadece mutlu yırtıcı kuşlar olduğumuzu SANIYORDUK! Kendimizi kandırıyormuşuz!
+Yeni Kraliçemizin adı Birinci Braky Girdy!... ve ilk emri
+buraya koşup sana şu gemileri getirmemiz oldu... Yehat Terminator'ları ve Pkunk Fury'leri.
+Şimdi, Kaptan, Sa-Matra'ya birlikte saldırabiliriz!
+
+#(what_about_pkunk_rebel)
+Türünüzün bir kolu olan Pkunk'larla karşılaştık. Bize onlardan bahsedin.
+
+#(PKUNK_ABSORBED_REBEL)	yehatrebels-021.ogg
+Pkunk'lar bünyemize katıldı.
+Artık yoklar. Olması gereken de buydu.
+Artık bu mesele kapandı, insan. Bir daha konuyu açma.
+
+#(HATE_PKUNK_REBEL)	yehatrebels-022.ogg
+O korkaklar yaşıyor mu?!! Bu inanılmaz!!
+Senden bunu duymak ne KARA, ne KARA bir gündur, insan.
+P... Pku... O iğrenç adlarını ağzuma bile alamayirum!
+Pku... PKU-NK'lar! türümüzün yaşadığı en büyük utanç kaynağıdır!
+O sefil yaratıklara sakın türümüzün bir kolu deme!
+Onlara ÇÖP! ya da DIŞKI! desen daha yeridur!
+Ya da daha iyisi, onlardan hiç bahsetme!

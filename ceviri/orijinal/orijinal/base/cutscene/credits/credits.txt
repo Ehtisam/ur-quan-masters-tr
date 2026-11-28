@@ -1,0 +1,429 @@
+#(======== This is the Credit Roll script ================)
+#(===                                                  ===)
+#( Each text line has the following format:               )
+#(   font-size SP alignment SP text                       )
+#( SP        : any whitespace character                   )
+#( LF        : linefeed character; UTF8 code 0x0A         )
+#( TAB       : horizontal tab character; UTF8 code 0x09   )
+#( *N        : denotes zero or more instances             )
+#( font-size : in points; integer; anything you think     )
+#(             is useful                                  )
+#( alignment : column-def ["," column-def]*N              )
+#(   column-def  : align-char ["/" align-point]           )
+#(   align-char  : is one of L(eft), C(enter), R(ight)    )
+#(   align-point : a point relative to which the aligment )
+#(                 is applied to a given column; if not   )
+#(                 specified, the default point is used   )
+#( text      : ( chars [TAB chars]*N LF )*N               )
+#( Example:                                               )
+#(   13 L,C/130,R/250 Chunk1<tab>Chunk2<tab>Chunk3        )
+#( "Chunk1" will be left-justified at the default point;  )
+#( "Chunk2" will be centered around point 130;            )
+#( "Chunk3" will be right-justified at point 250.         )
+#(===                                                  ===)
+
+
+#(Port caption)
+13 C
+The Ur-Quan Masters uyarlaması
+EKİBİ
+...................................................
+ 
+
+#(Core team caption)
+17 C ÇEKİRDEK EKİP
+
+#(Core team members)
+13 C
+Serge van den Boom
+Mika Kolehmainen
+Michael Chapman Martin
+Chris Nelson
+Alex Volkov
+ 
+
+#(AP caption)
+17 C EK PROGRAMLAMA
+
+#(AP crew)
+13 C
+Karl Bartel
+Scott A. Colcord
+Loius Delacroix
+jdorje
+Geoffrey Hausheer
+Sze Howe Koh
+Ala-lala
+Mudrony Laszlo
+Peter MacMillan
+Sanjay Madhav
+Robert McNamara
+Vlad-Ceru Opran
+Peter Piwowarski
+Brian Rogers
+Horatiu Romosan
+Nicolas Simonds
+Peter van Valderen
+Alexander Waseleski
+ 
+
+#(Music remixers caption)
+17 C MÜZİK REMİKSLERİ
+
+#(Music remixers)
+13 C
+Jouni Airaksinen
+András Barják
+Matt Bentley
+Tore Aune Fjellstad
+Travis Chase
+Espen Gätzschmann
+Aaron J. Grier
+Harri Hakala
+A. Keren
+Casey Monroe
+Dan Nicholson
+George Nowik
+Riku Nuottajärvi
+Erol Otus
+Greg Szymanski
+ 
+
+#(Additional Artwork caption)
+17 C EK GÖRSELLER
+
+#(AW crew)
+13 C
+Jouni Airaksinen
+Erol Otus
+Zarla Sheenaza
+Joffrey Smith
+Yukki
+ 
+
+#(Other contrib caption)
+17 C DİĞER KATKILAR
+
+#(Other contrib crew)
+13 C
+Anthony J. Bentley
+(Metin Düzenleme)
+
+Felix Lazarev
+(3DO iç yapısı)
+
+Mike Melanson
+(DUK sesi için MPlayer'dan
+  alınan ADPCM temeli)
+ 
+Alex Volkov
+(ek slaytlar)
+ 
+ 
+#(Third Party Libraries)
+17 C HARİCİ KÜTÜPHANELER
+
+#(Third Party Details)
+13 C
+Simple Directmedia Layer (SDL)
+Sam Lantinga et al.
+https://www.libsdl.org/
+
+libpng
+Guy Schalnat, Andreas Dilger, et al.
+https://libpng.org/pub/png/libpng.html
+
+Ogg Vorbis
+Xiph.Org Foundation
+https://xiph.org/
+
+Mikmod Sound System
+Jean-Paul Mikkers et al.
+http://mikmod.sourceforge.net
+
+zlib
+Jean-loup Gailly ve Mark Adler
+https://www.zlib.net
+ 
+
+#(Original Game caption)
+13 C
+Orijinal Oyunun
+EKİBİ
+...................................................
+ 
+
+#(P&T caption)
+13 C
+ORİJİNAL PROGRAMLAMA
+VE TEKNOLOJİ
+
+#(P&T crew)
+17 C
+FRED FORD
+ 
+#(D&F caption)
+13 C
+OYUN TASARIMI VE KURGU
+
+#(D&F crew)
+17 C
+PAUL REICHE III 
+ 
+#(3DO Prog caption)
+13 C
+3DO PROGRAMLAMA
+
+#(3DO Prog crew)
+17 C
+KEN FORD
+FRED FORD
+BRAD VAN TIGHEM
+ 
+#(3DO Producer caption)
+13 C
+YAPIMCI (3DO Sürümü)
+
+#(3DO Producer)
+17 C
+MARK WALLACE
+ 
+#(3DO Production caption)
+13 C
+3DO YAPIMI
+
+#(3DO Production crew)
+17 C
+PAUL REICHE III
+RICHARD ANTAKI
+ 
+#(PC Producer caption)
+13 C
+YAPIMCI (PC/DOS Sürümü)
+
+#(PC Producer)
+17 C
+PAM LEVINS
+ 
+#(Voice actors caption)
+13 C
+SESLENDİRENLER:
+
+#(Voice actors, batch 1)
+13 R/146,L/165
+Richard Antaki	Thraddash
+Alex Bennett	 Yıldız Üssü
+	Komutan
+Rich Betz	Ariloulaleelay
+	Druuge
+Roy Blumenfeld	Zoq-Fot-Pik
+David Bryce	Kohr-Ah
+	Ilwrath
+	Shofixti
+	Spathi
+Lauren Forcella	Supox
+Greg Johnson	Orz
+	Pkunk
+	Utwig
+
+#(Voice actors, batch 2)
+13 R/146,L/165
+Bruce Leyland	Yehat
+Erol Otus	Chmmr
+Paul Reiche III	Mycon
+	Konuşan Evcil Hayvan
+Brad Van Tighem	Slylandro Sözcüsü
+Madeleine Wild	Zoq-Fot-Pik
+	Syreen
+	VUX
+Larry Zee	Umgah
+	Melnorme
+	Ur-Quan
+840-AV	Slylandro Sondası
+Paul II, Paul III	Zafer Sahnesi
+Arianna
+ve Devin Reiche
+ 
+#(V.Eff caption)
+13 C
+SES EFEKTLERİ
+
+#(V.Eff crew)
+17 C
+JEFF FOREHAN
+BURKE TREISCHMANN
+MARK MILLER 
+ 
+#(V.Edit caption)
+13 C
+SES KURGUSU
+
+#(V.Edit crew)
+13 C
+Richard Antaki
+Paul Reiche III
+Burke Treischmann
+Steve Henefin
+Jeremy Bredow
+Erik Griss
+Brad Van Tighem 
+ 
+#(A&A caption)
+13 C
+ÇİZİM VE ANİMASYON
+
+#(A&A crew)
+13 C
+George Barr
+Paul Reiche III
+Erol Otus
+Greg Johnson
+Kyle Balda
+Jeff Rianda
+Taunya Shiffer
+Leonard Robel
+Greg Hammond
+Armand Cabrera
+Silicon Knights 
+ 
+#(Writers caption)
+13 C
+EK METİNLER
+
+#(Writing crew)
+13 C
+Greg Johnson
+Mat Genser
+Robert Leyland
+Iain McCaig
+Tomi Quintana
+Erol Otus
+Leonard Robel
+John Estes 
+ 
+#(Composers caption)
+13 C
+MÜZİK
+
+#(Composers)
+13 C
+Burke Treischmann
+Dan Nicholson
+Riku Nuottajärvi
+Eric Berge
+Erol Otus
+Marc Brown
+Aaron Grier
+Kevin Palivec
+Tommy Dunbar 
+ 
+#(3D.gfx caption)
+13 C
+3B SİNEMATİK GRAFİKLER
+
+#(3D.gfx crew)
+13 C
+Gene Bodio
+Phil Le Marbre
+ 
+#(DUCK codec)
+13 C
+TrueMotion(R) "S" Video Sıkıştırma
+The Duck Corporation 
+ 
+#(Marketing caption)
+13 C
+ÜRÜN PAZARLAMA MÜDÜRÜ
+(3DO Sürümü)
+
+#(Marketing crew)
+13 C
+Jim Curry 
+ 
+#(3DO testers caption)
+13 C
+3DO TEST EKİBİ
+
+#(3DO tester crew)
+13 C
+Susan Michele
+Jeremy Bredow
+Wes Gittens
+Ty Johnson
+Tate Schieferle
+Carolina Esmurdoc
+Rob Johnson
+Kevin Kwan
+Joe Ganis
+Chang Fadel
+Erik Griss
+Eugene Law
+Mark Ybarra
+Steve Groll
+Tim Jordan
+Matt Young 
+ 
+#(PC testers caption)
+13 C
+PC/DOS TEST EKİBİ
+
+#(PC tester crew)
+13 C
+Pam Levins
+Tomi Quintana
+Joel Dinolt
+Robert Daly
+Greg Hammond
+B.J. Shea
+Robert Leyland
+Sean Vikoren
+Mike Ebert
+Tony Hsieh
+ROL
+Ed Gwynn
+Akila Redmer
+Russell Bornschlegel
+Steve Graziano
+Mark Voorsanger 
+ 
+#(Special caption)
+13 C
+TEŞEKKÜRLER
+
+#(Special crew)
+13 C
+Greg Johnson
+John Ratcliffe
+ 
+#(Paul's family)
+13 C
+PAUL'UN TEMELİ
+
+#(Paul's family)
+13 C
+Laurie
+Devin
+ve Arianna
+ 
+
+#(C/D boss)
+13 C
+BİZİ LAS VEGAS'TA BİR
+RESTORANDAN KOVDURDU
+ 
+Madeline Canepa
+ 
+(YİNE DE ONU SEVİYORUZ) 
+ 
+#(padding)
+13 C
+...................................................
+ 
+ 
+ 
+ 
+ 
+#(The End)
+45 C
+SON
+ 

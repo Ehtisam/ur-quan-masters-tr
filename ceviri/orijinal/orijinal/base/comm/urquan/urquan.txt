@@ -1,0 +1,394 @@
+#(HELLO_SAMATRA)	urquan-000.ogg
+Ur-Quan hakimiyetinin simgesi olan kadim Sa-Matra'ya yaklaşamazsınız!
+Buradaki varlığınız, türünüzün daha önce de pervasızca çiğnediği
+köle yasalarının bir başka ihlalidir.
+Böyle bir itaatsizliğe müsamaha gösteremeyiz!
+Türünüzün cezası yok edilmek olacaktır!
+
+#(SENSE_EVIL)	urquan-001.ogg
+Burada ters giden bir şey var... kınımı geri çektiren ve pençelerimden salgı akıtan bir şey.
+Binlerce kötücül düşüncenin çirkinliğini seziyorum
+ve bu kokuşmuş yayılımların kaynağını tespit ettim.
+Sizin geminizden geliyorlar!
+Aptal asi insan, buraya neden geldin? Bulduğun tek şey
+kaçınılmaz cezandır.
+
+#(INIT_URQUAN_WAKE_UP)	urquan-002.ogg
+...ayrıca, çağrılarımıza yanıt vermeyi reddetmeniz bir hakaret sayılmaktadır
+ve derhal cevap vermezseniz Ölümle ödüllendirileceksiniz!
+
+#(where_am_i)
+Hey!? Neredeyim ben?
+
+#(YOU_ARE_HERE)	urquan-003.ogg
+İtaatsizliğiniz tahammül edilemez!
+Köle yasalarına uymak ZORUNDASINIZ, yoksa korkunç cezamızla yüzleşirsiniz!
+
+#(why_does_my_head_hurt)
+Başım neden ağrıyor?
+
+#(HURTS_BECAUSE)	urquan-004.ogg
+Kötü davranışlarınızın sonuçlarının
+tüm halkınıza büyük acılar çektireceğini unutuyorsunuz.
+
+#(what_about_2_weeks)
+Vay canına!? Son iki hafta nereye kayboldu?
+
+#(ABOUT_2_WEEKS)	urquan-005.ogg
+Çok toy olduğunuz için türünüze karşı hoşgörülü davrandık.
+Artık bu tutum değişti.
+Yaptığınız kötülüklerden sorumlu TUTULACAKSINIZ!
+
+#(compulsion)
+Vay! Tuhaf bir zihinsel zorlama altında kalmış olmalıyım.
+
+#(WHAT_COMPULSION)	urquan-006.ogg
+NE DEDİN SEN?!
+ZORLAMA MI?!
+NE OLDU?! AÇIKLA!
+
+#(wascally_little_guy)
+Umgah bölgesindeki şu afacan ufaklıktı. Bunu o yaptı!
+
+#(WHAT_IT_LOOK_LIKE)	urquan-007.ogg
+YARATIK NEYE BENZİYORDU?!
+
+#(terran_amphibian)
+Dünya'daki iri bir amfibiye benziyordu.
+
+#(talking_pet_on_steroids)
+Beyin steroidi basmış Konuşan Evcil Hayvanlarınızdan birine benziyordu.
+
+#(BAD_NEWS)	urquan-008.ogg
+Zihin zorlama güçlerine sahip bir Konuşan Evcil Hayvan!
+Bu gerçekten vahim bir haber, bin yıllardır duyduğumuz en kötü haber!
+Kuzenlerimiz Kohr-Ah'a karşı savaşı hızlandıracağız
+ardından bu yeni Dnyarri, bu Konuşan Evcil Hayvan ile ilgileneceğiz.
+Uzaylı Kaptan! Bize hayal bile edemeyeceğin kadar büyük bir hizmette bulundun.
+Ödülün hayatta kalmandır ve eğer Dünya'ya dönüp gemini DERHAL yok edersen
+sana ve türüne yönelik tüm cezaları kaldıracağız.
+Şimdi git!... ve bir daha asla dönme.
+
+#(turd_and_toad)
+Kakayla kurbağanın kırması gibi bir şeydi.
+
+#(WHAT_IS_TURD_AND_TOAD)	urquan-009.ogg
+Bu benzetmeler anlaşılmaz. Yeniden tanımla.
+
+#(alien_mind_control)
+Sanırım bir tür uzaylı zihin kontrolü saldırısına uğradım!
+
+#(WHAT_FELT_LIKE)	urquan-010.ogg
+NE?!! OLAMAZ!!!
+BU MÜMKÜN DEĞİL!
+ÇABUK İNSAN! SÖYLE BANA: NASIL BİR HİSTİ BU ZORLAMA?
+
+#(possessed_by_devil)
+İçime şeytan girdiğinden oldukça eminim.
+
+#(STUPID_DEVIL)	urquan-011.ogg
+Şeytan mı? Tek gerçek şeytanlar o karanlık gemileri uçuranlardır insan
+cani Kohr-Ah.
+ŞİMDİ BANA İSTEDİĞİM BİLGİYİ VER!
+
+#(falling_asleep)
+Sanki uykuya dalmışım ya da bilincimi kaybetmişim gibiydi.
+
+#(someone_else_controlled)
+Zihnimin ve bedenimin kontrolü başkasının elindeymiş gibi hissettim.
+
+#(SOUNDS_FAMILIAR)	urquan-012.ogg
+Bu fazlasıyla tanıdık geliyor... evet, kabus yeniden başlıyor.
+Belki de Kohr-Ah Primat'ı ile iletişime geçip ona durumu açıklamalıyız.
+Hayır, inanmayacaklardır. Çok inatçı ve dar görüşlüler.
+İş işten geçene dek tehlikeyi görmeyecekler!
+İnsan, defol! Gözümün önünden çekil! Kohr-Ah'ı süratle yenmeliyiz
+ki bu yeni Dnyarri belasıyla ilgilenebilelim.
+
+#(before_coffee)
+Sanki ekran karardı ve sonra PAT! bir anda buradaydınız.
+
+#(EXPLAIN)	urquan-013.ogg
+NE DEMEK İSTİYORSUN?! İZAH ET!
+
+#(why_explain)
+Bunu size neden açıklayayım ki? Zaten beni öldürmeye çalışacaksınız!
+
+#(MUST_EXPLAIN)	urquan-014.ogg
+İnsan. Biz Ur-Quan'lar asla yalan söylemeyiz. ASLA!
+Yalan söylemek zayıflıktır ve fark etmediysen söyleyeyim, Ur-Quan'lar zayıf değildir!
+O yüzden dinle ve bu sözlere inan
+eğer söylediklerin doğruysa, öylesine korkunç, öylesine kötücül bir yaratıkla temas kurmuşsun ki
+şimdiye dek bildiğin HER ŞEYİ kıyaslandığında ÖNEMSİZ kılar.
+Dnyarri'nin zalimliğinin, eziyet tutkusunun bir eşi daha yoktur.
+O yaratığı durdurmazsak başına geleceklerin yanında
+BİN KEZ ölmek bile tercih edilir kalır.
+O halde bilmek istediğimi söyle bana insan. HEMEN!
+
+#(bye_init_hypno)
+Bakın, şey... bunların hepsi bir hataydı. Tuhaf bir hata. Hoşça kalın!
+
+#(GOODBYE_AND_DIE_INIT_HYPNO)	urquan-015.ogg
+Küstahlığınız sınır tanımıyor!
+Cezalandırılacaksınız.
+
+#(SUBSEQUENT_URQUAN_WAKE_UP)	urquan-016.ogg
+...ve yine yüce savaş alanımızı ihlal ettiniz
+Doktrin Savaşımıza müdahale ettiniz!
+Geçen sefer hoşgörülü davrandık ve kaçmanıza izin verdik.
+Bu kez o kadar şanslı olmayacaksınız.
+
+#(uh_oh)
+Eyvah.
+
+#(NO_UH_OH)	urquan-017.ogg
+Sanki türünüzün beyni basit bir düşünceyi bile alamayacak kadar küçük
+mesela, İTAATSİZLİK EDERSENİZ SİZİ ÖLDÜRÜRÜZ gibi!
+Bu karmaşık bir fikir değil.
+
+#(stop_meeting)
+Artık böyle karşılaşıp durmayı KESMELİYİZ!
+
+#(NO_STOP_MEETING)	urquan-018.ogg
+Bölgemize pervasızca giriyorsunuz! Bu Dreadnought'a sanki bir dinlenme üssüymüş gibi yaklaşıyor
+sonra da aptal hominid rolü mü yapıyorsunuz?
+Siz bizi ne sanıyorsunuz Kaptan... Spathi mi!?
+
+#(bye_sub_hypno)
+Bakın, şey... büyük hata! Acelemiz var! Hoşça kalın.
+
+#(GOODBYE_AND_DIE_SUB_HYPNO)	urquan-019.ogg
+Kölelerimizin böylesi bir itaatsizliğine izin veremeyiz.
+Diğer tebaamıza ibret olacaksınız.
+
+#(CAUGHT_YA)	urquan-020.ogg
+DEMEK ÖYLE! YAVRU YUVASINA DÖNMÜŞ!
+Bu sistemden ayrıldığınızda, gemimiz Hiperuzay'a geçişinizi tespit edecek kadar yakındı.
+Hiperuzay izinizi kaybetsek de rotanızı geriye doğru takip ederek bu yıldız sistemine ulaştık.
+Ve ne BULDUK? Kanun kaçağı bir kültür! Köle kalkanı dışında yaşayan insanlar!
+Bu ihmalin düzeltildiğini göreceksiniz.
+Şimdi işi bitireceğiz.
+
+#(INIT_FLEE_HUMAN)	urquan-021.ogg
+Demek... insan köle gelmiş.
+Ne tuhaf. Türünüzün soyunun çoktan tükendiğini sanırdım.
+Size bir tavsiyemiz var.
+KAÇIN! Geminizin gidebildiği kadar hızlı ve uzağa kaçın.
+
+#(SUBSEQUENT_FLEE_HUMAN)	urquan-022.ogg
+İnsan? Sen bir aptalsın! Neden hala buradasın?
+Kaç!... Kohr-Ah seni bulmadan!
+
+#(why_flee)
+Neden kaçacakmışız?
+
+#(FLEE_BECAUSE)	urquan-023.ogg
+Çünkü burada kalırsanız sonunuz gelir!
+Doktrin Savaşımız bitti. Biz, Kzer-Za, kaybettik.
+KAÇ İNSAN!
+Çünkü kaçmazsan -- saklanıp türünü yaşatacak bir yer bulmazsan
+soyunun tükenmesi kesindir ve sizi korumaya çalışan bizler
+artık Kohr-Ah'ın katliam çılgınlığını durduracak güçten yoksunuz.
+
+#(what_happens_now)
+Peki şimdi ne olacak?
+
+#(HAPPENS_NOW)	urquan-024.ogg
+Artık Kohr-Ah ve Ebedi Doktrinleri bu yıldızlarda diledikleri gibi at koşturacak.
+Kohr-Ah köle ırklarımızın her birini ziyaret edecek ve o türden
+tek bir canlının bile sağ kalmadığından emin olana dek orada duracak.
+
+#(what_about_you)
+Peki size ne olacak?
+
+#(ABOUT_US)	urquan-025.ogg
+İnsan, günler önce olsa küstahlığın yüzünden seni öldürürdüm
+ama şimdi... ne faydası var? Sen ve türün pek yakında nihai cezayı alacaksınız.
+Bilmek istediklerini anlatacağım.
+Kohr-Ah uzayda ilerleyip komşu türlerinizi katlederken
+biz burada kalıp ganimeti... Sa-Matra'yı koruyacağız.
+Kohr-Ah karanlık işini tamamladığında
+Sa-Matra'yı teslim alacak ve ardından yollarımızı ayıracağız
+doktrinlerimizi yerine getirmek ve bir sonraki Doktrin Savaşımıza hazırlanmak için
+galaksiyi zıt yönlerde kat edeceğiz.
+
+#(bye_wars_over)
+Pek iç açıcı bir sohbet olmadı. Hoşça kalın.
+
+#(GOODBYE_WARS_OVER)	urquan-026.ogg
+Elveda insan. Umarım türün hayatta kalır.
+
+#(SEND_MESSAGE)	urquan-027.ogg
+Davetsiz misafir dikkat - bu kayıtlı mesaja kulak ver!
+Bu insansız gemi, Ur-Quan'ın sesi ve otoritesiyle konuşmaktadır.
+Ur-Quan bölgesine izinsiz giriyorsunuz.
+Bu dünyaya, Dünya'ya hiçbir sebeple yaklaşılamaz.
+Yörünge platformumuza yönelik düşmanca eylemlere de müsamaha gösterilmeyecektir.
+Ayrıca geminiz standart Hiyerarşi kimlik çağrılarına yanıt vermemektedir
+ve bu nedenle... bağımsız sayılmaktadır.
+Buna izin verilemez -- yalnızca boyun eğmeye müsamaha gösterilecektir.
+Bu insansız gemi şimdi ihlallerinizi Ur-Quan'a bildirmek üzere ayrılıyor.
+Burada kalmanız ve Ur-Quan'ın gelişini beklemeniz emredilmiştir.
+İtaatsizlik cezalandırılacaktır.
+
+#(INIT_HELLO)	urquan-028.ogg
+NE! Bir Öncül hizmet aracında bir insan mı?!
+Köle kalkanından nasıl kaçtın insan?
+Yoksa başıboş bir asi misin?
+
+#(SUBSEQUENT_HELLO_1)	urquan-029.ogg
+İnsan, emirlerimizi görmezden geldin ve şimdi cezalandırılacaksın.
+
+#(SUBSEQUENT_HELLO_2)	urquan-030.ogg
+İtaatsizliğiniz tahammül edilemez!
+Köle yasalarımıza uymak ZORUNDASINIZ!
+İtaatsizliğin sürmesi ana dünyanıza karşı cezai yaptırımlarla sonuçlanacaktır.
+
+#(SUBSEQUENT_HELLO_3)	urquan-031.ogg
+Sana başka uyarı vermeyeceğiz asi insan.
+
+#(SUBSEQUENT_HELLO_4)	urquan-032.ogg
+Sana başka uyarı vermeyeceğiz asi insan.
+
+#(you_must_surrender)
+Şey... teslim ol iğrenç yaratık!
+
+#(NOPE)	urquan-033.ogg
+Boyun eğ ya da öl aptal insan!
+
+#(i_surrender)
+Tamam. Sanırım teslim oluyorum.
+
+#(DISOBEDIENCE_PUNISHED)	urquan-034.ogg
+Tüm mürettebatınızı öldürmeyeceğiz
+yalnızca karar alma mekanizmasından sorumlu olanları
+özellikle de SENİ, Kaptan, ve subaylarını.
+
+#(i_wont_surrender)
+Hayır! Teslim olmayacağım!
+
+#(BAD_CHOICE)	urquan-035.ogg
+Yanlış seçimi yaptın
+ve şimdi hatanın sonuçlarına katlanmalısın.
+
+#(i_will_surrender)
+Gerçekten, cidden, samimiyetle teslim oluyorum. Ciddiyim. Şaka yapmıyorum.
+
+#(GOOD_CHOICE)	urquan-036.ogg
+Bilgece kararın mürettebatının çoğunu ölüm acısından kurtardı.
+Ancak asi geminin komuta subayı olarak
+tanımlanan cezanın tamamını sen çekeceksin
+ki bu da ölümdür...
+
+#(key_phrase)
+Durun! Bize yaptığınız şey yanlış! Bunu neden yapıyorsunuz?
+
+#(URQUAN_STORY)	urquan-037.ogg
+Uzaylı, Sözleri söyledin ve onları doğru söyledin.
+Diğer tüm akıllı yaşamı neden köleleştirdiğimizin sebeplerini sana anlatacağız.
+Biz düşmanca bir dünyada, yalnız avcıların soyundan gelerek evrimleştik.
+O kadim günlerde ne Kohr-Ah ne de Kzer-Za vardı, yalnızca Ur-Quan vardı.
+Dünyamızı, ardından da ötesindeki uzayı keşfettik.
+Burada ortak olarak katıldığımız Bilinçli Çevre'nin altı ırkıyla tanıştık.
+Rutin bir gezegen inişi sırasında Çevre keşif gemilerimizden biri Dnyarri ile ilk kez karşılaştı.
+Başkalarının zihinlerini kontrol edebilen kötücül zekaya sahip yaratıklardı.
+Evrene hükmetmek istiyorlardı. Evreni onlara vermekten başka çaremiz yoktu.
+Binlerce yıl boyunca Dnyarri'nin düşünemeyen köleleri olduk.
+Dnyarri biz Ur-Quan'lardan özellikle hoşlanmıştı
+bu yüzden genlerimizle oynamaya başladılar. İki Ur-Quan alt ırkı yarattılar
+biri Yeşil, düşünürler ve planlayıcılar
+diğeri Siyah, savaşçılar ve işçiler.
+Şehit dahi Kzer-Za bize Dnyarri'yi yenmenin sırrını verdiğinde onları yok ettik.
+Sonra bir daha asla köle olmamaya karar verdik.
+Şimdi ve Sonsuza Dek Yolu'nu izleyecektik.
+Galaksideki diğer tüm zeki yaşamı köleleştirmeye veya hapsetmeye karar verdik.
+Bir dünyayı köle kalkanıyla mühürlemiştik ki Siyah Ur-Quan'ların
+Kohr-Ah adlı yeni bir lider altında Ebedi Doktrin'i geliştirdiğini öğrendik
+bu doktrin Ur-Quan olmayan tüm akıllı yaşamın `arındırılmasını', yani yok edilmesini emrediyordu.
+Onları durduramadan Yuptar ırkının ana dünyasını yaktılar
+ve geriye kalan son özgür ırkın gezegenine doğru yola çıktılar.
+Kohr-Ah ile o gezegenin yörüngesinde karşılaştık. Yüzleştik. Boyun eğmediler. Savaştık.
+Savaşımız bittiğinde Kohr-Ah yenilmişti.
+Onları sürgüne gönderdik, Kohr-Ah filosunun kalıntılarını galaksinin bilinmeyen uçlarına yolladık.
+Ardından kendi göçümüze başladık, Kohr-Ah'ın tersi yönde galaksinin etrafında ilerledik.
+Kaptan. Sözlerimizi duydun. Şimdi vermen gereken bir karar var.
+Bize, Ur-Quan Kzer-Za'ya boyun eğ ya da gazabımızla yüzleş.
+
+#(like_to_leave)
+Ben artık gideyim.
+
+#(INDEPENDENCE_IS_BAD)	urquan-038.ogg
+Bağımsızlığınız müsamaha gösteremeyeceğimiz kadar tehlikeli.
+Cezalandırılacaksınız.
+
+#(whats_up_1)
+Bizi neden köleleştirmek istiyorsunuz?
+
+#(GENERAL_INFO_1)	urquan-039.ogg
+Bizi düşman olarak görseniz de bu çıkarımlar hatalıdır. Biz sizin kurtuluşunuzuz.
+Size barış getiriyoruz
+gezegeninize dayatılan BİZİM toplumsal çerçevemiz üzerine kurulu bir barış
+refahınızın ve güvenliğinizin Ur-Quan tarafından teminat altına alındığı yeni bir dünya düzeni.
+Sizi bu düşman evrenin tehlikelerinden, öylesine iğrenç tehlikelerden koruyacağız ki
+basit zihinleriniz onların karanlık boyutunu hayal bile edemez.
+Bugün düşmanız. Zamanla bu değişecek.
+Yakında size zorla verdiğimiz kölelik nimetini anlayacaksınız
+ve o zaman, bu armağan için bize saygı duyacak, hatta bizi seveceksiniz.
+
+#(whats_up_2)
+Soruma cevap vermediniz. Sizin derdiniz ne?
+
+#(GENERAL_INFO_2)	urquan-040.ogg
+Kohr-Ah ile yürüttüğümüz Doktrin çatışmasının savaş alanına izinsiz girdiniz.
+Buna tahammül edilemez.
+Tüm dikkatimizi bu savaşa vermeliyiz. Kazanmak zorundayız.
+Kaybetmemiz halinde, size ve galaksinin bu bölgesindeki diğer tüm akıllı yaşama olacaklar
+çok vahim olur.
+Kendi isteğinizle ayrılmayı reddettiğinize göre
+görünüşe bakılırsa sizi bizzat ortadan kaldırmamız gerekecek.
+
+#(whats_up_3)
+Alo? Ur-Quan? Beni dinliyor musunuz?
+
+#(GENERAL_INFO_3)	urquan-041.ogg
+Şimdi ve Sonsuza Dek Yolu'ndaki yirmi bin yılımızda
+evet, binlerce türe boyun eğdirdik
+ama yüzlercesini de soyunun tükenmesinden kurtardık.
+Siz bilinmeyen istilacıların ya da güneş rüzgarıyla taşınan uzaylı vebalarının tehdidini hayal ediyorsunuz.
+Biz bunları gördük. Ama siz kendi en büyük düşmanınızı, yani kendinizi kabullenmiyorsunuz.
+Sayısız ölü dünya bulduk, atom ateşiyle veya ekolojik çöküşle harap olmuş gezegenler.
+Bu gezegenler dış güçler tarafından kısırlaştırılmamıştı.
+Dizginlenmemiş içgüdü ve duyguların
+ya da basit cehaletin etkilerine dair acı birer kanıttırlar.
+Biz bu tür hataları önleyeceğiz.
+
+#(whats_up_4)
+Pek iyi bir dinleyici değilsiniz, değil mi?
+
+#(GENERAL_INFO_4)	urquan-042.ogg
+Son bir emir insan, ama daha çok bir yakarış.
+İtaatsizliğin ölümünü kesinleştirdi, bunun başka bir yolu olamaz
+ancak türün henüz Dünya'yı yerle bir etmemizi gerektirecek
+itaatsizlik eşiğini aşmadı.
+Daha önce bizimle çarpışıp sağ kaldın. Başlayacak savaştan da sağ çıkabilirsin.
+Öyle olursa, git! Yuvana dön. Orada gelişimizi bekle.
+Burada bize müdahale edersen, Kohr-Ah ile olan Doktrin çatışmasını kaybedebiliriz.
+Biz yenilirsek, siz de yenilmiş olursunuz.
+Kohr-Ah serbest kalacak. Bilinen tüm akıllı yaşamı arındırarak soykırım çılgınlığına başlayacaklar.
+Dünya'nın etrafındaki köle kalkanını kıracak ve mavi dünyanızın yüzeyini küle çevirecekler.
+
+#(OUT_TAKES) urquan-043.ogg
+Bla, bla, bla!
+Ali Baba'nın bir çiftliği var!
+Tüylü minik hayvanları kucaklayıp pışpışlamaya bayılırım.
+Muhtemelen bir Ur-Quan'ın neden böyle saçma şeyler söylediğini merak ediyorsunuz.
+Aslında bunları o söylemiyor. Ben söylüyorum... doğru duydunuz -- BEN
+köşedeki şu ufaklık.
+Tüm oyun boyunca burada tıkılıp kalmış
+`Boyun Eğ ya da Öl!' lafını yüz farklı dile çevirip dururken
+bu fırsatı değerlendirip BENİM duygularımı da dile getireyim dedim.
+Ne düşündüğümü bilmek ister misiniz?
+Bence tüm bu oyun çok daha güzel olurdu
+eğer müzikal olarak yapsalardı!
+Ben böyle düşünüyorum ama tasarımcılar beni dinliyor mu? HAYIR!
+

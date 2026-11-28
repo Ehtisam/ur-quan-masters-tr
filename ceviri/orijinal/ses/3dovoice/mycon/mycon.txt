@@ -1,0 +1,418 @@
+#(TELL_US_ABOUT_WORLD)	mycon-000.ogg
+Önerin yerinde.
+Kabul edilebilir yeni dünyalar, Juffo-Wup'un hızla ve eksiksiz yayılması için bir önceliktir.
+Uygunluk değerlendirmemiz için daha fazlasını bilmek istiyoruz.
+Bize bu dünyadan bahset.
+
+#(BYE_AND_DIE_HOMEWORLD)	mycon-001.ogg
+Juffo-Wup'un Evren'deki akışını engelliyorsun.
+Şimdi bu tıkanıklığı gidereceğiz.
+Şimdi seni ortadan kaldırarak Juffo-Wup'a yardım edeceğiz!
+
+#(RAMBLE_1)	mycon-002.ogg
+Tek bir spor toprağa iner, çürümede besin bulur ve çok geçmeden olgunlaşır..
+Ardından yeni bir yaşam bulutu, binlerce spor salar; her biri toprağa iner, çürümede besin bulur
+Juffo-Wup işte böyle ilerler.
+
+#(RAMBLE_2)	mycon-003.ogg
+Bedenlerimiz genlerimizin tutkusuyla kaynıyor.
+Senin türünden binlercesi bile tek bir hücremdeki zenginliğe sahip değil.
+
+#(RAMBLE_3)	mycon-004.ogg
+Atalarımın atalarının atalarının atalarının atalarıyla doluyum
+Ben onlarım -- ve onlar da biziz. O zaman ve şimdi.
+
+#(RAMBLE_4)	mycon-005.ogg
+Derin Çocuklar, Juffo-Wup'un bir parçasıdır -- yuva kurucular.
+Mohorovichic'te yaşayanlar.
+
+#(RAMBLE_5)	mycon-006.ogg
+Ben Dugee
+Ben saflık denetçisiyim
+Hangi tomurcukların olgunlaşmasına izin verileceğini
+ve hangilerinin kökünün kazınacağını ben seçerim.
+57.283 yıl önce genel işlev bozukluğundan öldüm.
+
+#(RAMBLE_6)	mycon-007.ogg
+Hiçlik'te sessizce dönen soğuk bir kaya, Çocuklar için bir rahim.
+
+#(RAMBLE_7)	mycon-008.ogg
+Uzanmış filizlerimden titreşen sıcak sıvı akıyor, içime ürpertiler gönderiyor.
+An geldi. Şişiyorum ve patlıyorum.
+Üzerimde fısıldaşan bir yaşam bulutu havada dönüyor.
+Huzurluyum.
+
+#(RAMBLE_8)	mycon-009.ogg
+Juffo-Wup bu yerde güçlü.
+
+#(RAMBLE_9)	mycon-010.ogg
+Sizin basit eşeyli süreciniz genetik talimatların rastgele mozaiklerini üretir
+oysa ben nefes almak kadar basit bir şekilde kendi örüntülerimi değiştiririm.
+Siz insanlar bir aleti geliştirir ve yeteneklerinizi ikiye katlarsınız.
+Biz Mycon'lar kendimizi geliştirir ve bin kat artarız.
+
+#(RAMBLE_10)	mycon-011.ogg
+Derin Çocuklar!
+Karanlıktaki ışık mızrakları! 
+Atılmış kabukları gelecek olan neşeden söz ediyor.
+
+#(RAMBLE_11)	mycon-012.ogg
+Yavrularımın anılarını kendi hatıralarım arasından özenle seçtim
+varoluşumun ve atalarımın atalarının atalarının tatlı ve sıcak zamanlarını
+milyonlarca ömrün parçaları, tam bir farkındalığın doğum armağanında birleşti.
+
+#(RAMBLE_12)	mycon-013.ogg
+Karanlıkta büyürler, derinlerdeki ateş Çocukları besler.
+Doğumları soğuk bir dünyaya sıcaklık üfler.
+
+#(RAMBLE_13)	mycon-014.ogg
+`...sistem daha fazla enerji gerektiriyor. Kabuğun altında elverişli bir kaynak yatıyor...'
+
+#(RAMBLE_14)	mycon-015.ogg
+Yön bulmak için Juffo-Wup'a bakarız ve o bize örüntüyü sunar
+kusursuz başarı ve hataya tahammülsüzlükle sonsuz genişleme.
+
+#(RAMBLE_15)	mycon-016.ogg
+Ben Shloosh
+On dört bin Dünya yılı önce yakılarak yok edildim
+Şimdi yaşıyorum, yalnızca bir anlığına
+ve sonra, gidiyorum.
+
+#(RAMBLE_16)	mycon-017.ogg
+`...yoğun amfibol liflerinin dahil edilmesi aşırı çevre koşullarında hayatta kalmayı sağlar...'
+
+#(RAMBLE_17)	mycon-018.ogg
+Magmaya hasretim
+akan sıcak bazaltlara
+lav havuzlarının kızıl parıltısına.
+
+#(RAMBLE_18)	mycon-019.ogg
+Olmayan ile karşılaştığımızda, Olmayan'ı özümsemeli ya da Olmayan'ı reddetmeliyiz ki artık Olmayan olmasın.
+
+#(RAMBLE_19)	mycon-020.ogg
+`...sinyale gürültü girmesi kaçınılmazdır. Bir filtreleme mekanizması eklemeliyiz...'
+
+#(RAMBLE_20)	mycon-021.ogg
+Bir bireyin sona ermesi kaçınılmazdır
+varoluşun bir sonucudur
+yine de yaşamın doğumuyla bireysellik kısmen aktarılır
+ve ara sıra bir süreliğine baskın hale gelebilir
+bir tür paylaşılan ölümsüzlüğe ulaşarak.
+
+#(RAMBLE_21)	mycon-022.ogg
+`...Hayatta kalmak bir önceliktir. Genişlemek bir önceliktir. İşlemek bir önceliktir...'
+
+#(RAMBLE_22)	mycon-023.ogg
+Juffo-Wup, Hiçlik'e dönüştürülemeyen Olmayan'ın varlığını kabul eder
+böyle bir şeyle karşılaştığımızda katılır, özümser ve fırsatımızı bekleriz
+Olmayan'ı Hiçlik'e dönüştürmemizi sağlayacak zayıflığı öğrenmek için.
+
+#(RAMBLE_23)	mycon-024.ogg
+Bazen zihninde bir atanın yaşamını benimle paylaşan bir başkasıyla karşılaşırım
+ve konuşursak bu parça ikimizde de baskın hale gelir
+ve benlik benlikle buluşur, bazen aydınlatıcı sonuçlar doğurarak.
+
+#(RAMBLE_24)	mycon-025.ogg
+Podship'ler plazma hapsetme alanıyla uğuldar
+yavruları Olmayan'ı Hiçlik'e dönüştürmeyi amaçlar
+alanlar daralır, daha da daralır
+jeneratörlerin bas uğultusu giderek tiz, yakıcı bir çığlığa yükselir
+ani bir sessizlik ve bir ışık parlaması salınımı müjdeler
+sıcak titreşim yavaşça diner.
+
+#(RAMBLE_25)	mycon-026.ogg
+Derin Çocuklar Hiçlik'ten düşer, delip geçmek için hız kazanarak
+Sert kabuk atmosferden geçerken ısınır, yüzeye çarptığında beyaz bir kor gibi parlar
+katı kaya sıvı gibi akar ve çocuk kabuğun altındaki sıcak, güvenli derinliklere süzülür.
+
+#(RAMBLE_26)	mycon-027.ogg
+`...bak... düşün... harekete geç... bak... öğren... hatırla... öğret... tekrarla...'
+
+#(RAMBLE_27)	mycon-028.ogg
+Ekim filosu yeşil dünyanın yörüngesinde toplandı
+zayıflık örüntüleri giriş noktasını açığa çıkarıyor.
+Çocuk doğum yolculuğu için hazırlandı.
+Salın!
+
+#(RAMBLE_28)	mycon-029.ogg
+Ben Gussh
+Doğum düğümlerine bakarım
+343 Dünya yılı önce öldüm
+Nasıl olduğunu bilmiyorum.
+
+#(RAMBLE_29)	mycon-030.ogg
+Juffo-Wup tamamlandığında
+sonunda ne Hiçlik ne de Olmayan kaldığında
+Yaratıcılar geri döndüğünde
+işte o zaman nihayet dinlenebiliriz.
+
+#(RAMBLE_30)	mycon-031.ogg
+Karanlık Hiçlik'tir
+Juffo-Wup ışıktır.
+
+#(RAMBLE_31)	mycon-032.ogg
+`... gezegen dönüştürücü biyot 94-18: ışınlayıcı platformundaki yerini al...'
+
+#(RAMBLE_32)	mycon-033.ogg
+Sen Olmayan'sın. Şimdi gitmeli ve bir daha asla dönmemelisin.
+
+#(question_1)
+Bana türünüz hakkında ne anlatabilirsiniz?
+
+#(question_2)
+Peki öyleyse, bize tarihiniz hakkında ne anlatabilirsiniz?
+
+#(question_3)
+Sorularıma yanıt vermeye neden yanaşmıyorsun?
+
+#(question_4)
+Beni hiç dinlemiyorsun, değil mi?
+
+#(question_5)
+Beni hiç dinlemiyorsun, değil mi?
+
+#(question_6)
+Beni hiç dinlemiyorsun, değil mi?
+
+#(question_7)
+Beni hiç dinlemiyorsun, değil mi?
+
+#(question_8)
+Beni hiç dinlemiyorsun, değil mi?
+
+#(question_9)
+Beni hiç dinlemiyorsun, değil mi?
+
+#(question_10)
+Beni hiç dinlemiyorsun, değil mi?
+
+#(question_11)
+Beni hiç dinlemiyorsun, değil mi?
+
+#(question_12)
+Beni hiç dinlemiyorsun, değil mi?
+
+#(question_13)
+Beni hiç dinlemiyorsun, değil mi?
+
+#(question_14)
+Beni hiç dinlemiyorsun, değil mi?
+
+#(question_15)
+Beni hiç dinlemiyorsun, değil mi?
+
+#(question_16)
+Beni hiç dinlemiyorsun, değil mi?
+
+#(bye_space)
+Zahmet etme. Ben kendi yolumu bulurum.
+
+#(BYE_AND_DIE_SPACE)	mycon-034.ogg
+Juffo-Wup liflerime doluyor ve şişiyorum. Şiddetli eylem başlıyor.
+
+#(gonna_die)
+Ölme vakti.
+
+#(insult_1)
+Acaba tereyağında kızartsam tadın nasıl olurdu?
+
+#(insult_2)
+Biliyor musun, muhtemelen ayak parmaklarımın arasında senin akrabalarından bazıları vardır!
+
+#(insult_3)
+O üzerinde oturduğun bir kaya mı, yoksa popon mu çok büyük?
+
+#(insult_4)
+Söylediklerime gerçekten cevap verme ihtimalin yoktur herhalde, değil mi?
+
+#(insult_5)
+Sıcak bir mantarla sohbet etmeye çalıştığıma inanamıyorum.
+
+#(insult_6)
+Şu... şu... her neyseler, onları kıpırdatmayı kes!
+
+#(insult_7)
+İhtiyaç duyduğunda mantar kremi nerede olur ki zaten?
+
+#(insult_8)
+Alooo? Çirkin! Beni duyabiliyor musun?
+
+#(come_in_peace)
+Mycon. Lütfen anlamaya çalışın. Halklarımız arasında barış olsun istiyoruz.
+
+#(HELLO_HOMEWORLD_1)	mycon-035.ogg
+Juffo-Wup Her Şey'dir... her yerde var olan, yayılan ve Olmayan'ı Juffo-Wup'a dönüştüren.
+Sen Olmayan'sın, ya Juffo-Wup olmalısın ya da Hiçlik.
+Biz Juffo-Wup'un elçileriyiz.
+Biz Mycon'uz.
+
+#(HELLO_HOMEWORLD_2)	mycon-036.ogg
+Biz Mycon'uz.
+
+#(HELLO_HOMEWORLD_3)	mycon-037.ogg
+Biz Mycon'uz.
+
+#(HELLO_HOMEWORLD_4)	mycon-038.ogg
+Biz Mycon'uz.
+
+#(HELLO_HOMEWORLD_5)	mycon-039.ogg
+Biz Mycon'uz.
+
+#(HELLO_HOMEWORLD_6)	mycon-040.ogg
+Biz Mycon'uz.
+
+#(HELLO_HOMEWORLD_7)	mycon-041.ogg
+Biz Mycon'uz.
+
+#(HELLO_HOMEWORLD_8)	mycon-042.ogg
+Biz Mycon'uz.
+
+#(HELLO_SPACE_1)	mycon-043.ogg
+Biz Juffo-Wup'un bir parçasıyız.
+Juffo-Wup karanlıktaki sıcak ışıktır.
+Geri kalan her şey tamamlanmamış Hiçlik'tir.
+Biz Mycon'uz.
+
+#(HELLO_SPACE_2)	mycon-044.ogg
+Biz Mycon'uz.
+
+#(HELLO_SPACE_3)	mycon-045.ogg
+Biz Mycon'uz.
+
+#(HELLO_SPACE_4)	mycon-046.ogg
+Biz Mycon'uz.
+
+#(HELLO_SPACE_5)	mycon-047.ogg
+Biz Mycon'uz.
+
+#(HELLO_SPACE_6)	mycon-048.ogg
+Biz Mycon'uz.
+
+#(HELLO_SPACE_7)	mycon-049.ogg
+Biz Mycon'uz.
+
+#(HELLO_SPACE_8)	mycon-050.ogg
+Biz Mycon'uz.
+
+#(lets_be_friends)
+Dost olalım.
+
+#(came_to_homeworld)
+Ateşkes istemek için ana dünyanıza geldik.
+
+#(submit_to_us)
+İğrenç mantar! İrademize boyun eğ!
+
+#(bye_sun_device)
+Biz artık gidelim en iyisi.
+
+#(GOODBYE_SUN_DEVICE)	mycon-051.ogg
+Sen Olmayan'sın. Şimdi gitmeli ve bir daha asla dönmemelisin.
+
+#(RESPONSE_1)	mycon-052.ogg
+Bu iyi.
+
+#(RESPONSE_2)	mycon-053.ogg
+Bu iyi.
+
+#(RESPONSE_3)	mycon-054.ogg
+Bu iyi.
+
+#(clue_1)
+Havası saf ve tatlıdır.
+
+#(clue_2)
+Yüzeyini bereketli bir yaşam kaplar.
+
+#(clue_3)
+Güneş yüzeyini nazikçe ısıtır.
+
+#(what_about_shattered)
+Parçalanmış Dünyalar neden yalnızca sizin uzay bölgenizde bulunuyor?
+
+#(ABOUT_SHATTERED)	mycon-055.ogg
+Orası Derin Çocukların yuvasıdır.
+
+#(HELLO_SUN_DEVICE_WORLD_1)	mycon-056.ogg
+Burası özel bir yer
+Juffo-Wup ile dolu.
+Olmayan tarafından kirletilmesine izin veremeyiz.
+Gitmelisin. Hemen.
+
+#(HELLO_SUN_DEVICE_WORLD_2)	mycon-057.ogg
+Özel yerimize geri döndün.
+Buna izin verilemez.
+Ayrıl.
+
+#(whats_up_sun_device)
+Bu dünyayı sizin için bu kadar özel kılan nedir?
+
+#(GENERAL_INFO_SUN_DEVICE)	mycon-058.ogg
+Juffo-Wup yaşamın gücüdür... soğuk Hiçlik'teki yakıcı sıcaklık. 
+Her şeyin içinden akar, onları birbirine bağlar, tek kılar.
+Sen Juffo-Wup-Olmayan'sın, anlayamazsın.
+Aşağıda Juffo-Wup'un kapsülü var -- bin yüzyıldır orada.
+Üşüdüğümüzde kapsül açılır ve bizi ısıtır.
+Karanlık olduğunda kapsül kasılır ve işte, ışık doğar.
+Sen Olmayan'sın. Kapsül sana göre değil. Gitmelisin.
+
+#(like_to_land)
+Bu dünyada işim var.  Çekilin kenara.
+
+#(NEVER_LET_LAND)	mycon-059.ogg
+Juffo-Wup Zaman ve Mekan boyunca akar. Basit enerji patlamalarıyla durdurulamaz.
+Ancak sen Olmayan'sın -- Juffo-Wup'un parçası değilsin.
+Sen enerji patlamalarıyla yok EDİLEBİLİRSİN.
+Gösterelim.
+
+#(bye_homeworld)
+Hoşça kalın mantar-kafalar!
+
+#(i_have_a_cunning_plan)
+Organon yıldızında bir dünya var. Derin Çocuklarınız için mükemmel olduğuna inanıyorum.
+
+#(DIE_LIAR)	mycon-060.ogg
+Sen Juffo-Wup'un önünde bir engelsin.
+Ortadan kaldırılmalısın.
+
+#(how_goes_implanting)
+Size bahsettiğim gezegeni ziyaret ettiniz mi?
+
+#(UNFORSEEN_DELAYS)	mycon-061.ogg
+Organon 1'in kabuğunun altına Derin Çocukları ekerken öngörülemeyen gecikmeler yaşadık.
+Ancak Juffo-Wup kaçınılmazdır.  Derin Çocuklar DOĞACAK.
+
+#(DIE_THIEF)	mycon-062.ogg
+Bizden değer verdiğimiz... Juffo-Wup için önemli olan bir şeyi aldın.
+Güneş Manipülatörü'nü derhal geri ver.
+
+#(DIE_THIEF_AGAIN)	mycon-063.ogg
+Bizden değer verdiğimiz... Juffo-Wup için önemli olan bir şeyi aldın.
+Güneş Manipülatörü'nü derhal geri ver.
+
+#(GOODBYE_AND_DIE)	mycon-064.ogg
+Juffo-Wup Her Şey'dir
+ama sen Juffo-Wup'un bir parçası değilsin
+bu nedenle varoluşun sona ermeli.
+Juffo-Wup uğruna senin varlığını sona erdireceğiz.
+
+#(AMBUSH_TAIL)
+  
+
+#(RAMBLE_TAIL)
+  
+
+#(WE_GO_TO_IMPLANT)	mycon-065.ogg
+Sözlerin doğruysa, Juffo-Wup'u yeni bir dünyaya memnuniyetle yayarız!
+Doğum Filosu'nu toplayıp bu gezegene göndereceğiz.
+Çocuklar büyürken onları korumaları için birçok gemi yollayacağız.
+Bize hizmette bulundun.
+Tarifsiz Juffo-Wup'a dair kavrayışın umut verici.
+Belki beyin organına spor keseleri eksek
+ve filizlerinin etinin içinden yayılmasına izin versek
+işte o zaman Juffo-Wup'u gerçekten anlardın... Juffo-Wup'un parçası olurdun.
+Daha mutlu ve daha tatmin OLURDUN.  Teklifimizi düşün.
+
+#(WONT_FALL_FOR_TRICK)	mycon-066.ogg
+Burası özel bir yer.
+Gitmelisin. Hemen.

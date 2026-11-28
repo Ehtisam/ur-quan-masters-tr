@@ -1,0 +1,562 @@
+#(TITLE)
+Ur-Quan Masters Ayarları
+
+#(SUBTITLES)
+
+Grafik Ayarları
+Ses Ayarları
+3do/PC Ayarları
+Kaynak Ayarları
+Kontroller
+Gelişmiş Ayarlar
+Tuş Ayarları
+
+#(CHOICES)
+Çözünürlük
+Tampon Kullan?
+Ölçekleme
+Çizgi Efekti
+Menü Tarzı
+Yazı Tipi
+Tarama Tarzı
+Kaydırma Tarzı
+Altyazılar
+3DO Remiksleri
+Görüntü
+Ara Sahne
+FPS Göster
+Savaş Kamerası
+Konumsal Ses
+Ses Sürücüsü
+Ses Kalitesi
+Köle Kalkanları
+Alt Oyuncu
+Üst Oyuncu
+Kontrol Seti
+UQM Remiksleri
+Konuşma
+En Boy Oranı
+
+#(CAT_0_OPTS)
+320x240
+640x480
+800x600
+1024x768
+1280x960
+Özel
+
+#(CAT_0_OPT_0_DESC)
+320x240 çözünürlük.
+
+#(CAT_0_OPT_1_DESC)
+640x480 çözünürlük.
+
+#(CAT_0_OPT_2_DESC)
+800x600 çözünürlük.
+
+#(CAT_0_OPT_3_DESC)
+1024x768 çözünürlük.
+
+#(CAT_0_OPT_4_DESC)
+1280x960 çözünürlük.
+
+#(CAT_0_OPT_5_DESC)
+Komut satırından ayarlanan özel çözünürlük.
+
+#(CAT_1_OPTS)
+Mümkünse
+Asla
+
+#(CAT_1_OPT_0_DESC)
+Mümkünse SDL Çerçeve Tamponu modunu,
+aksi halde OpenGL kullanır.  Çerçeve Tamponu
+modu 320x240 ve 640x480 için kullanılabilir.
+
+#(CAT_1_OPT_1_DESC)
+Her zaman OpenGL kullan.
+OpenGL her çözünürlüğü üretebilir ve
+genellikle donanımla hızlandırılır.
+
+#(CAT_2_OPTS)
+Yok
+Bilinear
+Biadapt
+Biadv
+Triscan
+HQ
+
+#(CAT_2_OPT_0_DESC)
+Ölçekleme yok.
+Orijinal 320x240 ekranı taklit eder.
+En hızlı ama görsel olarak en zayıf seçenek.
+
+#(CAT_2_OPT_1_DESC)
+Bilinear ortalama ölçekleme.
+Basit ve hızlı bir harmanlama tekniği.
+OpenGL modunda donanımla hızlandırılır.
+
+#(CAT_2_OPT_2_DESC)
+Uyarlanabilir bilinear ölçekleme.
+Daha yavaş, daha az bulanık harmanlama tekniği.
+
+#(CAT_2_OPT_3_DESC)
+Gelişmiş bilinear ölçekleme.
+Daha pürüzsüz eğriler üreten özel ağırlıklı harmanlama.
+En ağır işlem yüküne sahip ölçekleyici.
+
+#(CAT_2_OPT_4_DESC)
+Ara değerlemeli bir ölçekleyici.
+Daha yüksek çözünürlükte keskin kenarlar üretir.
+Scale2x algoritmasına dayanır.
+
+#(CAT_2_OPT_5_DESC)
+Yüksek kaliteli, çok ağır işlem yüküne sahip ölçekleyici.
+Daha yüksek çözünürlükte keskin kenarlar üretir.
+HQ2X algoritmasına dayanır.
+
+#(CAT_3_OPTS)
+Kapalı
+Açık
+
+#(CAT_3_OPT_0_DESC)
+Taramalı ekran görüntüsünü taklit etme.
+
+#(CAT_3_OPT_1_DESC)
+Taramalı ekran görüntüsünü taklit et.
+
+#(CAT_4_OPTS)
+Metin
+Piktografik
+
+#(CAT_4_OPT_0_DESC)
+Oyun içi menüler Orijinal PC sürümüne benzer.
+
+#(CAT_4_OPT_1_DESC)
+Oyun içi menüler 3do sürümüne benzer.
+
+#(CAT_5_OPTS)
+Gradyanlı
+Düz
+
+#(CAT_5_OPT_0_DESC)
+Bazı menü metinleri ve diyaloglar orijinal PC
+sürümündeki gibi renk geçişleri kullanır.
+Daha hoş görünür.
+
+#(CAT_5_OPT_1_DESC)
+Tüm metin ve menüler 3do sürümündeki gibi
+"düz" bir renk şeması kullanır.
+Okunması daha kolaydır.
+
+#(CAT_6_OPTS)
+Metin
+Piktogram
+
+#(CAT_6_OPT_0_DESC)
+Gezegen tarama bilgilerini orijinal PC
+sürümündeki gibi metin olarak gösterir.
+
+#(CAT_6_OPT_1_DESC)
+Gezegen tarama bilgilerini 3do
+sürümündeki gibi piktogramlarla gösterir..
+
+#(CAT_7_OPTS)
+Sayfalı
+Akıcı
+
+#(CAT_7_OPT_0_DESC)
+Oyun içi konuşmaları ileri veya geri sararken
+altyazıları birer ekran ilerletir.
+Orijinal PC sürümünü taklit eder.
+
+#(CAT_7_OPT_1_DESC)
+Oyun içi konuşmaları ileri veya geri sararken
+doğrusal bir hızda ilerletir.
+3do sürümünü taklit eder.
+
+#(CAT_8_OPTS)
+Kapalı
+Açık
+
+#(CAT_8_OPT_0_DESC)
+Uzaylı konuşmalarına altyazı ekleme.
+
+#(CAT_8_OPT_1_DESC)
+Uzaylı konuşmaları için altyazıları göster.
+
+#(CAT_9_OPTS)
+Kapalı
+Açık
+
+#(CAT_9_OPT_0_DESC)
+Orijinal PC sürümündeki müzikleri kullanır.
+Eklenti paketleriyle yine de geçersiz kılınabilir.
+Etkili olması için UQM'nin yeniden başlatılması gerekir.
+
+#(CAT_9_OPT_1_DESC)
+PC müziklerinin yerine 3do müziklerini kullanır.
+Eklenti paketleriyle ayrıca geçersiz kılınabilir.
+Etkili olması için UQM'nin yeniden başlatılması gerekir.
+
+#(CAT_10_OPTS)
+Pencere
+Tam Ekran
+
+#(CAT_10_OPT_0_DESC)
+Her şeyi bir pencerede göster.
+(pencere modu kullanılabiliyorsa)
+
+#(CAT_10_OPT_1_DESC)
+Oyun tüm ekranı kaplar.
+(kullanılabiliyorsa)
+
+#(CAT_11_OPTS)
+Slayt
+Video
+
+#(CAT_11_OPT_0_DESC)
+İkisi de mevcutsa videolar yerine slaytları tercih et.
+PC girişini zorunlu kılar.
+
+#(CAT_11_OPT_1_DESC)
+Slaytlar yerine videoları tercih et.
+Mevcutsa 3do içeriğini kullanır.
+
+#(CAT_12_OPTS)
+Hayır
+Evet
+
+#(CAT_12_OPT_0_DESC)
+Konsol penceresinde FPS değerini gösterme.
+
+#(CAT_12_OPT_1_DESC)
+Konsol penceresinde FPS değerini göster.
+
+#(CAT_13_OPTS)
+Kademeli
+Akıcı
+
+#(CAT_13_OPT_0_DESC)
+Çatışmada üç yakınlaştırma seviyesi arasında geçiş yapar.
+PC çatışmasına benzer.
+
+#(CAT_13_OPT_1_DESC)
+Çatışma görünümünü kesintisiz ölçeklendirir.
+3do çatışmasına benzer.
+
+#(CAT_14_OPTS)
+Kapalı
+Açık
+
+#(CAT_14_OPT_0_DESC)
+Ses efektleri merkez kanaldan verilir.
+
+#(CAT_14_OPT_1_DESC)
+Mümkünse konumsal ses efektleri kullanır..
+Şu anda yalnızca OpenAL üzerinde desteklenir.
+
+#(CAT_15_OPTS)
+Yok
+MixSDL
+OpenAL
+
+#(CAT_15_OPT_0_DESC)
+Sessiz oyna.
+Bu seçenek UQM'yi yeniden başlatana
+kadar etkili olmayacaktır.
+
+#(CAT_15_OPT_1_DESC)
+Varsayılan ses mikserini kullan.
+Bu seçenek UQM'yi yeniden başlatana
+kadar etkili olmayacaktır.
+
+#(CAT_15_OPT_2_DESC)
+Creative Labs OpenAL sürücüsünü kullan.
+Bu seçenek UQM'yi yeniden başlatana
+kadar etkili olmayacaktır.
+
+#(CAT_16_OPTS)
+Düşük
+Orta
+Yüksek
+
+#(CAT_16_OPT_0_DESC)
+Düşük ses kalitesi.
+Bu seçenek UQM'yi yeniden başlatana
+kadar etkili olmayacaktır.
+
+#(CAT_16_OPT_1_DESC)
+Orta ses kalitesi.
+Bu seçenek UQM'yi yeniden başlatana
+kadar etkili olmayacaktır.
+
+#(CAT_16_OPT_2_DESC)
+En yüksek ses kalitesi.
+Bu seçenek UQM'yi yeniden başlatana
+kadar etkili olmayacaktır.
+
+#(CAT_17_OPTS)
+Sabit
+Nabızlı
+
+#(CAT_17_OPT_0_DESC)
+Köle kalkanları sabit bir parıltı yayar.
+PC sürümünü taklit eder.
+
+#(CAT_17_OPT_1_DESC)
+Köle kalkanları nabız gibi atar.
+3do sürümünü taklit eder.
+
+#(CAT_18_OPTS)
+Yer Tutucu
+Yer Tutucu
+Yer Tutucu
+Yer Tutucu
+Yer Tutucu
+Yer Tutucu
+
+#(CAT_18_OPT_0_DESC)
+Süper Melee'de alttaki oyuncuyu ve
+Ana Oyunun tamamını kontrol eder.
+
+#(CAT_18_OPT_1_DESC)
+Süper Melee'de alttaki oyuncuyu ve
+Ana Oyunun tamamını kontrol eder.
+
+#(CAT_18_OPT_2_DESC)
+Süper Melee'de alttaki oyuncuyu ve
+Ana Oyunun tamamını kontrol eder.
+
+#(CAT_18_OPT_3_DESC)
+Süper Melee'de alttaki oyuncuyu ve
+Ana Oyunun tamamını kontrol eder.
+
+#(CAT_18_OPT_4_DESC)
+Süper Melee'de alttaki oyuncuyu ve
+Ana Oyunun tamamını kontrol eder.
+
+#(CAT_18_OPT_5_DESC)
+Süper Melee'de alttaki oyuncuyu ve
+Ana Oyunun tamamını kontrol eder.
+
+#(CAT_19_OPTS)
+Yer Tutucu
+Yer Tutucu
+Yer Tutucu
+Yer Tutucu
+Yer Tutucu
+Yer Tutucu
+
+#(CAT_19_OPT_0_DESC)
+Süper Melee'de üstteki
+oyuncuyu kontrol eder.
+
+#(CAT_19_OPT_1_DESC)
+Süper Melee'de üstteki
+oyuncuyu kontrol eder.
+
+#(CAT_19_OPT_2_DESC)
+Süper Melee'de üstteki
+oyuncuyu kontrol eder.
+
+#(CAT_19_OPT_3_DESC)
+Süper Melee'de üstteki
+oyuncuyu kontrol eder.
+
+#(CAT_19_OPT_4_DESC)
+Süper Melee'de üstteki
+oyuncuyu kontrol eder.
+
+#(CAT_19_OPT_5_DESC)
+Süper Melee'de üstteki
+oyuncuyu kontrol eder.
+
+#(CAT_20_OPTS)
+Yer Tutucu
+Yer Tutucu
+Yer Tutucu
+Yer Tutucu
+Yer Tutucu
+Yer Tutucu
+
+#(CAT_20_OPT_0_DESC)
+
+
+Düzenlenecek kontrol şablonunu seçin.
+
+#(CAT_20_OPT_1_DESC)
+
+
+Düzenlenecek kontrol şablonunu seçin.
+
+#(CAT_20_OPT_2_DESC)
+
+
+Düzenlenecek kontrol şablonunu seçin.
+
+#(CAT_20_OPT_3_DESC)
+
+
+Düzenlenecek kontrol şablonunu seçin.
+
+#(CAT_20_OPT_4_DESC)
+
+
+Düzenlenecek kontrol şablonunu seçin.
+
+#(CAT_20_OPT_5_DESC)
+
+
+Düzenlenecek kontrol şablonunu seçin.
+
+#(CAT_21_OPTS)
+Kapalı
+Açık
+
+#(CAT_21_OPT_0_DESC)
+Precursors Remiks Paketini yükleme.
+Etkili olması için UQM'nin yeniden başlatılması gerekir.
+
+#(CAT_21_OPT_1_DESC)
+PC veya 3do müziklerinin yerine The Precursors
+tarafından bestelenen modern müzikleri kullanır.
+Etkili olması için UQM'nin yeniden başlatılması gerekir.
+
+#(CAT_22_OPTS)
+Kapalı
+Açık
+
+#(CAT_22_OPT_0_DESC)
+3DO Konuşma Paketini yükleme.
+PC sürümüne daha yakın metni kullanır.
+Etkili olması için UQM'nin yeniden başlatılması gerekir.
+
+#(CAT_22_OPT_1_DESC)
+3DO konuşmalarını kullan. Farklılık olan yerlerde
+metin 3DO sürümüne daha yakındır.
+Etkili olması için UQM'nin yeniden başlatılması gerekir.
+
+#(CAT_23_OPTS)
+Herhangi
+4:3 Zorla
+
+#(CAT_23_OPT_0_DESC)
+Her en boy oranına izin ver. Oyun 4:3 olmayan
+pencerelerde esneyebilir.
+Şu anda yalnızca OpenGL modunda anlamlıdır.
+
+#(CAT_23_OPT_1_DESC)
+Pencere 4:3 olmasa bile oyunu 4:3 en boy
+oranıyla görüntüle.
+Şu anda yalnızca OpenGL modunda anlamlıdır.
+
+#(SLIDERS)
+Müzik Sesi
+Efekt Sesi
+Konuşma Sesi
+Gama Ayarı
+
+#(SLIDER_0_DESC)
+Müzik ses düzeyini ayarlar.
+
+#(SLIDER_1_DESC)
+Ses efektleri düzeyini ayarlar.
+
+#(SLIDER_2_DESC)
+Konuşma ses düzeyini ayarlar.
+
+#(SLIDER_3_DESC)
+Gama düzeltmesini ayarlar.
+Tüm donanımlarda çalışmayabilir.
+
+#(BUTTONS)
+Ayarlar Menüsünden Çık
+Ana Menüye Dön
+Grafik Seçenekleri
+PC/3do Uyumluluk Seçenekleri
+Ses Seçenekleri
+Kaynak Seçenekleri
+Kontrolleri Yapılandır
+Gelişmiş Seçenekler
+Kontrolleri Düzenle
+Kontrol Seçimine Dön
+
+#(BUTTON_0_DESC)
+Ana menüye dön.
+
+#(BUTTON_1_DESC)
+Değişiklikleri kaydet ve ana menüye dön.
+Değişiklikler ayarlar menüsünden tamamen çıkana
+kadar uygulanmayacaktır.
+
+#(BUTTON_2_DESC)
+UQM için görüntü seçeneklerini yapılandır.
+Grafik sürücüleri, çözünürlük ve ölçekleyiciler.
+
+#(BUTTON_3_DESC)
+UQM davranışını PC veya 3do davranışına
+daha yakından uyacak şekilde yapılandır.
+
+#(BUTTON_4_DESC)
+UQM için ses ve işitsel seçenekleri yapılandır.
+
+#(BUTTON_5_DESC)
+UQM Eklenti Paketlerini yapılandır.
+
+Şu anda uygulanmamıştır.
+
+#(BUTTON_6_DESC)
+Klavye ve oyun kolu kontrollerini ayarla.
+
+Şu anda kısmen uygulanmıştır.
+
+#(BUTTON_7_DESC)
+Temel sürücüleri veya donanıma bağlı
+diğer seçenekleri seç.
+
+#(BUTTON_8_DESC)
+Tuş kontrol setlerini düzenle.
+
+#(BUTTON_9_DESC)
+
+
+Kontrol seti seçim ekranına dön.
+
+#(LABELS)
+Tamamlanmamış
+Tuş ayarı başlığı
+Tuş düzenleme başlığı
+Tuş düzenleme penceresi
+
+#(LABEL_0)
+Yapılandırmanın bu bölümü
+henüz uygulanmamıştır.
+
+Gelecek bir sürümde bekleyin.
+
+#(LABEL_1)
+Tuş kontrollerini görüntülemek veya
+düzenlemek için aşağıdaki seçeneği seçin:
+
+#(LABEL_2)
+Düzenlemek için Enter'a, kaldırmak için Delete'e basın
+
+#(LABEL_3)
+Lütfen bu eyleme atamak istediğiniz
+tuşa, düğmeye veya oyun kolu
+yönüne basın.
+
+#(TEXT_ENTRIES)
+İsim
+
+#(TEXT_ENTRIES_INITIAL)
+Yer Tutucu
+
+#(CONTROL_ENTRIES)
+Yukarı
+Aşağı
+Sol
+Sağ
+Silah
+Özel
+Çıkış

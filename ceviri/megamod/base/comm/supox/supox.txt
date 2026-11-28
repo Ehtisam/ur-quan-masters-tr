@@ -1,0 +1,395 @@
+#(NEUTRAL_SPACE_HELLO_1)	supox-000.ogg
+Selamlar Karbon Yoldaşımız, kökleriniz her daim bol su görsün.
+
+#(NEUTRAL_SPACE_HELLO_2)	supox-001.ogg
+Merhaba, Gezgin. Işık yapraklarınıza her zaman ulaşsın.
+
+#(NEUTRAL_HOMEWORLD_HELLO_1)	supox-002.ogg
+Selamlar Karbon Yoldaşımız, kökleriniz her daim bol su görsün.
+
+#(NEUTRAL_HOMEWORLD_HELLO_2)	supox-003.ogg
+Merhaba, Gezgin. Işık yapraklarınıza her zaman ulaşsın.
+
+#(HOSTILE_SPACE_HELLO_1)	supox-004.ogg
+Demek sizsiniz, o ılık <% comm.getColor("yeşil", "supox") %> gün ışığını kesenler
+suları zehirleyenler
+çiçek açan çalıları kökünden söken alçaklar.
+Gazabımız barışçıl doğamıza galip gelmeden defolun.
+
+#(HOSTILE_SPACE_HELLO_2)	supox-005.ogg
+Sizi iki erkek organlı uğursuz vejetaryenler!
+Suratınız göklerimizi karartıyor.
+Çürüyen bedenleriniz daha nazik nesillere besin olsun.
+Sizi görmezden geliyoruz, tıpkı solgun yıldızınızın tatsız ışığını görmezden geldiğimiz gibi.
+
+#(ALLIED_HOMEWORLD_HELLO_1)	supox-006.ogg
+Selam Olsun Dost, Hoş Geldiniz Sefa Getirdiniz. Tohumlarınız dört bir yana saçılsın.
+
+#(ALLIED_HOMEWORLD_HELLO_2)	supox-007.ogg
+Hoş geldiniz Dost Müttefikler. Umarız o Güzel <% comm.getColor("Yeşil", "supox") %> Gün Işığı içinizi ısıtır.
+
+#(ALLIED_HOMEWORLD_HELLO_3)	supox-008.ogg
+Selamlar ve Saygılar. Köklerinize bol gübre aksın.
+
+#(ALLIED_HOMEWORLD_HELLO_4)	supox-009.ogg
+Merhaba İyi Dostlar. Çiçekleriniz her daim polenlensin.
+
+#(i_am)
+Ben Dünya'dan Kaptan <% state.sis.getCaptainName() %>. Barış için geldik.
+
+#(WE_ARE_SUPOX)	supox-010.ogg
+Ben Kaptan Ala-la'la. Barış için geldik.
+
+#(my_ship)
+Yıldız gemimizin adı <% state.sis.getShipName() %>.
+
+#(OUR_SHIP)	supox-011.ogg
+Yıldız gemimizin adı Narin Filiz.
+
+#(from_alliance)
+Biz <% comm.getPhrase("name_" .. (state.prop.get("NEW_ALLIANCE_NAME") + 1)) %> olarak Dünya'dan geliyoruz.
+
+#(FROM_SUPOX)	supox-012.ogg
+Biz Supox Utricularia olarak Dünya'dan geliyoruz.
+
+#(are_you_copying)
+Dünya'dan mı??? Hey! Ne dersem aynısını mı tekrarlıyorsunuz siz?
+
+#(YEAH_SORRY)	supox-013.ogg
+Ah evet, kafa karışıklığı için özür dileriz, ana gezegenimizin adı da `Dünya',
+ya da daha doğrusu `Vlik', yani `Gayet Güzel ve Besleyici Toprak'.
+`Dünya' da buna epey yakın, öyle değil mi?
+
+#(why_copy)
+Neden konuşmamızı ve tavırlarımızı taklit ediyorsunuz?
+
+#(SYMBIOTS)	supox-014.ogg
+Öğrenir ve uyum sağlarız. Biz ortakyaşar canlılarız.
+Arkadaş edinirken attığımız ilk adım her zaman onları taklit etmektir.
+Bizim adetimiz budur.
+
+#(tell_us_of_your_species)
+Ortakyaşar mı, ne kadar ilginç! Lütfen daha fazlasını anlatın.
+
+#(OUR_SPECIES)	supox-015.ogg
+Türümüz, o harika <% comm.getColor("yeşil", "supox") %> tonlu yıldız Root'un yörüngesindeki güzel bir gezegende evrimleşti.
+Büyük ormanların gölgeliklerinden masmavi denizlerin kıyılarına kadar
+türümüz çiçek açtı ve serpilip büyüdü.
+Evrimimizin erken dönemlerinde hem bitki hem hayvan türünden daha dayanıklı canlılarla ortakyaşama uyum sağladık;
+onlar bize besin sağlarken biz de onlara üreme konusunda yardımcı olduk.
+
+#(plants_arent_intelligent)
+Hadi ama, bitkiler zeki olamaz! En iyi bilim insanlarımız ve bilimkurgu yazarlarımız bunu kanıtladı!
+
+#(PROVES_WERE_SPECIAL)	supox-016.ogg
+Evet. Bu halkımız tarafından da doğrulandı. Garip, değil mi?
+Halkımızın çoğu bu tutarsızlığı ilahi kökenimizin kanıtı olarak görüyor.
+
+#(anyone_around_here)
+Demek burası sizin mahalleniz, ha? Yakınlarda başka zeki canlılar var mı?
+
+#(UTWIG_NEARBY)	supox-017.ogg
+Uzayın bu bölgesini Maske Takanlar, yani Utwig halkıyla paylaşıyoruz.
+Utwig ile aramızda güçlü bir kültürel bağ vardır.
+Yıldızlararası kültürümüzü etrafında filizlendirdiğimiz temel onlardır.
+Sadece müttefik değil, aynı zamanda dostuz da.
+Gidip onlarla tanışmalısınız. Biraz heyecana ihtiyaçları var.
+Görüyorsunuz ya, şu sıralar biraz bunalımda ve keyifsizler.
+Normalde son derece şen ve eğlencelidirler.
+
+#(what_relation_to_utwig)
+Utwig halkı dostunuz mu oluyor?
+
+#(UTWIG_ALLIES)	supox-018.ogg
+Ah evet, Utwig ile aramızda güçlü bir kültürel bağ vardır.
+Yıldızlararası kültürümüzü etrafında filizlendirdiğimiz temel onlardır.
+Sadece müttefik değil, aynı zamanda dostuz da.
+Gidip onlarla tanışmalısınız. Biraz heyecana ihtiyaçları var.
+Görüyorsunuz ya, şu sıralar biraz bunalımda ve keyifsizler.
+Normalde son derece şen ve eğlencelidirler.
+
+#(whats_wrong_with_utwig)
+Vah vah, Utwig halkını bu kadar üzen nedir?
+
+#(BROKE_ULTRON)	supox-019.ogg
+Ultron'larını kırdılar.
+
+#(whats_ultron)
+Ultron mu? Ultron da ne?
+
+#(TAKE_ULTRON)	supox-020.ogg
+Cihazı Utwig halkına satan o zalim, solgun benizli tüccar ırk Druuge
+bu cihaza `Ultron' adını vermiş ve Utwig'e süper güçler kazandıracağını iddia etmişti.
+Ne yazık ki Utwig halkı Druuge'a inandı ve Ultron'u satın aldı.
+Yine de cihaz Utwig halkını GERÇEKTEN çok mutlu etti.
+Elbette onlara Ultron hakkında ASIL düşüncelerimizi söylemedik;
+bir gezegen fidyesi ödeyip bir hurda parçası alacak kadar kafasız olduklarını dile getirmedik.
+Bu yalana ortak olduk ve böylece kendi aptallığımızı da göstermiş olduk.
+Derken birkaç yıl önce hüzünlü bir günde, Utwig Gözetmeni
+özellikle coşkulu ve şenlikli bir ayin sırasında Ultron'u yere düşürdü.
+Şimdi Utwig halkı keyifsiz ve bunalımda.
+Ultron'un güçlerini kaybettikleri için asla yüce bir mertebeye ulaşamayacaklarını düşünüyorlar.
+Hatta kırık cihazı bize verdiler, artık onu görmeye bile dayanamadıklarını söylediler.
+Utwig halkının bu bunalım yüzünden Nihai Silahlarını kullanmasından endişe ediyoruz.
+Alın! Ultron sizde kalsın, belki onunla bir şeyler yapabilirsiniz.
+
+#(what_do_i_do_now)
+Şey, ah, teşekkürler sanırım. Bununla ne yapacağım?
+
+#(FIX_IT)	supox-021.ogg
+Ultron'u tekrar çalıştırabilirsek neşelerinin yerine geleceğini düşündük.
+Bu yüzden şu lanet şeyi nasıl tamir edeceğimizi bulmaya çalıştık
+ya da en azından yanıp sönen birkaç parçasını tekrar çalıştırmayı denedik.
+Ama Druuge'un tüm yalanlarına rağmen Ultron GERÇEKTEN de bir tür kadim eser
+ve biz gerekli yedek parçaları sentezleyemedik.
+Belki yolculuklarınızda Ultron'u onarmak için gereken elementleri bulursunuz.
+Sonra onu Utwig halkına verirsiniz, belki de bu kadar bunalımda kalmazlar.
+
+#(thanks_now_we_eat_you)
+Çok teşekkürler. Biliyor musunuz bana brokoliyi hatırlatıyorsunuz, ben de hafif peynir soslu brokoliye bayılırım.
+
+#(HIDEOUS_MONSTERS)	supox-022.ogg
+Ööögh, sizi iğrenç canavarlar, vejetaryenler, yaprak kirleticiler, kök sökücüler.
+Defolun, yoksa biz sizi kökünüzden sökeriz!
+
+#(got_fixed_ultron)
+Bu sefer Ultron'u tamamen onardığımızdan eminiz.
+
+#(GOOD_GIVE_TO_UTWIG)	supox-023.ogg
+Ah Ne Harika, Ah <% comm.getColor("Yeşil", "supox") %> Güneşin Coşkulu Işığı!
+Lütfen onu derhal Utwig halkına ulaştırın, sevinçten havalara uçacaklardır!
+
+#(look_i_repaired_lots)
+Umarız Ultron'u tamamen onarmışızdır.
+
+#(ALMOST_THERE)	supox-024.ogg
+Evet! Evet!
+Ama, ama hayır... hala eskisi kadar parlak yanmıyor.
+Bir tamirat daha bu işi çözecektir!
+
+#(look_i_slightly_repaired)
+Ultron'u tamir ettik.
+
+#(GREAT_DO_MORE)	supox-025.ogg
+Harika! Harika!
+Ah, vah vah
+Ultron'u bir nebze onardığınız doğru...
+ama henüz Utwig halkını büyüleyen o eski halinde değil.
+Çabalarınız yerinde, yalnızca eksik kalmış.
+
+#(where_get_repairs)
+Bu `Ultron' denen şey için tamir malzemelerini nerede bulabilirim sizce?
+
+#(ANCIENT_RHYME)	supox-026.ogg
+Belki de başlamak için iyi bir yer Druuge olabilir
+ne de olsa onu en başta Utwig halkına satanlar onlardı.
+
+#(bye_neutral)
+Biz kaçıyoruz artık! Sonra görüşürüz, Supox dostları.
+
+#(GOODBYE_NEUTRAL)	supox-027.ogg
+Gün Işığı ve Su her daim üzerinize yağsın.
+
+#(ABOUT_BATTLE)	supox-028.ogg
+Merhaba Kaptan.
+Kohr-Ah ile savaştık; ahbabımız Utwig halkı birkaç filoya
+epey ağır hasar verdi ama biz çoğunlukla çaresizce izlemekle yetindik.
+Ur-Quan onlara yardım ettiğimizi fark etmemiş gibiydi
+ve çoğu zaman bize de saldırdılar!
+Savaşın sonucunu geciktirmiş olabiliriz ama Kohr-Ah'ın kazandığı hala ortada.
+
+#(HELLO_BEFORE_KOHRAH_SPACE_1)	supox-029.ogg
+Merhaba Savaşçı Yoldaşlar. Düşmanlarımızı kökünden sökmeye gidiyoruz!
+
+#(HELLO_BEFORE_KOHRAH_SPACE_2)	supox-030.ogg
+Selamlar Bahçe Bekçileri. Kohr-Ah'ın gün ışığını kesip yapraklarını donduracağız!
+
+#(HELLO_DURING_KOHRAH_SPACE_1)	supox-031.ogg
+İnsan! Buradaki varlığınız moral veriyor ama belki de bölgeden ayrılsanız iyi olur
+Kohr-Ah ile çarpışmamız çok şiddetli, yok olabilirsiniz.
+
+#(HELLO_DURING_KOHRAH_SPACE_2)	supox-032.ogg
+Tekrar selamlar, Kaptan. Umarız serpilip gelişiyorsunuzdur.
+Cesurca savaşıyoruz ama gidişat pek lehimize görünmüyor.
+
+#(HELLO_AFTER_KOHRAH_SPACE_1)	supox-033.ogg
+Ah, insan dostumuz... çok yorgunuz... savaş çok çetindi...
+
+#(HELLO_AFTER_KOHRAH_SPACE_2)	supox-034.ogg
+Tekrar merhaba hayvansal yoldaş. Tükendik, yeni kabuk bağlamamız gerek.
+
+#(whats_up_after_space)
+Kohr-Ah ile olan savaştan biraz daha bahsedin.
+
+#(GENERAL_INFO_AFTER_SPACE_1)	supox-035.ogg
+Utwig müttefiklerimizin yanında Kohr-Ah ile karşılaştık.
+Kara gemilerin yıkıcı gücü beklediğimizden büyüktü
+ancak sonunda Utwig ile birlikte onlara karşı etkili olan
+taktikler geliştirmeyi başardık. Onlarca savaş gemisini yok ettik!
+Ne yazık ki dönen bıçaklara ve ateş çemberine çok sayıda kardeşimizi kurban verdik.
+
+#(GENERAL_INFO_AFTER_SPACE_2)	supox-036.ogg
+Utwig'in emrettiği üzere politikamız silahlarımızı yalnızca Kohr-Ah'a odaklamaktı.
+Böylece kara filonun gücünü kıracak ve Ur-Quan ile Kohr-Ah arasındaki
+güç dengesini eşitleyecektik. Plan ufak bir etken dışında iyi işledi.
+Yeşil gemiler kendi adlarına verdiğimiz çabayı fark etmedi
+ve her fırsatta gemilerimize ateş açtı.
+
+#(what_now_after_space)
+Sizce şimdi ne yapmalıyız?
+
+#(DO_THIS_AFTER_SPACE)	supox-037.ogg
+Biz aciz bitkileriz, böyle konularda henüz toy birer fidanız.
+Bilgelik arıyorsanız Utwig Gözetmenlerini ziyaret edin.
+
+#(bye_after_space)
+Hoşça kalın Supox. Her şey için teşekkürler.
+
+#(GOODBYE_AFTER_SPACE)	supox-038.ogg
+Yolunuz açık olsun.
+
+#(whats_up_before_space)
+Ee, ne yapıyorsunuz bakalım?
+
+#(GENERAL_INFO_BEFORE_SPACE_1)	supox-039.ogg
+Utwig müttefiklerimiz bize savaşa hazırlanma talimatı verdi, biz de hazırlanıyoruz!
+Rotamız <% comm.getConstellation("Antares", "samatra") %>, orada Kohr-Ah ile savaşa tutuşacağız!
+
+#(GENERAL_INFO_BEFORE_SPACE_2)	supox-040.ogg
+Kohr-Ah ile destansı bir hesaplaşmaya doğru yol alıyoruz!
+
+#(what_now_before_space)
+Peki biz şimdi ne yapmalıyız?
+
+#(DO_THIS_BEFORE_SPACE)	supox-041.ogg
+Bu konularda üstün bilgiye sahip olan Utwig halkına uymalıyız.
+Size özellikle şunu bildirmemizi emrettiler:
+Bu savaşta bize katılarak kendinizi tehlikeye ATMAMALISINIZ.
+Sizin kaderiniz daha ince ama hayati bir yoldan geçiyor.
+
+#(bye_before_space)
+Görüşürüz bitki kankalar.
+
+#(GOODBYE_BEFORE_SPACE)	supox-042.ogg
+Bize şans dileyin, insan.
+
+#(how_went_war)
+<% comm.getConstellation("Antares", "samatra") %>'te ne oldu? Mücadeleyi anlatın.
+
+#(how_goes_war)
+Kohr-Ah'a karşı savaş nasıl gidiyor?
+
+#(BATTLE_HAPPENS_1)	supox-043.ogg
+Korkunç, insan, korkunç! Kohr-Ah Marauder gemilerine karşı
+işe yarayan taktikleri henüz geliştiremedik.
+Kara gemiler dönen metal tekerlekler fırlatıyor... tıpkı şey gibi biçiliyoruz
+söylemek bile istemiyorum... ve gemilere yaklaşacak kadar şanslıysak
+gövde çevresindeki kapaklar açılıp alevli plazma huzmeleri püskürtüyor.
+Bu alevler gövdelerimizi tırpan gibi eritmekle kalmıyor
+aynı zamanda bizim küre silahımıza karşı da etkili bir savunma sağlıyor.
+
+#(BATTLE_HAPPENS_2)	supox-044.ogg
+Artık daha başarılıyız, insan, ışığa şükürler olsun!
+Utwig müttefiklerimizle uyum içinde çalışmayı öğrendik;
+Kohr-Ah ateş gücünün yükünü onların kalkanlarına bırakıyoruz
+biz ise fırsatçı rolünü üstlenip yalnızca Kohr-Ah enerjisini tükettiğinde saldırıyoruz
+ve ardından Utwig müttefiklerimizin döngüyü yenilemesi için geri çekiliyoruz.
+
+#(FLEET_ON_WAY)	supox-045.ogg
+Şu an konuşurken bile Utwig ve Supox filoları <% comm.getConstellation("Horologii", "samatra") %>'ye doğru hızla ilerliyor...
+...orada Kohr-Ah kuvvetlerine büyük bir darbe indirmeyi umuyorlar.
+
+#(learn_new_info)
+Savaşan birlikleriniz bilmem gereken yeni bir şey öğrendi mi?
+
+#(NO_NEW_INFO)	supox-046.ogg
+Hayır, henüz değil. Savaştıkları uzay bölgesi bizim için yeni olsa da
+gemilerimiz herhangi bir araştırma faaliyetinde bulunmuyor
+öncelikli görevleri Kohr-Ah'ın gücünü kırmak.
+
+#(SAMATRA)	supox-047.ogg
+Savaş sırasında gemilerimizden biri bir sinyali yakaladı
+bir Ur-Quan gemisinden bir Kohr-Ah gemisine gönderiliyordu.
+Mesajın içeriği basitti: `Sa-Matra'.
+Yayını aldıktan hemen sonra Kohr-Ah gemisi çatışmadan çekildi
+hiperuzaya girdi ve <% comm.getStarName("Crateris yıldızları", "samatra") %> yönünde hızla uzaklaştı.
+
+#(what_now_homeworld)
+Ee, şimdi ne yapıyoruz?
+
+#(HOPE_KILL_EACH_OTHER)	supox-048.ogg
+Tek umudumuz Ur-Quan ve Kohr-Ah kuvvetlerinin
+birbirini önemsiz hale getirecek kadar denk güçte olması.
+
+#(UP_TO_YOU)	supox-049.ogg
+Ur-Quan ve Kohr-Ah'ın birbirini yok edeceğine dair umutlarımız boşa çıktı.
+Zafer kazandıklarında Kohr-Ah o kasvetli yıkım seferine devam edecek.
+Artık tek umudumuzun siz ve halkınız olduğuna inanıyorum.
+Kohr-Ah'ı durdurmanın bir yolunu bulmalısınız.
+
+#(can_you_help)
+İki yaprak aynı kökten su çeker.
+
+#(HOW_HELP)	supox-050.ogg
+Ne büyük bilgelik! Sözleriniz derin anlamlar taşıyor, önemini düşünüp taşınıyoruz.
+Ah, evet! Size yardım etmemizi istiyorsunuz... savaş gemilerimizle mesela!
+
+#(DONT_NEED)	supox-051.ogg
+Yine de ihtiyacınıza denk bir filoya sahip görünüyorsunuz.
+Elimizde kalan birkaç gemiyi Kohr-Ah'a karşı son savunmamıza saklayacağız.
+
+#(HAVE_4_SHIPS)	supox-052.ogg
+Sözleriniz haklı. Filonuza katılmak üzere bir demet yıldız gemisi göndereceğiz.
+
+#(give_info)
+Yalnızca sizin sahip olduğunuz herhangi bir bilgi var mı?
+
+#(GOOD_HINTS)	supox-053.ogg
+Bilgi Utwig halkının alanıdır. Biz Supox ise yalnızca uygulayıcıyız.
+Gerçi doğrusu başkalarının bilmediği bir iki şey öğrendik.
+Kimsenin zerre umursamayacağını sanıyorduk ama madem sordunuz, dinleyin.
+Kendi uzay bölgemizden pek uzaklaşmadık ama bu bölgeyi karış karış keşfettik.
+Nalnar'ın ateş şelalelerinden Mali'nin hizmetkarlarına kadar bulduğumuz tüm tuhaflıklar içinde
+en gerçek gizem, <% comm.getColor("turuncu", "rainbow 7") %> yıldız <% comm.getStarName("Beta Leporis", "rainbow 7") %>'te bulduğumuz bir dünyanın doğasıydı.
+Genel kural olarak bu tür <% comm.swapIfSeeded("uzun dalga boylu", "soluk ışıklı") %> bölgelerde pek oyalanmayız
+ama haritalama görevindeydik. Gezegeni de o zaman bulduk.
+İlk başta tarayıcılarımız bozuldu sandık, çünkü bize rengarenk bir dünya gösteriyorlardı.
+Sonra arızanın kaynağını tespit ettik... gezegenin kendisiydi!
+Her nasılsa gezegen, hassas devreleri karıştıran sıradışı bir radyasyon alanı yayıyor.
+Kavurucu sıcak olmasına rağmen iniş yapmayı denedik. Yoğun ısı yüzünden yüzeyden kaçmak zorunda kalmadan önce
+muazzam miktarda işlenmiş radyoaktif madde varlığı tespit ettik.
+Garip, değil mi?
+
+#(how_is_ultron)
+Ee, Utwig halkı Ultron'larını nasıl buldu?
+
+#(ULTRON_IS_GREAT)	supox-054.ogg
+Sevinçten kendilerinden geçmiş durumdalar, coşku sınırlarında hatta belki aydınlanma zirvesindeler.
+Mutluluklarının gerçek derinliğini öğrenmek istiyorsanız onlarla bizzat konuşun.
+
+#(bye_allied_homeworld)
+Hoşça kalın Yapraklı Dostlar.
+
+#(GOODBYE_ALLIED_HOMEWORLD)	supox-055.ogg
+Esen Kalın Eş Dost.
+
+#(name_1)
+Yeni Özgür Yıldızlar İttifakı
+
+#(name_2)
+Uzaylı Uluslar Birliği
+
+#(name_3)
+Birleşik Dünyalar Federasyonu
+
+#(name_4)
+Yüce <% state.sis.getCaptainName() %> İmparatorluğu
+
+#(OUT_TAKES)	supox-056.ogg
+Oh be! Hepsinin bittiğine sevindim.
+Utwig'lerin yanında ikinci planda kalmak zordu.
+Şimdi karnım acıktı ama güneş ışığından, güneş ışığından, güneş ışığından bıktım usandım!
+GERÇEK yemek istiyorum!!!
+Hamburger ya da biftek gibi... hatta daha iyisi
+sosisliye ne dersiniz!
+

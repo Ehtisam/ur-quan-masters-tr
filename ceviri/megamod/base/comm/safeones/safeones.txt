@@ -1,0 +1,628 @@
+#(killed_fwiffo)
+Korkarım Fwiffo artık aramızda değil.
+
+#(POOR_FWIFFO)	safeones-000.ogg
+Nedense hiç şaşırmadık Kaptan.
+
+#(fwiffo_fine)
+Hangi Fwiffo? Ha, o gayet iyi, turp gibi. Gerçekten! Keyfi yerinde.
+
+#(NOT_LIKELY)	safeones-001.ogg
+Öyleyse Fwiffo'yu iki laf etmek için ekranın önüne çağırmakta bir sakınca görmezsiniz
+değil mi Kaptan?
+Biz de öyle düşünmüştük.
+
+#(we_attack_again)
+Yeni eylem planımız çatışmayı gerektiriyor.
+
+#(WE_FIGHT_AGAIN)	safeones-002.ogg
+Yeni mi? Yeni mi!? Bunun nesi yeni? Sizin bu şiddet yanlısı tavırlarınız, sizin dilinizde dendiği gibi, Nuh'un şapkasından kalma.
+
+#(bye_no_ally_offer)
+Gitmemiz gerek ama yakında döneceğiz.
+
+#(GOODBYE_NO_ALLY_OFFER)	safeones-003.ogg
+Lütfen bizim için acele etmeyin.
+
+#(bye_angry_spathi)
+Üzgün olduğunuzu görebiliyorum, o yüzden gidiyoruz.
+
+#(GOODBYE_ANGRY_SPATHI)	safeones-004.ogg
+Birdenbire üzüntümüz azalmaya başladı.
+
+#(why_dont_you_do_it)
+Neden siz yapmıyorsunuz?
+
+#(WE_WONT_BECAUSE)	safeones-005.ogg
+İki sebebi var.
+Birincisi, Kötüler'in hepimizi acı çektirerek yiyeceğine dair mantıksız bir korkumuz var.
+İkincisi, nadiren de olsa korkumuzu yenip Spathiwa yüzeyine indiğimiz durumlarda
+iniş yapan tüm Spathi'ler acı çektirilerek yendi.
+
+#(MEAN_GUYS_RETURN)	safeones-006.ogg
+Bakın, herkes baksın! Dünya'dan gelen o vahşi yaratık dönmüş.
+Acaba bugün kaç tane kabukçuğumuzu mideye indirmek istiyor?
+
+#(we_apologize)
+Geçmişteki yaptıklarımızdan pişmanız, öyleyse neden geçmişe takılıp kalalım? Gelin birlikte parlak bir geleceğe bakalım!
+
+#(DONT_BELIEVE)	safeones-007.ogg
+Muhtemelen sadece eski kafalının teki olduğumdandır Kaptan, ama bir türlü şu fikri aklımdan atamıyorum:
+Bütün bunlar türümüze işkence edip bizi öldürmek için kurduğunuz sinsi bir tuzağın parçası.
+
+#(HELLO_AGAIN)	safeones-008.ogg
+Seni bu kadar çabuk tekrar görmeyi beklemiyorduk İsnan!
+Kahinlerimiz en az 30 yıl boyunca dönmeyeceğini öngörmüştü
+ve korkarım bu yüzden şimdi kadrolarını kaybedecekler.
+Ne acı. Her birinin beslemesi gereken binlerce kabukçuğu vardı, şimdi aç kalacaklar.
+Bak aklıma ne geldi! Şimdi git ve belirlenen vakit gelene kadar geri dönme.
+Bu erken ziyaret aramızda küçük bir sır olarak kalsın, ha?
+
+#(HATE_YOU_FOREVER)	safeones-009.ogg
+Biz, Spathiwa Yüksek Yönetim Konseyi, az önce yeni bir yasa çıkardık.
+Varlığınızı sürdürmeniz artık bir suçtur!
+Adaletin verdiği yetkiye dayanarak saldırıyoruz!
+
+#(WHAT_IS_PASSWORD)	safeones-010.ogg
+Gizli Şifre nedir?
+
+#(WHAT_IS_PASSWORD_AGAIN)	safeones-011.ogg
+Size son bir şans daha veriyoruz.
+Şifre nedir?
+
+#(we_are_vindicator)
+Dikkat uzaylılar: Ben <% state.sis.getCaptainName() %>, yıldız gemisi <% state.sis.getShipName() %> kaptan vekili. Lütfen yanıt verin.
+
+#(gort_merenga)
+Şey... Gort, merenga!
+
+#(guph_florp)
+Iıı... florp blört a-ruppa-tuppa?
+
+#(pleeese)
+`Lütfeeeeen!' desem olur mu?
+
+#(wagngl_fthagn)
+Wagh-nagl Fthagn?
+
+#(screw_password)
+Boş verin şu Şifre işini -- oturup konuşamaz mıyız?
+
+#(good_password)
+Huffi-Muffi-Guffi.
+
+#(WRONG_PASSWORD)	safeones-012.ogg
+Gizli Şifre'yi bilmiyorsunuz!
+Öyleyse siz hepimizi korkunç şekillerde öldürmeye niyetli
+kötücül ve tehlikeli bir uzaylı istilacısınız!
+Bunu engellemek en doğal hakkımız.
+
+#(NO_PASSWORD)	safeones-013.ogg
+Zekice bir aldatmacayla bizi kandırmaya çalıştınız
+ancak biz her daim tetikteyiz ve şeytani planınızı ortaya çıkardık!
+Şiddetten nefret etsek de, bu gibi durumlarda
+en iyi hareket tarzının ezici bir güçle aniden saldırmak olduğunu fark ettik.
+Aynen böyle.
+
+#(what_do_i_get)
+Size Şifre'yi söylediğimde elime ne geçecek?
+
+#(YOU_GET_TO_LIVE)	safeones-014.ogg
+Biraz daha uzun yaşama şansı.
+
+#(YES_GOOD_PASSWORD)	safeones-015.ogg
+Biz Güvendekiler'iz -- Spathi Yüksek Konseyi.
+Bize doğru Şifre'yi verdiniz, bu yüzden hemen yok edilmeyeceksiniz.
+Şimdi, lütfen bize en Gizli Spathi Şifresi'ni nasıl ele geçirdiğinizi söyleyin;
+ki her Spathi, ciddi acılarla tehdit edilse bile
+onu asla ama asla açıklamayacağına yemin eder.
+
+#(spathi_on_pluto)
+Pluto'da bir Spathi ile tanıştık... şey, çok iyi arkadaş olduk!
+
+#(WHERE_SPATHI)	safeones-016.ogg
+Peki bu Spathi `arkadaşınız' şimdi nerede?
+Boş verin -- cevap o küçücük, kuru gözlerinizden açıkça okunuyor.
+
+#(hostage)
+Fwiffo gemimizde. İyi niyetimize kefil olabilir!
+
+#(GUN_TO_HEAD)	safeones-017.ogg
+Fwiffo'nun kafasına silah dayasanız, söylemesini istediğiniz her şeyi söyler.
+Aslında kafasına bir sebze bile dayasanız
+muhtemelen söylemesini istediğiniz her şeyi söyler.
+
+#(we_come_in_peace)
+Barış ve iyi niyetle geliyoruz.
+
+#(OF_COURSE)	safeones-018.ogg
+Hiç şüphesiz.
+
+#(KILLED_SPATHI)	safeones-019.ogg
+Hayır, barış içinde VARDINIZ.
+GELİŞİNİZ ise biraz daha şiddet içerikli olmuş;
+saldırdığınız Spathi devriye gemisinden gelen şu rapor da bunu gösteriyor.
+
+#(misunderstanding)
+Şey, o sadece ufak bir yanlış anlaşılmaydı.
+
+#(JUST_MISUNDERSTANDING)	safeones-020.ogg
+Elbette Kaptan, yanlış anlaşılmaların... arada sırada olabileceğinin farkındayız.
+Umarız benzer bir `yanlış anlaşılma' da bizim gezegen savunma bataryalarımızla
+size ateş açmamıza sebep olmaz.
+
+#(give_us_resources)
+İyi niyet göstergesi olarak bize biraz mineral kaynağı ayırabilir misiniz?
+
+#(NO_RESOURCES)	safeones-021.ogg
+Hayır.
+
+#(resources_please)
+Artık ittifakımız sağlam bir temele oturduğuna göre, gemimize bol miktarda değerli mineral gönderebilir misiniz?
+
+#(SORRY_NO_RESOURCES)	safeones-022.ogg
+Hayır.
+
+#(bye_ally)
+Hoşça kalın Konsey üyeleri.
+
+#(GOODBYE_ALLY)	safeones-023.ogg
+Hoşça kal isnan.
+
+#(what_about_hierarchy)
+Ur-Quan Hiyerarşisi hakkında bana neler anlatabilirsiniz?
+
+#(what_about_history)
+Eski tarih hakkında neler biliyorsunuz?
+
+#(what_about_alliance)
+Eski İttifak ırkları hakkında bir şey biliyor musunuz?
+
+#(what_about_other)
+Başka uzaylı kültürlerinden haberdar mısınız?
+
+#(what_about_precursors)
+Öncüller hakkında elinizde hiç bilgi var mı?
+
+#(enough_info)
+Şimdilik bu kadar bilgi yeter.
+
+#(OK_ENOUGH_INFO)	safeones-024.ogg
+İyi. Zaten bu konularda pek konuşasım yoktu.
+
+#(ABOUT_HIERARCHY)	safeones-025.ogg
+Hiyerarşi'de olmayı hiç istemediğimiz ve diğer tüm üyelerden korktuğumuz için
+bu konudaki bilgimiz biraz sınırlı, ama bildiklerimi anlatayım.
+Hiyerarşi, Ur-Quan'ların eseridir. Galaksideki tüm zeki yaşam formları üzerindeki
+mutlak otoritelerini korumak için vardır.
+Bildiğimiz kadarıyla Hiyerarşi'de aktif olan 6 ırk daha var:
+jelatinimsi şakacılar Umgah'lar,
+Dogar ve Kazon'a fanatikçe tapan çok bacaklı, aşırı vahşi Ilwrath'lar,
+<% comm.getConstellation("Draconis", "thraddash") %> yıldız kümesinden gelen zayıf ve sinir bozucu bir ırk olan Thraddash'lar,
+sizin Androsynth dediğiniz ama birkaç yıldır garip şekilde ortalıkta görünmeyen insansı klonlar,
+parlak ama eksantrik general ZEX tarafından komuta edilen kibirli VUX'lar
+ve çok eskiden yaşamış insanlar, yerler ve olaylar hakkında sanki bugün olmuş gibi
+durmaksızın gevezelik eden gizemli Mycon'lar.
+Başka Hiyerarşi ırkları varsa bile bizim haberimiz yok.
+
+#(ABOUT_HISTORY)	safeones-026.ogg
+Kötüler ortaya çıkmadan önce biz Spathi'ler kendi halinde, basit bir halktık;
+sakin hayatlarımızdan, derme çatma kulübelerimizden
+ve kaba dokuma balıkçı yaka kazaklarımızdan memnunduk.
+Sanırım çağlar boyunca öylece yaşayıp gidebilirdik;
+ta ki cehennemden gelen bir milyon doymak bilmez canavar aniden ortaya çıkana dek!
+Onların, yani Kötüler'in nereden geldiğini hiç tam olarak çözemedik.
+Toplayabildiğimiz birkaç örnek -- ki çoğu tatlı Spathi eti yemekten diş çürümesi yüzünden ölmüştü --
+fizyolojik olarak Spathiwa'daki hiçbir türe benzemiyordu.
+Sanki gezegenimizin yüzeyine aniden belirivermişlerdi,
+bilinmeyen bir güç tarafından oraya ışınlanmış gibi... ama bu saçmalık,
+kim bu kadar zalim olabilir ki?!
+
+#(ABOUT_ALLIANCE)	safeones-027.ogg
+Yıkmaya yardım ettiğimiz ittifaktan mı bahsediyorsunuz? O mu?
+Şey, Ur-Quan'lar ortaya çıkmadan önce İttifak üyeleriyle biraz temasımız olmuştu.
+Çoğunlukla galaksi çekirdeğini keşfe giderken arada bir buraya uğrayan
+Chenjesu'larla görüşürdük.
+Aslında son ziyaretleri ilginçti. <% comm.getConstellation("Tucanae", "zoqfot") %> yıldız sistemlerinden dönüyorlardı
+ve orada Fop-Dop-Bik... ya da ona benzer adlı yeni bir uzaylı ırk bulduklarını söylediler.
+Muhatap olduğumuz diğer tek ırk ise bir zamanlar <% comm.getStarName("Beta Herculis", "spathi monument") %> sistemini kolonileştirmeye çalışan Mmrnmhrm'lardı...
+...ki orayı kendi etki alanımız içinde görüyorduk.
+Bunu Mmrnmhrm'lara açıkladığımızda, ihtilaflı yıldız sisteminden nazikçe çekildiler
+ve bir daha bizi hiç rahatsız etmediler.
+
+#(ABOUT_OTHER)	safeones-028.ogg
+Evimize yakın durmayı, tercihen oturma odasında kalmayı sevdiğimiz için
+Umgah gibi komşularımız dışındaki ırklar hakkında pek az şey biliyoruz.
+Ur-Quan'lar tarafından boyunduruk altına alınmadan önce Umgah'lar halinden memnun ve barışçıl bir ırktı;
+sizin `<% comm.getConstellation("Orionis", "talking pet") %>' dediğiniz yıldız bölgesinde yaşarlardı.
+Vakitlerini yakındaki gezegen sistemlerini keyifle keşfedip maden çıkararak
+ve bize göre zalimce olan karmaşık eşek şakaları yaparak geçirirlerdi.
+Özellikle berbat bir şakalarında uzaya sahte bir mesaj yayınlayıp
+`Büyük Usta Gezegen Yiyiciler'in ya da öyle saçma bir şeyin gelişini ilan etmişlerdi.
+Bu durum birkaç uzaylı kültürünün panikten deliye dönmesine yol açtı;
+şaşırabilirsiniz ama buna biz de dahildik.
+
+#(ABOUT_PRECURSORS)	safeones-029.ogg
+Diğer tüm ırklar gibi biz de uzayımızın dört bir yanına saçılmış Öncül kalıntıları bulduk.
+Bizim inancımıza göre Öncüller aslında yok olmadı; sadece bir gün akılları başlarına geldi
+ve üstün teknolojilerini kullanarak kusursuz bir görünmezlik kalkanı icat ettiler;
+bugün hala hayatta ve mutlular. Bir gün bu sırrı yeniden keşfedip
+benzer bir bilinmezliğe karışmayı umuyoruz.
+Bir şey daha var.
+Yazılarının çoğunu çeviremedik ama bir metin parçasını anladık.
+Buralarda bir yerlerde inşa ettikleri 10 yapay `atık bertaraf sahası' dizisinden bahsediyor.
+Öncüllerin çöpünün bile inanılmaz derecede değerli olacağından şüpheleniyorum.
+
+#(little_mistake)
+Şey... o küçük hata için özür dileriz... o yaratıkların hepsini temizlediğimizi sanıyorduk.
+
+#(BIG_MISTAKE)	safeones-030.ogg
+O KÜÇÜK bir hata değildi.
+KÜÇÜK hata, göz kreminin kapağını açık bırakmak ya da sabah göz kapağını temizlemeyi unutmaktır.
+Öte yandan BÜYÜK bir hata ise, mesela,
+yumuşacık Spathi etiyle ziyafet çekmekten başka bir şey istemeyen iğrenç, aç canavarlarla kaynayan bir yer için
+arkadaşlarına oranın güvenli olduğunu söylemektir!
+İşte BÜYÜK hata budur.
+
+#(bye_before_party)
+Görevi tamamladıktan sonra geri döneceğiz.
+
+#(QUEST_AGAIN)	safeones-031.ogg
+Demek... korkak isnan geri dönmüş.
+Biliyorsun, Ur-Quan'lar seninle senli benli olduğumuzu öğrenirse
+başımız ciddi derde girer.
+Belki de hemen gitsen daha iyi olur.
+Tabii görevi kabul etmek için gelmediysen.
+
+#(GOODBYE_BEFORE_PARTY)	safeones-032.ogg
+Tabii öldürülüp yenmezseniz, ki bu oldukça yüksek bir ihtimal.
+
+#(GOOD_START)	safeones-033.ogg
+İyi bir başlangıç yaptınız ve takdiri hak ediyorsunuz.
+Şimdi gidip işi bitirin.
+
+#(something_fishy)
+Hey, bu işte bir bit yeniği mi var?
+
+#(NOTHING_FISHY)	safeones-034.ogg
+Bit yeniği! Bit yeniği mi? Bit yeniği de ne?
+Hayır, burada bit yeniği falan yok -- tamamen bitsiz.
+İşte, bu mesele de hallolduğuna göre
+konuşmak istediğiniz başka bir şey var mı Kaptan?
+
+#(surrender)
+Derhal teslim olmanızı talep ediyoruz!
+
+#(NO_SURRENDER)	safeones-035.ogg
+Afedersiniz, duyma deliğimde utanç verici bir kir birikintisi olmalı.
+Ne demiştiniz?
+
+#(surrender_or_die)
+Teslim olmazsanız sizi yok etmek zorundayız.
+
+#(DEFEND_OURSELVES)	safeones-036.ogg
+Başka seçenekler de VAR biliyorsunuz, ama madem ısrar ediyorsunuz...
+
+#(hand_in_friendship)
+Size dostluk elimizi uzatıyoruz. Bize ve pek çok müttefikimize katılın.
+
+#(TOO_AFRAID)	safeones-037.ogg
+Böyle bir ittifakı düşünemeyecek kadar çok korkuyoruz Ur-Quan'lardan.
+Bizi kesinlikle en ağır işkencelerle cezalandırırlardı.
+
+#(stronger)
+Biz Ur-Quan'lardan daha güçlüyüz. Bizimle olmanız sizin yararınıza.
+
+#(YOURE_NOT)	safeones-038.ogg
+Alo! Alo! Uyan o tatlı rüyandan İsnan!
+Şimdi hayal kurma değil, gerçekçi olma zamanı!
+
+#(yes_we_are)
+Evet, yeterince GÜÇLÜYÜZ! Öncül gemimize bakın. Eşsiz değil mi?
+
+#(NO_YOURE_NOT)	safeones-039.ogg
+Evet, geminiz eşsiz ve sorunun düğümlendiği yer de tam burası.
+`Eşsiz', yani tek bir yıldız gemisi, koskoca Ur-Quan donanmasını yok etme görevine denk değildir.
+Elinizde benzer gemilerden, diyelim ki on bin tane olsaydı, övünmelerinizi daha ciddiye alabilirdik.
+
+#(how_prove)
+Bakın, bunu size kanıtlamak için ne yapmam gerek -- tüm yıldız filonuzu mu yok edeyim?
+
+#(BETTER_IDEA)	safeones-040.ogg
+Şey, o muhtemelen işe yarardı
+ama daha iyi bir fikrim var -- bir sınav;
+şu macera görevi tarzı şeylerden biri.
+
+#(share_info)
+Bizimle biraz bilgi paylaşmaya gönüllü olur musunuz?
+
+#(NO_INFO)	safeones-041.ogg
+Hayır.
+
+#(WE_UNDERSTAND)	safeones-042.ogg
+Anlıyoruz.
+Zaten bu yüzden güzelim, sıcak ana gezegenimiz yerine bu yaşanmaz uyduda yaşıyoruz.
+
+#(prove_strength)
+Tamam, gücümüzü ve cesaretimizi kanıtlamak için ne olduğunu bile bilmeden bu sınavı yapacağız!
+
+#(YOUR_BEHAVIOR)	safeones-043.ogg
+Davranışlarınız, cesaret ile intihar derecesindeki aptallık arasındaki
+o ince çizgiyi açıkça ortaya koyuyor.
+
+#(what_test)
+Peki, aklınızda nasıl bir sınav var?
+
+#(BEFORE_ACCEPT)	safeones-044.ogg
+Türümüzün hüzünlü tarihini anlatalım.
+Bir zamanlar, binlerce yıl önce
+ana gezegenimiz Spathiwa'nın sıcak ve güvenli yüzeyinde yaşıyorduk.
+Mutlu ve huzurluyduk. O altın çağlarda ilkel bir göçebe kültüründen
+karmaşık bir tarım toplumuna evrildik. Kil tabletlere yazı yazmayı öğrendik
+ve tam o tabletleri okumayı da sökmek üzereydik ki
+üzerimize Karanlık çöktü;
+Kötüler geldi!
+Cehennemin en karanlık çukurlarından fırlamış yaratıklardı bunlar.
+Halkımızı avladılar -- lezzetli lokmalar gibi mideye indirdiler
+ve onlara karşı hiçbir savunmamız yoktu.
+Bir anda kültürümüz yeniden göçebe haline döndü.
+Okyanusları aşıp kıtadan kıtaya kaçtık ama kötüler hep peşimizden geldi.
+Büyük çaresizliğimizin kamçısıyla, sizin yüzyıllarınızla bir asırdan kısa sürede bronz çağından atom teknolojisine geçtik
+ancak hiçbir icadımız Kötüler'in doğuştan gelen kurnazlığı ve vahşetiyle baş edemedi.
+Sonunda başka çaremiz kalmayınca dünyamızdan kaçıp kendi uydumuza sığındık
+ve son üç yüz yıldır burada, son derece rahatsız bir şekilde ikamet ediyoruz.
+
+#(WIPE_EVIL)	safeones-045.ogg
+Kötüler'i Spathiwa'nın yüzünden silmelisiniz!
+
+#(think_more)
+Şey, herhangi bir söz vermeden önce bunun üzerine biraz daha düşünmek isterim.
+
+#(COWARD)	safeones-046.ogg
+Korkak olduğunuz için kötü hissetmeyin. Bu çok doğal.
+
+#(tell_evil)
+Bana şu Kötüler hakkında biraz daha bilgi verin.
+
+#(i_accept)
+Tamam, kabul ediyorum! Çantalarınızı toplamaya başlayın koca gözlü dostlar, göz açıp kapayıncaya kadar evinizde olacaksınız.
+
+#(AWAIT_RETURN)	safeones-047.ogg
+Dönüşünüzü büyük bir heyecanla bekleyeceğiz.
+Aynı zamanda ölümünüzün yasını tutmak için kısa ve dokunaklı bir ağıt da hazırlayacağız.
+
+#(talk_test)
+Şu sınav hakkında tekrar konuşabilir miyiz?
+
+#(already_got_them)
+Ne tesadüf! Şanslı gününüzdesiniz -- o tiplerin hepsini az önce ortadan kaldırdık!
+
+#(EARLY_BIRD_CHECK)	safeones-048.ogg
+Ne?! Bu sahiden gerçek bir olgu olabilir mi, yoksa sahte bir yalan mı?
+İddianızı araştırmak için derhal bir keşif ekibi göndereceğiz.
+Eğer söyledikleriniz doğruysa, size sonsuza dek... şey
+uzun, fakat süresi belirsiz bir zaman boyunca önemli ölçüde borçlu kalacağız.
+Hoşça kalın.
+
+#(NOT_SURPRISED)	safeones-049.ogg
+Hiç şaşırmadım. Oraya kesinlikle gitmeyeceğiz.
+Siz neden bizden daha az ödlek olasınız ki?
+
+#(TEST_AGAIN)	safeones-050.ogg
+Kötüler'i Spathiwa'nın yüzünden silmelisiniz!
+Onlar cehennemin en karanlık çukurlarından gelme yaratıklar;
+etli kısımlarımıza duydukları o amansız tutku yüzünden
+normalde harika olan ana gezegenimizi terk etmek
+ve bu soğuk, havasız uyduda mutsuz bir yaşama sığınmak zorunda kaldık.
+
+#(too_dangerous)
+Yok, bu kulağa fazla tehlikeli geliyor.
+
+#(WE_AGREE)	safeones-051.ogg
+Haklısınız. Öyle. Yeniden düşünmeyi düşünmeyin bile.
+
+#(HOW_GO_EFFORTS)	safeones-052.ogg
+Sevgili Spathiwa'mızı Kötüler'den kurtarma yönündeki o delice cesur ve asil çabalarınız nasıl gidiyor?
+
+#(killed_them_all_1)
+Çok mürettebat kaybetsek de bu belayı ortadan kaldırdık.
+
+#(killed_them_all_2)
+Hepsini öldürdük, evet kesinlikle hallettik.
+
+#(WILL_CHECK_1)	safeones-053.ogg
+Bu harika -- gerçek olamayacak kadar güzel!
+Bu sevimsiz uydudan güvenli yüzeye Spathi nakline derhal başlayacağız.
+Özel bir onur olarak önce kabukçukları ve düşkün yaşlıları göndereceğiz!
+Övgülerinizi almak için lütfen daha sonra tekrar gelin.
+
+#(WILL_CHECK_2)	safeones-054.ogg
+Beni bir kere kandırırsan, ayıp sana.
+İki kere kandırırsan, ayıp... şey
+DAHA DA ayıp sana!
+Bize daha önce yalan söylediniz
+ama sanırım bir kez daha kontrol edeceğiz.
+
+#(zapped_a_few)
+Şey, birkaçını hakladık ama bazıları kaçtı.
+
+#(RETURN_COMPLETE)	safeones-055.ogg
+İşi tamamladığınızda geri dönün.
+
+#(MUST_DESTROY_ALL)	safeones-056.ogg
+Hepsini yok etmelisiniz, hem de çabucak!
+Shofixti'ler gibi ürerler ve birkaç günde sayılarını yenilerler.
+
+#(no_landing)
+Dürüst olmak gerekirse, oraya daha iniş bile yapmadık.
+
+#(saw_creatures)
+İniş yaptık ve yaratıkları gördük ama hemen geri döndük.
+
+#(YOU_FORTUNATE)	safeones-057.ogg
+Hayatta kaldığınız için çok şanslısınız
+ama görevi tamamlamak ve dostluğumuzu kazanmak için
+onların tamamını yok etmelisiniz!
+
+#(YOU_LIED_1)	safeones-058.ogg
+Bizi yüzüstü bıraktınız!
+Her yer yaratık kaynıyordu!
+Gemilerimiz yükünü indirip kalktığı saniye hiçbir şeyden habersiz Spathi'lere saldırdılar.
+Zavallı kabukçukları patlamış mısır gibi mideye indirdiler!
+Bizi gezegenimize geri döndürme hevesiniz yüzünden
+yüzeydeki Kötüler'in HEPSİNİ temizlemeyi ihmal ettiğiniz sonucuna varabiliyoruz ancak.
+Varlıkları Spathiwa yüzeyinden kazınana kadar bu iş bitmiş sayılmaz!
+
+#(YOU_LIED_2)	safeones-059.ogg
+Bizi ne tür aptallar sanıyorsunuz?
+Yalan söylemeniz boşuna.
+Bugünden itibaren sonsuza dek düşmanız!
+
+#(bye_from_party_1)
+Tabii, partinizi bozmak istemem. Görüşürüz!
+
+#(bye_from_party_2)
+Sorun değil. Bize ayıracak daha çok vaktiniz olduğunda uğrarız.
+
+#(bye_from_party_3)
+Hey, heyecanınızı anlıyorum, ben en iyisi birazdan tekrar geleyim.
+
+#(GOODBYE_FROM_PARTY)	safeones-060.ogg
+Hoşça kalın.
+
+#(MUST_PARTY_1)	safeones-061.ogg
+Ne sevinç! Ne mutluluk! Ana gezegenimize yakında dönecek olmamızı kutluyor, eğlenip coşuyoruz.
+Son derece kahramanca ve yardımsever davrandınız - teşekkürler, teşekkürler, teşekkürler!
+Ama şimdi şenliklerimize dönmem gerek.
+Lütfen istediğiniz zaman tekrar gelmekten çekinmeyin!
+
+#(MUST_PARTY_2)	safeones-062.ogg
+Ah, geri dönmüşsünüz
+harikaaa.
+Şey... kutlamalarımız hala sürüyor, daha sonra gelebilir misiniz?
+
+#(MUST_PARTY_3)	safeones-063.ogg
+Ah, merhaba İsnan. Geliş zamanlamanız hiç olmamış.
+Tam Ja-ja direğinde sıra bana gelmişken aradınız
+ve şimdi en baştan sıra beklemem gerekecek.
+Acaba gelecekte bir ara tekrar uğrayabilir misiniz?
+
+#(deals_a_deal)
+Hey! Anlaşma anlaşmadır! İttifakımıza ne oldu?
+
+#(WAIT_A_WHILE)	safeones-064.ogg
+Ana gezegenimize yeniden yerleşene kadar biraz bekleseniz nasıl olur?
+Ayrıntıları o zaman konuşabiliriz.
+
+#(how_long)
+Bunun ne kadar sürmesini bekliyorsunuz?
+
+#(TEN_YEARS)	safeones-065.ogg
+En fazla on, on beş yıl.
+
+#(reneging)
+Anlaşmanın size düşen kısmını yerine getirmeyi reddettiğinizi doğru mu anlıyorum?
+
+#(ADULT_VIEW)	safeones-066.ogg
+Hayır, hayır, hayır!
+Biz sadece duruma daha yetişkin, `gerçek dünyaya hoş geldin' bakış açısıyla yaklaşıyoruz.
+Öyle hemen `Yaşasın!' deyip şu anda sizinle ittifak kuramayız.
+Bunu anlıyorsunuzdur herhalde?
+
+#(return_beasts)
+Biliyorsunuz, o yaratıklar ölmedi. Onları dondurulmuş uykuda tutuyoruz. Yüzeye geri bırakmamızı ister misiniz?
+
+#(WHAT_RELATIONSHIP)	safeones-067.ogg
+HAYIR!... şey,... hayır... lütfen!
+(iç çeker)
+tam olarak nasıl bir ilişki düşünüyordunuz?
+
+#(minds_and_might)
+Akıl ve gücün karşılıklı faydaya dayalı bir ittifakını.
+
+#(HUH)	safeones-068.ogg
+Ha?
+
+#(fellowship)
+Düşünebilen yaşam formlarının eşitlikçi bir kardeşliğini.
+
+#(WHAT)	safeones-069.ogg
+Ne?
+
+#(do_as_we_say)
+Söylediğimiz her şeyi HARFİYEN yapacağınız türden bir ilişki.
+
+#(DEPART_FOR_EARTH)	safeones-070.ogg
+Ha, tamam... bu düzenlemeye oldukça aşinayız.
+Pekala... Bu karardan ileride pişman olacağımıza bahse girerim ama bana başka seçenek bırakmıyorsunuz.
+İsteklerinize uyacağız.
+Bir Spathi heyeti Dünya gezegenine doğru derhal yola çıkacaktır.
+
+#(HELLO_ALLIES_1)	safeones-071.ogg
+Spathiwa'ya tekrar hoş geldiniz, Kaptan.
+Umarız yıldız üssü mühendislerinize sağladığımız malzeme ihtiyaçlarınız için yeterli olmuştur.
+
+#(HELLO_ALLIES_2)	safeones-072.ogg
+Biz, Yüksek Spathi Yönetim Konseyi olarak, sizin için ne yapabiliriz?
+
+#(HELLO_ALLIES_3)	safeones-073.ogg
+Merhaba Kaptan, bugün sizi buraya hangi rüzgar attı?
+
+#(whats_up)
+Önemli herhangi bir gelişme oldu mu?
+
+#(GENERAL_INFO_1)	safeones-074.ogg
+Belki Kaptan. Açıklayayım.
+8 yıl önceki `Vug Jud' skandalından sonra
+Umgah'lardan el koyduğumuz Verici'yi inceliyorduk.
+Uzun yıllardır Umgah ile Ilwrath arasında tuhaf bir şeyler döndüğüne dair kanıtlar bulduk.
+Umgah'ların bu Verici'yi Ilwrath'a uzun vadeli bir tür şaka yapmak için kullandığından şüpheleniyoruz
+ancak daha fazla ayrıntı edinmeyi başaramadık.
+
+#(GENERAL_INFO_2)	safeones-075.ogg
+Evet ve haberler pek iyi değil.
+Bildiğiniz gibi Androsynth bölgesi bizimkine komşudur ve Androsynth'leri hiçbir zaman pek sevmesek de
+herkesin aksine bizi öldürmeye niyetleri yokmuş gibi görünüyordu.
+Şu balık-halk, yani Orz'lar tarafından istila edilip yendiklerini öğrendiğimizde yaşadığımız şoku bir düşünün!
+Aslında Orz'ların birini yiyip yemediğini bilmiyoruz ama ürkütücü bir şeyler yaptıklarından eminiz.
+Umarım onlarla ittifak kurmayı düşünmüyorsunuzdur Kaptan, çok tehlikeliler.
+
+#(GENERAL_INFO_3)	safeones-076.ogg
+Bunu size bir süre önce söylemeyi unutmuşuz sanırım... kusura bakmayın
+ama son zamanlarda kalka-- öhö... Spathiwa'ya dönüş hazırlıkları üzerinde çalışmakla o kadar meşguldük ki
+korkarım aklımdan çıkıvermiş.
+Tamam, hepsi bu kadar.
+Hey, özür diledim ya işte!
+Daha ne istiyorsunuz?
+Ha, doğru ya! Unuttuğum şey.
+Evet, şimdi hatırladım! Ur-Quan'larla ilk karşılaştığımızda başımıza gelen tuhaf bir olaydı.
+Yaklaşan Dreadnought'ları karşılamak için bir gemi göndermiştik;
+gezegenimizden güvenle uzak dursunlar diye Ur-Quan'lara Kötüler'den bahsetmek istiyorduk
+ama yaklaştığımızda Ur-Quan'lar bu ezici sinyali yayınlamaya başladı:
+`AKILLI YAŞAM. BİZ UR-QUAN'IZ. BAĞIMSIZLIK KABUL EDİLEMEZ. FİLAN FİLAN.' -- anladınız siz işte
+neyse, panik dolu bir dahilik anında Kaptan ağzından şunu kaçırıverdi:
+`Durun! Bize yaptığınız şey yanlış! Bunu neden yapıyorsunuz?'
+Herkesi hayrete düşürecek şekilde Ur-Quan filosu uzayda olduğu yerde durdu.
+Ur-Quan gemiye dar bir iletişim ışını odakladı
+ve yaratık uzun bir süre, büyük bir tutkuyla konuştu;
+neredeyse yüce bir ayin okuyor gibiydi.
+Söylediği sözler gezegenleri yerinden oynatacak önemdeydi!
+En azından öyle olduğunu varsayıyoruz. Tam emin olamıyoruz çünkü o sırada gemideki tüm Spathi'ler
+kabuklarının içine sımsıkı kıvrılmıştı ve pek iyi duyamıyorlardı.
+Belki fırsatınız olursa Kaptan, bu soruyu yeniden sormayı deneyebilirsiniz.
+
+#(GENERAL_INFO_4)	safeones-077.ogg
+Gelişmeler mi?! Ne gelişmesi!? Neden bahsediyorsunuz siz, Kaptan?
+Bir işler çevirdiğimizi -- gizli bir planımız olduğunu mu ima ediyorsunuz!?
+Ne kadar da yanılıyorsunuz, Kaptan! Bu yersiz suçlamanız duygularımızı incitti.
+Şu anda özür dilemeniz yerinde olacaktır.
+
+#(GENERAL_INFO_5)	safeones-078.ogg
+Hayır Kaptan, hiçbir haber yok.
+
+#(like_some_info)
+Bize bazı özel bilgiler verebilir misiniz?
+
+#(WHAT_ABOUT)	safeones-079.ogg
+Elbette, ne hakkında?
+

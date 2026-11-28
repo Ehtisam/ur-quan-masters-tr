@@ -1,0 +1,83 @@
+# The Ur-Quan Masters Türkçe Yama
+
+The Ur-Quan Masters (Star Control II) için bir Türkçe yama. Oyunun 0.8.0 sürümüyle ve MegaMod 0.8.5 ile çalışır. MegaMod'da hem orijinal görüntü modunu hem HD modu kapsar.
+
+| | |
+|---|---|
+| ![Ana menü](ekran-goruntuleri/ana-menu.webp) | ![Ayarlar](ekran-goruntuleri/ayarlar.webp) |
+| ![Açılış](ekran-goruntuleri/acilis.webp) | ![Güneş Sistemi](ekran-goruntuleri/gunes-sistemi.webp) |
+| ![Karşılaşma](ekran-goruntuleri/karsilasma.webp) | ![Konuşma](ekran-goruntuleri/konusma.webp) |
+
+Görüntüler MegaMod'un HD modundan alındı.
+
+## Kapsam
+
+| İçerik | Durum |
+|---|---|
+| Bütün ırkların diyalogları (sesli ve sessiz sürümler) | Çevrildi |
+| Menüler, ayarlar ve oyun içi yazılar | Çevrildi |
+| Gezegen yüzeyi raporları | Çevrildi |
+| Açılış, bitiş ve oyun sonu altyazıları | Çevrildi |
+| Jenerik (başlıklar ve görevler) | Çevrildi |
+| Resim olarak duran arayüz yazıları | Türkçe yeniden çizildi |
+| Bütün yazı tipleri | Türkçe harfler eklendi |
+| MegaMod'un ek metinleri (ayar menüsü, yeni raporlar, gemi tanıtımları) | Çevrildi |
+
+Oyunun metni yaklaşık 120 bin kelime. MegaMod bunun bir kısmını değiştirir ve yaklaşık 20 bin kelime de ekler. Bütün metin İngilizcesiyle satır satır karşılaştırılarak anlam ve üslup açısından kontrol edildi.
+
+Her ırkın konuşma tarzı korundu. Ilwrath'lar Her Kelimeyi Büyük Harfle yazar. Orz'lar ve Umgah'lar bozuk konuşur. Yehat'ların İskoç ağzı hafif bir Karadeniz ağzıyla verildi.
+
+Uydurma uzaylı kelimeleri, yıldız adları ve gemi sınıfı adları İngilizce kalır. Anlamlı kelimelerden oluşan adlar (lakaplar, unvanlar, kurum adları) Türkçeye çevrildi.
+
+## Kurulum
+
+[Releases](https://github.com/Ehtisam/ur-quan-masters-tr/releases) sayfasında iki paket var:
+
+- `uqm-turkce.uqm`: The Ur-Quan Masters 0.8.0 ve Steam'deki Free Stars: The Ur-Quan Masters için.
+- `mm-turkce.uqm`: UQM MegaMod 0.8.5 için.
+
+İki paket de oyunun `content\addons` klasörüne kopyalanır. MegaMod paketi kendiliğinden yüklenir. 0.8.0 ve Steam sürümünde oyunu `--addon turkce` seçeneğiyle başlatmak gerekir.
+
+Ayrıntılı anlatım: [KURULUM.md](KURULUM.md)
+
+## Bilinen sınırlar
+
+- Seslendirme İngilizcedir. Konuşmalar Türkçe altyazıyla görünür.
+- Klavye tuş adları, kumanda etiketleri, oyun logoları ve tersanedeki ırk ve gemi adları İngilizce kalır.
+- MegaMod'un rastgele yıldız haritası modunda (StarSeed) birkaç renk adı İngilizce çıkar. Bu adlar MegaMod'un kendi kodunda yazılıdır ve yamayla değişmez.
+- Türkçe kelimeler İngilizcedekilerden uzun olduğu için birkaç kısa yazı kutusuna sığmayabilir. Bu oynanışı etkilemez.
+- Steam sürümünde henüz denenmedi. Steam sürümü oyunun 0.8.0 sürümüne dayandığı için aynı paketin çalışması beklenir.
+
+## Nasıl çalışır
+
+The Ur-Quan Masters, eklenti paketlerini (`.uqm` uzantılı zip dosyaları) `content\addons` klasöründen okur. Bir eklenti, kaynak haritası (`.rmp`) aracılığıyla oyunun metin, yazı tipi ve resim kaynaklarını kendi dosyalarıyla değiştirebilir.
+
+Yama da böyle bir eklentidir. Oyunun dosyalarına dokunmaz. Paket silindiğinde oyun İngilizceye döner.
+
+Oyunun yazı tiplerinde Türkçe harf yoktur. Yama, her yazı tipine `ç ğ ı İ ö ş ü` harflerini aynı yazı tipinin kendi harflerinden türeterek ekler. MegaMod'un HD yazı tiplerinde noktalar `i` harfinden, çengeller virgülden alınır.
+
+MegaMod paketinde iki klasör bulunur: `automods-sd` orijinal görüntü modunda, `automods-hd` HD modda yüklenir. MegaMod bu iki adı kendiliğinden arar.
+
+## Klasörler
+
+```
+ceviri/orijinal/   0.8.0 sürümünün Türkçe metinleri
+ceviri/megamod/    MegaMod sürümünün Türkçe metinleri
+araclar/           paketleri üreten betikler
+ekran-goruntuleri/ oyun içi ekran görüntüleri
+KURULUM.md         ayrıntılı kurulum
+DISCLAIMER.md      yasal durum
+```
+
+`araclar` klasöründeki betikler oyunun kendi dosyalarından yazı tiplerini ve resimleri üretir, sonra paketleri kurar. Oyun klasörleri `UQM_DIR` ve `MEGAMOD_DIR` ortam değişkenleriyle verilir.
+
+## Teşekkür
+
+Çeviri yapay zekâ destekli yapıldı ve İngilizcesiyle satır satır anlam ve üslup kontrolünden geçti. Oyunu açık kaynak olarak yaşatan The Ur-Quan Masters ekibine ve MegaMod'u geliştirenlere teşekkürler.
+
+## Lisans
+
+- Araçlar: [MIT](LICENSE)
+- Çeviri metinleri ve paketler: [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/) (oyun içeriğinin lisansı)
+
+Bu proje Toys for Bob, Stardock, The Ur-Quan Masters ekibi ya da MegaMod ekibiyle ilişkili değildir. Ayrıntı: [DISCLAIMER.md](DISCLAIMER.md)

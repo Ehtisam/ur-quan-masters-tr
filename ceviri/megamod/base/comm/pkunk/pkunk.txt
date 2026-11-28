@@ -1,0 +1,1000 @@
+#(GIVE_SPINDLE)	pkunk-000.ogg
+DUR!... ruhumda bir ruh sesi çınlıyor
+bana sana bir şey vermem gerektiğini söylüyor
+soylu görevinde sana yardım edecek bir şey!
+Ne ruh? Bu genç insana ne vermeliyiz?
+Maden kaynakları mı?... hayır.
+Önemli sırlar mı?... hayır.
+Yıldız gemileri mi?... hayır.
+O zaman NE bu ruh, çıkar ağzındaki baklayı!
+Ne?!... o şey mi? Emin misin? Tamam.
+Buyur Kaptan. Bu Şeffaf İğ'i al.
+Yüz binlerce yıl önce Öncüller tarafından yapılmış kadim ve güçlü bir cihazdır.
+Ne işe yaradığını mı soruyorsun?
+En ufak bir fikrim bile yok.
+
+#(name_1)
+Yeni Özgür Yıldızlar İttifakı
+
+#(name_2)
+Uzaylı Uluslar Birliği
+
+#(name_3)
+Birleşik Dünyalar Federasyonu
+
+#(name_40)
+Yüce 
+#(name_41)
+ İmparatorluğu
+
+#(NEUTRAL_SPACE_HELLO_1)	pkunk-001.ogg
+Ana yıldızlarımıza hoş geldin. Biz Pkunk'ız. Pkunk biziz.
+En derin hakikatlerin arayıcıları, ilginç ve mühim soruların sorucuları.
+Şu an bile aşkın öneme sahip büyük bir soru davetsizce zihnimize düşüyor:
+`Kimsin ve ne istiyorsun?'
+
+#(NEUTRAL_SPACE_HELLO_3)	pkunk-002.ogg
+Selamlar ve bilumum münasip tebrikler! Biz Pkunk'ız.
+Işığın yavruları, engin kozmik birliğin ruhani varlıkları
+kader nehrinin yolcuları, mistik boyutların öğrencileri
+saadet dolu sevginin tedarikçileri, astral düzlemden gelen muhteşem ışık enerjilerinin kuşumsu tezahürleri.
+Sizden ne haber?
+
+#(NEUTRAL_SPACE_HELLO_2)	pkunk-003.ogg
+Korkma. Güçlü yaratıklarız, evet,
+ama aciz Pootworm'u ezemeyeceğimiz gibi seni de incitemeyiz.
+Pootworm'u severiz. Pootworm ile biriz. Seninle biriz.
+Elbette bunun senin de Pootworm ile bir olduğun anlamına geldiğini fark etmişsindir. Sevin!!
+Pootworm ile bir olmak hayatta olmaktır ve insan neden hayatta olmasın ki?
+Yaşamak bunun için değil midir?
+
+#(NEUTRAL_SPACE_HELLO_4)	pkunk-004.ogg
+Temkinli olduğunu seziyorum.
+Şefkatimizin bütünlüğüne girmeye henüz hazır olmadığını hissediyorsun. 
+Sana diyorum ki, Bırak gitsin!!
+<% comm.getStarName("Gamma Krueger", "pkunk") %> dediğiniz yıldızdaki sevgi gezegenimize gel...
+...ve ruhunun parlaklığını bizimle paylaş.
+Korkularından arın, yeniden bir çocuk ol
+kendini sevinç gözyaşlarına bırak!
+Git. Hemen git, genç dostum. Çabuk git!
+
+#(FRIENDLY_SPACE_HELLO_1)	pkunk-005.ogg
+Hooppala ve Zıppala! Ne güzel bir gün geçiriyorum.
+Önce yuva eşim sabah öğününde bana ekstra yağlı ve baharatlı kurtçuklarla sürpriz yaptı.
+Sonra törensel maşalarımı ne güzel sergilediğim için iltifat aldım.
+Üstüne üstlük, tüm Pkunk'ların sevdiği insan dostla karşılaştım.
+İşler daha iyi olabilir mi?
+
+#(FRIENDLY_SPACE_HELLO_2)	pkunk-006.ogg
+Yıldızlar uğurlu bir hizada, çeşitli mühim uydular
+doğru evlerde ve ortamdaki psişik enerjiler dengede.
+Her şey yolunda ve evrende barış hakim.
+Şey, aslında medeniyetimizin üçte ikisi Ilwrath tarafından kırıldı
+ama bunun dışında her şey yolunda. Seni tekrar görmek güzel.
+
+#(FRIENDLY_SPACE_HELLO_3)	pkunk-007.ogg
+İnsan! Tam da seni düşünüyordum!
+Ah, ama şaşırmadığını görüyorum, hem neden şaşırasın ki?
+Muhteşem psişik olaylar biz Pkunk'lar için sıradandır.
+Seni görünce içim sevgiyle doldu.
+Belki biraz sohbet ederiz ya da sadece birkaç özel an boyunca birlikte var oluruz.
+
+#(FRIENDLY_SPACE_HELLO_4)	pkunk-008.ogg
+Demek yavru kuş, ruhani eğitimin için geri döndün.
+Biz Pkunk'lar gibi olmayı arzuluyorsun. Biraz safça da olsa takdire şayan bir hedef.
+Elbette sevgi dolu bir ebeveyn olarak seni yuvadan itmeliyim.
+Kenara tutunmaya ne kadar çalışsan da parmaklarına basıp seni aşağı tekmelemeliyim.
+Ah, ama yapamıyorum. O hüzünlü İnsan gözlerini görüyorum ve pes ediyorum.
+Sevgim taşmaya başlıyor.
+
+#(FRIENDLY_SPACE_HELLO_5)	pkunk-009.ogg
+Ah, insan Kaptan! Döneceğini umuyordum. Harika haberlerim var!
+Önceki hayatlarından birinde Dük Franz Ferdinand olduğunu biliyor muydun?
+Doğru! Ondan önce de Mısır tanrı-firavunu Altıncı Atum-ta idin!
+Bu inanılmaz, Kaptan, tek kelimeyle fantastik. Düşünsene, bu kadar çok önemli insan olmuşsun!
+Şey, açık konuşmak gerekirse senin durumun o kadar da sıra dışı değil.
+Neredeyse herkesin geçmiş hayatları ünlü, zengin veya ilginç insanlardan oluşuyor.
+Görünüşe göre şalgam çiftçisi, tezgahtar ya da onun gibi sıkıcı biriysen
+reenkarne olmuyorsun. Ölünce öylece... yok oluyorsun.
+Evren ne acayip bir yer, değil mi?
+
+#(FRIENDLY_SPACE_HELLO_6)	pkunk-010.ogg
+Ah. Demek bir kez daha uzay bölgemize geldin.
+Yuvamıza herkes kabul edilir. Biz Pkunk'ız, herkesi sevmeden duramayız.
+Neşemizi paylaş. Sevgimizi paylaş. Biz Pkunk değil miyiz?
+Evet, olduğumuzu söyledim ve öyleyiz de. Ha ha!!
+Sırf neşesinden gülmeli ve şarkı söylemeliyim!
+Bizim yolumuz budur.
+
+#(FRIENDLY_SPACE_HELLO_7)	pkunk-011.ogg
+Merhaba insan! Dönüş haberinle içimiz sıcacık ve pofuduk oldu.
+Bugün hangi bilgeliğin peşindesin?
+
+#(FRIENDLY_SPACE_HELLO_8)	pkunk-012.ogg
+Merhaba insan! Dönüş haberinle içimiz sıcacık ve pofuduk oldu.
+Bugün hangi bilgeliğin peşindesin?
+
+#(NEUTRAL_HOMEWORLD_HELLO_1)	pkunk-013.ogg
+Uğurlu alametler ve hayırlı kehanetler gelişini önceden bildirdi.
+Nazik ve oyuncu Pkunk'ların evine hoş geldin uzaylı misafir
+Kozmik Işığın Çocukları
+Neşe Cinleri
+Ruhani Hakikat Arayıcıları
+ve bunun gibi diğer havalı şeyler.
+
+#(NEUTRAL_HOMEWORLD_HELLO_2)	pkunk-014.ogg
+Ah, coşku ve makul miktarlarda ruhani tarzda vecd hali!
+Hassas dostumuz ve candan ruh eşimiz ana gezegenimize geri döndü,
+beraberinde en güzel aurasını ve ışık saçan gülümsemesini getirdi.
+Nasılsın, Kaptan?
+
+#(NEUTRAL_HOMEWORLD_HELLO_3)	pkunk-015.ogg
+Merhaba insan! Dönüş haberinle içimiz sıcacık ve pofuduk oldu.
+Bugün hangi bilgeliğin peşindesin?
+
+#(NEUTRAL_HOMEWORLD_HELLO_4)	pkunk-016.ogg
+Merhaba insan! Dönüş haberinle içimiz sıcacık ve pofuduk oldu.
+Bugün hangi bilgeliğin peşindesin?
+
+#(FRIENDLY_HOMEWORLD_HELLO_1)	pkunk-017.ogg
+Kaptan. Elbette seni bekliyorduk.
+Aslında burada olmanın sebebi bizim burada olmanı dilememiz.
+Psişik enerjilerimizi boyutlararası bir akı indüktöründen geçirerek
+senin gibi bir ruh parçacığının düşük frekanslı akışını etkileyip rotasını yönlendirebiliyoruz.
+Tek sorun, seni buraya neden getirdiğimizi hatırlayamıyoruz.
+
+#(FRIENDLY_HOMEWORLD_HELLO_2)	pkunk-018.ogg
+Mütevazı gezegenimize tekrar hoş geldin, Kaptan.
+Çakralarımızı senin ruhani özünün bütünlüğüyle bir kez daha birleştirmek ne güzel.
+Elbette mecazi konuşuyoruz. Sana en iyi nasıl yardımcı olabiliriz?
+
+#(FRIENDLY_HOMEWORLD_HELLO_3)	pkunk-019.ogg
+Merhaba insan! Dönüş haberinle içimiz sıcacık ve pofuduk oldu.
+Bugün hangi bilgeliğin peşindesin?
+
+#(FRIENDLY_HOMEWORLD_HELLO_4)	pkunk-020.ogg
+Merhaba insan! Dönüş haberinle içimiz sıcacık ve pofuduk oldu.
+Bugün hangi bilgeliğin peşindesin?
+
+#(FRIENDLY_HOMEWORLD_HELLO_5)	pkunk-021.ogg
+Merhaba insan! Dönüş haberinle içimiz sıcacık ve pofuduk oldu.
+Bugün hangi bilgeliğin peşindesin?
+
+#(FRIENDLY_HOMEWORLD_HELLO_6)	pkunk-022.ogg
+Merhaba insan! Dönüş haberinle içimiz sıcacık ve pofuduk oldu.
+Bugün hangi bilgeliğin peşindesin?
+
+#(FRIENDLY_HOMEWORLD_HELLO_7)	pkunk-023.ogg
+Merhaba insan! Dönüş haberinle içimiz sıcacık ve pofuduk oldu.
+Bugün hangi bilgeliğin peşindesin?
+
+#(FRIENDLY_HOMEWORLD_HELLO_8)	pkunk-024.ogg
+Merhaba insan! Dönüş haberinle içimiz sıcacık ve pofuduk oldu.
+Bugün hangi bilgeliğin peşindesin?
+
+#(whats_up_neutral)
+Biz hakikat arayıcılarıyız. Bizi aydınlat!
+
+#(GENERAL_INFO_NEUTRAL_1)	pkunk-025.ogg
+Algısı açık bir birey olduğun için fizyolojik olarak Yehat'lara benzediğimizi fark etmişsindir.
+Bu ilişki tesadüf değildir, zira Yaratılışın Ahenkli Aleminde tesadüf diye bir şey YOKTUR.
+Daha net söylemek gerekirse, biz Yehat türünün bir koluyuz
+ -- barışçıl, empatik bir kolu! --
+Uzay Çağlarının başlarında Yehat ırkından kopup ayrıldık.
+Görüyorsun ya, biz Barış, Huzur ve Ahenk yaratırız
+oysa Yehat'lar yırtıcı kuşlardır
+ve hemcinsleriyle sürekli bir dehşet dengesi içinde yaşarlar.
+
+#(GENERAL_INFO_NEUTRAL_2)	pkunk-026.ogg
+Dünyalı Kaptan. Bu bölgede seyahat ederken dikkatli olmanı şiddetle tavsiye ederiz.
+Seni ruhani açıdan yozlaşmış ve şiddet yanlısı bir ırkın varlığı konusunda uyarmalıyız... Ilwrath.
+Ah! Onları zaten tanıdığını görüyorum.
+Ilwrath neredeyse sekiz yıl önce, güçlü bir HiperDalga yayınının ardından ortaya çıktı
+sözde Ölüm ve Acının karanlık tanrıları Dogar ve Kazon'dan gelen bir yayındı.
+O zamandan beri gemilerimize ve gezegenlerimize durmaksızın saldırıyorlar.
+
+#(GENERAL_INFO_NEUTRAL_3)	pkunk-027.ogg
+Uzun yıllar boyunca Evrenin gizemlerini araştırdık
+kristal enerjisinin güçlerini
+geçmiş hayatlara gerilemeyi
+ekin çemberlerinin ardındaki gerçeği
+ve tüylerimize dadanmaya meyilli bitlerden ve diğer sinir bozucu parazitlerden nasıl büyük ölçüde uzak durulacağını.
+
+#(GENERAL_INFO_NEUTRAL_4)	pkunk-028.ogg
+İsmimizi merak ediyor olabilirsin... Pkunk.
+`Pkunk' dilimizde `Barış' anlamına gelir ve biz kendimizi bu neşeli kavrama adadık.
+
+#(good_reason_1)
+Geri dön! En mistik cihazımız, şey... Ruh Çağırma Tahtası, yolculuğunu sorduğumuzda kesin bir HAYIR cevabı verdi.
+
+#(WE_GO_HOME_1)	pkunk-029.ogg
+Hmm... bu uğursuz bir alamet.
+İlerlemeden önce ruh rehberlerimize danışmalıyız.
+Maalesef bunu layıkıyla yapabilmek için eve dönmemiz gerekecek.
+Endişen için teşekkür ederiz.
+
+#(good_reason_2)
+Bu yılın, ııı... Şişkin Ay yılı olduğunu bilmiyor muydun? Seyahat etmek için berbat bir zaman!
+
+#(WE_GO_HOME_2)	pkunk-030.ogg
+ÖYLE Mİ?!
+Bizi uyardığına çok sevindik!
+Kaybedecek vakit yok! Ana yıldız sistemlerimizde görüşürüz.
+Hoşça kal!
+
+#(bad_reason_1)
+Yolculuğun beyhude. Yehat'lar seni yıldızlardan silip süpürecek.
+
+#(NO_GO_HOME_1)	pkunk-031.ogg
+Hayır, Yehat kardeşlerimizin kavuşmamız için ruhani açıdan hazır olduğundan eminiz.
+Yolumuza devam edeceğiz.
+
+#(bad_reason_2)
+Ana yıldız sistemlerinizi korumasız bıraktınız! Ya istila edilirlerse?
+
+#(NO_GO_HOME_2)	pkunk-032.ogg
+Maddi eşyalardan başka bir şey değil, Kaptan.
+Biz Pkunk'lar, doksan dokuzuncu psişik düzlemin bir tık ötesine yükselmiş varlıklar olarak
+ruhani ihtiyaçlarımızı kaba maddeye hapsetmenin çok ötesindeyiz.
+
+#(SENSE_KOHRAH_VICTORY)	pkunk-033.ogg
+İlerlemeden önce Kaptan, konuşmalıyım.
+Halkımın çoğu son birkaç gecedir iyi uyuyamıyor.
+Aslında ben de dün gece pek iyi uyuyamadım.
+Şey, aslında gecenin ilk yarısında fena uyumadım, sonra biraz sıkıntı yaşadım
+gece yarısı civarıydı sanırım, kalkıp bir şeyler atıştırana kadar.
+Her neyse, uyuyamamamızın sebebi bir rüya. Evet, bir rüya.
+<% comm.swapIfSeeded("Bu uzay bölgesinin merkezinde, kupa şekli oluşturan yıldızların yakınında", "Bu uzay bölgesinde") %>...
+...<% comm.swapIfSeeded("ve ", "") %><% comm.getConstellation("C harfiyle başlayıp", "samatra") %><% comm.swapIfSeeded(" S harfiyle biten bir takımyıldızda", " takımyıldızının yakınında") %>...
+...<% comm.swapIfSeeded("harfleri karıştırıldığında `Asteric' yazılan yerde, iki", "iki") %> büyük donanmanın savaştığını gördük.
+Biri siyah gemilerden oluşuyor, diğeri yeşillerden.
+Rüyamız bize siyah gemiler bu savaşı kazanırsa bu bölgedeki tüm yaşamı yok edeceklerini söylüyor.
+Kaptan, şu an kazanıyorlar. Onları durdurmak için yapabileceğin bir şey varsa yapmalısın... lütfen!
+Tamam, söylemek istediğim her şey buydu.
+
+#(SPIRITUAL_PROBLEMS_1)	pkunk-034.ogg
+Uzayımıza hoş geldiniz, düşmanca niyetlere sahip sapkınlaşmış ruhlar sizi.
+Belki de türünüz, içsel benlik çocuğunun evrensel sevgi akışıyla birleşmesi gibi
+ince kavramları idrak edemiyordur.
+Çok üzücü.
+Belki anlayabileceğiniz dilden anlatırsak daha iyi olur:
+Öldürmek cıs, kaka.
+Böyle daha iyi mi?
+
+#(SPIRITUAL_PROBLEMS_2)	pkunk-035.ogg
+Selam saldırgan varlıklar.
+Yersiz bir şefkat göstergesi olarak kanat ucumuzu size uzatıyoruz.
+Kalbinizi açın ve mutlu benliğinizle bir olun.
+Size yardım edelim. Sizi iyileştirelim. Sizi sevelim.
+Sevgiden korkmayın. Sevgiden korkuyor musunuz?
+Kendinizden mi korkuyorsunuz? Sizi seviyoruz... dostum.
+
+#(SPIRITUAL_PROBLEMS_3)	pkunk-036.ogg
+Hooppala ve Zıppala!
+Keyfim yerindeyken böyle derim.
+Bugün keyfin yerinde mi?
+İzninle sana bir tavsiye vereyim.
+Gerilip başkalarının gemilerine silah ateşlemek yerine
+sadece `Hooppala ve Zıppala!' de.
+Kendini çok daha iyi hissedeceksin ve çok daha popüler olacaksın.
+
+#(SPIRITUAL_PROBLEMS_4)	pkunk-037.ogg
+Siz biz Pkunk'ların `ruhani haklarından mahrum kalmışlar' dediğimiz türdensiniz.
+Size neden böyle dediğimizden emin değilim, çünkü bana pek hak mahrumu gibi görünmüyorsunuz
+sadece inanılmaz derecede şiddet yanlısısınız.
+Her neyse, empatik duyularım bana sizin için hala umut olduğunu söylüyor
+yeter ki duygusal yozlaşmışlığınızı kabul edin.
+
+#(HATE_YOU_FOREVER_1)	pkunk-038.ogg
+Dur! Hiçbir şey söyleme, karanlık ve doğaya aykırı titreşimlerin iğrenç yaratığı
+yoksa huzurlu ve sevgi dolu ruh halimi bozarsın.
+Ah... ama artık çok geç. Seni çabucak yok etmeliyim ki
+şefkatli saadet halime geri dönebileyim.
+
+#(HATE_YOU_FOREVER_2)	pkunk-039.ogg
+Kozmik Rahatsızlık! Kozmik Rahatsızlık!!
+Civarlardaki bir şeyden yükseliyor - sağlıksız alışkanlıklara ve iğrenç bir doğaya sahip bir yaratıktan.
+Dur! PLAM PRIKKY transı beni ele geçiriyor ve görüşümü berraklaştırıyor.
+Gözlerimi açıp başımı çeviriyorum... EVET. İşte tam karşımda. Sezdiğim yaratık.
+Şimdi yorgun düştüm ve dinlenmeliyim.
+Asteğmen, bu yaratığın gemisini derhal yok edin.
+Ben kamarama çekilip kendime geleceğim.
+
+#(HATE_YOU_FOREVER_3)	pkunk-040.ogg
+Evet. Evet. Tıpkı kehanet edildiği gibi.
+Şimdi barışçıl ve neredeyse zararsız gemimize ateş açacaksın
+bizi kendi metrik birimlerinizle 2,7 birim ıskalayacaksın.
+Biz de maalesef ama etkili bir şekilde seni yok edip yolumuza devam edeceğiz.
+Ah, belki de öngörümüz seni telaşlandırmıştır.
+Evet. Bazen biz Pkunk'ları bile hayrete düşürüyor.
+
+#(HATE_YOU_FOREVER_4)	pkunk-041.ogg
+Demek sensin!
+Negatif enerjin bir kez daha hassas duyularımı alt etmekle tehdit ediyor.
+Sarsılıyorum.
+Neredeyse gemimin silahlarını etkinleştirecek düğmeye basamıyorum.
+Bu acı, bu ıstırap!
+İyi ve güzel olan her şeyin hatırına o düğmeye ulaşmalıyım
+ulaşmalıyım!...
+
+#(MIGRATING_SPACE_1)	pkunk-042.ogg
+Yehat kardeşlerimizin sevgimize ve iyi öğütlerimize ihtiyacı olduğuna karar verdik.
+Irkımızı yüzyıllardır ayrı tutan yarayı sarmak ve eve dönmek için çok fazla bekledik.
+<% comm.getConstellation("Serpentis", "yehat") %> takımyıldızına vardığımızda, Yehat kardeşlerimizi sıcak şefkat kucaklamalarıyla karşılayacağız
+ve eminim onlar da bize aynı şekilde karşılık verecektir.
+
+#(MIGRATING_SPACE_2)	pkunk-043.ogg
+Bir kez daha eve dönmek için yola koyulduk -- sevgi dolu ama yolunu şaşırmış kardeşlerimize.
+Lütfen bu sefer bizi durdurmaya çalışma. Kararımız kesin.
+
+#(MIGRATING_SPACE_3)	pkunk-044.ogg
+İşlevsiz tür yapımızı iyileştirmek için eve dönmeye kendimizi adadık.
+İyi niyetli olduğunu anlıyoruz ama bu sefer bizi caydırmak için yapabileceğin hiçbir şey yok.
+
+#(MIGRATING_SPACE_4)	pkunk-045.ogg
+İşlevsiz tür yapımızı iyileştirmek için eve dönmeye kendimizi adadık.
+İyi niyetli olduğunu anlıyoruz ama bu sefer bizi caydırmak için yapabileceğin hiçbir şey yok.
+
+#(MIGRATING_SPACE_5)	pkunk-046.ogg
+İşlevsiz tür yapımızı iyileştirmek için eve dönmeye kendimizi adadık.
+İyi niyetli olduğunu anlıyoruz ama bu sefer bizi caydırmak için yapabileceğin hiçbir şey yok.
+
+#(MIGRATING_SPACE_6)	pkunk-047.ogg
+İşlevsiz tür yapımızı iyileştirmek için eve dönmeye kendimizi adadık.
+İyi niyetli olduğunu anlıyoruz ama bu sefer bizi caydırmak için yapabileceğin hiçbir şey yok.
+
+#(MIGRATING_SPACE_7)	pkunk-048.ogg
+İşlevsiz tür yapımızı iyileştirmek için eve dönmeye kendimizi adadık.
+İyi niyetli olduğunu anlıyoruz ama bu sefer bizi caydırmak için yapabileceğin hiçbir şey yok.
+
+#(MIGRATING_SPACE_8)	pkunk-049.ogg
+İşlevsiz tür yapımızı iyileştirmek için eve dönmeye kendimizi adadık.
+İyi niyetli olduğunu anlıyoruz ama bu sefer bizi caydırmak için yapabileceğin hiçbir şey yok.
+
+#(die_idiot_fools)
+Bu saçma sapan aptallığa hiç sabrım yok. Savaşa hazırlanın!
+
+#(VERY_WELL)	pkunk-050.ogg
+Demek karanlık yolu seçiyorsunuz.
+Üzüldüm, yine de içimde bir coşku var; çünkü sizin yok oluşunuzla
+evren daha iyi bir yer olacak ve bu değişime ben vesile olacağım.
+
+#(why_insults)
+Bana tek bir şey söyleyin. Savaş sırasında neden sürekli hakaret yayınları yapıyorsunuz?
+
+#(RELEASE_TENSION)	pkunk-051.ogg
+Bazı diğer türlerin aksine biz Pkunk'lar doğuştan barışçıl ve sevgi dolu bir halkız.
+Savaşmak bizim harcımız değildir.
+Biraz olsun etkili olabilmek için kendimizi duygusal bir cinnete sokmamız gerekiyor.
+
+#(what_about_you_angry)
+Türünüz hakkında bilgi talep ediyorum. Derhal itaat edin yoksa yok edilirsiniz.
+
+#(ABOUT_US_ANGRY)	pkunk-052.ogg
+Türümüz hakkında bilgi mi? Sormanız ne hoş.
+Öncelikle, bizim türümüz etrafta dolaşıp başka türlerden zorla bilgi talep etmez.
+Neden biliyor musunuz? Çünkü bu hiç hoş değil.
+Hatta açık konuşmak gerekirse, bu gerçekten OLDUKÇA kaba bir davranış.
+
+#(what_about_you)
+Aniden türünüzü çok merak etmeye başladım.
+
+#(should_be_friends)
+Haklısınız. Belki de sonuçta dost olmalıyız. Lütfen geçmişteki davranışlarımı affedin.
+
+#(YES_FRIENDS)	pkunk-053.ogg
+Affetmek mi? Biz Pkunk'lar kimseyi affedecek konumda değiliz.
+Bizler de kusursuzluğa giden yolda sadece ruhani yolcularız.
+Kabul, biz yolun sonuna yaklaştık, siz ise henüz kapıdan yeni çıkıyorsunuz
+ama hepimiz bu yolculukta beraberiz.
+
+#(try_to_be_nicer)
+Şey, sizi öldürdüğüm için kendimi bayağı kötü hissediyorum. Bir daha gemilerinizi patlatmamaya çalışacağım.
+
+#(CANT_ASK_FOR_MORE)	pkunk-054.ogg
+Zaten elden gelen tek şey budur... çabalamak. Geçmişteki tüm hatalarınızı bağışlıyoruz.
+Ve lütfen bize teşekkür etmeyin.
+Size acıdık ve içsel benliğinizi değiştirmenize yardım ettik, çünkü biz kendimizi iyileştirmeyi seçtik
+ve biz siziz, siz de bizsiniz; dolayısıyla yalnızca kendini iyileştirenlere yardım ederiz, böylece başkalarına da yardım etmiş oluruz.
+Anlıyor musunuz?
+
+#(VISIT_OUR_HOMEWORLD)	pkunk-055.ogg
+Yardımımızı istiyorsanız ana gezegenimizdeki bilgelerimize
+danışmalısınız. Koordinatları <% comm.getPoint("52.2, 52.5", "pkunk") %>.
+
+#(CAN_BE_FRIENDS)	pkunk-056.ogg
+Aramızdaki buzları erittiğimize ve birbirimize tamamen güvenebileceğimize göre
+size ana gezegenimizin yerini söyleyebiliriz.
+Standart Hiperuzay yıldız haritasında <% comm.getPoint("52.2, 52.5", "pkunk") %> koordinatlarındaki <% comm.getStarName("Gamma Krueger", "pkunk") %> sisteminin ilk gezegenidir.
+Ah, şimdi insan kendini çok daha iyi hissediyor, değil mi dostum?
+
+#(bye_angry)
+Merhaba! Orada kimse var mı? Siz akıllı bir türsünüz değil mi? Aman boş verin. Ben gidiyorum.
+
+#(GOODBYE_ANGRY)	pkunk-057.ogg
+Şiddet yanlısı ahmak! Defol!
+Tüylerim diken diken oldu! Uzaklaş!
+
+#(we_conquer)
+Alarga! Serseri Uzaylı Kuşlar. Şu anda fethediliyorsunuz. Teslim olun!
+
+#(WHY_CONQUER)	pkunk-058.ogg
+Ah. Evet. Şey. En azından dürüstsünüz.
+Şey, cüretimi bağışlayın ama bizi tam olarak neden fethetmek istiyorsunuz?
+
+#(conquer_because_1)
+İnsan ırkının yüce şanı için fethediyorum!
+
+#(NOT_CONQUER_1)	pkunk-059.ogg
+İnsanlar mı dediniz?
+Biz Pkunk'lar insanları öteden beri çok severiz!
+Onlar bizim en sevdiğimiz, şey... tüysüz dostlarımızdır!
+
+#(conquer_because_2)
+Üzücü ama Ur-Quan'a karşı yürütülen savaşta kaynaklarınıza ihtiyacımız var
+
+#(NOT_CONQUER_2)	pkunk-060.ogg
+Kulağa asil bir amaç gibi geliyor
+ama barışçıl bir ırka saldırmak, yeni ve aydınlanmış bir düzen kurmanın en iyi yolu olmayabilir.
+
+#(must_conquer)
+Yeter! Tek kelime daha ederseniz ateş açacağım. Buraya sizi fethetmeye geldim ve fethedileceksiniz.
+
+#(BAD_IDEA)	pkunk-061.ogg
+Akılsızca bir seçim yaptınız, Kaptan.
+
+#(no_conquest)
+Aman boş verin. Unutalım gitsin. Size kıyamam.
+
+#(GOOD_IDEA)	pkunk-062.ogg
+Sana ilk baktığımda, Kaptan, gelişmiş bir ruh olduğunu anlamıştım.
+İkinci kaptanım Chrupp'a dönüp dedim ki
+`Chrupp, şu yaratığın aurasına bir baksana! Muhteşem!'
+`yumuşak maviler... nazik yeşiller... sarımsı yeşil ve toprak sarısının sıra dışı tonları!'
+`Bu insan Hakikat ve Işık'ın tarafında olmalı Chrupp, kesinlikle olmalı!'
+Sonra da Chrupp dedi ki, `Her ihtimale karşı kalkanları kaldırıp silahları ısıtıyorum.'
+Sanırım Chrupp senden hoşlanmadı, Kaptan.
+
+#(we_are_vindicator)
+Belki de kendimizi tanıtmalıyız. Ben Kaptan <% state.sis.getCaptainName() %>, <% state.sis.getShipName() %> komutanı.
+
+#(WHY_YOU_HERE)	pkunk-063.ogg
+Evet, evet. Bunların hepsini biliyoruz.
+Galaktik sektörde boşuna güçlü medyumlar olarak tanınmıyoruz!
+Elbette bir sonraki sorunun cevabını da şimdiden biliyoruz ama sohbet etmek hoşumuza gidiyor.
+Buraya neden geldiniz?
+
+#(we_here_to_help)
+Ana gezegeninize size yardım ve destek sunmaya geldik. Bu gemi ve mürettebatı hizmetinizdedir.
+
+#(NEED_HELP)	pkunk-064.ogg
+Sizinle psişik bir bağ kuruyorum.
+Ilwrath ile olan çatışmamızdan bahsettiğinizi seziyorum.
+Tek başınıza Ilwrath uzayının derinliklerine dalmayı
+ve o devasa ordularıyla savaşmayı teklif ettiğinizi seziyorum
+ve gireceğiniz tehlikeyi zerre kadar umursamadığınızı görebiliyorum.
+Gerçekten asilsiniz ve yardım teklifinizi kabul ediyorum, ama yalnızca ruhen.
+Korkunç ölümünüzün karmik yükü bizim için çok ağır olur.
+Yine de teşekkür ederim, Kaptan.
+
+#(we_need_help)
+Ur-Quan'a karşı verdiğimiz mücadelede yardımınızı istemeye geldim.
+
+#(GIVE_HELP)	pkunk-065.ogg
+Mücadele. Hep mücadele. Biz Pkunk'lar Yin'iz, siz ise Yang.
+Sanırım sorun şu ki Ur-Quan sizden biraz daha fazla Yang.
+Her neyse, endişelerinizi anlayışla karşılıyoruz.
+Biz her zaman şimdiki gibi mistik, mesafeli -- ama bir o kadar da şefkatli -- aydınlanmış varlıklar değildik.
+Gerekirse hala ağız burun dağıtmasını biliriz!
+
+#(exploring_universe)
+Beş yıllık bir görevdeyiz; yeni yaşamlar ve yeni uygarlıklar aramak, daha önce kimsenin.....neyse, anladınız işte. Keşif yapıyoruz bir nevi.
+
+#(SENSE_DEEPER_CONFLICT)	pkunk-066.ogg
+Daha derin bir sebep, daha derin bir çatışma seziyorum.
+Devasa boyutlarda bir çatışma, öyle bir boyut ki... daha derin bir sebep.
+Öyle derin bir şey ki... aslında pek de korkunç derin değil.
+Çatışan daha derin bir şey... şey, ne sezdiğimden tam emin değilim.
+Bana söylemek istediğiniz bir şey olmadığına emin misiniz?
+
+#(fun_cruise)
+Oh... şey, özel bir sebebi yok. Şu bebeği ufak bir gezintiye çıkaralım dedik, bir de baktık ki buraya gelmişiz.
+
+#(REPRESS)	pkunk-067.ogg
+Telepatik algılayıcılarım bir şeyleri bastırdığınızı söylüyor.
+Bastır, bastır, bastır. Nedir o? Hadi söyle.
+Nedir? Bir gülümseme görüyorum.
+Gülümsüyorsun. Pkunkcik'e sırrını söyle bakalım.
+Hadi, yaramaz uzaylı Kuşçuk Pkunkcik'e koca sırrı söylicek mi?
+
+#(why_ilwrath_fight)
+Sadece kendi izlenimim ama epey düşmanca görünüyorlar. Bunun sebebi nedir?
+
+#(ILWRATH_FIGHT_BECAUSE)	pkunk-068.ogg
+Ilwrath'ın karanlık ve yağlı kalbinin en derinliklerine indik.
+Orada ne bulduk dersiniz?
+Uyuşuk, aşağılık, kötücül, iğrenç ve kindar bir ruh bulduk.
+Tamam, bunda şaşılacak bir şey yok.
+Asıl bizi şaşırtan şey, geçmiş yaşamlarına indiğimizde gördüklerimiz oldu!
+Meğer geçmiş yaşamlarında tüm Ilwrath'lar saf ışıktan ve huzur dolu sevgiden oluşan parlak varlıklarmış.
+Ruhani evrimin zirvesine ulaşmışlar ve daha öteye gidemez olmuşlar.
+Kusursuzluğun ta kendisiymişler.
+Sonra her nasılsa azıcık daha iyi olmuşlar
+ve GÜM, bir anda tamamen kötüye dönüşmüşler.
+İşte böyle; fazla kusursuzlaşırsanız başa sarıp doğrudan kötülüğe geçiyorsunuz.
+Bu yüzden biz Pkunk'lar kusursuz olmaya çabalarız
+ama Ilwrath gibi olmamak için hep ufak tefek kötü ve sinir bozucu şeyler yaparız.
+
+#(when_fight_start)
+Size ne zaman saldırmaya başladılar?
+
+#(FIGHT_START_WHEN)	pkunk-069.ogg
+Ne zaman mı? Çok kolay.
+Plarty Fum hanesindeki 7. gezegenin tam 27 bin dönüşü kadardı;
+uğurlu Bis Bis takımyıldızının, Shamla Sool gök cismiyle
+ilk hizalanmasından ÖNCE -- ki o da aslında sadece kısmi bir hizalanmaydı.
+Sanırım siz buna 8 yıl önce dersiniz.
+
+#(how_goes_fight)
+Onlara karşı verdiğiniz savaşta durumunuz nasıl?
+
+#(FIGHT_GOES)	pkunk-070.ogg
+Mevcut yıpranma oranımızla yaklaşık bir yıl içinde
+yalnızca ruhani düzlemde var olacağımızı hesapladık.
+Elbette fiziksel alemin de kendine has kaba bir cazibesi var
+maddi bir şirinliği, öyle diyelim.
+Buradan ayrılmak zorunda kalacağımız için biraz hayal kırıklığına uğrayacağız.
+
+#(how_goes_war)
+Ur-Quan Hiyerarşisi'ni yenmekte biraz zorlanıyorum. Bana verebileceğiniz faydalı bir tavsiye var mı?
+
+#(WAR_GOES_1)	pkunk-071.ogg
+Şey, tam olarak tavsiye sayılmaz ama size bolca manevi destek sunabilirim.
+Ayrıca size başka bir rüyamı anlatabilirim. Evet, belki de rüyamı anlatırım.
+Bu rüyada küçük, kırılgan ve zayıf bir yaratık vardı.
+Üzerine çok daha büyük, karanlık ve uğursuz bir yaratık çökmüştü.
+Büyük yaratık küçüğünü salyalar akan çenesinin arasına almaya hazırlanırken
+küçük olan başını kaldırıp şöyle dedi:
+`Dur! Bunu neden yapıyorsun! Yaptığın şey yanlış!'
+Bu söz büyük yaratığı duraksattı ve soruyu derin derin düşünmeye başladı.
+Sonra uyandım ve küçük yaratığın yenip yenmediğinden emin değilim.
+Düşününce, aslında pek de matah bir rüya değildi.
+Awkky Birdy'nin rüyasını görmeyi çok daha fazla tercih ederdim.
+Neyse, öyle anlatayım dedim işte.
+
+#(WAR_GOES_2)	pkunk-072.ogg
+Size yalnızca küçük tükürük taşını tefekkür etmenizi söyleyebilirim.
+Taş, bir Siğilli Vumpet'in gırtlağından fırlayıp akan bir dereye düşer.
+Bir balık taşı yutar mı? Belki, ama mesele bu değil.
+Taş yuvarlak mıdır? Evet!
+Üzerinde sümüksü, yapışkan sıvıyla dolu iğrenç küçük yumrular var mıdır?
+Yalnızca bazen!
+Mesele nedir? Mesele açık! Başka türlerle dostluk kurun.
+O bela Charg canavarı bile 7 ya da 8 Kırışık Köpeğin yardımı olmadan
+bir Ibid sürüsünü yenemez.
+Ne demek istediğimi anladığınızı sanıyorum.
+
+#(WAR_GOES_3)	pkunk-073.ogg
+Ruhunuz dönüşüme yeterince hazırlanmadan bedensiz kalmaktan kaçının.
+
+#(WAR_GOES_4)	pkunk-074.ogg
+Tıngırtı arabasının yolunu izleyin.
+Ağır yüklüdür, sallanır ve yalpalar, ama devrilir mi?
+Yalnızca ara sıra. Anlıyor musunuz?
+Ayrıca bir ufak tavsiye daha, Kaptan.
+Sıradan maddi meseleler için tek gözlü varlıkların yardımını arayın.
+Onları süper dev yıldız sistemlerinde bulabilirsiniz.
+
+#(how_stop_fight)
+Ilwrath'ı durdurmanın bir yolu var mı?
+
+#(STOP_FIGHT_LIKE_SO)	pkunk-075.ogg
+Hmmm. İlginç bir soru. Cevabı... EVET!
+İyi huylu ve sevgi dolu, ama aynı zamanda inanılmaz derecede yıkıcı ve güçlü bir güç
+aynı anda tüm bacaklarını koparıp kokuşmuş yumurta keselerini buharı tüten erimiş metal havuzlarına atsaydı
+bu, çatışmayı sona erdirme konusunda istenen sonucu verirdi.
+Ah... şaka yapıyorum tabii. Elbette Ilwrath'a karşı hiçbir kötü niyet beslemiyorum
+içim yalnızca sevgiyle doluyken bunu nasıl yapabilirim ki.
+
+#(enough_ilwrath)
+Başka bir şeyden konuşalım.
+
+#(OK_ENOUGH_ILWRATH)	pkunk-076.ogg
+Evet, haklısınız. Çiçeklerden, gökkuşaklarından, perilerden ve kristal büyüsünden konuşabilecekken
+neden o menfur Ilwrath'a takılıp kalalım ki.
+Örneğin şu anda başınızın üzerinde görünmez bir peri ruhunun oturduğunu
+ve bana komik yüz ifadeleri yaptığını biliyor muydunuz? Ah, Evren'in gizemleri.
+Anlamaya çalışın bakalım, anlayabilecek misiniz?
+Hayır, çünkü onlar gizem!
+
+#(what_about_history)
+Bize Pkunk tarihi hakkında neler anlatabilirsiniz?
+
+#(ABOUT_HISTORY)	pkunk-077.ogg
+Ah. Zekice bir soru. Ama nereden başlamalı?
+Biz Pkunk'ların bir zamanlar Yehat'larla aynı tür olduğumuzu mutlaka biliyorsundur.
+Evet, doğru. Bir zamanlar kristal büyüsünün gizemlerinden
+ya da psişik varlıkların 7 boyutundan bihaber, vahşi yırtıcı kuşlardık.
+Ta ki Weeny Wikki Beeki Birdi, Buzsuyu Sıcaklığındaki mistik yumurtanın üzerine oturup
+o İlk Gıdaklamayı çıkarana dek:
+`Rup-Rup-Rup-BGAK!'
+Dönüşümümüz işte o zaman başladı. Bizi bugünkü aydınlanmış kuşlara dönüştürecek
+Harmonik Salınımları tetikleyen şey
+işte o `Rup-Rup-Rup-BGAK!' gıdaklamasıydı.
+
+#(what_about_yehat)
+Peki ya Yehat? Onlarla aranız iyi mi?
+
+#(ABOUT_YEHAT)	pkunk-078.ogg
+Bu, aranın iyi olmasını nasıl tanımladığınıza bağlı.
+Biz Yehat kardeşlerimizi seviyoruz, onlarsa gemilerimizi gördükleri anda ateş açıyorlar.
+Neyse ki psişik yeteneklerimiz Yehat kardeşlerimizin içindeki derin, kalıcı sevgiyi
+ve evet, hatta utangaçlığı bile sezmemizi sağlıyor.
+Çok uzun zaman önce ayrıldığımızda onları kim bilir ne kadar incitmişizdir.
+Ama yakında sevgi dolu kavuşma vakti gelecek
+kaderimiz gerçekleşecek ve yeniden tek bir halk olarak birleşeceğiz.
+
+#(what_about_culture)
+Bize kültürünüz hakkında hangi ilginç şeyleri anlatabilirsiniz?
+
+#(ABOUT_CULTURE)	pkunk-079.ogg
+Şöyle gagamın ucuna ilk gelenle özetleyecek olursam sanırım
+kültürümüz, boyutlar ötesi yakınsak-çakra varlık-enerjilerinin
+hem şimdiki özün doruk noktası olan hem de olmayan
+bir birliktelik benliği oluşturmak üzere
+nihai birleşimi -- ya da istersen Birlik hali --
+olarak tanımlanabilir.
+
+#(elaborate_culture)
+Şimdi Özü'nden Kozmik Bütün'ün bir uzantısı olarak mı, yoksa Birlik bütünlüğünün bir alt kümesi olarak mı bahsediyorsunuz?
+
+#(OK_ELABORATE_CULTURE)	pkunk-080.ogg
+Mükemmel bir soru. Cevap kendi içinde aradığınız açıklamayı barındıran bir cevaptır.
+Ve dahası da var!
+Şunu söyleyeyim ki bu vahiy, daha büyük ve daha genel olan Sivri Güç'ün
+yalnızca bir alt kümesi olan Piramit Gücü'nün gizemlerini de içerir.
+UFO'lar ve FO'lar önemlidir ancak rolleri abartılmamalıdır.
+Üzgünüm ama bundan daha ayrıntılı bilgi veremem.
+
+#(what_about_future)
+Gerçekten geleceği görebildiğiniz doğru mu?
+
+#(ABOUT_FUTURE)	pkunk-081.ogg
+Evet, bu... şey... bekleyin... bir görü geliyor!
+Parlak bir ışık -- yumurtada bir çatlak!
+Dönen bir girdap... bir tünel. Geçmiş yaşamlarımı görüyorum! Sizin geçmiş yaşamlarınızı!
+Daha fazla parlak ışık! Ah, işte orada, gelecek!
+Netleşmeye başladı. Evet. Gözyaşları görüyorum. Sevinç gözyaşları!
+Yehat kardeşlerimizden geliyor bu yaşlar
+kanatlarını açmış, gagaları kurtçuklarla dolu halde bizi yuvaya geri karşılıyorlar!
+Yakında döneceğiz. Yakında.
+
+#(enough_about_you)
+Kültürünüz hakkında daha fazla şey duymak isterdim ama... şey... Aman, saate bakın. Hoşça kalın!
+
+#(OK_ENOUGH_ABOUT_US)	pkunk-082.ogg
+Evet, haklısınız. Psişik yoğunluğumla sizi bunaltmamaya dikkat etmeliyim
+Belki daha az bunaltıcı, gerçi daha az ilginç bir şey konuşabiliriz.
+
+#(ABOUT_US)	pkunk-083.ogg
+Hiç de değil, ne de olsa büyüleyici bir türüz.
+Elbette alçakgönüllülük uzun uzadıya konuşmamı engelliyor
+gerçi bana belirli sorular sorarsanız adabımuaşerete daha uygun düşebilir.
+
+#(where_fleet_1)
+Bütün gemilerin nerede?
+
+#(where_fleet_2)
+Yıldız filon yine gitmiş, neden?
+
+#(where_fleet_3)
+Lütfen bana filonun yine Yehat'ların yanına gittiğini söyleme!
+
+#(MIGRATING_HOMEWORLD_1)	pkunk-084.ogg
+Yehat'larla yeniden birleşmemizin vakti geldi, Kaptan.
+Yola koyulmalıyız.
+
+#(MIGRATING_HOMEWORLD_2)	pkunk-085.ogg
+Bütün çakralarımızı kontrol ettik ve auralarımızı gözlemledik.
+Biz Pkunk'ların Yehat kardeşlerimizle büyük kaynaşmasına hazırız.
+Bizimle birlikte sevin, Kaptan!
+
+#(MIGRATING_HOMEWORLD_3)	pkunk-086.ogg
+Daha önce iki kez atalarımızın yuvasına dönmekten,
+uzun süredir ayrı kaldığımız Yehat kardeşlerimize katılmaktan vazgeçirildik.
+Bu sefer başarısız olmayacağız.
+
+#(RETURNING_FROM_YEHAT_1)	pkunk-087.ogg
+İçimizdeki baştankaralara danıştık, aceleyle eve dönmemiz gerek.
+Elveda, yarı aydınlanmış memeli.
+
+#(RETURNING_FROM_YEHAT_2)	pkunk-088.ogg
+Acele etmeliyiz, Kaptan!
+Yuvaya!  Yuvaya!
+
+#(am_worried_1)
+Açıkçası Pkunk, Yehat'ların o barışçıl haçlılarınızı ızgara yapacağına inanıyorum. Lütfen onları geri çağırın!
+
+#(am_worried_2)
+Şey..., neden gelecek yıla kadar beklemiyorsunuz?
+
+#(am_worried_3)
+Bakın. Gemileriniz Yehat'lara ulaştığında katledilecekler. Onlara eve dönmelerini emredin.
+
+#(DONT_WORRY_1)	pkunk-089.ogg
+İyiliğimiz için endişelenmen bizi duygulandırıyor... seni daha da çok sevmemizi sağlıyor.
+Gel buraya, Kaptan. Bir sarılalım.
+Hah şöyle. Daha iyi hissediyor musun?
+Artık bizim haklı, senin ise haksız olduğunu göremiyor musun?
+Lütfen endişelenme. Her şey yoluna girecek.
+
+#(DONT_WORRY_2)	pkunk-090.ogg
+Kaptan... genç, toy, saf Kaptan. Biz ne yaptığımızı biliyoruz.
+Bize güven.
+
+#(DONT_WORRY_3)	pkunk-091.ogg
+Belki de haklısın. Belki de bütün bu iş aptalca bir hatadır.
+Ne yapmam gerektiğini biliyorum! Hemen tüm gemilerimizi geri aramalıyım ve...
+Dur! O da neydi? Az önce penceremin önünden ne uçtu?
+Aaa, bu bir sneegel kuşu! Bir sneegel kuşunun yılın bu vaktinde sürüsünden bu kadar uzakta ne işi var?
+Daha önce hiç böyle bir şey görmemiştim... bu olsa olsa... BİR ALAMET!
+Evet! Bir alamet! Göremiyor musun, Kaptan?!
+O sneegel biziz! Sürümüzden, Yehat ailemizden ayrı düştük!
+Ne mutlu gün! Ne kutlu BGAK! Yolumuz kutsal taşa kazınmış!
+Bizi kimse yolumuzdan döndüremez. Elveda Kaptan, elveda!
+
+#(form_alliance)
+Türünüzle dostane ilişkiler kurmak isteyen barışçıl varlıklarız.
+
+#(GO_TO_HOMEWORLD)	pkunk-092.ogg
+Biz Pkunk'larda rütbe, gagalama düzeni ya da keyfi bir üstünlük şeması olmasa da
+bu evrendeki bazı ruhların pek çok hayat yaşadığını,
+bazılarının ise henüz ruhani birer civciv olduğunu kabul ederiz.
+Ben, Kaptan, otuz sekiz hayat yaşadım;
+ırkımıza rehberlik eden o bilge ve kadim ruhların yanında devede kulak bir sayı.
+Onlara danışmalısın, Kaptan. Kendini anlamana yardım edeceklerdir,
+böylece başkalarını da anlarsın... ki onlar da başka şeyleri anlayabilir ya da anlamayabilir.
+Ana gezegenimiz <% comm.getStarName("Gamma Krueger", "pkunk") %> I'deki o bilge kuşları bul. Tüm cevaplar onlarda.
+
+#(can_you_help)
+Kendimizi Ur-Quan Hiyerarşisi'yle savaşmaya adadık. Bize yardım edebilir misiniz?
+
+#(GO_TO_HOMEWORLD_AGAIN)	pkunk-093.ogg
+Ana gezegenimizdeki bilgeleri gör, Kaptan.
+Cevapların için <% comm.getStarName("Gamma Krueger", "pkunk") %>'a git.
+
+#(hostile_greeting)
+Hey! Kuş beyinliler! Meyveli gevreğiniz var mı? Ha-ha-ha!
+
+#(DONT_BE_HOSTILE)	pkunk-094.ogg
+Ah, bir hakaret... bazen gerekli ve yapıcı bir gerginlik atma yöntemi.
+Artık belki daha iyi hissediyorsundur da gerçek sorunlarınla ilgilenebiliriz.
+
+#(obey)
+Emirlerime itaat etmelisiniz. Her hevesimi yerine getirin!
+
+#(NO_OBEY)	pkunk-095.ogg
+Bunu fark edemeyecek kadar kaba ve aptal olsan da, Kaptan,
+biz senin her hevesini, her arzunu yerine GETİRİYORUZ zaten.
+Sadece sen gerçekte ne istediğini bilmiyorsun. Biz biliyoruz.
+Şu anda bile ruhun benimkine dokunuyor ve derinlerde bir yerde
+kibrin ve kavgacılığın yüzünden seni cezalandırmamızı dilediğini fark ediyorum.
+
+#(neutral_bye_space)
+Görev çağırıyor. Şimdi gitmeliyim.
+
+#(NEUTRAL_GOODBYE_SPACE)	pkunk-096.ogg
+Evet, elbette, madem görev çağırıyor. Eminim tekrar görüşeceğiz.
+Belki yıldızlar uygun bir hizaya girdiğinde.
+Evet, iç sesim bunun doğru olduğunu söylüyor. Yıldızlar hizalandığında, Kaptan...
+
+#(SHIP_GIFT)	pkunk-097.ogg
+Sen bizim dostumuz olduğun için,
+iyi dostumuz!
+sana bir hediye vermek istiyoruz... mürettebatı tam, birkaç Pkunk Fury yıldız gemisi.
+Bir yıl sonra geri dönersen, belki sana biraz daha verebiliriz.
+
+#(NO_ROOM)	pkunk-098.ogg
+Ne yazık ki, sana vermek istediğimiz tüm gemiler için filonda yeterli yer yok.
+Ah, pekala. Elimizden gelenin en iyisini yapmamız gerekecek.
+
+#(friendly_bye_space)
+Adios Pkunkos.
+
+#(FRIENDLY_GOODBYE_SPACE)	pkunk-099.ogg
+Hoşça kal Kaptan. Kristal küreler bir kez daha armonik bir birliktelikle döndüğünde
+tekrar buluşacağız.
+
+#(bye_friendly)
+Hoşça kalın millet. Sonra görüşürüz.
+
+#(GOODBYE_FRIENDLY)	pkunk-100.ogg
+Elveda nazik insan. Yakında yine gel.
+
+#(ALMOST_ALLIANCE)	pkunk-101.ogg
+Birleşelim ve bir ittifak kuralım!!
+Sana arzuladığın tüm mürettebatı, gemileri ve kaynakları sağlayacağız.
+Sana vereceğiz.....dur!
+Bu bayağı maddiyatçı teklifimizden gücendiğini hissediyorum.
+Evet, utanç içindeyim.  Herhangi bir savaş çığırtkanı tür de bunu teklif edebilirdi... biz Pkunk'ız!... Yıldız Esintisinin Çocuklarıyız!
+Sana diğerlerinin veremediği şeyi vereceğiz! Hediyelerin en büyüğünü!
+Sana sevgimizi vereceğiz.
+Ah, dilin tutuldu.  Şimdi konuşma.  Bizi birbirimize bağlayan enerjiyi hissedebiliyorum.
+Sessizlik sürerken ayrılalım. Elveda...
+
+#(INIT_NO_ROOM)	pkunk-102.ogg
+Ama dur!  Gitmeden önce, sevgimizin küçük bir nişanesi olarak sana
+mürettebatı tam 4 mütevazı gemimizi vermek isterdik,
+lakin ne yazık ki vermek istediğimiz tüm gemiler için filonda yeterli yer yok.
+Ah, pekala. Hayatın cilveleri işte...
+
+#(INIT_SHIP_GIFT)	pkunk-103.ogg
+Ama dur!  Gitmeden önce, sevgimizin küçük bir nişanesi olarak,
+maddi bir hediye olarak değil yanlış anlama, sana mürettebatı tam 4 mütevazı gemimizi veriyoruz.
+İyi şanslar!
+
+#(suit_yourself)
+Keyfiniz bilir.
+
+#(GOODBYE_MIGRATION)	pkunk-104.ogg
+Ve şimdi altın yola geri dönüyoruz. Yehat kardeşlerimiz bizi bekler.
+
+#(what_about_ilwrath)
+Size Ilwrath'lar hakkında birkaç şey sorsam sakıncası olur mu?
+
+#(ABOUT_ILWRATH)	pkunk-105.ogg
+Neden sakıncası olsun? O örümceğimsi yaratıklara karşı hiç kin beslemiyoruz.
+Karanlık olmadan ışık olmaz. Ölüm olmadan doğum olmaz
+ve Ilwrath'lar sayesinde ortalıkta bolca doğum var.
+
+#(whats_up_space)
+Ne var ne yok?
+
+#(SHIPS_AT_HOME)	pkunk-106.ogg
+Tesadüf diye bir şey olsaydı derdim ki:
+`Bunu sorman ne büyük tesadüf!'
+Oysa her şeyin bir sebebi var. Belli ki sorman gerektiği için soruyorsun.
+Tıpkı benim de sana ana gezegenimizde seni bekleyen
+birkaç güzel Pkunk gemisi olduğunu söylemem gerektiği gibi.  Onları sağlıkla ve sevgiyle kullan.
+
+#(GENERAL_INFO_SPACE_1)	pkunk-107.ogg
+Ahh, muğlak alametler ve gizemli işaretler.  Tesadüfün kaprisli rüzgarlarıyla savrulan
+kader dallarına dolanmış yazgının karmaşık ağları.
+Haberler, haberler....şey, aslında bir haber var!
+Tesadüf bu ya, kulağımıza çalındığına göre Dogar ve Kazon,
+yani Ilwrath'ların iki tanrısı, aslında bir aldatmacaymış.
+Bu aldatmacayı kimin tezgahladığını bilmiyoruz
+ama görünüşe göre birileri bu hayali tanrıları
+Ilwrath'ları üstümüze salmak için kullanmış.
+
+#(GENERAL_INFO_SPACE_2)	pkunk-108.ogg
+Artık Dogar ve Kazon'un bir aldatmaca olduğundan oldukça eminiz.
+Tanrıların takılmayı sevdiği 4. astral düzlemde onları hiç görmemiş olmamız bir yana,
+geçenlerde geri dönüp HiperDalga kanalı 44'ten Ilwrath'lara gönderilen
+yayınlarından birinin kaydını dikkatlice dinledik.
+Mesajın sonunda kıkırdama sesleri tespit etmeyi başardık.
+Dışarıda birileri Ilwrath'lara bir tür şaka yapıyor. Yoksa şaka bize mi yapılıyor?
+Pek emin değiliz ama buharlaştırılan onca gezegen ve katliamdan sonra
+geriye dönüp bu mizahı tam anlamıyla takdir etmemiz biraz zaman alabilir.
+
+#(GENERAL_INFO_SPACE_3)	pkunk-109.ogg
+Haber mi? İşte sana haber.  Sana verdiğimiz o hoş Şeffaf İğ'in
+aslında iki parçası daha olan daha büyük bir cihazın parçası olduğunu biliyor muydun?
+Bu uzaylı yadigarının işlevi ve kökeni bizim için meçhul
+ama o sevimli küçük iğin tek başına bile gayet kullanışlı bir kağıt ağırlığı
+ve hoş bir sohbet başlatıcı olduğunu düşünmüştük. Çok şeffaf ve çok şirin.
+Umarız beğenmişsindir.
+
+#(GENERAL_INFO_SPACE_4)	pkunk-110.ogg
+Sanırım o Şeffaf İğ zımbırtısının
+birbirine geçen iki parçası daha olduğundan bahsetmiştik.
+Daha geçen gün medyumlarımızdan biri, Plam Prikky Transı'ndayken
+bu tuhaf uzaylı ıvır zıvırlarından birinin yerini haykırdı.
+Belki ilgini çeker. Bayılmadan hemen önce şöyle dedi:
+`Gül Rengi Bir Küre, Kırmızı Bir Top
+<% comm.getConstellation("Persei", "druuge") %>'nin derinliklerinde Alçak Bir Irkın açgözlü ellerinde tutuluyor. Küre bekliyor.
+Cılız bir sesle iki eşini çağırıyor:
+`Neredesiniz, neredesiniz, Şeffaf İğ Zımbırtısı ve diğer şey?'
+
+#(GENERAL_INFO_SPACE_5)	pkunk-111.ogg
+Şeffaf İğ meselesine dönersek, bununla ilgili başka bir telepatik vahiy daha aldık.
+Bu kez, Awkky Birdy adında yaşlı ve muhterem bir Pkunk'a ruhani rehberi Bosco tarafından bir rüya gönderildi.
+Rüyada Awkky Birdy'nin etrafı genç Pkunk dişilerinden oluşan bir denizle sarılı
+ve hepsinin tek isteği onunla tutkulu bir Saadetli Yompin töreninde çiftleşmek.
+Awkky Birdy duygulara yenik düşüyor.  Tereddüt ediyor ve dişiler ileri atılıp üzerine üşüşüyor.
+Şey... Şeffaf İğ, evet oraya geliyorum.
+Tam bayılmak üzereyken Awkky Birdy başının üzerinde bir Şeffaf İğ, kızıl bir küre ve mavi burgu gibi bir şeyin
+birbirinin etrafında döndüğünü görüyor.
+Bir vecd nöbetiyle `<% comm.getConstellation("DRACONIS", "aqua helix") %>!!!!' diye haykırıyor
+ve sonra ışıklar kararıyor, Awkky Birdy yüzünde bir gülümsemeyle uykuya dalıyor.
+Ne rüya ama, değil mi?
+
+#(GENERAL_INFO_SPACE_6)	pkunk-112.ogg
+Evet.  İyi haberlerimiz var!  Şey, yani demek istediğim, hiç haberimiz yok.
+Ama bu iyi bir haber.
+Hmmmmm. Bu sizin deyiminiz, insan Kaptan. Biz Pkunk'lar bunu anlıyormuş gibi yapmayacağız.
+
+#(GENERAL_INFO_SPACE_7)	pkunk-113.ogg
+Korkarım o iyi, habersiz haberimiz hala aynı.
+
+#(GENERAL_INFO_SPACE_8)	pkunk-114.ogg
+Korkarım o iyi, habersiz haberimiz hala aynı.
+
+#(tell_my_fortune)
+Hep falıma bakılmasını istemişimdir.  Bakar mısınız?
+
+#(FORTUNE_IS_1)	pkunk-115.ogg
+Hiç sakıncası yok. Benim için açık bir kitap gibisin.
+Ahhh, küçük hayatın ne kadar da şirin. Çok ferahlatıcı.
+Neyse, geleceğinde emrine amade boyut kapılarından geçerek
+galaksinin bir ucundan diğerine sıçradığını görüyorum.
+Bu yeteneği gizemli ama bir şekilde sevimli olduğunu hissettiğim,
+ArilouLaleelay ya da LalilouArilay veya LoopylooHappyday gibi bir adı olan uzaylı bir ırktan alacaksın.
+Ayrıca 14 çocuğun olacağını ve erken yaşta öleceğini hissediyorum.
+
+#(FORTUNE_IS_2)	pkunk-116.ogg
+Işık ruhlarını çağırayım.
+Işık Ruhları! Merhabaaa!
+Ruhlar!! Ah evet, yaklaştıklarını hissediyorum. Işık Ruhlarıııı
+bu tuhaf ama büsbütün sevimsiz de olmayan uzaylı yaratığı neler bekliyor?....
+Ruhlar şimdi benim aracılığımla konuşuyor - tuhaf bir yoğunlukla bakıyorum
+Ohhhhmmmm....
+Büyüüük bir savaaaaş yapacaksııın
+Neredeyse yok edileceksiiiin
+ama kuşumsu bir ırkla dost olduğun için
+son dakikadaaaa yardımına koşacaklaaaar.
+Ah, trans geçti.
+
+#(FORTUNE_IS_3)	pkunk-117.ogg
+Olacak olan her şeyin içine bakıyorum.
+Sen olan o minik ipliği takip ediyorum, Kaptan.
+Uyuyan parıltılı kayalar görüyorum. Rahatsız olmuşlar.
+Birisi büyük bir ışık patlaması yaratıyor. Uyanıyorlar!
+Çok güçlüler. Kendilerini rahatsız eden kişiyle yüzleşiyorlar.
+Kaptan, o kişi senin yüzünü taşıyor.
+
+#(FORTUNE_IS_4)	pkunk-118.ogg
+Pusun arasından evlerinden sürülmüş
+güzel insansı kadınlar görüyorum.
+İleri geri hareket eden bir bacak görüyorum. Ana gezegenlerini görüyorum.
+Hasta, yakıcı bir hastalık bulaşmış.
+O alımlı insansı kadına bir parça mantar uzattığını görüyorum.
+Öfkeli... ama sana değil Kaptan. Güzel kadına gülümsüyorsun.
+O da sana gülümsüyor. Seni ve kadını görüyorum... ah... şey
+İnsanların bunu yapabildiğini bilmiyordum!
+Görü burada sona eriyor.
+
+#(FORTUNE_IS_5)	pkunk-119.ogg
+Korkarım ruhlar son birkaç gündür pek işbirlikçi değiller.
+Aslına bakarsan, öte alemle kurduğumuz son başarılı temas
+kuzenim Braky'nin Rumdumdaddy adında 5000 yıllık öfkeli bir savaşçıya medyumluk yapmasıydı.
+Ruhların ruh çağırma davetlerine yetişmekten,
+o küçük Ouija zımbırtılarını iteklemekten ve Astral gezginlere rehberlik etmekten
+kendilerine ayıracak zerre vakitleri kalmadığını anlattı.
+Braky'nin sesiyle konuşan Rumdumdaddy, ölülere daha saygılı olmamız,
+onları sürekli rahatsız etmeyi bırakıp rahat bırakmamız konusunda sitem etti.
+O zamandan beri ruhlar aleminden zırnık alamıyoruz.
+
+#(FORTUNE_IS_6)	pkunk-120.ogg
+Üzgünüm, olmaz. Ruhlar hala çağrılarımıza cevap vermeyi reddediyor,
+sanırım grevdeler ya da öyle bir şey.
+
+#(FORTUNE_IS_7)	pkunk-121.ogg
+Sonunda `öteki taraf' ile temas kurduk
+ve üzülerek söylüyorum ki onlarla müzakere ettiğimiz şartlar
+senin geleceğine daha fazla bakmamıza pek izin vermiyor.
+Üzgünüm.
+
+#(FORTUNE_IS_8)	pkunk-122.ogg
+Geleceğini öngörme kapasitemizi tükettik, Kaptan. Üzgünüm.
+
+#(OUT_TAKES)	pkunk-124.ogg
+Ah, en sevdiğimiz aydınlanma arayıcısıyla son bir veda... ne hüzünlü.
+Ama dur! Bunun son olması gerekmiyor!
+Armonik Farkındalığımızın diyarlarından doğrudan sana uzanan bir kanal kurduk!
+Geçmiş hayatların veya gelecekteki kaderin hakkında bize soru sormak için bu kanalı kullanabilirsin!
+Hemen 1-900-PKUNKRA'yı ara
+Evet, 1-900-PKUNKRA, günün 24 saati!
+Dakikası sadece iki papel.
+(18 yaşından küçükler aramadan önce ebeveynlerinden izin almalıdır.)
+

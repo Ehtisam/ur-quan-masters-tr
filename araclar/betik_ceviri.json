@@ -1,0 +1,146 @@
+{
+ "But Grandfather then what\nhappened?": ["Peki Büyükbaba, sonra ne", "oldu?"],
+ "The Kohr-Ah Primat stares at the ignition key,\ntalons dangling mere inches from\nEarth's certain doom.": ["Kohr-Ah Primat'ı ateşleme anahtarına bakıyor,", "pençeleri Dünya'nın kesin sonundan", "yalnızca birkaç santim uzakta."],
+ "This would be it.\n\nThe end of the crusade.": ["İşte buydu.", "", "Kutsal savaşın sonu."],
+ "This wasn't just Earth's end, this wasn't\njust the end of the New Alliance.": ["Bu yalnızca Dünya'nın sonu değildi,", "yalnızca Yeni İttifak'ın sonu da değildi."],
+ "The Kzer-Za could no longer intervene.\nThe Captain could no longer stand against the might\nof the Kohr-Ah.": ["Kzer-Za artık araya giremezdi.", "Kaptan artık Kohr-Ah'ların gücüne", "karşı duramazdı."],
+ "But it would be the end of the Doctrinal War.\nAfter cleansing this filth, the Doctrine's purpose\nwill be fulfilled... At least for another millennia.": ["Ama bu, Doktrin Savaşı'nın da sonu olacaktı.", "Bu pislik de arındırılınca Doktrin amacına", "ulaşacaktı... En azından bir bin yıl daha."],
+ "When new sentience emerges from worlds\nunknown, she hoped that her progeny\nwould take up the mantle.": ["Bilinmeyen dünyalarda yeni bilinçler", "belirdiğinde, soyunun bu görevi", "devralacağını umuyordu."],
+ "Eliminating future threats to the\nfreedom of the Ur-Quan.": ["Ur-Quan'ların özgürlüğüne yönelik", "gelecekteki tehditleri yok ederek."],
+ "They would not understand.\n\nThis has to be done.": ["Anlamayacaklardı.", "", "Bunun yapılması gerekiyordu."],
+ "Forever.": ["Sonsuza dek."],
+ "Better luck next time.": ["Bir dahaki sefere bol şans."],
+ "What the heck did you think was going to happen?": ["Ne olacağını sanıyordun ki?"],
+ "I guess that's one way to quit the game.": ["Oyundan çıkmanın bir yolu da bu, sanırım."],
+ "Accessing Starship Databank...": ["Gemi Veri Bankasına Erişiliyor..."],
+
+ "CREW COMPLEMENT": ["EKİP SAYISI"],
+ "BATT CAPACITY": ["BAT. KAPASİTESİ"],
+ "BATT REGEN.": ["BAT. YENİLENME"],
+ "ACCELERATION": ["İVME"],
+ "TURNING RATE": ["DÖNÜŞ HIZI"],
+ "MAX VELOCITY": ["AZAMİ HIZ"],
+ "WEAPON RANGE": ["SİLAH MENZİLİ"],
+ "WEAPON DAMAGE": ["SİLAH HASARI"],
+
+ "Molecular\nacid\nsphere\nlauncher": ["Moleküler", "asit", "küre", "fırlatıcı"],
+ "Spheres\nemploy\nChaos™\ntracking": ["Küreler", "Kaos™", "takibi", "kullanır"],
+ "High-speed,\ndestructive\nBlazer form": ["Yüksek hızlı,", "yıkıcı", "Blazer formu"],
+
+ "(Last reported position)": ["(Son bildirilen konum)"],
+ "Ventral, auto-aiming": ["Alt gövde, oto-nişanlı"],
+ "laser weapon": ["lazer silahı"],
+ "Short-range": ["Kısa menzilli"],
+ "hyperdrive shunt": ["hiper-sıçrama devresi"],
+ "Inertialess": ["Ataletsiz"],
+ "drive": ["motor"],
+ "Headlights": ["Farlar"],
+
+ "Photon\nCrystal\nShard": ["Foton", "Kristal", "Parçası"],
+ "High-frequency\nResonators\n(for D.O.G.I.\ncontrol)": ["Yüksek frekanslı", "Rezonatörler", "(D.O.G.I.", "kontrolü için)"],
+ "Energy\nAbsorption\nCrystals": ["Enerji", "Emilim", "Kristalleri"],
+
+ "ZapSats": ["ZapSat'lar"],
+ "Terawatt": ["Teravat"],
+ "Laser": ["Lazeri"],
+ "Tractor Beam\nGenerator": ["Çekici Işın", "Üreteci"],
+
+ "Matter-\nto-Energy\nConversion\nFurnace": ["Maddeyi", "Enerjiye", "Dönüştürme", "Fırını"],
+ "Dense,\nHeavy\nProjectile": ["Yoğun,", "Ağır", "Mermi"],
+ "Combat\nBattery": ["Savaş", "Bataryası"],
+ "High-recoil\nCannon": ["Yüksek geri", "tepmeli top"],
+
+ "Fire-and-forget\nNuclear Missile": ["Ateşle-ve-unut", "Nükleer Füze"],
+ "(MX surplus)": ["(MX fazlası)"],
+ "Point-defense Laser System (SDI surplus)": ["Nokta Savunma Lazeri (SDI fazlası)"],
+
+ "(uncloaking to attack)": ["(saldırı için beliriyor)"],
+ "Hellfire\nSpout": ["Cehennem Ateşi", "Püskürtücü"],
+ "Optical\nCloaking\nDevice": ["Optik", "Gizlenme", "Cihazı"],
+ "Sensory Clusters": ["Duyu Kümeleri"],
+ "Poor Tactical\nPositioning": ["Kötü Taktik", "Konumlanma"],
+
+ "F.R.I.E.D.\nEmitters": ["F.R.I.E.D.", "Yayıcıları"],
+ "Spinning Blade": ["Dönen Bıçak"],
+
+ "Bridge\nColor\nControl": ["Köprü", "Renk", "Kontrolü"],
+ "Variable Power\nBlaster Charge": ["Değişken Güçlü", "Blaster Yükü"],
+ "Confusion Ray": ["Şaşırtma Işını"],
+ "Capacitor": ["Kondansatör"],
+
+ "Transformation": ["Dönüşüm"],
+ "Linkages": ["Bağlantıları"],
+ "Laser cannon": ["Lazer topu"],
+ "Missile launcher": ["Füze rampası"],
+ "Afterburner": ["Art Yakıcı"],
+
+ "Plasma": ["Plazma"],
+ "Generator": ["Üreteci"],
+ "Homing\nPlasmoid": ["Güdümlü", "Plazmoid"],
+ "Crew\nGrowth\nZones": ["Ekip", "Üreme", "Bölgeleri"],
+
+ "Rotating\nHowitzer": ["Döner", "Obüs"],
+ "Marine\nPortHoles": ["Piyade", "Lombozları"],
+ "Space Marines": ["Uzay Piyadeleri"],
+ "Crew Habitation Tanks": ["Ekip Yaşam Tankları"],
+
+ "Molten\nMetal\nPellets": ["Erimiş", "Metal", "Saçmalar"],
+ "Psionic Amplifier": ["Psiyonik Yükseltici"],
+ "May\nResurrect": ["Yeniden", "Dirilebilir"],
+
+ "Mendokusai\nEnergy Dart": ["Mendokusai", "Enerji Dartı"],
+ "Glory Device": ["Zafer Cihazı"],
+ "Kill  Paws": ["Öldürücü  Pençeler"],
+ "Divine Wind": ["İlahi Rüzgar"],
+
+ "Scoop\nDynamos": ["Kepçe", "Dinamoları"],
+ "Electric\nDischarge": ["Elektrik", "Boşalması"],
+ "Raw Material": ["Ham Madde"],
+ "Storage": ["Deposu"],
+
+ "(In Attack Position)": ["(Saldırı Konumunda)"],
+ "Rear-firing Missile": ["Geriye ateşli füze"],
+ "Launch Tube": ["fırlatma tüpü"],
+ "Main\nCrew\nArea": ["Ana", "Ekip", "Bölümü"],
+ "Decoy\nProjections": ["Sahte", "Yansımalar"],
+
+ "Omnidirectional\nThrust Controls": ["Her yöne", "itki kontrolleri"],
+ "Toxic Globule\nLauncher": ["Zehirli Damla", "Fırlatıcı"],
+ "Sun Dome": ["Güneş Kubbesi"],
+ "(for photo-synthesis)": ["(foto-sentez için)"],
+
+ "Hypnotization Field\nPro": ["Hipnoz Alanı", "Yan"],
+ "jection Ribs": ["sıtıcı Kaburgalar"],
+ "Partical\nBeam\nStiletto": ["Parçacık", "Işını", "Hançeri"],
+ "Etheric\nStabilizer": ["Eterik", "Dengeleyici"],
+
+ "Frontal\nMark VI\nBlaster": ["Ön", "Mark VI", "Blaster"],
+ "Plasma\nAfterburner": ["Plazma", "Art Yakıcı"],
+ "(Reeunk Model)": ["(Reeunk Modeli)"],
+ "Turn\nSignals": ["Sinyal", "Lambaları"],
+
+ "Anti-matter\nVent": ["Antimadde", "Çıkışı"],
+ "Intake": ["Emiş"],
+ "Observation": ["Gözlem"],
+ "Blisters": ["Kabarcıkları"],
+ "Retro-\nPropulsion\nSystem": ["Geri", "İtki", "Sistemi"],
+
+ "Autonomous\nFighters": ["Otonom", "Avcılar"],
+ "Fusion\nBlast": ["Füzyon", "Patlaması"],
+
+ "Shield\nOscillator": ["Kalkan", "Osilatörü"],
+ "Damage\nAbsorption\nPanels": ["Hasar", "Emici", "Paneller"],
+ "Battery-\nIndependent\nCannons": ["Bataryadan", "Bağımsız", "Toplar"],
+
+ "Gigawatt\nLaser": ["Gigavat", "Lazer"],
+ "Limpet\nCocoons": ["Limpet", "Kozaları"],
+ "Thrust\nNacelles": ["İtki", "Gondolları"],
+ "Stasis Pulse\nEnergy Storage": ["Staz Darbesi", "Enerji Deposu"],
+
+ "High-energy\nForce Shield": ["Yüksek enerjili", "Kuvvet Kalkanı"],
+ "Rapid-fire Pulse Cannon": ["Seri atışlı Darbe Topu"],
+
+ "Anti-matter\nNebulizer": ["Antimadde", "Püskürtücü"],
+ "Grappling\nArms": ["Kancalı", "Kollar"],
+ "Plasma-injecting\nDrilling Tube": ["Plazma enjekteli", "Delme Tüpü"]
+}

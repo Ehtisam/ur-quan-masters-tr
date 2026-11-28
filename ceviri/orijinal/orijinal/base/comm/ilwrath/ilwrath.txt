@@ -1,0 +1,632 @@
+#(NEVER_ENOUGH) ilwrath-000.ogg
+Sizden Asla Yeterince Emir Alamayız, Yüce Efendilerimiz!
+Bir Sonraki Alçakça Buyruklarınızı Sabırsızlıkla Bekliyoruz.
+
+#(OK_WARSHIP) ilwrath-001.ogg
+Emredersiniz, Görkemli Ve Merhametsiz Yıkıcılar!
+Bundan Sonraki Tüm İmhadetlerimizde Sizi Böyle Onurlandıracağız!
+
+#(OK_DWE) ilwrath-002.ogg
+Evet, Yüce Dogar! Evet, Kudretli Kazon! Zıbız Elbette Yapacağız, Zıbız Elbette Yapacağız!
+
+#(OK_YOUBOO) ilwrath-003.ogg
+Öyle Olacaktır, Yüce Varlıklar.
+Sümsük Pek Kudretlisiniz!
+Sümsük En İğrenç Ve En Hilekar Olansınız!
+Biz Ilwrath'lar, Tapınacak Sümsük'ümüz Olduğu İçin Ne Kadar Da Şanslıyız!
+
+#(OK_DILRAT) ilwrath-004.ogg
+Biz Dereotu-Sıçanları, Kudretli Dogar Ve Kazon'un Onuruna Eğilip Uzuvlarımızı Yerlere Sürterek Koparıyoruz!
+
+#(BIG_FUN) ilwrath-005.ogg
+Dinleyin!
+Dehşet İkilisi Bir Kez Daha Aramızda!
+Şükranlarımızı Duyun, Kudretli Dogar Ve Kazon!
+Bu Yabancı Yıldızlarda Zalim Hizmetinizde Bulunmaktan En Yüce Hazzı Tattık!
+Düşmanımız Thraddash'ların Sert Ve Çiğnenmesi Zor Bir Dış Kabuğu Olsa Da
+Bu Yaratıkların İçinde Son Derece Yumuşak Ve Tatlı İç Organlar Bulunur.
+Korku Ve Istırap Dolu Boğuk Böğürtüleri Adlarınıza Hizmet Ediyor, Yüce Dogar Ve Kazon!
+Adınıza Bu Canavarları Katledeceğiz; Ta Ki Hepsi Ölene, Ölene, ÖLENE Dek!
+
+#(FAST_AS_CAN) ilwrath-006.ogg
+Karanlık Ve Acı Tanrılarımız Bizi Yeniden Çağırıyor!
+Kötücül Dogar, Zalim Kazon! Sizden Tekrar Haber Alacak Kadar Nasıl Şanslı Olabiliriz?
+Yalvarırız Size Tanrılarımız, Thraddash Katliamına Henüz Başlamadığımız İçin Bizi Bağışlayın.
+Çabuk Şimdi, Yakarışımın Bir Göstergesi Olarak Göğüs Kafesimden Üç Uzuv Koparmalıyım.
+AYYY!
+Tamamdır! Dogar Ve Kazon Akan Sıvılarımı Görüp Mutlaka Gülümsüyordur. Çok Mutluyum!
+Elimizden Gelen En Yüksek Hızla İlerliyoruz Ama Avenger Gemimizin Hızıyla Sınırlıyız.
+Acınası Bahanelerimizin Değersiz Olduğunu Biliyoruz...
+Utancımızı Daha Fazla Uzuv Kopararak Göstermeliyiz.
+AYYY!
+
+#(GLORIOUS_WORSHIP) ilwrath-007.ogg
+Kulak Verin! Acı Ve Ölümün Zalim İkizleri Bize Yol Göstermek İçin Geri Döndü!
+Dogar Ve Kazon! Biz Sizin Zulüm Ve Ölüm Araçlarınızız!
+Şu An Biz Konuşurken Bile Kutsal İşkencecilerimiz Thraddash'lara Saldırıyor, Adınıza Merhametsizce Katliam Yapıyor.
+
+#(ON_WAY) ilwrath-008.ogg
+Dogar Ve Kazon, Nefret Ve Zulüm Dolu İlham Verici Sözleriyle Kanal 44'ü Bir Kez Daha Şereflendiriyor!
+Mürit! Sesi Derhal Sonuna Kadar Aç!
+Duy Bizi, Kara Dogar! Duy Bizi, Kanlı Kazon!
+Sözünüzü İşittik Ve Her Nefesimizi Sebepsiz Şiddet Ve Ölüm Arzunuzu Yerine Getirmeye Adadık!
+Şu An Konuşurken, Görünmezlik Perdesine Bürünmüş Bin Yıldız Gemisi Draconis Yıldızlarına Doğru Yol Alıyor.
+Oraya Vardıklarında Kutsal Ölüm Timi, Emrettiğiniz Kanlı Katliamı Başlatacak.
+
+#(GODS_RETURN_1) ilwrath-009.ogg
+Dogar! Kazon! Çağrınızı Duyuyor Ve Selam Niyetine Tombul Jubby'yi Boğazlıyoruz.
+
+#(GODS_RETURN_2) ilwrath-010.ogg
+Acının Karanlık Çukurlarından Yıkımın İlahi İkilisi Bir Kez Daha Yükseliyor!
+
+#(GODS_RETURN_3) ilwrath-011.ogg
+Tanrılarımız Tıpkı Bu Sabahki Ayinlerin Kehanet Ettiği Gibi Bir Kez Daha Geri Döndü!
+Kıvranan Kurbanın Tüten Bağırsaklarını Söküp Çıkardığımızda
+ve O Yağlı Halkaları Kutsal Odalarımızın Duvarlarına Fırlattığımızda
+bağırsaklar Sımsıkı Yapıştı; Ne Kaydı Ne De En Ufak Bir Parça Koptu!
+Tanrılarımızın Gelişi İşte Böyle Müjdelenmişti!
+
+#(JUST_GRUNTS) ilwrath-012.ogg
+O Da Ne? Tanrılarımız Dogar Ve Kazon'un Sesleri Mi? Kesinlikle Olamaz!
+Yine De Alıcım Mistik 44'e Ayarlı -- Başka Kim Olabilir Ki?
+Böylesi Bir İlgiye Hiç Layık Değilim!
+Dogar -- Kazon! İlahi Sözleriniz Beni Kesinlikle Yakıp Kül Edecek.
+Yalvarırım Size! Doğrudan Ana Dünyamızdaki Liderlerle Konuşun!
+Ben Buna Layık Değilim.
+
+#(GRUNTS_AGAIN) ilwrath-013.ogg
+Dinleyin! Kutsal Bir Yayın Alıyoruz.
+Ey Karanlık Ve Korkunç Efendiler! İlginizle Onurlandım.
+Fakat Yüce Tanrılar, Ben Sıradan Bir Ilwrath, Mütevazı Bir Katilim Sadece.
+Sözlerinizi Duymaya Layık Değilim!
+Yalnızca Dogar'ın Yeşil Gözü'nün Yörüngesindeki Ana Dünyamızda Emirlerinizi Anlayacak Kadar
+kötücül Ilwrath'lar Bulunur. Bağışlayın Beni!
+
+#(WHAT_ORDERS) ilwrath-014.ogg
+İradeniz İlham Kaynağımızdır. Ne Yapmamızı Emredersiniz?
+
+#(WE_WORSHIP_1) ilwrath-015.ogg
+Acı Odaları'ndan Sözlerinizi Duyuyoruz, Karanlığın Zalim Ve Kötücül Lordları.
+Sesiniz Hoparlör Kutularından Cızırtıyla Dökülürken Kabuklarımızda Ürpertiler Dolaşıyor.
+Kıllı Dikenlerimiz Dimdik Oluyor, Kutsal Bir Coşkuyla Soluyup Hırıldıyoruz!
+Ey Kudretli Tanrılar! Bu Evrendeki Tüm Kötülüğün Ve İğrençliğin Tanımı Sizsiniz!
+Her Türlü Zulmün, Hilenin Ve Acının İlham Kaynağısınız.
+Bunun İçin Size Şükrediyoruz!
+
+#(WE_WORSHIP_2) ilwrath-016.ogg
+Derhal Secde Edeceğiz, Karanlığın İlahi Lordları!
+Mürit! İşkence Mumlarını Yak -- Çabuk!
+Hayır Seni Aptal! Beyaz Olanları Değil...
+Geçen Hafta Esirlerden Yaptığımız Sarı Ve Kırmızı Olanları Kullan, Şu Topaklı Olanları. Evet, Evet!
+Hayır Ahmak, Onları Değil! Onlar Hala Islak!
+
+#(WE_WORSHIP_3) ilwrath-017.ogg
+Ey Kötücül Dogar!
+Ey İğrenç Kazon!
+Tombul Jubby'leri Bin İğneli Çukur'a Atacağız!
+Bunu Sizin Adınıza Yapacağız!
+Hayatta Kalan Son İn-San Esiri Huzura Getireceğiz
+Ve Çığlıkları Saatlerce Sürsün Diye Kafasını Yavaşça İkiye Ayıracağız.
+Bunu Sizin Adınıza Yapacağız!
+İşkence Edecek, Dehşet Saçacak, Sakat Bırakacak Ve Öldüreceğiz; Tekrar, Tekrar Ve TEKRAR!
+Bunu Sizin Adınıza Yapacağız!
+
+#(SUBSEQUENT_CHMMR_HELLO) ilwrath-018.ogg
+Demek... İn-San, Hilekarlığın Gömülü Akıl Hocalarını Ziyarete Geri Dönmüş!
+Bu Dokunaklı An Beni Derinden Duygulandırdı, İçimde Derhal Secde Etme İsteği Uyandırdı.
+Gevşek Dünyalı -- Sıcak Dolaşım Sıvını Dogar'ın Sunağına Dökeceğim
+Ve Soğuyan Cesedinin Üzerinde Vahşet Dansı Yapacağım.
+
+#(INIT_CHMMR_HELLO) ilwrath-019.ogg
+Yakaladım Seni, Değil Mi?
+Bu Dünyaya Yaptığın Ziyareti Büyük Bir İlgiyle İzledik.
+Kurnazlık Planların Çok Acınası;
+Dogar Ve Kazon'un Çenelerini Birbirine Vurup Keyifle Kıkırdamasına Yol Açıyor.
+Şimdi Söyle Bakalım, Yumuşak İn-San
+Kollarını Kopardığımda
+Nasıl Bir Ses Çıkaracaksın Acaba?
+Tiz Ve Feryat Dolu Bir Çığlık Mı, Yoksa Nihai Istırabın Boğuk Bir İniltisi Mi?
+
+#(OK_ENOUGH_ILWRATH) ilwrath-020.ogg
+Yine De Ne Kadar Az Şey Biliyorsun.
+
+#(OK_ENOUGH_GODS) ilwrath-021.ogg
+Acınası Araştırmaların, Dogar Ve Kazon Hakkında Öğrenileceklerin
+Henüz Yüzeyini Bile Kazıyamadı.
+Unutma, Bu Tür Soruları Sormak İçin Bir Daha Asla Şansın Olmayabilir.
+
+#(SEND_MESSAGE) ilwrath-022.ogg
+Karanlık İkiz Kazon'un Kokuşmuş Nefesi Adına!
+Yabancı Bir Yıldız Gemisinde Bir İn-San... Ne Kadar Da Büyüleyici!
+O Ur-Quan Dronunu Yakalayıp Dünya'ya Kimliği Belirsiz Bir Geminin Yaklaştığını Öğrendiğimde,
+Bir İn-San'ın Elinde Böylesine Olağanüstü Bir Araç Bulmayı Hiç Beklemiyordum.
+İn-San'lar Av Hayvanlarıdır - Zayıf Ve Çaresiz -
+Ama Burada Silahlı Bir Yıldız Gemisinin İçinde Bir İn-San Duruyor!
+Dolayısıyla Sadakat Yemini'ni Doğrudan İhlal Ediyor.
+Eminim Efendilerimiz Ur-Quan'lar Bu İhanet Yüzünden Dünya'yı En Ağır Şekilde Cezalandıracaktır....
+Tabii Onlara Geminin Bükülmüş Enkazını Ve Kömürleşmiş Cesetlerinizi Sunduğumda.
+
+#(CAME_FROM) ilwrath-023.ogg
+Yakında Öleceğin İçin Memnuniyetle Açıklayacağım.
+Yıllar Boyunca Neşeyle Pkunk'ları Avladık.
+Onlar Acınası, Kolayca Öldürülen Bir Tür
+Ve Dogar İle Kazon'a Olan Bu İlahi İbadetimize Devam Edecektik
+Fakat Ek Mürettebata Ve Gizlenme Cihazımız İçin Onarıma İhtiyacımız Vardı.
+Bu Yüzden Giclas Takımyıldızı'ndan Ayrılıp Eve Doğru Rota Çizdik.
+Ancak Kendi Uzay Bölgemize Ulaşamadan Yakından Geçen Bir Gemi Tespit Ettik - Ur-Quan Dronu.
+Bize Senden Bahsetti... İşte Buradayız.
+Ve Şimdi, ÖLECEKSİN!
+
+#(WHO_BLASTS_WHO) ilwrath-024.ogg
+Senden Hiç Korkmuyorum, Aciz Memeli.
+Gemimde Çalışan Bir Gizlenme Cihazı Olmasa Ve Mürettebatımızın Çoğu Ölmüş Olsa Da
+Tanrılarım, Kara Dogar Ve Görünmeyen Kazon, Bana Şahsen Sırrını Açtı:
+Siz İn-San'lardan Nefret Ediyorlar Ve Hepinizi Öldürmemiz İçin Bize Yardım Edecekler!
+
+#(NO_SURRENDER) ilwrath-025.ogg
+Aptal!
+Gemin Ne Kadar Yabancı Olursa Olsun, Sensörlerimiz Güvertede Ne Kadar Az Silahın Olduğunu Gösteriyor.
+Bu Geminin Mürettebatı Eksik Ve Karanlık Pelerinimiz Çalışmıyor Olsa Bile,
+Hepinizi Öldürmeye Fazlasıyla Yetecek Gücümüz Var!
+
+#(NOT_REASONABLE) ilwrath-026.ogg
+Ha-ha-ha-ha! Ya Saf Bir Çocuksun Ya Da Umutsuz Bir Ahmak.
+Her İki Durumda Da Fark Etmez, Çünkü Yakında ÖLECEKSİN!
+
+#(SUBSEQUENT_HOME_HELLO) ilwrath-027.ogg
+Görüyorum Ki Aklın Başına Gelmiş
+Ve Artık Bin Çığlık Festivali'ne Katılmaya Hazırsın.
+Bu Onuru İlk Başta Reddetmen Moral Bozucu Olsa Da
+Böylesi Bir Ayrıcalığa Kavuşmanın Sende Şok Yaratmış Olabileceğini Anlıyoruz.
+Ha Ha, Kendini Çimdikle İn-San! Rüya Görmüyorsun.
+Dogar Göz Kırptı Ve Kazon Lütfedip Onaylarcasına Kasıldı.
+Bugün Senin Şanslı Günün, İn-San!
+
+#(GENERAL_INFO) ilwrath-028.ogg
+Bu Tür Bilgiler Normalde Kutsal Ve Gizli Olsa Da
+Kendimi Tutamıyorum. Şu Gerçeği Bil:
+Sen Bir İn-San'sın; Bu Evrende Seni Koruyacak Hiçbir Tanrısı Olmayan, Zayıf Ve Yapayalnız Bir Varlık.
+Bunu Biliyorum, Çünkü Tek Gerçek Tanrılar Bizim Kendi Ilwrath İlahlarımız Dogar Ve Kazon'dur!
+Dogar, Kara Pelerinli Katil'dir...
+Yüce Yıkıcı...
+Kanlı Pençeli Cani...
+Bin Yavrulu Karanlık Canavar!
+Öte Pençeden Kazon İse Yüce Aldatıcı'dır...
+Karanlıktaki Kötücül Şer...
+Merhamet Bilmeyen Durdurulamaz Canavar...
+Gecenin İçinde Pusu Kuran Aç Yırtıcı.
+Tanrılarımız Bunlardır -- TEK Tanrılar!
+Nereden Mi Biliyoruz Diye Soruyorsun? Çünkü Dogar Ve Kazon BİZE SÖYLEDİ.
+
+#(GOODBYE_AND_DIE) ilwrath-029.ogg
+O Kadar Acele Etme, Körpe İn-San! Önce Evrensel İlahlar Dogar Ve Kazon'a Hürmetini Sunmalısın!
+Bedeli Basit Ve Gücünün Yeteceği Bir Şey.
+Canınızla Ödeyeceksiniz!
+
+#(DECEIVERS) ilwrath-030.ogg
+SAHTEKARLAR!
+Gerçekten Dogar Ve Kazon Olmadığınızı Biliyoruz!
+Bizi Kandırmaya Yönelik Bu Aptalca Ve Çocuksu Girişimleriniz Ölümünüz Olacak!
+
+#(NO_PEACE) ilwrath-031.ogg
+Mükemmel! Yaşam Veren Taraf Gönüllü Olduğunda Canı Söküp Alma Sürecinden Çok Daha Fazla Zevk Alırız.
+Şimdi Barış İçinde Gel Ve Seni Yaşatan Şeyi Teslim Et!
+
+#(NO_ALLIANCE) ilwrath-032.ogg
+Seni Aptal Dünyalı! Efendilerimiz Ur-Quan'lar Bu Haddini Aşan Davranışlarından Haberdar Olsaydı Hiç Hoşnut Kalmazdı!
+Ur-Quan'lara Ettiğin Sadakat Yemini'ni Bozduğun İçin Bedel Olarak Canını Almakla Yükümlüyüz...
+Bu Süreç Tesadüfen Hem Beni Hem De Daha Önemlisi Baş-İlahi İkili'yi Memnun Edecek!
+
+#(ILWRATH_BELIEVE) ilwrath-033.ogg
+Dinleyin!
+Bu, Tanrılarımız Dogar Ve Kazon'un İğrenç Ve İlham Verici Sesleri!
+Ey Kötülük Ve Karanlığın Yüce Tanrıları, Mütevazı Ve Sinsi Kullarınız Sizin İçin Ne Yapabilir?
+
+#(OK_KILL_THRADDASH) ilwrath-034.ogg
+Ey Kudretli Dogar!
+Ey Kudretli Kazon!
+Sadık Kullarınız Sözlerinizi İşitiyor Ve İlahi, Zalim Öngörülerinize İtaat Ediyor.
+Pkunk'lar BİZİM Kutsal İşkencelerimize Layık Değil!
+Layık Bir Avı Öldürme Düşüncesi Ağzımızı Sulandırıyor!
+Görkemli Ve Kötücül İbadetlerimize Başlamak İçin Derhal Yola Çıkacağız...
+Ama Sıradaki Avımız Kim Olacak?
+İlham Dolu İşkencelerimize Kim Maruz Kalacak?
+Hmm.
+Şu Tiksinç Umgah'lar Bir Keresinde Uzay Bölgelerinin Yakınındaki Bir Irktan Bahsetmemiş Miydi?
+Hmm... EVET! Buldum! THRADDASH'LAR!
+ŞİMDİ Gidip Hepsini Öldüreceğiz!
+
+#(GOODBYE_GODS) ilwrath-035.ogg
+Elveda Dogar Ve Kazon. Kötücül Varlığınız Karşısında Huşu İçindeyiz Ve Yemin Ederiz Ki
+Yarın Bugünkünden Bile Daha Alçakça Ve Haince İşler Yapacağız!
+
+#(INIT_HELLO_SPACE) ilwrath-036.ogg
+Ne? Duyu Kümeme İnanabilir Miyim? İn-San'lar Seziyorum!
+Bu İyi Talihimiz İçin Neşeyle Dans Ediyorum.
+İn-San Öyle Büyük Bir Istırapla Ölür Ki Bu Durum Dogar Ve Kazon'u
+Memnun Etmeden Duramaz.
+
+#(SUBSEQUENT_HELLO_SPACE_1) ilwrath-037.ogg
+O Da Ne? Mmmm, İn-San! Bir İn-San'ın Ölmesini İzlemeyeli Çok Uzun Zaman Olmuştu!
+Ses Çıkarmayı Kesene Kadar Kaç Parçasını Sökebileceğimiz Üzerine Bahse Gireceğiz!
+Şimdi Sen, Uzay Gemisi Kaptanı, Vakit Kaybetmememiz İçin
+Tüm İn-San Mürettebatın Acil Naklini Başlat.
+
+#(SUBSEQUENT_HELLO_SPACE_2) ilwrath-038.ogg
+Ah, İn-San! Dogar Ve Kazon Kutlamamıza Katılıyorsun!
+Heyecanlanıyoruz: İn-San'dan Harika Bir Ayin Malzemesi Olur.
+Kabuğunu Soyduğumuzda, Ses Kutusundan Acil Melemeler Yükselir.
+Sonra Dogar'ın Yeşil Gözü Onun Sunak Üzerinde Kıvranışını İzler
+Ve Kazon'un Kirpikleri Kabararak Özsulara Hazır Olduklarını Belli Eder.
+Ta Ki Biz O Çıtır Ses Kutusunu Patlatana Kadar Canlılıkla Kıvranır.
+Sevinin! Aldatmacanın İkilisi Yakarışlarına Kavuşacak.
+
+#(SUBSEQUENT_HELLO_SPACE_3) ilwrath-039.ogg
+Şanslı Gelişin Tüketim Ayinimiz İçin Hayra Alamet!
+İn-San Hazırlanmalı: Önce Tüm Tüylerini Tamamen Yolmalı,
+Ardından Yüzeyini Ölü Doğmuş Yavrularımızın Larva Macunuyla Meshetmeli.
+Karanlık İkilisi'nin Sunağında Etli Zayıflıktan Kemikli Gücü Emerken
+İn-San Ya Dogar Ya Da Kazon İçin Cıyaklayacak!
+İn-San, Bu Sözleri Dikkatle Dinle:
+Çığlıklarınla Hiçbir Tanrıyı Kayırma, Yoksa Tüketim'i Trajik Biçimde Kirletirsin!
+
+#(SUBSEQUENT_HELLO_SPACE_4) ilwrath-040.ogg
+Dogar'ın Yeşil Gözü Adına, Bu Yumuşacık Bir Kemik Torbası İn-San!
+Kazon'un Dehşet Kirpikleriyle Bedenini Yoğurmasını Bekliyor;
+Ta Ki Sadece Yuvarlanıp Meleyebilene Dek.
+Hah! Ancak Böylesi Bir Onura Erişmeyi Umabilir.
+Şu An Bile Ölüm İçin Yalvarıyor, Öyleyse Şimdi Karar Vermeliyim...
+Hiçbir Şey Kalmayana Dek Duyu Organlarını Sırayla Patlatarak Mı Olsun?
+Her Yerinden Sular Sızana Kadar Sarsarak Mı Olsun?
+Artık İşlevini Yitirene Dek Parçalarını Isırıp Kopararak Mı Olsun?
+Hmm, Sonuncusu Olmasın Bence -- Çok Fazla Kemik Var.
+
+#(GENERAL_INFO_SPACE_1) ilwrath-041.ogg
+Hah! Cılız İn-San! Keyiften Çenelerimi Tıkırdatmama Neden Oluyorsun!
+Kudretli Dogar Ve Kazon'un İradesiyle Seni Öldürmek, Öldürmek, ÖLDÜRMEK İçin Buradayım!
+
+#(GENERAL_INFO_SPACE_2) ilwrath-042.ogg
+Yemlik İn-San'ı Bize Getiren, Dogar Ve Kazon'un İyi Niyetidir!
+Aldatmacanın Karanlık Lordları'nın Kudretli Buyruğu Olmasaydı,
+Şenlikli Bir Uzuv Burkma Ayini İçin Yolunu Kesme Talihine Erişemezdik!
+Beyhude De Olsa Yaşam Mücadelen Yüce Bir Amaca Hizmet Ediyor
+Ve Onurlu İlahlarımızı Yatıştırıyor.
+Başını Dik Tutma Hakkını Kazandın!
+
+#(GENERAL_INFO_SPACE_3) ilwrath-043.ogg
+Yanlışlık! Biz Dogar'ın Gözü'nden Geliyoruz.
+Böyle Bir Kuasar Bu Konumun Yakınında Hiçbir Yerde Bulunmaz!
+Göklerde 022.9, 366.6 Konumuna Bak
+Ve Cesaretin Varsa Her Şeyi Gören Gözü'nün Derinliklerine Dik Gözlerini!
+Böylesi Bir Eylemden Yalnızca Kazon'un Kutsanmış Kirpiklerinin Esirgeyici Okşayışıyla Sağ Çıkabilirsin.
+Aksi Takdirde, Tüketim Sunağı'nı Ayin Kanınla Kutsayacaksın!
+
+#(GENERAL_INFO_SPACE_4) ilwrath-044.ogg
+O Kısa Altın Çağda - İttifakınızla Yaptığımız Savaş Sırasında -
+Biz Ilwrath'lar Eşi Benzeri Görülmemiş Bir Neşe Ve Şenlik Yaşadık.
+Ne Kadar Da Çok Kan Ve Lenf Sıvısı Vardı!
+Sonra, Ur-Quan'lar Sizin Türünüzü Nadasa Bırakılmış Köleler Haline Getirince,
+Eğlence İçin Kendi Gezegenimize Özgü Türleri Kullanmak Zorunda Kaldık.
+Ilwrath'ları Sarsan O Skandala Kadar Hoş Bir Hayat Sürüyorduk!
+İşkence Etmekten En Çok Hoşlandığımız Ve Soyu Tükenme Sınırında Özenle Koruduğumuz Grah Türü,
+Tamamen Tüketilmişti!
+Suçlu Bürokratik Bir Hataydı.
+Kaliteli Ölüm Nadir Hale Geldi. Son Derece Gelişmiş Uygarlığımız Yozlaşma Belirtileri Göstermeye Başladı.
+En Muhtaç Anımızda Yüce İkili'ye Yol Göstermeleri İçin Dua Ettik Ve Yanıt Verdiler.
+`İleri Atılın. Kuş Varlıkları Arayın.
+Onları Yavaşça Yolun. Hırıltılı Kabuklarının İçini Deşin. Bırakın Dogar Ve Kazon Ölümlerini Ve Acılarını İçsin!'
+İleri Atıldık Ve Pkunk'ları Bulduk, Ama İn-San, Şimdi Tarifsiz Bir Sevinç İçindeyiz...
+Çünkü Siz Çok Daha Güzel Ölüyorsunuz!
+
+#(GENERAL_INFO_SPACE_5) ilwrath-045.ogg
+Kafir! Sen En Kutsal Canlı Canlı Parçalama Ve Tüketim Ayinlerine Layık Değilsin!
+Dogar Ve Kazon Senin Ekşi Etinden Kesinlikle Öğürür
+Ve Cılız Ruhunu Cehennemin Dokuzuncu Dağı'na Tükürürdü.
+Bu Yüzden Seni Basitçe Doğrayıp Evcil Hayvanlara Yem Edeceğiz.
+
+#(STRENGTH_NOT_ALL) ilwrath-046.ogg
+Ha! Aptal Et Torbası, Güce Olan Takıntın Sonunu Getirecek.
+Yalnızca Karanlığın İkizleri'ne Özenli Ayinlerle İbadet Ederek Ulaşılan Aydınlanmayla
+Bir Varlık Gerçek Zafere Erişebilir!
+Kaynağı Ne Olursa Olsun Ölüm, O Habis Çifti Besler.
+Bu Uğurda Ölmek En Yüce Onur Ve Zaferdir.
+Biliyoruz Ki Sonunda Yalnızca Gerçek Dindarlar Dogar Ve Kazon'un Bahşettiği Ödülü Biçecektir!
+
+#(NO_SLAY_BY_THOUSANDS) ilwrath-047.ogg
+Anlamsız Zırvalarınla Bizi Eğlendiriyorsun.
+Yapını Dikkatle İncelemeyi Dört Gözle Bekliyoruz.
+Önce, Kıl Kökleriyle İstila Edilmiş O Tuhaf Dış Katmanı Soyacağız
+Ardından Sarı İç Yağından Oluşan O Kaygan Örtüleri Kaldıracağız.
+Böylesine Kafa Karıştırıcı Bir Parça Yığını Saatlerce Eğlence Sunabilir!
+İn-San, Kendini Şenliklere Hazırla!
+
+#(NO_EASE_UP) ilwrath-048.ogg
+Rahatlamak Mı -- Evet! Dogar Ve Kazon Bile Daha İyisini Söyleyemezdi!
+En İyi Stres Atma Etkinliğine Girişeceğiz.
+Ilık Et Torbanı Ölüme Hazırla!
+
+#(GOODBYE_AND_DIE_SPACE) ilwrath-049.ogg
+Nereye, İn-San?
+Seni Karanlığın Menfur İkizleri'nin Yurdu Olan
+Parıldayan Acı Odalarına Kadar Geçirmek İçin Buradayız.
+Son Nefes Yolculuğunda Sana Yardımcı Olacağız.
+
+#(INIT_HOME_HELLO) ilwrath-050.ogg
+Ne Hoş Bir Sürpriz! Ur-Quan'lar Sizi Nadasa Bırakılmış Bir Köle Türü Yaptığından Beri
+İn-San'ları Özlemiştik! Tam Da Bin Çığlık Festivali'ne Yetiştin.
+Seni Açık Uzuvlarımızla Karşılıyoruz!
+Törene Katılımın Son Derece Hayırlı Oldu.
+Yarılmış Kabuğundan Buharı Tüten Parçalarını Dökerken
+Yüce İlahlar Dogar Ve Kazon'u Memnun Edecek Güçte Haykıracaksın!
+Sonra Sorularımızı Yöneltecek Ve İlahi Rehberlik Alacağız. Muhteşem!
+
+#(GOODBYE_AND_DIE_HOMEWORLD) ilwrath-051.ogg
+Gidiyor Musun? Şenlikler Henüz Başlamadı -- Tek Bir Çığlık Bile Atmadın!
+Acı Kazanlarımız Taze Karıldı Ve Patlatıcılarımız Bilendi.
+Bekle! Dehşet Ve İşkence Dolu Bu Mutlu Anları Kaçırmana İzin Veremeyiz.
+
+#(SO_MUCH_TO_KNOW) ilwrath-052.ogg
+Anlatılacak O Kadar Çok Şey Var Ki -- O Kadar Çok Farklı Yönleri Var Ki!
+Bu İlahlar Evrenin Dokusuna Nüfuz Etmiştir.
+Her Şey Eninde Sonunda Ölüme Yenik Düştüğüne Göre, Her Şey Dogar Ve Kazon İle Tanışır.
+
+#(LONG_AGO) ilwrath-053.ogg
+İn-San, Anlamıyorsun. Bu Her Zaman Böyleydi.
+Yavrular Yumurta Kesesinden Çıkmak İçin Çabalarken
+İlk Çılgın Tıka Basa Beslenmeleri Sırasında İkiz Ölüm Tanrılarına Saygılarını Sunarlar.
+O Andan İtibaren Dogar Ve Kazon'un Emirleri Ve Felsefeleri
+Yavrunun Benliğinde Vücut Bulur.
+
+#(KILLED_GOOD_GODS) ilwrath-054.ogg
+Karanlık Çağlar Boyunca Pek Çok Tanrı Yüzünden Kafamız Karışıktı.
+Postun Zith'inden Sedlerin Awk'ına Kadar
+Düzinelerce İlah Vardı.
+Ancak Yönetici Bir Ruhban Sınıfının Dikkatle Kurulmasıyla
+Ilwrath'lar Gerçek Tanrıların Dogar Ve Kazon Olduğunu Saptayabildi!
+Bu Yeni Rahipler Zümresi Diğer Tüm Tanrıları Terk Etmemiz Gerektiğini Açıkladı
+İster Ocak Tanrısı Olsun İster Akan Ağ Tanrısı.
+Tanrıların İradesini Yalnızca Rahipler Yorumlayabilirdi.
+Tarikatları İbadetimizi Kusursuz Hale Gelene Dek Arındırdı.
+Tüm Kafirler Yenilecek,
+Ve Tüm Mallar Kutsal Mekanlara
+Ya Da Rahiplerin Konutlarına Teslim Edilecekti.
+
+#(CHANNEL_44) ilwrath-055.ogg
+İlahi İkili Kanal 44'ten Yayın Yapar. Bilgelik Dolu Sözleri
+Herkese Açıktır Ve Talimatları Ölümlü Gücümüzün Yettiği En İyi Şekilde
+Yerine Getirilir. Tanrıları Memnun Ettiğimizi Biliyoruz Çünkü Artık
+Bize Yol Göstermeye Gerek Duymuyorlar. Geçmişte Karanlık İkizler
+Bize Neredeyse Her Gün Emir Vermek Zorundaydı Ama Artık Neredeyse
+Sekiz Yıldır Hiçbir Talimat Almadık. Yine De Dogar Ve Kazon Seslerini
+Duyurmayı Seçer Diye Kanalı Özenle Takip Ediyoruz.
+
+#(BECAUSE_44) ilwrath-056.ogg
+Bunu Bizim İçin Yapıyorlar.
+Birincisi, Kanalı Karmaşık Parazit Ve Gürültüden Temizliyorlar.
+İkincisi, Bizim İçin Delice Sayıklamalarla Karıştırılabilecek Şeylerin
+Kutsal Sözler Olduğunu Doğru Biçimde Ayırt Etmeyi Kolaylaştırdı.
+Görüyorsun Ya, Dogar'ın Varoluşun 44 Düzlemini Gören 44 Gözü Vardır
+Ve Kazon'un 44 Alt Dilinin Her Biri 44 Tombul, Kıvrılan Kirpikçikten Oluşur.
+Ayrıca, Bizim `Kaptan Uydu' İzleyicileri Olduğumuzu Da Biliyorlardı.
+
+#(WHAT_ABOUT_ILWRATH) ilwrath-057.ogg
+İlgin Sıra Dışı Değil. Bu Neredeyse Kusursuz Hale
+Karanlığın Yüce Lordlarının Her Şeyi Bilen Rehberliği Sayesinde Ulaştık.
+Merhametsiz Dogar Ve Kazon'un İlk Evlat Türü Hakkındaki
+Cehaletini Ortadan Kaldıracağız.
+
+#(ABOUT_PHYSIO) ilwrath-058.ogg
+Evet, Çarpıcı Görünüşümüz Yalnızca İçimizde Barınan Gerçek Gücün Bir İpucudur.
+Göğüs Kafesimizde Yaşam Sıvıları Dolaşır.
+Tıpkı Sizin Gibi, Aşırı Sızıntı Yaparsak Dogar Ve Kazon'un Kurban İhtiyacını Doyururuz.
+Çene Kıskaçlarımız İletişim Kurmamızı, Beslenmemizi Ve Acı Vermemizi Sağlar.
+Burada Gördüğün Uzuvlar Teknolojilerimizi Kullanmamıza Olanak Tanır
+Ve Pek Çok Acı Ayininde Sıkça Olduğu Gibi Hasar Gördüğünde Ya Da Koptuğunda Yenilenir.
+Duyusal Kümemiz İse Hepimizi Ölüme Götüren O Karmaşık Olaylar Dizisinde
+Ölümcül İkili'nin Kaprislerini Ve İradesini İzlememizi Sağlar.
+
+#(ABOUT_HISTORY) ilwrath-059.ogg
+Çağlar Boyunca Kıt Kanaat, Uzuvdan Çeneye Yaşadık.
+Sonra, Binlerce Yıl Önce Dogar Ve Kazon'un Rehberliğini Aldık.
+Bu, Sakin Avcı-Toplayıcıların Basit Varoluşunun Ötesine Geçip
+Dünyalara Hükmeden Ölüm Ve Yıkım Timsallerine Dönüşmemizi Sağladı.
+Uzun Yıllar Boyunca Teknolojimizi İlerlettik -- Her Zaman Dogar Ve Kazon Adına
+Her Zaman Daha Gelişmiş Cinayet Araçları Üretmek Uğruna.
+Sonra Tanrılar Bize İleri Atılıp Daha Da Görkemli İşler Yapma İmkanı Verdi!
+Bu, 29 Yıl Önce Ur-Quan'ların Yıldız Gemilerimizi Ve Silahlarımızı Geliştirmesiyle Oldu.
+İttifakınıza Karşı Verilen Savaş Muhteşemdi!
+Ama Ne Yazık Ki Her Güzel Şeyin Bir Sonu Vardır. Kaybettiniz.
+Yumuşak Ve Merhametli Ur-Quan'ların İsteklerine Saygı Duyduk Ve Siz İn-San'ları Yemeyi Bıraktık.
+Şenlikli Ölüm Törenlerimizi Sürdürmek İçin Kendi Yerli Türlerimizi Ayinlerde Kullanmaya Başladık.
+Tüm Bu Yaşam Formlarının Stoğunu Yanlışlıkla Tüketene Dek İşler Yolunda Gidiyor Gibiydi.
+Perişan Olduk Ve Yol Göstermeleri İçin Tanrılarımıza Yakardık!
+Sonra, Sekiz Yıl Önce Dogar Ve Kazon Feryatlarımıza Yanıt Verdi
+Ve Bizi Tüylü Kuş Varlıkları -- Yani Pkunk'ları Yutmaya Yönlendirdi!
+Şimdi Onların Ana Uzaylarının Derinliklerine Sızıyoruz!
+Soykırım Görevimizi Tamamladığımızda
+Dogar Ve Kazon'dan Yeniden Haber Alacağımızdan Eminiz.
+
+#(ABOUT_CULTURE) ilwrath-060.ogg
+Ah, Kültürümüz Anlamlı Geleneklerle Zengindir.
+Doğum Ayini Sırasında Yumurta Kesesi Pek Çok Yeni Potansiyel Ölümle Kaynar
+Yavrular İlk Köpüklü Kan Yudumları İçin Birbirleriyle Savaşır.
+Ardından Kopan Çılgınlıkta Pek Çok Yavru Kısmen Ya Da Tamamen Yenir.
+Sıkça İcra Edilen Bir Onay Töreninde Katılımcı Uzuvlarının Bir Kısmını Veya Tamamını Öğüterek Yok Eder.
+Istırap İkizleri'nin Yüceliğini Tasdik Eden Şey Acıdır
+Parçalanmış Sinir Dokusunun Kopardığı Çığlığı Fark Etmemeleri Nasıl Mümkün Olabilir?
+
+#(ABOUT_URQUAN) ilwrath-061.ogg
+Ur-Quan'lar Kabul Etmeseler Bile Yalnızca Dogar Ve Kazon'un Araçlarıdır.
+Çünkü Teknolojileri Ve Kaynaklarıyla Bize Yardım Etmelerini Sağlayanlar Habis İkizler'di.
+Yumuşak, Merhametli Doğaları Her İki Tanrının Da Midesini Bulandırıyor Ama Ur-Quan'ların Sahip Olduğu Potansiyeli Görüyorlar.
+Bu Sözümden Şüphe Duyuyorsan, Ur-Quan Dreadnought'unun 42 Mürettebatla Donatıldığına Dikkat Et.
+Dogar Ve Kazon Her Yerde Hazır Ve Nazır Olma Niteliği Taşıdığından
+Toplam Mürettebat Mevcudu Aslında O Uğurlu 44 Sayısına Ulaşır!
+Ur-Quan'ların Karanlık İkizler'in Yalnızca Birer Aracı Olduğu Su Götürmez Bir Gerçektir.
+
+#(URQUAN_TOO_NICE) ilwrath-062.ogg
+Basitçe Söylemek Gerekirse, Ur-Quan'lar Dogar Ve Kazon'u Memnun Edemeyecek Kadar Fazla Nazik.
+Türünüz Boyun Eğdirildiğinde, Tanrılarımız Milyarlarca Anlık Ölüm Arzularını Açıkça Belli Ettiler.
+`Et Dağları' Adı Verilecek Görkemli Bir Tören İçin Planlar Yaptık.
+Binlerce Taşınabilir Sunak İnşa Ettik Ve Dünyanıza Milyonlarca Kan Cübbesiyle Fileto Bıçağı Taşıdık.
+Ama Sonra Ur-Quan'lar Siz İn-San'ların Sağ Bırakılmasını Emretti! Ne Büyük Bir Kafa Karışıklığı!
+Muhteşem Ve En Kutsal Gezegen Katliamı Planlarımız Zorla Durdurulunca
+Surat Asmak İçin Ana Dünyamıza Çekildik.
+
+#(OF_COURSE_WERE_EVIL) ilwrath-063.ogg
+Ha! Kötü Mü! Elbette Kötüyüz!
+Dogar Ve Kazon, Korkunç Derecede Kötü Olmayan Bir Türü Asla Uğursuz Lütuflarıyla Ödüllendirmezdi.
+Yahu Biz Kötülüğün Ta Kendisiyiz!
+İçimiz Ve Dışımızla Bize Dair Her Şey Menfur İşler, Hile Ve İhanet Kokar!
+Evcil Hayvanlarımız Bile Oldukça Kötüdür.
+
+#(DONT_CONFUSE_US) ilwrath-064.ogg
+Hmmm... HEPİMİZ Kötüyüz.
+Hepimiz Cinayet, İşkence, Hile Ve Benzeri Konularda Ortaklaşa Kabul Edilmiş Bir Biçimde Davranırız.
+Bu Menfur İnancı Hep Birlikte Benimsememiz Düzenli Ve İşbirlikçi Bir Toplum Yaratır
+Ki Bu Da Pek Kötü Görünmez.
+Kötülük, Başkalarının Acı Çekmesine Veya Korkmasına Yol Açan Şeyler Yapmaktır.
+Elbette HEPİMİZ Bunu Yaparız.
+Ama Kültürümüzce Onaylandığı Üzere HEPİMİZ Bu Tür Şeyler Yaptığımıza Göre,
+Aksini Yapmak `Kötü' Olurdu.
+Bu Da Demek Oluyor Ki... Ee... Ee...
+Kafir! Kelime Oyunları Yapma! Hem Dogar'ı Hem Kazon'u Öfkelendiriyorsun! Şimdi Ölmelisin!
+
+#(ON_WAY_TO_THRADDASH) ilwrath-065.ogg
+Defolun İn-San'lar!
+Tüm Parmaklarınızı Koparmayı Çok İsterdik...
+Ve Onları Deliklerinize Tıkarak Eğlenmeyi De...
+Ama Şu An Kutsal Bir Kötülük Cihadındayız Ve Sizi Öldürmekle Uğraşamayız.
+Belki Daha Sonra.
+
+#(HAPPY_FIGHTING_THRADDASH) ilwrath-066.ogg
+Kanal 44'ten Karanlık İkizler'in Kanlı Bir Hac Yolculuğuna Çıkmamızı Emreden Sözleri Geldi!
+Kutsal Ölüm Bölgesi'ne Vardık Ve Dogar İle Kazon'un Emirlerini Hevesle Yerine Getiriyoruz.
+Katliam Harika Gidiyor -- Yüce Bir Ayin!
+Şimdi De Sen Gelip Primat Gevezeliğinle Etkinliği Kirletiyorsun.
+Defol İn-San! Karanlık İkizler'in Kutsanmış Cinayet İbadetine Müdahale Ediyorsun.
+
+#(say_warship)
+BUGÜNDEN İTİBAREN İBADET YERİNE İMHADET DİYECEKSİNİZ!
+
+#(say_dwe)
+BUGÜNDEN İTİBAREN BİZ YERİNE ZIBIZ DİYECEKSİNİZ!
+
+#(say_youboo)
+BUGÜNDEN İTİBAREN SİZ YERİNE SÜMSÜK DİYECEKSİNİZ!
+
+#(say_dillrat)
+ARTIK ILWRATH DEĞİLSİNİZ. ARTIK DEREOTU-SIÇANLARISINIZ!
+
+#(enough_orders)
+YETERİNCE LÜTUFLANDIRILDINIZ. GİDİN VE ADIMIZA VAHŞİCE ÖLDÜRÜN!
+
+#(other_divine_orders)
+İŞLERİ BİRAZ DAHA FARKLI YAPMANIZI İSTİYORUZ.
+
+#(worship_us)
+BİZE TAPIN!
+
+#(bye_gods)
+ŞİMDİ O LEŞ KOKULU KARANLIĞA DÖNÜYORUZ. EMİRLERİMİZE İTAAT EDİN!
+
+#(enough_ilwrath)
+Oooo! Şaşırtıcı gerçeklerden başım döndü! Daha fazla söyleme!
+
+#(enough_gods)
+Dogar ve Kazon'dan bıktım artık. Başka bir şey konuşalım.
+
+#(where_you_come_from)
+Cehennemin hangi dibinden çıktınız siz?
+
+#(it_will_be_a_pleasure)
+O çirkin suratınızı yıldızlardan silmek büyük bir zevk olacak.
+
+#(be_reasonable)
+Bakın, makul olalım. Barış içinde bir arada yaşayaBİLİRİZ.
+
+#(surrender)
+Teslim olun pis uzaylı yaratıklar, yoksa yok edileceksiniz!
+
+#(whats_up)
+Bakın, beni öldürmeye çalışmadan önce biraz kendinizden bahseder misiniz?
+
+#(bye)
+Harikaydı beyler. Görüşürüz.
+
+#(want_peace)
+Çatışmaya gerek yok; barış başlasın!
+
+#(want_alliance)
+Ortak tehdidimiz olan o korkunç Ur-Quan'lara karşı birleşelim!
+
+#(go_kill_thraddash)
+BU SÖZLERE KULAK VERİN KÖTÜ EVLATLARIMIZ -- BU YERİ TERK EDİN -- YENİ AVLAR ARAYIN!
+
+#(whats_up_space_1)
+Ilwrath Gemisi: Görevinizin niteliğini derhal bildirin.
+
+#(whats_up_space_2)
+Buradaki varlığınız ilgi çekici. Lütfen bizi aydınlatın.
+
+#(whats_up_space_3)
+Şu `Dandik' ve `Kazan' meselesi de neyin nesi?
+
+#(whats_up_space_4)
+Siz Ilwrath'lar vaktinizi ne yaparak geçiriyorsunuz?
+
+#(whats_up_space_5)
+Fosfor ve Pastel'de durumlar nasıl?
+
+#(you_are_weak)
+Size acıyoruz zavallı Ilwrath'lar. Fikrimizi değiştirmeden hemen gidin.
+
+#(slay_by_thousands)
+Can açgözlülüğünüz sonunuzu mühürlüyor. Binlercenizi biçeceğiz!
+
+#(ease_up)
+Size zarar verme niyetimiz yok; rahatlayın.
+
+#(bye_space)
+Sohbet etmeyi çok isterdim ama gitmem gerek.
+
+#(bye_homeworld)
+Hoşça kalın, adios, ciao!
+
+#(want_info_on_gods)
+Tanrılarınız bizi büyülüyor. Gerçek doğalarını açıklayabilir misiniz?
+
+#(when_start_worship)
+Bu dindar yollarınıza ne zaman başladınız?
+
+#(any_good_gods)
+Gücendirmek istemem ama hiç İyi Tanrılarınız olmuş muydu?
+
+#(how_talk_with_gods)
+Nasıl dua ediyorsunuz ve Dogar ile Kazon nasıl yanıt veriyor?
+
+#(why_44)
+Tanrılarınız neden Kanal 44'ten yayın yapıyor?
+
+#(want_info_on_ilwrath)
+Siz Ilwrath'lar beni büyülüyorsunuz. Bana kendinizden bahsedin.
+
+#(what_about_physio)
+Vay canına, söylemeliyim ki en tuhaf görünümlü yaratıklarsınız.
+
+#(what_about_history)
+Nasıl bu kadar çarp... ee, nasıl bu hale geldiniz?
+
+#(what_about_culture)
+Bana o büyüleyici gelenek ve törenlerinizden bahsedin.
+
+#(what_about_urquan)
+Peki, Ur-Quan'lar hakkında ne düşünüyorsunuz?
+
+#(are_you_evil)
+Tamam, şunu anlamama yardım edin. Kendinizi Kötü olarak mı görüyorsunuz?
+
+#(but_evil_is_defined)
+Ama `kötülük' yerleşik değerlerden sapma olarak tanımlanır. Tüm toplumunuz kötü davranıyorsa, aslında hepiniz iyi olmuyor musunuz?
+
+

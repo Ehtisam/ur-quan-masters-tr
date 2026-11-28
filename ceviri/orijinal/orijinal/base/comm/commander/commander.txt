@@ -1,0 +1,421 @@
+#(GLAD_WHEN_YOU_COME_BACK) commander-000.ogg
+Çabuk dönün, Kaptan.
+
+#(GIVE_FUEL) commander-001.ogg
+Güç sistemlerimizin işine yaramayan az miktarda yıldız gemisi yakıtımız var.
+Şimdi geminize 5 birim aktaracağız.
+
+#(GIVE_FUEL_AGAIN) commander-002.ogg
+Artık yakıtımız neredeyse tükendi ama BİRAZ daha var.
+Bu ikmalle daha dikkatli olmanız gerekecek.
+Yakıt şimdi aktarılıyor.
+
+#(ARE_YOU_SUPPLY_SHIP) commander-003.ogg
+Kimliği belirsiz uzay gemisinin dikkatine!
+Ben köle gezegen Dünya'nın Yıldız Üssü Komutanı Hayes.
+HiperDalga yayınlarımız -- aşırı zayıf
+durum kritik -- enerji çekirdekleri tükendi
+tarayıcılar ve derin radar çalışmıyor
+geminizin kimliğini saptayamıyoruz
+Planlı Hiyerarşi ikmal gemisi misiniz?
+Tekrar ediyorum, ikmal gemisi misiniz?
+
+#(DO_YOU_HAVE_RADIO_THIS_TIME) commander-004.ogg
+Güç çekirdeklerimiz için hiç radyoaktif element bulabildiniz mi?
+
+#(HERE_IS_ANOTHER_LANDER) commander-005.ogg
+Ne!!!
+Bir iniş aracını daha mı kaybettiniz!?
+Bir tane daha yapacağız ama BUNU KAYBETMEYİN, TAMAM MI!
+
+#(THE_WHAT_FROM_WHERE) commander-006.ogg
+Yıldız gemisi ne?
+Boş verin -- bakın, daha fazla dayanamayacağız. Durumumuz şu
+Ur-Quan'a verdiğimiz Bağlılık Yemini uyarınca bu yıldız üssünü ayakta tutmalıyız
+ama kendimize ait hiç uzay gemimiz yok
+ve kalkan Dünya ile iletişim kurmamızı engelliyor
+bu yüzden burada ihtiyaç duyduğumuz her şey için tamamen Ur-Quan ikmal gemilerine bağımlıyız.
+Ay yüzeyinde bir Hiyerarşi üssü olduğunu biliyoruz ama onlarla iletişim kuramıyoruz.
+Ur-Quan üssü düzenli olarak beş yılda bir ikmal etmeliydi
+ama neredeyse sekiz yıldır hiçbir şey almadık!
+Geri dönüştüremediklerimizi genelde sentezleyebiliyoruz
+ama bunu yapmak için jeneratör enerji çekirdeklerimize yedek radyoaktif maddeler lazım.
+Bize biraz radyoaktif element getirebilirseniz, çekirdekleri kendimiz üretebiliriz.
+Bize yardım etmeye hazır mısınız!?
+
+#(ABOUT_TIME) commander-007.ogg
+E, nihayet be!
+Bağlılık anlaşmasında Ur-Quan bu istasyona en az beş yılda bir
+ikmal yapılacağına söz vermişti, sizi görmeyeli sekiz yılı geçti!
+Birkaç hafta daha geç gelseydiniz bu istasyonda sağ kimse kalmayacaktı
+her neyse... radyoaktif maddelerden başlayarak malzeme aktarımına hemen başlayın.
+
+#(MESSAGE_GARBLED_1) commander-008.ogg
+Üzgünüm Kaptan, mesajınız bozuk geldi. Alıcılarımızda çok az güç var.
+
+#(MESSAGE_GARBLED_2) commander-009.ogg
+Tam seçemedim, Kaptan. Lütfen tekrarlar mısınız?
+
+#(HERE_IS_A_NEW_LANDER) commander-010.ogg
+Sizin için yeni bir iniş aracı üretmek kalan azıcık kaynağımızın çoğunu tüketecek
+ama sanırım başka seçeneğimiz yok.
+Yeni iniş aracını hemen aktaracağız.
+
+#(THIS_MAY_SEEM_SILLY) commander-011.ogg
+Bu arada Kaptan, kuracağımız bu yeni ittifak için bir isme ihtiyacımız var bence.
+Ve bu sizin fikriniz olduğuna göre, isim verme onurunun size ait olması en doğrusu.
+Evet, ne olsun bakalım?
+
+#(OK_THE_NAFS) commander-012.ogg
+Tamam, kulağa oldukça ilham verici geliyor. Öyle olsun - Yeni Özgür Yıldızlar İttifakı!
+
+#(OK_THE_CAN) commander-013.ogg
+Pekala.  Bugünden itibaren biz, Uzaylı Uluslar Birliği'yiz!
+
+#(OK_THE_UFW) commander-014.ogg
+Kulağa tanıdık geliyor... yine de öyle yapalım - Birleşik Dünyalar Federasyonu!
+
+#(OK_THE_NAME_IS_EMPIRE0) commander-015.ogg
+Hık!  Şey... büyük yıldız gemisi olan sizsiniz.
+Öyle olsun - 
+
+#(OK_THE_NAME_IS_EMPIRE1)
+ İmparatorluğu!
+
+#(FUEL_UP0) commander-016.ogg
+Radyoaktif maddelerin aktarımını başlatıyoruz, Kaptan.
+Şimdi, mühendislerimiz enerji çekirdeklerini yeniler yenilemez...
+
+#(FUEL_UP1) commander-017.ogg
+...işte, bu çok daha iyi. Güç değerleri yükseliyor, yaşam destek ünitesi yeşile dönüyor.
+Derin radar sistemleri ve sensörler artık devrede, geminizi tarayabiliyorum.
+!!!? -- TANRI AŞKINA, BU NE BİÇİM BİR GEMİ!?
+Siz KİMSİNİZ, Kaptan?
+
+#(WHAT_KIND_OF_IDIOT) commander-018.ogg
+NE!
+Hangi akılsız sizi buraya enerji çekirdeklerimizin yedeği olmadan gönderdi!?
+Jeneratörleri bu kadar süre çalışır tutabilmiş olmamız bile mucize!
+Bakın, o radyoaktif maddeleri derhal getirseniz iyi olur
+yoksa diğer tüm malzemeler lanet olası bir israf olur, çünkü onları kullanamayacak kadar ölü olacağız!
+
+#(DONT_KNOW_WHO_YOU_ARE) commander-019.ogg
+Bakın, kim olduğunuzu ya da neden burada olduğunuzu bilmiyorum
+ama şu anda endişelendiğim tek şey
+bu yıldız üssündeki 1900 erkek ve kadının hayatını kurtarmak
+ve şu anda tek umudumuz sizsiniz.
+Vericiyi daha fazla açık tutamam -- ısıtma ve hava için güce ihtiyacımız var
+bu yüzden geminizde hiç radyoaktif madde yoksa
+lütfen çok geç olmadan biraz bulup buraya geri getirin.
+
+#(THATS_IMPOSSIBLE) commander-020.ogg
+Yıldız Kontrolü bilim görevi, öyle mi?
+Kaptan, savaş sırasında Merkez Cephesi'ndeki çeşitli kruvazörlerde Yıldız Kontrolü subayı olarak görev yaptım
+ve eğer Vela'ya yönelik herhangi bir `bilimsel görev' olsaydı
+bundan mutlaka haberim olurdu.
+
+#(ASK_AWAY) commander-021.ogg
+Pekala, ne öğrenmek istiyorsunuz?
+
+#(RADIOS_ON_MERCURY) commander-022.ogg
+Bu sistemde radyoaktif madde bulmanın en hızlı yolu Merkür'e inmek
+ve yüzeyde radyoaktif element yatakları aramaktır.
+Ama dikkatli olun. Merkür pek tekin bir yer değildir!
+Depremlere ve o yüksek sıcaklıklı bölgelere dikkat edin!
+
+#(THANKS_FOR_HELPING) commander-023.ogg
+Teşekkürler! Efendilerimizle bir sonraki konuşmamda bundan mutlaka bahsedeceğim
+Eminim sizi ödüllendireceklerdir.
+
+#(STARBASE_IS) commander-024.ogg
+Ur-Quan köle yasası, onarım veya yakıta ihtiyaç duyan Hiyerarşi gemilerine
+yardım etmek için yörüngede bir uzay platformu işletmemizi gerektirir.
+Dünya'nın etrafındaki kalkan bizi gezegenden tamamen kopardığı için
+yenilenemeyen kaynaklarımızda Ur-Quan ikmal gemilerine bağımlıyız.
+İkmal gemilerinin her beş yılda bir gelmesi gerekir
+o zaman Ur-Quan kalkanı bir şekilde aşar ve buradaki bizleri
+yüzeyden gelen yeni personelle değiştirir.
+
+#(HAPPENED_TO_EARTH) commander-025.ogg
+İttifak savaşı kaybettiğinde, Ur-Quan Dünya'ya tek bir seçenek sundu:
+Savaş Köleleri olarak Hiyerarşi'ye katılıp başka akıllı türleri köleleştirmek için Ur-Quan adına savaşmak
+ya da `nadasa bırakılmış' köleler olup sonsuza dek tek bir gezegene,
+burada Dünya'da aşılmaz bir enerji kalkanının içine hapsedilmek.
+Biz Ur-Quan için savaşmamayı seçtik.
+
+#(URQUAN_LEFT) commander-026.ogg
+Dünya Ur-Quan'ın Bağlılık Yemini'ni kabul ettikten kısa süre sonra çekip gittiler,
+geride Ay'da konuşlu Spathi ve Ilwrath gemilerinden oluşan bir muharebe grubu bıraktılar.
+
+#(BASE_ON_MOON) commander-027.ogg
+Ah... Ur-Quan'la savaşmak! Özgürlüğümüzü geri kazanmak!
+Bir zamanlar benim de böyle düşüncelerim olduğunu hatırlıyorum... çok uzun zaman önce.
+Ama o, yenilgiden sonraki ilk yıllardaydı; başımızı kaldırıp
+tepemizde nabız gibi atan köle kalkanının kanlı parıltısını görmenin hala dehşet verici olduğu zamanlardı.
+Gece gündüz o aşılmaz duvara diktik gözlerimizi,
+sanki sırf nefretimizin gücü onu aşağı indirebilecekmiş gibi.
+Ama yıllar geçtikçe o kadar çok zamanımı mücadeleyle geçirdim ki;
+önce aşağıda kalkanın altındaki yüzeyde, sonra burada bu istasyonu yaşatmaya çalışırken
+özgür olmanın ne demek olduğunu... Ur-Quan Efendilerimizden nefret etmeyi unutmuştum!
+Ve şimdi, bunca yıldan sonra, gücü bilinmeyen bir uzaylı gemisiyle çıkagelmiş,
+bana Hiyerarşi'ye karşı yeniden savaşmak için yardımınızı teklif ediyorsunuz.
+Kaptan, teklifiniz ilgi çekici.
+Gelişmiş Öncül teknolojinizle
+bir şekilde Dünya'nın köle kalkanını kırabileceğimizi
+ve İttifak'ı yeniden toplayıp Hiyerarşi'ye saldırarak BU KEZ şu lanet savaşı kazanabileceğimizi düşünmek cezbedici!
+Ama... başarısız olursak doğacak sonuçları bir düşünün.
+Ur-Quan sadece buradaki istasyonda bizi cezalandırmakla kalmayacaktır.
+Aşağıdaki yüzeyde de korkunç bir intikam alacaktır.
+Bu istasyonu, Ur-Quan'a saldırmanızda size yardım etmeye adamadan
+ve yenilirsek yok olma riskini göze almadan önce
+sizin ve geminizin Hiyerarşi'ye karşı koyacak güce sahip olduğunuzdan emin olmalıyım.
+Sizinle bir anlaşma yapacağım.
+Ay'daki uzaylı üssünü yok edip en azından o tehdidi ortadan kaldırabilirseniz
+teklifinizi ciddi şekilde değerlendireceğim.
+
+#(ACKNOWLEDGE_SECRET) commander-028.ogg
+Hmmm... biliyor musunuz, şimdi düşününce
+Yıldız Kontrolü'nün özel harekat birimi Dokuzuncu Koridor'un
+Androsynth uzayı yakınlarında çok gizli bir operasyon yürüttüğüne dair söylentiler vardı.
+Vela yıldız sistemi... evet, yön doğru görünüyor.
+Pekala, Kaptan... eğer doğru söylüyorsanız
+uçurduğunuz o devasa uzaylı yıldız gemisini nasıl açıklıyorsunuz
+ve neden buradasınız? Bizden ne istiyorsunuz?
+
+#(ABOUT_BASE) commander-029.ogg
+Ur-Quan, Dünya'nın etrafına köle kalkanını dikip bu uzay istasyonunu kurduktan sonra
+Dünya'nın yakınında bir savaş gemisi birliği bırakmaya karar verdi;
+gezegenimizi gözlemek ve Ur-Quan köle yasalarına uyduğumuzdan emin olmak için.
+Hala orada, Ay'ın yüzeyinde olduklarından eminim
+çünkü kesintisiz bir uzaylı yayını akışı yakalayabiliyoruz.
+
+#(GOOD_LUCK_WITH_BASE) commander-030.ogg
+Dikkatli olun, Kaptan.
+Aşağıda Ay yüzeyinde muhtemelen bir düzine Spathi Eluder ve Ilwrath Avenger vardır.
+Peşinize neden henüz düşmediklerini bilmiyorum
+ama düştüklerinde silahlarınız kurulu, iticileriniz de tam gaz yanıyor olsa iyi olur.
+
+#(DEALT_WITH_BASE_YET) commander-031.ogg
+Üssü hallettiniz mi henüz?
+
+#(HERE_COMES_ILWRATH) commander-032.ogg
+Kaptan, beni dikkatle dinleyin!
+Uzun menzilli sensörler bu istasyona hızla yaklaşan bir gemi gösteriyor!
+Bilgisayarımız onu Ilwrath, Avenger sınıfı olarak tanımlıyor.
+Sanırım başınızda bir çarpışma var, Kaptan.
+En iyisi s-fır m-saf-ye kadar beklemek
+K-pt-n! S-ny-l-mizi k-r-ştırıy-r!...
+
+#(VERY_IMPRESSIVE) commander-033.ogg
+Ne harika bir manzara, Kaptan!
+Draco Savaşı'ndan beri bir Avenger'ın böyle havaya uçurulduğunu görmemiştim.
+Sanırım savaşta kendinizi kanıtlayabildiğinizi gösterdiniz, Kaptan;
+bu yüzden size yardım etme konusundaki son çekincem de ortadan kalktı.
+Bu istasyonu Dünya'yı özgürleştirmeye ve Ur-Quan'ı yenmeye adıyorum.
+Bu süreçte atomlarımıza ayrılabiliriz ama Tanrı aşkına, Kaptan, yine de deneyeceğiz!
+Öyleyse ilk adım açık: Öncül ekipman ve yazılımınızı buraya aktaralım
+ki gemi onarım üreticilerimizle uyumlu hale getirebilelim.
+Peki ya sonra, Kaptan?
+
+#(IT_WAS_ABANDONED) commander-034.ogg
+Hayret bir şey!
+Bunca yıldır o anlamsız yayınlarını dinleyip durduk da bir kez bile tahmin edemedik.
+
+#(YOU_REALLY_FOUGHT_BASE) commander-035.ogg
+Onlarla savaştınız mı, Kaptan!? Umarım ağır kayıp vermemişsinizdir?
+
+#(IM_GLAD_YOU_WON) commander-036.ogg
+Bunu duyduğuma çok sevindim, Kaptan. Keşke ben de orada olabilseydim.
+
+#(IM_SURE_IT_WAS_DIFFICULT) commander-037.ogg
+Eminim sarsıcı bir deneyim olmuştur
+
+#(THAT_WAS_PROBE) commander-038.ogg
+O, Ur-Quan Güvenlik Dronuydu. Gözünü üzerimizden ayırmaz.
+Kaptan, casus drona ne oldu!?
+
+#(DEEP_TROUBLE) commander-039.ogg
+Olamaz. Şu anda muhtemelen Hiperuzay'da yol alıyor
+ve doğrudan en yakın Hiyerarşi karakoluna gidiyordur.
+Ur-Quan burada olduğunuzu öğrendiği an derhal bir savaş filosu gönderecektir!
+
+#(GOOD_NEWS) commander-040.ogg
+Oh be! Ucuz atlattık. O sonda elimizden kaçıp Hiperuzay'a çıksaydı
+göz açıp kapayıncaya kadar boğazımıza kadar Dreadnought'lara batmış olurduk.
+Ne büyük rahatlama!
+
+#(SURE_HOPE) commander-041.ogg
+O sonda Ur-Quan'a ulaşırsa, Kaptan, İKİMİZİN DE başı büyük belada demektir!
+
+#(ABOUT_BASE_AGAIN) commander-042.ogg
+Daha önce de söylediğim gibi, Ur-Quan Dünya'nın etrafına köle kalkanını dikip bu uzay istasyonunu kurduktan sonra
+Ay'da konuşlu bir Spathi ve Ilwrath gemisi birliği bırakmaya karar verdi.
+Teleskoplarımızla Ay üssüne baktık ve aşağıda hala ciddi bir hareketlilik olduğunu doğrulayabiliyoruz
+ama üsle ne HiperDalga Vericisi ile
+ne de geleneksel radyo sinyalleriyle temas kurabildik.
+
+#(COOK_BUTTS) commander-043.ogg
+Ha-ha.. evet, Kaptan, aynen öyle yapacağız!
+
+#(OVERTHROW_ALIENS) commander-044.ogg
+Bunun gerekli olduğunu düşünüyorsanız Kaptan, anlıyorum.
+
+#(KILL_MONSTERS) commander-045.ogg
+Mantıklı bir plan, Kaptan. Hadi işe koyulalım.
+
+#(GOOD_LUCK_AGAIN) commander-046.ogg
+Çabuk dönün, Kaptan.
+
+#(STARBASE_WILL_BE_READY) commander-047.ogg
+Şimdi Kaptan, yıldız üssünün yapılandırma sürecinin
+en az 2 hafta sürmesini bekliyorum, o halde işe koyulalım...
+
+#(overthrow_evil_aliens) 
+Şey... bana güvenin Komutan, bir planım var... hem de çok iyi bir plan! Ama şimdilik gizli kalmalı.
+
+#(annihilate_those_monsters)
+Yavaş yavaş gücümüzü artıracak, müttefik bir yıldız filosu kuracak ve Ur-Quan'ları diz-muadillerinin üstüne çöktüreceğiz.
+
+#(cook_their_butts)
+Sonra da Komutan, uzaylıların kıçını fena halde tekmeleyeceğiz!
+
+#(where_get_radios)
+Radyoaktif maddeleri nereden temin edebiliriz?
+
+#(well_go_get_them_now)
+Şimdi ayrılıp istediğiniz elementleri geri getireceğiz.
+
+#(we_will_transfer_now)
+Radyoaktif maddeleri aktarmaya hazırız.
+
+#(what_will_you_give_us)
+Radyoaktif maddeler karşılığında bize ne vereceksiniz?
+
+#(before_radios_we_need_info)
+Size yardım etmeden önce bazı bilgilere ihtiyacımız var.
+
+#(no_but_well_help0)
+Hayır, bu yıldız gemisi 
+
+#(no_but_well_help1)
+, ama size yardım etmeye hazırız.
+
+#(yes_this_is_supply_ship)
+Şey.. evet, ikmal gemisi BİZİZ. Neyin ikmali gerekiyor?
+
+#(what_slave_planet)
+`Köle gezegen!' `Hiyerarşi ikmal gemisi!'  Neler oluyor burada?
+
+#(i_lied)
+Aslında yalan söyledim, bu ikmal gemisi değil. Kusura bakmayın.
+
+#(plumb_out)
+Şey..., ah be! Şansa bakın ki elimizde hiç kalmamış.
+
+#(we_are_vindicator0)
+Ben Kaptan 
+
+#(we_are_vindicator1)
+, yıldız gemimiz 
+
+#(we_are_vindicator2)
+. Vela yıldız sistemine giden bir Yıldız Kontrolü bilimsel araştırma ekibinden hayatta kalanlarız.
+
+#(first_give_info)
+Bana birkaç şeyi açıklamanız gerekiyor.
+
+#(we_must_go_now)
+Şimdi gitmeliyiz. Döndüğümüzde size daha fazlasını anlatacağım.
+
+#(where_can_i_get_radios)
+İhtiyacınız olan radyoaktif elementleri nerede bulabiliriz?
+
+#(ok_i_will_get_radios)
+İhtiyacınız olan elementleri bulmak için şimdi yola çıkıyoruz.
+
+#(whats_this_starbase)
+Başlangıç olarak, bu yıldız üssünün amacı nedir?
+
+#(what_about_earth)
+Dünya'nın etrafındaki o garip kırmızı parıltı nedir?
+
+#(where_are_urquan)
+Ur-Quan'lar şimdi nerede?
+
+#(our_mission_was_secret)
+Görev son derece gizliydi.
+
+#(we_are_here_to_help)
+Size Öncüller'in teknolojik sırlarını vermek ve Hiyerarşi ile savaşmanıza yardım etmek için Dünya'ya döndük.
+
+#(tell_me_about_base)
+Ay'daki üs hakkında bize ne gibi ayrıntılar verebilirsiniz?
+
+#(we_will_take_care_of_base)
+Şimdi gidip üssü etkisiz hale getireceğiz.
+
+#(tell_me_again)
+Ay'daki Hiyerarşi üssünden tekrar bahsedebilir misiniz?
+
+#(base_was_abandoned)
+Üssü bulduk ama yıllar önce terk edilmişti.
+
+#(we_fought_them)
+Biz, şey... Ay üssüne saldırdık ve düşmanı tamamen yok ettik!
+
+#(oh_yes_big_fight)
+Şey... ah, evet! Çok çetin bir çarpışmaydı.
+
+#(i_lied_it_was_abandoned)
+Aslında yalan söyledim. Üssü terk edilmiş bulduk.
+
+#(i_cant_talk_about_it)
+Sözlerle anlatılamayacak kadar korkunçtu. Şu an bundan bahsedemeyeceğim.
+
+#(name_1)
+Yeni Özgür Yıldızlar İttifakı!
+
+#(name_2)
+Uzaylı Uluslar Birliği!
+
+#(name_3)
+Birleşik Dünyalar Federasyonu!
+
+#(name_40)
+Yüce 
+#(name_41)
+ İmparatorluğu!
+
+#(i_lost_my_lander)
+Kontrolümüz dışındaki koşullar nedeniyle tek iniş aracımız imha oldu. Yerine yenisini verebilir misiniz?
+
+#(i_lost_another_lander)
+Şey... hani... yani... Bir iniş aracı daha kaybettik.
+
+#(need_fuel_mercury)
+Öngörülemeyen bir yakıt sıkıntısı nedeniyle Merkür'e inip radyoaktif maddeleri alamıyoruz.
+
+#(need_fuel_luna)
+Öngörülemeyen bir yakıt sıkıntısı nedeniyle Ay'a inip üssü etkisiz hale getiremiyoruz.
+
+#(need_fuel_again)
+Vay be, yakıt da su gibi gidiyormuş. Bize biraz daha yakıt verebilir misiniz?
+
+#(what_was_red_thing)
+Komutan, Dünya yörüngesindeki o kırmızı, hızlı hareket eden cisim neydi?
+
+#(it_went_away)
+Yaklaştığımızda bir uyarı sinyali gönderip hiperuzaya sıçradı.
+
+#(we_destroyed_it)
+Şey... onu yok ettik! Aynen öyle, paramparça ettik.
+
+#(what_probe)
+Şey, ben başka bir kırmızı şeyi kastetmiştim. Boş verin.
+
+#(take_care_of_base_again)
+Artık Ay üssünün icabına bakmaya hazırız, Komutan. Hoşça kalın.
+
+#(goodbye_commander)
+Hoşça kalın Komutan.
+

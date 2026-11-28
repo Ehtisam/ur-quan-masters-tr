@@ -1,0 +1,278 @@
+#(WE_COME_IN_PEACE_1)	probe-000.ogg
+BARIŞ İÇİN GELDİK.
+
+#(WE_COME_IN_PEACE_2)	probe-001.ogg
+DOST CANLISI BİR TÜRDEN SELAM GETİRDİK.
+
+#(WE_COME_IN_PEACE_3)	probe-002.ogg
+KORKMAYIN. SİZE ZARAR VERMEYECEĞİZ.
+
+#(WE_COME_IN_PEACE_4)	probe-003.ogg
+BURASI SONDA 2418-B, BARIŞÇIL BİR GÖREVDEYİZ.
+
+#(WE_COME_IN_PEACE_5)	probe-004.ogg
+DÜŞMAN DEĞİLİZ VE TÜRÜNÜZLE DOSTÇA İLİŞKİLER KURMAK İSTİYORUZ.
+
+#(WE_COME_IN_PEACE_6)	probe-005.ogg
+HAKKINIZDA DAHA FAZLA BİLGİ EDİNMEK İSTİYORUZ. LÜTFEN VERİ GÖNDERİN.
+
+#(WE_COME_IN_PEACE_7)	probe-006.ogg
+BU SONDA DÜŞMAN DEĞİLDİR. SALDIRMAYIN.
+
+#(WE_COME_IN_PEACE_8)	probe-007.ogg
+BARIŞ İÇİN GELDİK.
+
+#(threat_1)
+Teslim ol ya da yok edil!
+
+#(threat_2)
+Dikkat uzaylı sondası. Düşmanlığı kesmelisin, yoksa gazabımızla yüzleşirsin.
+
+#(threat_3)
+Bana bak sonda! İyi davranmaya çalıştık ama bize ateş edip duruyorsun. O halde şimdi savaşıyoruz!
+
+#(threat_4)
+Yok edilmeye hazırlan!
+
+#(PROGRAMMED_TO_DEFEND_1)	probe-008.ogg
+BU SONDA DÜŞMANCA DAVRANIŞLARA KARŞI SAVUNMA YAPMAYA PROGRAMLANMIŞTIR.
+
+#(PROGRAMMED_TO_DEFEND_2)	probe-009.ogg
+HAYATTA KALMA SİSTEMİ ALT YORDAMI ETKİNLEŞTİRİLDİ. SİLAHLAR DEVREDE.
+
+#(PROGRAMMED_TO_DEFEND_3)	probe-010.ogg
+ÜÇÜNCÜ YASA UYGULANIYOR.
+
+#(PROGRAMMED_TO_DEFEND_4)	probe-011.ogg
+SAVUNMA SİSTEMİ DEVREYE ALINDI. ÇATIŞMA BAŞLIYOR.
+
+#(something_wrong_1)
+Bana türün hakkında ne anlatabilirsin?
+
+#(something_wrong_2)
+Bir sorun mu var? Sanırım anlaşamıyoruz.
+
+#(something_wrong_3)
+Bak, anlamaya çalış. Sana zarar vermek istemiyoruz!
+
+#(something_wrong_4)
+Bununla başa çıkmakta çok zorlanıyorum. Senin derdin ne?
+
+#(NOMINAL_FUNCTION_1)	probe-012.ogg
+BU SONDA ÇOĞALMAK - VERİ KAYDETMEK - UZAYLI TÜRLERLE İLETİŞİM KURMAK ÜZERE PROGRAMLANMIŞTIR.
+
+#(NOMINAL_FUNCTION_2)	probe-013.ogg
+DAHİLİ İZLEYİCİLERE GÖRE HİÇBİR ARIZA YOKTUR.
+
+#(NOMINAL_FUNCTION_3)	probe-014.ogg
+DÖRDÜNCÜ SEVİYE SİSTEM KONTROLÜNÜ BAŞLATIYORUM.
+KONTROL EDİLİYOR... KONTROL EDİLİYOR... KONTROL EDİLİYOR...
+DÖRDÜNCÜ SEVİYE SİSTEM KONTROLÜ HİÇBİR ANORMALLİK VEYA ARIZA BİLDİRMİYOR.
+
+#(NOMINAL_FUNCTION_4)	probe-015.ogg
+TÜM SİSTEMLER NORMAL ÇALIŞMA BİLDİRİYOR.
+
+#(we_are_us_1)
+Dünya'dan geliyoruz, barış görevindeyiz.
+
+#(we_are_us_2)
+Biz de barış için geldik, lütfen bize inan!
+
+#(we_are_us_3)
+Hmmm... belki ters psikoloji işe yarar. Şey... Geber uzaylı pisliği!
+
+#(we_are_us_4)
+Henüz bilmiyorsan diye söylüyorum, biz Dünya'dan gelen ve senin saldırıp durduğun iyi insanlarız.
+
+#(THIS_IS_PROBE_1)	probe-016.ogg
+BURASI SONDA 2418-B. BARIŞÇIL BİR KEŞİF GÖREVİNDEYİZ.
+
+#(THIS_IS_PROBE_2)	probe-017.ogg
+BURASI SONDA 2418-B. UZAYLI YAŞAM FORMLARIYLA DOSTÇA TEMAS KURMAYI AMAÇLIYORUZ.
+
+#(THIS_IS_PROBE_3)	probe-018.ogg
+BURASI SONDA 2418-B. GÖREV KAPSAMINI GENİŞLETMEK İÇİN ÇOĞALIYORUZ.
+
+#(THIS_IS_PROBE_40)	probe-019.ogg
+BURASI SONDA 2418-B. KOORDİNATLAR: 
+
+#(THIS_IS_PROBE_41)	probe-030.ogg
+,
+
+#(THIS_IS_PROBE_42)	probe-031.ogg
+.
+
+#(why_attack_1)
+Uzantımızı dostlukla uzatıyoruz. Yanıtın nedir?
+
+#(why_attack_2)
+Neden bize saldırıyorsun? Senin yaşam formuna düşman değiliz.
+
+#(why_attack_3)
+Niyetimizi yanlış yorumluyorsun. Lütfen saldırma!
+
+#(why_attack_4)
+Ne faydası var ki? Bahse girerim ne dersem diyeyim yine saldıracaksın.
+
+#(PEACEFUL_MISSION_1)	probe-020.ogg
+GÖREV TANIMI ŞÖYLEDİR:
+VERİ KAYDEDEREK UZAYI KATET
+ÇOĞALMAK İÇİN MATERYAL ARA
+GÖREV KAPSAMINI GENİŞLETMEK İÇİN ÇOĞAL
+YAŞAM FORMLARIYLA BARIŞÇIL BİÇİMDE TEMAS KUR
+ON ÇOĞALMADAN SONRA BAŞLANGIÇ NOKTASINA DÖN
+GÖREV TANIMI SONU.
+
+#(PEACEFUL_MISSION_2)	probe-021.ogg
+DAVRANIŞ BELİRLENEN ÖNCELİKLERİ İZLER
+ÇOĞALMA
+VERİ TOPLAMA
+UZAYLI YAŞAM FORMLARIYLA BARIŞÇIL BİÇİMDE TEMAS KURMA.
+
+#(PEACEFUL_MISSION_3)	probe-022.ogg
+ÇOĞALMA DURUMU
+SEKİZ ÇOĞALMA
+SONRAKİ ÇOĞALMA YÜZDE 85 TAMAMLANDI
+BAŞLANGIÇ NOKTASINDAN AYRILIŞTAN BU YANA TAHMİNİ ÇOĞALMA
+583 ÇOĞALMA.
+BU TARİHTEN BİR YIL SONRASI İÇİN ÖNGÖRÜLEN TAHMİNİ ÇOĞALMA
+14.784 ÇOĞALMA.
+BU TARİHTEN BEŞ YIL SONRASI İÇİN ÖNGÖRÜLEN TAHMİNİ ÇOĞALMA
+45.786.412 ÇOĞALMA.
+
+#(PEACEFUL_MISSION_4)	probe-023.ogg
+ÖNCELİKLER BAŞLANGIÇ NOKTASINDA AYARLANDI.
+DAVRANIŞ BELİRLENEN ÖNCELİKLERİ İZLER
+
+#(bye_1)
+Hoşça kal sonda.
+
+#(bye_2)
+Hoşça kal sonda.
+
+#(bye_3)
+Hoşça kal ve cehenneme kadar yolun var.
+
+#(bye_4)
+Bu sefer huzur içinde gitmeme izin verecek misin?
+
+#(GOODBYE_1)	probe-024.ogg
+UZAYLI TEMASI ALT YORDAMI SONLANDIRILIYOR.
+
+#(GOODBYE_2)	probe-025.ogg
+UZAYLI TEMASI ALT YORDAMI SONLANDIRILIYOR.
+
+#(GOODBYE_3)	probe-026.ogg
+UZAYLI TEMASI ALT YORDAMI SONLANDIRILIYOR.
+
+#(GOODBYE_4)	probe-027.ogg
+UZAYLI TEMASI ALT YORDAMI SONLANDIRILIYOR.
+
+#(HOSTILE)	probe-028.ogg
+ÖNCELİK GEÇERSİZ KILINDI. YENİ DAVRANIŞ BELİRLENDİ.
+HEDEF BİLEŞEN MATERYALLERİNE PARÇALANMALI.
+
+#(DESTRUCT_SEQUENCE)	probe-029.ogg
+KENDİNİ İMHA DEVRESİ DEVREYE ALINIYOR.
+
+#(destruct_code)
+İmha dizisini gönder!
+
+#(COORD_PLUS)	probe-032.ogg
++
+
+#(COORD_MINUS)	probe-033.ogg
+-
+
+#(COORD_POINT)	probe-034.ogg
+.
+
+#(ENUMERATE_HUNDRED)	probe-035.ogg
+yüz
+
+#(ENUMERATE_THOUSAND)	probe-036.ogg
+bin
+
+#(ENUMERATE_ZERO)	probe-037.ogg
+sıfır
+
+#(ENUMERATE_ONE)	probe-038.ogg
+bir
+
+#(ENUMERATE_TWO)	probe-039.ogg
+iki
+
+#(ENUMERATE_THREE)	probe-040.ogg
+üç
+
+#(ENUMERATE_FOUR)	probe-041.ogg
+dört
+
+#(ENUMERATE_FIVE)	probe-042.ogg
+beş
+
+#(ENUMERATE_SIX)	probe-043.ogg
+altı
+
+#(ENUMERATE_SEVEN)	probe-044.ogg
+yedi
+
+#(ENUMERATE_EIGHT)	probe-045.ogg
+sekiz
+
+#(ENUMERATE_NINE)	probe-046.ogg
+dokuz
+
+#(ENUMERATE_TEN)	probe-047.ogg
+on
+
+#(ENUMERATE_ELEVEN)	probe-048.ogg
+on bir
+
+#(ENUMERATE_TWELVE)	probe-049.ogg
+on iki
+
+#(ENUMERATE_THIRTEEN)	probe-050.ogg
+on üç
+
+#(ENUMERATE_FOURTEEN)	probe-051.ogg
+on dört
+
+#(ENUMERATE_FIFTEEN)	probe-052.ogg
+on beş
+
+#(ENUMERATE_SIXTEEN)	probe-053.ogg
+on altı
+
+#(ENUMERATE_SEVENTEEN)	probe-054.ogg
+on yedi
+
+#(ENUMERATE_EIGHTEEN)	probe-055.ogg
+on sekiz
+
+#(ENUMERATE_NINETEEN)	probe-056.ogg
+on dokuz
+
+#(ENUMERATE_TWENTY)	probe-057.ogg
+yirmi
+
+#(ENUMERATE_THIRTY)	probe-058.ogg
+otuz
+
+#(ENUMERATE_FOURTY)	probe-059.ogg
+kırk
+
+#(ENUMERATE_FIFTY)	probe-060.ogg
+elli
+
+#(ENUMERATE_SIXTY)	probe-061.ogg
+altmış
+
+#(ENUMERATE_SEVENTY)	probe-062.ogg
+yetmiş
+
+#(ENUMERATE_EIGHTY)	probe-063.ogg
+seksen
+
+#(ENUMERATE_NINETY)	probe-064.ogg
+doksan

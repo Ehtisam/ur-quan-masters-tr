@@ -1,0 +1,521 @@
+#(ZEX_HELLO_1)	vux-000.ogg
+Ah! İnsan ziyaretçiler! Ne büyük bir lütuf!
+Ben Amiral ZEX. Lütfen korkmayın. Türümün geri kalanının aksine, ben İnsanlardan... hoşlanırım.
+Beni şöhretimden, İttifakınızla olan savaş sırasında VUX kuvvetlerine liderlik etmemden tanıyor olabilirsiniz.
+Sizi temin ederim ki o zamanların üzücü bir gerekliliği olan bu davranışım, çok daha nazik, daha kibar bir varlığı gizliyor.
+Lütfen hoş geldiniz! Birbirimizi tanıyabilir... türler arası ilişkimizi geliştirebiliriz.
+Ama durun. Ne kadar da aptalım. Buraya kibar sohbetler etmeye gelmediniz.
+Shofixti Kızlarım için geldiniz.
+
+#(ZEX_HELLO_2)	vux-001.ogg
+Ne kadar da kutsanmışım! En sevdiğim dostlarım, İnsanlar, geri dönmüş.
+Kaptan, sizi tekrar görmek güzel.
+Siz İnsanlar çok ilginç, çok... güzelsiniz.
+Biliyor musunuz, türünüzün pek çok resmi var bende!
+Bana... ilham vermeleri için onları duvarlarımda tutuyorum.
+
+#(ZEX_HELLO_3)	vux-002.ogg
+Kaptan! Bu kadar çabuk döndünüz!
+Dikkatli olsak iyi olur (hih! hih!), yoksa yurttaşlarım hakkımızda fısıldaşmaya başlayacak.
+
+#(ZEX_HELLO_4)	vux-003.ogg
+Leziz, gürbüz İnsan... Dönüşünüzü hevesle bekliyordum.
+
+#(FIGHT_OR_TRADE_1)	vux-004.ogg         
+Kaptan! Sonunda kaçabildiniz demek! Ne kadar da olağanüstü!
+
+#(FIGHT_OR_TRADE_2)	vux-005.ogg         
+İnsan... düşman değil, dost olmalıyız!
+İlişkimizin kapsamı dilediğiniz kadar yakınlaşabilir.
+
+#(what_you_do_here)
+Burada ne yapıyorsunuz, Amiral ZEX?
+
+#(MY_MENAGERIE)	vux-006.ogg
+Ah, ne güzel bir soru! Ama siz zaten her zaman parlak bir tür oldunuz.
+Açıklayayım.
+Benim de küçük bir rol oynadığım Büyük Savaş'tan sonra
+VUX yüksek konseyi, hizmetlerimin takdirine karşılık
+genel VUX halkını rahatsız etmeden... hobimi sürdürebilmem için
+bana bu gezegeni bahşetti.
+Anlayacağınız ben bir koleksiyoncuyum.
+Tüm uzaydaki en seçkin... güzel... yaratıklar koleksiyonuna sahibim.
+
+#(what_about_menagerie)
+Koleksiyon mu? Hayvanat bahçesi gibi bir hayvan koleksiyonu mu yani?
+
+#(NEED_NEW_CREATURE)	vux-007.ogg
+Hayvanlar mı? Hih! Hih! Hih! Ah, hayır Kaptan! Sıradan hayvanlar değil!
+Koleksiyonum yalnızca galaksideki en... güzel... yaratıkları barındırır!
+Çocuklarımın -- onlara böyle demeyi severim -- her biri, onları eşsiz ve özel kılan
+harika özelliklere sahiptir... özellikle de benim için!
+<% comm.getConstellation("Procyon", "chmmr") %> ve <% comm.getConstellation("Vega", "destroyed starbase") %> kadar uzak yerlerden gelme eksiksiz bir canavar çeşitliliğine sahibim.
+Hayır, burası sıradan bir `hayvanat bahçesi' değil!
+Koleksiyonumu oluşturmak ve yavaş yavaş geliştirmek için yıllarca özenle çalıştım.
+Belki belli olmuyordur ama bununla oldukça gurur duyuyorum!
+Ne yazık ki, henüz sahip olmadığım bir yaratık, MUHTEŞEM bir hayvan var.
+O yaratık için neredeyse HER ŞEYİ verirdim, Kaptan.
+
+#(what_about_creature)
+Gidip bu küçük yaratığı sizin için getirirsek, bize Shofixti Kızlarını verir misiniz?
+
+#(ABOUT_CREATURE)	vux-008.ogg
+Hmmm... ne kadar ilginç bir teklif!
+Böyle harika bir fikir kendi aklıma asla gelmezdi.
+Bir dahisiniz, Kaptan!
+Sorunuza cevaben, evet! Teklifinizi kabul ediyorum.
+Yaratığı bana teslim edin, ben de size Shofixti Kızlarını vereyim.
+Hatta yaratığın ana gezegenini bulmanız için size bir ipucu bile vereceğim!
+Bu bilginin kaynağı, binlerce yıl önce bilinmeyen bir uzaylı yazar tarafından kaleme alınmış
+kadim bir yaban hayatı el kitabı. İlgili pasaj şöyle diyor:
+`... yok oluş, O(!) Linch-Nas-Ploh takımyıldızındaki <% comm.getColor("sarı", "vux beast") %> ışıkta güneşlenir.'
+`Linch-Nas-Ploh' ifadesini <% comm.swapIfSeeded("yaklaşık olarak şöyle çevirdik:", "şöyle çevirdik:") %>
+`<% comm.getConstellation("dev canavarı yutmuş olan uzun, ince yaratık", "vux beast") %>.'
+Korkarım bildiğim tek şey bu.
+Umarım yeterli olur.
+
+#(about_creature_again)
+Şu çok istediğiniz yaratığı nerede bulabileceğimi tekrar söyler misiniz?
+
+#(CREATURE_AGAIN)	vux-009.ogg
+Elbette, pürüzsüz tenli dostum!
+Bu bilginin kaynağı, binlerce yıl önce bilinmeyen bir uzaylı yazar tarafından kaleme alınmış
+kadim bir yaban hayatı el kitabı. İlgili pasaj şöyle diyor:
+`... yok oluş, O(!) Linch-Nas-Ploh takımyıldızındaki <% comm.getColor("sarı", "vux beast") %> ışıkta güneşlenir.'
+`Linch-Nas-Ploh' ifadesini <% comm.swapIfSeeded("yaklaşık olarak şöyle çevirdik:", "şöyle çevirdik:") %>
+`<% comm.getConstellation("dev canavarı yutmuş olan uzun, ince yaratık", "vux beast") %>.'
+Korkarım bildiğim tek şey bu.
+Umarım yeterli olur.
+
+#(i_have_beast)
+Amiral ZEX, <% comm.getStarName("Delta Lyncis", "vux beast") %> sistemindeki o iğrenç canavarı yakaladık. Takası yapalım.
+
+#(GIVE_BEAST)	vux-010.ogg
+Ah, ne mükemmel bir haber! Kitinim heyecandan hışırdıyor ve nemleniyor!
+Bunu o kadar uzun zamandır dört gözle bekliyordum ki! Hih! Hih! Hih!
+Astlarım canavarı geminizden teslim almaya hazır bekliyor, Kaptan.
+Transferini gerçekleştirin ve ardından... arzuladığınız Kızları size verelim.
+
+#(ok_take_beast)
+Tamam, canavar TAMAMEN sizin! Ama dikkatli olun, tam bir katil!
+
+#(FOOL_AIEE0)	vux-011.ogg
+Ah! Yeni çocuğum gemide. Ne kadar da iri biri, değil mi!?...
+...ve ne kadar da ele avuca sığmaz!
+Bana bu canavarı verdiğiniz için kelimelerin ötesinde memnunum, Kaptan
+ama korkarım planlarımızda ufak bir değişiklik oldu. Üzücü, ama gerekli.
+Ah, güzel, leziz İnsanım, bana verdiğiniz bu iğrenç, vahşi canavarın
+Çirkinlik koleksiyonumu, Canavarlar Koleksiyonumu tamamlayacağını sanmıştım... Yanılmışım!
+SİZ, İnsan aşkım, en aşağılık, en vahşi ve en sefil olanısınız!
+Koleksiyonum siz olmadan asla tamamlanamaz. Size ihtiyacım var, Kaptan.
+Ama ne yazık ki, rızanızı gönüllü olarak vermeyeceğinizden korkuyorum. Haklı mıyım?
+Bu nedenle, astkomutan DAX, iletişimi sonlandır... modifiye Intruder'ımı ısıt.
+Öncül büküm etkisizleştiriciyi devreye sok. Hih! Hih! Hih!... savaşa hazırlanın!
+
+#(FOOL_AIEE1)	vux-012.ogg
+Astkomutan? Ana konsolum neden çalışmaz hale geldi?
+İletim modu kilitlenmiş!
+Merkezi sistem bilgisayarı hasar gördü derken ne demek istiyorsun? Nasıl!?...
+...Canavar mı!?... Kaçtı mı!!
+Hayır, Astkomutan, bu imkansız. En güçlü muhafaza sistemimizden kaçamazdı
+NE YAPTI?!! Beşinci ve altıncı güverteler mi?! On bir mürettebat mı!!
+Alarmları çal, seni aptal! Şimdi nerede?! Makine dairesi, rapor ver!... Makine dairesi?!
+Astkomutan, bölme kapılarını mühür-- Astkomutan... beni dinliyor musun? Nereye bakıyorsun öyle?
+DİKKATİNİ VER, Astkomutan! Bana konumu hakkında rapor ver-- NEREYE BAKIYORSUN ÖYLE!...
+arkamda mı?
+N- N- ne- n- AAAAAAH!!!!!...
+
+#(why_trust_1)
+Ah, Amiral ZEX, bir şeyi unutmuyor musunuz? Shofixti Kızlarını?
+
+#(TRUST_1)	vux-013.ogg
+Ah evet, sorun değil. Şu anda bile astlarım onları yüzeyden yukarı çıkarıyor.
+O yüzden vakit kaybetmeyelim. Şu enfes canavarı derhal buraya gönderin!
+
+#(why_trust_2)
+Bakın, biz bire bir takasa inanırız. Kızları gördüğümüzde canavarı transfer edeceğiz.
+
+#(TRUST_2)	vux-014.ogg
+Kaptan, Kaptan, ikimiz de onurlu varlıklarız.
+Shofixti Kızlarının yüzeyden yukarı çıkmakta olduğunu söylüyorsam, öyledir.
+Kısa süre içinde onlara kavuşacaksınız, sözüme güvenin... şimdi lütfen, Kaptan, canavar?
+
+#(why_trust_3)
+Şimdi bakın buraya ZEX! İnsanlar ve VUX'lar oldukça fırtınalı bir ilişki yaşadı. Size neden güvenelim?
+
+#(TRUST_3)	vux-015.ogg
+Gerçekten, Kaptan! Onuruma leke sürülüyor!
+Bana iftira attınız ve derinden incindim.
+Farklı olsak da aramızda bir miktar güven inşa ettiğimizi sanıyordum
+ama hayır, şimdi iki türümüzü savaşa sürükleyen
+aynı bağnazlığı ve yanlış anlaşılmayı görüyorum!
+Bu, İnsan ve VUX arasında iyi bir ilişkiyi pekiştirme şansımızdı.
+Benim nüfuzumla, Yüksek Konsey İnsan davasına daha olumlu bir gözle bakmaya
+kolayca ikna edilebilirdi.
+
+#(why_dont_you_attack)
+Amiral ZEX, diğer tüm VUX'ların yaptığı gibi neden bize saldırmıyorsunuz?
+
+#(LIKE_YOU)	vux-016.ogg
+Çünkü İnsanları seviyorum, Kaptan. Türünüze saygı ve hayranlık duyuyorum.
+Halkımın çoğunun bağnaz görüşlerini paylaşmıyorum.
+
+#(why_like_me)
+Ah, Amiral ZEX? Bizi neden seviyorsunuz? Tüm VUX'ların İnsanlardan nefret ettiğini sanıyorduk.
+
+#(LIKE_BECAUSE)	vux-017.ogg
+Hayır, hayır, tüm VUX'lar değil, Kaptan! Çoğu... ama hepsi değil.
+Halkımın çoğunluğu türünüzden birini gördüğünde
+kusmak zorunda kaldığı doğrudur
+ancak aramızda bu tür çocuklukları aşarak daha özgürlükçü bir bakış açısı edinenler var.
+Biz, o birkaç sofistike kişi, güncel modanın kaprislerine ve heveslerine tabi değiliz.
+Sevdiklerimiz ve sevmediklerimiz tamamen kişisel tercihlere dayanır.
+Siz İnsanlardaki... güzelliği görüyoruz. Uzun vadeli bir... ilişkinin değerini.
+Farklısınız, evet. Ama şahsen ben farklılığı severim.
+Aslında ona BAYILIRIM.
+Fiziğiniz o kadar harika bir çeşitliliğe sahip ki! Çok sayıda sert uzvunuz, minicik çift gözleriniz
+çeşitli ten renkleriniz ve vücudunuzun yalnızca belirli kısımlarını kaplayıp
+diğer kısımlarını çıplak ve pürüzsüz bırakan o enfes kıl yamalarınız! Mmmmmm!
+Türünüze değer veriyorum, Kaptan. Sizi tıpkı biz VUX'lar gibi sadece `insan' olarak görüyorum.
+
+#(are_you_a_pervert)
+Vay, Amiral ZEX! Bu biraz fazla tuhaf. Bir çeşit sap-- yani... estet misiniz?
+
+#(CALL_ME_WHAT_YOU_WISH)	vux-018.ogg
+VUX yurttaşlarımla konuştunuz, değil mi?
+Onlar dar kafalı aptallar... her bakımdan bağnazlar.
+Bana ne derseniz deyin, Kaptan. Ben kendimi, şey,
+sadece açık fikirli biri olarak görmeyi seçiyorum... hayatın tüm olasılıklarını deneyimlemekte özgür.
+VUX yöneticileri askeri dehamı reddedemedi, onlara kazandırdığım nice zaferi görmezden gelemedi.
+Ama davranışlarıma tahammül edemediler, arzularımı doğal kabul etmediler,
+bu yüzden beni buraya gönderdiler... bir kahraman sürgününe! Gençlerin zihinlerini `tuhaf' fikirlerim
+ve `sapkın' yaşam tarzımla `zehirlemeyeceğim' bir yere. Hıh... bağnaz aptallar.
+Görüyorsunuz ya Kaptan, siz ve ben o kadar da farklı değiliz.
+VUX çoğunluğundan farklıyız ve bu yüzden VUX'ların gözünde ikimiz de birer canavarız.
+
+#(take_by_force)
+Shofixti Kızlarına ihtiyacımız var. Gerekirse güç kullanmaya hazırız.
+
+#(PRECURSOR_DEVICE)	vux-019.ogg
+Hih! Hih! Hih! Ah, Kaptan, bu ne kadar da talihsiz bir hata
+ikimiz adına da ne büyük bir yanlış olurdu.
+Birbirimizden öğrenecek o kadar çok şeyimiz, birbirimize verecek o kadar çok şeyimiz var ki.
+İki türümüzün ilişkisine bu noktaya kadar gölge düşüren
+o akılsızca ateş edip öldürme işine geri dönmemiz ne büyük bir kayıp olurdu.
+İtiraf etmeliyim ki, kabul görmüş TEK VUX askeri dehası olarak
+devasa kişisel Intruder filomla sizin TEK güçlü, uzaylı yıldız geminizle karşılaşmayı
+ilginç bulurdum ama ah! Ne büyük bir hata olurdu.
+Ayrıca... sizi uyarmamın adil olacağını düşünüyorum, Kaptan
+seferlerimde pek çok ilginç eşya topladım.
+Bu hazinelerin arasında bir Öncül eseri var; yakındaki gemilerin
+acil durum Hiperuzay manevraları yapmasını... yani kaçmasını engelleyen bir büküm etkisizleştirme alanı.
+Geminizin arkasındaki yara izlerinden bu tür pek çok kaçış yaptığınızı fark ettim.
+Yani anlıyorsunuz ya, Kaptan, bana saldırırsanız, neredeyse sonsuz sayıda düşman savaş gemisine
+komuta eden VUX tarihinin en büyük askeri taktikçisiyle karşılaşacaksınız
+ve bu savaş Ölümüne olacak!
+Elbette bir alternatif bulabiliriz.
+
+#(regardless)
+Öncül Eserinize rağmen sizinle savaşacağız!
+
+#(THEN_FIGHT)	vux-020.ogg
+Pekala... Ölümüne!
+
+#(you_lied)
+Yalan söylediniz, Amiral ZEX!!! Ortada `büküm etkisizleştirme alanı' falan yoktu! Sahtekar!
+
+#(YUP_LIED)	vux-021.ogg
+Evet, yalan söyledim.
+Şüphesiz, küçük bir yalan yüzlerce gereksiz ölümü önleyebiliyorsa, bu kabul edilebilir bir şeydir.
+Ne yazık ki yalanımı fark ettiniz ve hiç kuşkusuz can kayıpları yaşandı.
+Felaketimiz olmadan önce bu akılsızca saldırganlığa son verelim.
+
+#(kill_you)
+Hiçbir `cihazınızdan' korkmuyoruz. Şimdi sizi öldüreceğiz!
+
+#(FIGHT_AGAIN)	vux-022.ogg
+Talihsiz. Kasvetli... ve talihsiz.
+Kaptan, böyle bir cihaz olmasa bile, emrimdeki ezici güçleri anlamalısınız!
+Burada beni yenemezsiniz. Bu imkansız.
+Ama... istediğiniz şey bir savaşsa, öyle olsun.
+
+#(bye_zex)
+Hoşça kalın, Amiral ZEX.
+
+#(GOODBYE_ZEX)	vux-023.ogg
+Hoşça kalın, güzel İnsan. Umarım bir gün dost olarak buluşabiliriz... belki daha da fazlası.
+
+#(HOMEWORLD_HELLO_1)	vux-024.ogg
+VUX teknolojisinin ikramı olan hayatınızın sonuna hoş geldiniz.
+Sonsuz sayıdaki Intruder gemilerimiz şu anda bile buharlaştırıcılarını konumunuza kilitliyor
+ve acı verici, ucube varlığınıza mümkün olan en kısa sürede son vereceğiz.
+Bu arada, işte size biraz müzik...
+
+#(HOMEWORLD_HELLO_2)	vux-025.ogg
+Tekrar merhaba. VUX bölgesine izinsiz girmekten keyif aldığınızı umuyor
+ve mümkün olan en erken fırsatta sizi varoluştan silmeyi dört gözle bekliyoruz.
+Yenilmez kuvvetlerimizi aşarak yüzeyimize kadar savaşabileceğinize inanıyorsanız, haklısınız.
+Biraz kül ve birkaç tutam keskin buharın en azından oraya kadar ulaşacağı kesin.
+Bugünkü özel menümüzde parçacık parçalama var!
+O halde lütfen beslenme deliğinizi açıp çığlık atmaya başlarsanız, başlayacağız.
+
+#(HOMEWORLD_HELLO_3)	vux-026.ogg
+Topyekun imhaya tekrar hoş geldiniz; hani derler ya
+birincisi cilveli, ikincisi kavunlu
+ama üçüncüsü gerçekten can yakar.
+Lütfen geminiz duman çıkarmaya başlayana kadar yerinizde kalın
+ardından kafanızı acı verici bir şekilde yere vurmaktan çekinmeyin.
+
+#(HOMEWORLD_HELLO_4)	vux-027.ogg
+Aşağılık yaşam formlarına yönelik VUX selamlama dağarcığını tükettiğiniz için tebrikler.
+Bu fırsatı değerlendirip uyluk kazıyıcılarımızı geminize kilitleyebilir
+ve size tatsız bir ahiret dileyebilir miyiz?
+
+#(SPACE_HELLO_1)	vux-028.ogg
+VUX'tan selamlar!... Yaşam formu imhasında son nokta!
+Savaş makinelerimizle yakından tanışmak için
+iki elinizi gözlerinizin üzerine koyun ve üçe kadar sayın yeter.
+
+#(SPACE_HELLO_2)	vux-029.ogg
+Selamlar, hayatta kalma içgüdünüz her daim bu kadar sönük olsun.
+Intruder'larımız geminizi kuşatırken, iki elinizi başınızın üzerine kaldırıp
+zıpzıp uvi ustası ZEN DUX'un şöyle başlayan kadim ilahisini söylemek isteyebilirsiniz...
+`AAAAAAAAA AAAAAAHH!!!'
+
+#(SPACE_HELLO_3)	vux-030.ogg
+Burası VUX Komutanı YAX. Buradaki ekip adına
+sizinle alay etmekten ne kadar keyif aldığımızı söylemek
+ve artık tüketmiş olduğunuz VUX nezaketinin sınırlarını
+zorladığınız için sizi tebrik etmek isterim. Bu nedenle, bırakın sadece şunu söyleyeyim
+Geber, seni iki gözlü iğrenç yüzsüz sümüklüböcek!
+
+#(SPACE_HELLO_4)	vux-031.ogg
+Tekrar hoş geldiniz. Tüm uyumlu yok edicilerimiz şu anda çevrimdışı
+ancak mevcut rotanızı ve hızınızı koruma zahmetine katlanırsanız
+biri kısa süre içinde sizi imha etmek için boşa çıkacaktır.
+
+#(kill_you_squids_1)
+Sizi ucube kalamarlar! Küstahlığınız yüzünden sizi öldüreceğiz!
+
+#(kill_you_squids_2)
+Hayatımda gördüğüm en aşağılık, en iğrenç yaratıksın!
+
+#(kill_you_squids_3)
+Şunu söylemeliyim ki, kusmuk-metredeki puanın EN AZ doksan altı olurdu.
+
+#(kill_you_squids_4)
+Seni şişkin protoplazma torbası! Seni solucan!
+
+#(WE_FIGHT)	vux-032.ogg
+Herkes izlesin! Şimdi şu iğrenç küçük canavarı öldüreceğiz!
+
+#(why_so_mean)
+Türümüze karşı neden bu kadar düşmancasınız?
+
+#(URQUAN_SLAVES)	vux-033.ogg
+Öğğ! Olası sandığımdan bile daha çirkinsin!
+Midemi bulandırdığını görmüyor musun?
+Lütfen, pis yaratık, kafanı çevir, hatta daha iyisi, üzerine bir çuval geçir.
+Boş ver, ekranımı katlanılabilir olacak kadar kararttım.
+Soruna gelince, cevabımız basit.
+Sana saldırmak zorundayız çünkü efendilerimiz Ur-Quan'lar böyle istiyor!
+Şimdi sakıncası yoksa, kafanı öyle sallamayı kes.
+Biz VUX'lar bu hareket kabiliyetine sahip değiliz
+ve sanki boynun kırılmış da
+saçmalayan bir cesetmişsin gibi görünüyor. Öğğ.
+
+#(deeper_reason)
+Bizden nefret etmenizin başka bir sebebi mi var? Hadi, gerçeği söyleyin.
+
+#(OLD_INSULT)	vux-034.ogg
+Başka bir sebebe ihtiyacımız mı var?
+Ah! Anlıyorum. İlk İnsan Karşılaşması'ndan bahsediyorsunuz
+şu Hakaret'ten!
+Daha ne söylenebilir ki? O gün türünüz gerçek kaba doğasını kanıtladı.
+Görüyorsunuz ya, biz VUX'lar açık fikirliliğimizle gurur duyarız
+sizinki gibi en tuhaf ve iğrenç suratların bile ötesini görebilme yeteneğimizle
+ama o hakaret o kadar alçakça, o kadar tamamen kınanasıydı ki onu asla unutmayacağız.
+Evet, dürüst olmak gerekirse, o olay tavır ayarımızı neredeyse `İĞRENME' konumuna sabitledi.
+Sanırım sizden sonsuza dek tiksineceğiz.
+
+#(if_we_apologize)
+Ya özür dilersek? O zaman ateşkes konuşabilir miyiz?
+
+#(PROBABLY_NOT)	vux-035.ogg
+Eee... muhtemelen hayır. Görüyorsunuz ya, biz VUX'lar son derece makul varlıklar olsak da
+ve bir ırkı asla yalnızca (öğk!) dış görünüşüne göre yargılamayacak olsak da
+Kaptan Rand'ınızın hakareti o kadar büyüktü ki türünüzü muhtemelen asla affetmeyeceğiz.
+
+#(try_any_way)
+Pekala, yine de deneyeceğim. Dünya Halkı Huzurunuzda VUX'lardan Özür Diler!
+
+#(NOPE)	vux-036.ogg
+Olmadı. Bunun yeterli olacağını sanmıyordum zaten. İnandırıcılıktan yoksundu.
+Üzgünüm ama korkarım şimdi sizi öldürmek zorunda kalacağız.
+
+#(APOLOGIZE_IN_SPACE)	vux-037.ogg
+Rand adlı İnsan bizim yıldız gemisi komutanlarımızdan birini gücendirdiği için
+burada, Anavatan'da özür dilemek faydasız.
+Ayrıca, yaşamak için fazla iğrenç olduğunuza karar verdik
+bu yüzden sizi buharlaştırmaya karar verdik.
+
+#(apology_1)
+Tekrar deneyelim. Biz, Dünya Halkı, Kaptan Rand'ın Yaptığı O Aptalca Hakaret İçin Gerçekten, Yürekten Özür Dileriz!
+
+#(NOT_ACCEPTED_1)	vux-038.ogg
+Hayır. Bu da kesmedi.
+
+#(apology_2)
+Siz HAKLIYDINIZ! Biz HAKSIZDIK. Artık her şeyi çok net görüyoruz!
+
+#(NOT_ACCEPTED_2)	vux-039.ogg
+Bunu içtenlikle söylediğinizi sanmıyorum.
+
+#(apology_3)
+Lüüüüüüüüütfen bizi affedin!
+
+#(NOT_ACCEPTED_3)	vux-040.ogg
+Bunu sırf biz VUX'lardan bir şeyler koparmak istediğiniz için söylediniz. Gerçekten kastetmediniz.
+
+#(apology_4)
+Çok - özür - dileriz! Yalan söylüyorsam bin tane böcek en yumuşak yerlerimi soksun!
+
+#(NOT_ACCEPTED_4)	vux-041.ogg
+Anlamsız. Neden tekrar deneme zahmetine giriyorsunuz ki?
+
+#(apology_5)
+1 milyon imzalı bir dilekçe sunmak istiyoruz! Her birinde `Özür dilerim!' yazıyor.
+
+#(NOT_ACCEPTED_5)	vux-042.ogg
+İyi bir deneme, Kaptan... ama yeterince iyi değil.
+
+#(apology_6)
+Haksız mı? Evet, haksızdık. Ah, hem de ne haksız! Vay canına, ne kadar da haksızmışız! Haksızların en haksızı.
+
+#(NOT_ACCEPTED_6)	vux-043.ogg
+Gerçek bir pişmanlık kırıntısı seziyoruz ama sizi affetmeye yetmez.
+
+#(apology_7)
+(Ters psikoloji deneyelim) Dinleyin VUX'lar! Haklısınız! Rand'ın acımasız lafının kefaretini asla ödeyemeyiz!
+
+#(NOT_ACCEPTED_7)	vux-044.ogg
+Öyle mi? Tam da belki sizi affetmeyi düşünmeliyiz diye geçiriyordum aklımdan
+ama sanırım haklısınız.
+Artık geri dönüş yok.
+
+#(apology_8)
+Keder bir çakıl taşı olsaydı, pişmanlığımız... pişmanlığımız!... devasa bir kaya olurdu!
+
+#(NOT_ACCEPTED_8)	vux-045.ogg
+Hey! Bu bayağı iyiydi!
+Türünüzün geçmişteki aptallığı için sesinizdeki gerçek hüznü hissedebildim.
+Ne yazık ki yeterince iyi değildi.
+
+#(apology_9)
+Affınıza mazhar olmak için yapabileceğimiz HERHANGİ BİR ŞEY varsa, bin kere yaparız.
+
+#(NOT_ACCEPTED_9)	vux-046.ogg
+Imm..., eee... olabilecek en iyi özür buydu sanırım
+ama kabul etmiyoruz çünkü... çünkü... şey, sırf İŞTE ONDAN!
+
+#(apology_10)
+Lütfen, mantık aşkına. Şu sözlere kulak verin: Biz, Dünya Halkı, VUX'lardan Özür Dileriz.
+
+#(TRUTH)	vux-047.ogg
+AAAYYY! İnsan! O acınası özürlerinizle peşimizi bırakmadınız, bırakmadınız, bırakmadınız!
+Bizi delirtiyorsunuz! DURUN! Lütfen DURUN!
+Pes ediyoruz. Kabul ediyoruz! Kabul ediyoruz! Rand'ın hakaretini artık türünüze karşı kullanmayacağız.
+Sonsuza dek affedildiniz, yeter ki özür dilemeyi kesin!
+Ama şimdi bizi siz insanlardan nefret etmemizin GERÇEK sebebini açıklamaya zorladınız
+hiçbir makul gerekçesi olmayan utanç verici ama yine de inkar edilemez bir sebebi!
+İnsan! Bize göre O KADAR çirkin, O KADAR iğrençsiniz ki türünüzle ASLA barış yapamayacağız!
+Ne zaman sizin gibileri görsek, sizi tekmelemek!... ezmek!... posanızı çıkarmak!...
+...o çirkin suratlarınızı tüm evrenden buharlaştırmak istiyoruz!
+Bunun mantıksız olduğunu biliyoruz! Nasıl görüneceğinizi seçme şansınız olmadığını biliyoruz!
+Yaratıcı'nın sizi kokuşmuş bir dışkıya benzetmesinin zalim bir kader olduğunu biliyoruz
+ama BUNA DAYANAMIYORUZ!
+Şu an bile, o dayanılmaz sefilliğiniz yüzünden
+iğrenç bir seçimle karşı karşıyayım: sizinle konuşmaya devam edip kontrolsüzce kusmak
+ya da iletişimi kesip geminize saldırmak...
+
+#(whats_up_hostile)
+VUX. Sizi daha yakından tanımak istiyoruz. Belki o zaman göz göze... göz gözlere gelebiliriz.
+
+#(GENERAL_INFO_HOSTILE_1)	vux-048.ogg
+Bakın, kusmuk torbası uzaylı. Eğer türümüzden biriyle
+midesini bulandırmadan konuşmak istiyorsanız
+neden <% comm.getStarName("Alpha Cerenkov", "maidens") %> sistemindeki dünyasında Amiral ZEX'i görmeye gitmiyorsunuz?
+Kendisi (öğk!) insanlardan hoşlanır.
+
+#(GENERAL_INFO_HOSTILE_2)	vux-049.ogg
+Ağzınızdaki şu sarımsı beyaz sert şeylere bakın!
+O etli organı ısırmadan nasıl duruyorsunuz... İğrenç!
+
+#(GENERAL_INFO_HOSTILE_3)	vux-050.ogg
+Iyy! Dilinizi öyle göstermeyin. Midemi bulandırıyor.
+
+#(GENERAL_INFO_HOSTILE_4)	vux-051.ogg
+Unutun gitsin, insan. Size bakmak zorundayken sağlıklı düşünemiyoruz.
+Yalnızlık çekiyorsanız <% comm.getStarName("Alpha Cerenkov", "maidens") %> sistemine gidin ve şu sapık Amiral ZEX ile konuşun.
+
+#(cant_we_be_friends_1)
+Neden arkadaş olamıyoruz? Ben SİZDEN hoşlandım.
+
+#(NEVER_UGLY_HUMANS_1)	vux-052.ogg
+Dinledim. Duydum. BENDEN hoşlandığınızı biliyorum.
+Ama sorun şu ki, ben sizden TİKSİNİYORUM!
+Merak ediyorsanız diye söylüyorum, bu yüzden saldırıyorum.
+
+#(cant_we_be_friends_2)
+İş birliği yaparak kazanacağımız çok şey var. Sadece deneyin.
+
+#(NEVER_UGLY_HUMANS_2)	vux-053.ogg
+Tamam, sizden hoşlanmayı deneyeceğim.
+Gerçekten deniyorum.
+Yook! Bu asla işe yaramayacak.
+Ne zaman o dost canlısı gülümseyen suratınızı düşünmeye çalışsam
+(öğk!) içim dışıma çıkacak gibi oluyor.
+Daha iyi bir fikrim var. Sizi öldüreceğim.
+
+#(cant_we_be_friends_3)
+Kimse size `kitabı kapağına göre yargılamamalısın' demedi mi hiç?
+
+#(NEVER_UGLY_HUMANS_3)	vux-054.ogg
+Biz VUX'lara ne kadar çirkin göründüğünüzü bilmek ister misiniz? Söyleyeyim.
+Siz insanlar O KADAR çirkinsiniz ki, çocuklarım uslu dursun diye arkamda sizin bir resminizi tutuyorum
+ve çocuklara eğer uslu durmazlarsa resmi onlara göstereceğimi söylüyorum!
+Çok kötü bir babayım (hıçk!) Sizi yok etmeliyim... çocuklar için!
+
+#(cant_we_be_friends_4)
+Siz sadece bir grup bağnazsınız. Sizi bundan daha iyi sanırdım.
+
+#(NEVER_UGLY_HUMANS_4)	vux-055.ogg
+Bu GERÇEKTEN utanç verici. Akılcı olmakla gurur duyarız!
+Ama o kadar iğrençsiniz ki sizi öldürmek ZORUNDAYMIŞIZ gibi hissediyoruz!
+Hem de hemen şimdi!
+
+#(bye_hostile_space)
+Pekala, BU tamamen boşunaydı. Hoşça kalın.
+
+#(GOODBYE_AND_DIE_HOSTILE_SPACE_1)	vux-056.ogg
+İnsan, Ur-Quan'lara olan bağlılığımıza
+ve genel olarak iğrenç tavırlarınıza dayanarak, sizi paramparça etmeye karar verdik.
+
+#(GOODBYE_AND_DIE_HOSTILE_SPACE_2)	vux-057.ogg
+Bekleyin! Söyleyecek son bir şeyim var
+Geberin!
+
+#(GOODBYE_AND_DIE_HOSTILE_SPACE_3)	vux-058.ogg
+Bütünün iyiliği için, şimdi o kokuşmuş varlığınızı sileceğim.
+
+#(GOODBYE_AND_DIE_HOSTILE_SPACE_4)	vux-059.ogg
+Başka seçeneğimiz yok. Fazla sefilsiniz. Sizi ortadan kaldıracağız.
+
+#(OUT_TAKES) vux-060.ogg
+Olamaz! Yine şu aşırı iğrenç insanlardan biri!
+Çabuk, gözünüzü saklayın!
+AAAH! Ağzındaki şu etli kırmızı şeye bakın
+ıslak bir kan kurdu gibi nasıl da kıvranıp bükülüyor
+ve kafatasından fırlayan o sert beyaz çıkıntıların üzerinde geziniyor!
+Sanırım kusacağım.
+

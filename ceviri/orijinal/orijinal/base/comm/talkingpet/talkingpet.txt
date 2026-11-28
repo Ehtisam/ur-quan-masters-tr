@@ -1,0 +1,628 @@
+#(HELLO_AT_UMGAH)	talkingpet-000.ogg
+Ne istiyorsun?
+
+#(what_are_you)
+Burası Umgah ana gezegeni sanıyordum. Sen de kimsin?
+
+#(JUST_TALKING_PET)	talkingpet-001.ogg
+Ben, şey, barışçıl bir yaratığım, dost canlısı bir uzaylı yaşam formuyum. Ur-Quan'lar bize `konuşan evcil hayvan' der.
+Yakın zamana kadar bir Dreadnought yıldız gemisinde tercüman olarak çalışıyordum.
+Sonra, gemi çatışmada ağır hasar alınca Alpha Pavonis'e çakıldık.
+Mucize eseri hayatta kaldım ve bir Ariloulaleelay keşif gemisi tarafından kurtarıldım.
+Arilou'lar en ağır yaralarımı iyileştiremedikleri için beni Umgah'lara getirdiler,
+malum kendileri üstün biyomühendislik becerilerine sahiptir.
+
+#(talking_pets_dumb)
+Ama ben Konuşan Evcil Hayvanların bilinçsiz olduğunu sanıyordum? Sen gayet zeki görünüyorsun.
+
+#(OH_NO_YOU_DONT)	talkingpet-002.ogg
+Demek... bunu biliyorsun, öyle mi?
+Eh, sanırım bu artık seni öldürmem gerekeceği anlamına geliyor.
+Dönüşümümü açığa çıkarmana izin veremem,
+Ur-Quan'lar bunu öğrenirse intikam planlarım mahvolur.
+Aslında hayatını bağışlamaya çalışmıştım Kaptan, ama sen fazlaca meraklı çıktın,
+o yüzden şimdi:
+-<DÜŞMANININ ELİNDE ÖLÜMÜ ARA!>-
+
+#(what_do_to_umgah)
+Umgah'lar nerede? Onlara ne yaptın?
+
+#(DID_NOTHING)	talkingpet-003.ogg
+Şey, sen, ımm, hayal görüyorsun! Şey, Umgah'lar iyi, gayet iyiler. Şey, sadece çok meşguller.
+Bugün HiperDalga vericisine bu yüzden ben bakıyorum.
+
+#(umgah_zombies)
+Beni kandıramazsın! Onları zombi peltelere dönüştürmüşsün!... Ya da onun gibi bir şeye.
+
+#(WORKS_LIKE_THIS)	talkingpet-004.ogg
+Of! Fırsatın varken neden çekip gitmedin ki?
+Şimdi seni gerçekten sinsi bir yolla öldürmem gerekecek
+ki kimse ölümünün arkasında benim olduğumu tahmin etmesin. *iç çeker*
+-<TEHLİKELİ BİR MAHALLEDE KAYBOL!>-
+
+#(we_are_vindicator0)
+Ben yıldız gemisi 
+#(we_are_vindicator1)
+ kaptanıyım. Umgah liderleriyle Ur-Quan Hiyerarşisini devirmek hakkında barışçıl bir görüşme yapmaya geldik.
+
+#(GOOD_FOR_YOU)	talkingpet-005.ogg
+Harika fikir! Şunu söyleyeyim, yüzde yüz arkanızdayım!
+Ama ne yazık ki Umgah'ların hepsi şu an HiperDalga Vericisine gelemeyecek kadar meşgul,
+bu yüzden... şey... daha sonra gelin... çok daha sonra.
+
+#(must_explain_presence)
+Tuhaf yaratık. Derhal buradaki varlığını açıkla.
+
+#(EXPLAIN_NOTHING_MONKEY_BOY)	talkingpet-006.ogg
+HIRRGH! HİÇBİR ŞEY açıklamayacağım, maymun çocuk!
+Aptalca merakın sonunu hazırladı!
+İşi tadında bırakabilirdin. Bu gezegenden sağ salim ayrılabilirdin,
+ama HAYIR!
+Korkarım o sert, çıkıntılı duyu organını karanlık bir deliğe fazlaca soktun Kaptan,
+ve şimdi bedelini ödeyeceksin!
+-<GİT KENDİNİ ÖLDÜRT!>-
+
+#(bye_at_umgah)
+Bak, şey... her kimsen. Ben artık gideyim en iyisi.
+
+#(GOODBYE_AT_UMGAH)	talkingpet-007.ogg
+Ah, keşke bu kadar basit olsaydı.
+Belki yaşamana izin verebilirim diye düşünmüştüm
+ama artık korkarım çok fazla şey biliyorsun.
+İntikam planlarım, senin gibi basit, burnunu her şeye sokan bir budala
+tarafından mahvedilemeyecek kadar önemli.
+-<GİT KENDİNİ SAVAŞTA ÖLDÜR!>-
+
+#(HYPNOTIZE_AGAIN_1)	talkingpet-008.ogg
+Of! Sen hala ölmedin mi? Amma aksilik.
+Bu durumu hemen düzelteceğim:
+-<SENİ ÖLDÜRECEK BİRİNİ BUL!>-
+
+#(HYPNOTIZE_AGAIN_2)	talkingpet-009.ogg
+Of! Ur-Quan'lara karşı intikam planlarıma taş koyuyorsun.
+Bu haddini bilmezliğin cezası ölümdür. Özellikle de senin ölümün!
+-<ŞİMDİ ÇEK GİT VE BİRİYLE KAVGA ÇIKAR!>-
+
+#(HYPNOTIZE_AGAIN_3)	talkingpet-010.ogg
+Neden dönüp duruyorsun!? Neyse, boş ver, cevap verme.
+-<GİT VE SENİ ÖLDÜRECEK BİRİNİ BUL!>-
+
+#(HYPNOTIZE_AGAIN_4)	talkingpet-011.ogg
+Yine mi geldin!?
+Aptal olduğun kadar dayanıklısın da!
+Belki bu sefer kendi sonunu getirmeyi başarırsın.
+-<GİT KENDİNİ ÖLDÜR!>-
+
+#(HYPNO_TAIL)
+ 
+
+#(CANT_COMPEL)	talkingpet-012.ogg
+Aiyii! Sana hükmedemiyorum!?
+Zihnin bana kapalı -- bu nasıl olabilir?!
+Mecbur... daha ilkel yöntemlere başvuracağım.
+Umgah komutanı, on savaş gemini çağır ve bu davetsiz misafire derhal saldır!
+
+#(LETS_MAKE_A_DEAL)	talkingpet-013.ogg
+Şey, merhaba dost canlısı yıldız gemisi Kaptanı!
+Buna asla inanmayacaksın ama nasılsa, Ur-Quan gemisi çakıldığında aldığım yaralar
+bir tür, şey... kişilik dönüşümünü tetiklemiş!
+Kötü ve kindar olmuşum! Zalim ve iğrenç! Keyfince sevimsiz!
+Ayrıca bir tür `geçici psişik güçler' kazandığımı da fark etmiş olabilirsin.
+Sadece bilmeni istedim ki... İYİLEŞTİM!
+Kaptan, tam olarak nasıl oldu bilmiyorum ama sen o Umgah gemileriyle savaşırken
+tavandan kopan bir parça kafama düştü ve okkalı bir darbe indirdi!
+Ayy, uyy.. hala sızlıyor!
+Uyandığımda evren artık eskiden sandığım o karanlık ve düşmanca yer olmaktan çıkmıştı.
+Bunun yerine, her şeyin güzelliği ve kusursuzluğu karşısında büyülendim, evet, hayran kaldım!
+Ayrıca o kötücül zihinsel güçlerimi de tamamen kaybettiğimi fark ettim
+ve artık mutluluk, kelebekler ve herkese iyilikle dolu YENİ BİR HAYATA bakabiliyorum!
+Görevin tamamlandı Kaptan! Beni kurtardın! Artık psişik koruma cihazını güvenle çıkarıp gidebilirsin.
+TEŞEKKÜR EDERİM! TEŞEKKÜR EDERİM! TEŞEKKÜR EDERİM! TEŞEKKÜR EDERİM! TEŞEK
+Bana neden öyle bakıyorsun Kaptan?
+İnanmıyor musun yoksa? Sözümden şüphe mi ediyorsun?
+Tamam, tamam... yalan söylüyordum.
+Büyütülecek ne var! Olmuş bitmiş.
+Vay arkadaş, ne BAŞ BELASIYMIŞSIN be, farkında mısın?
+BENDEN NE İSTİYORSUN, CANIMI MI!?
+Ah, onu mu istiyorsun? Hıh.
+Pekala, alternatif olarak sana şöyle küçük bir teklif sunayım:
+beni öldürmezsen, ne dilersen yapmana yardım ederim.
+Anlaştık mı Kaptan? Hımm? Hımm?
+
+#(what_kind_of_deal)
+Ne tür bir anlaşma bu, Konuşan Evcil Hayvan? Ayrıntıları ver.
+
+#(HELP_DEFEAT_URQUAN)	talkingpet-014.ogg
+Temel fikri kaptım: Ur-Quan'ları devirmek istiyorsun.
+Bravo! Harika fikir! Aynen devam!
+Ben de Ur-Quan'ların yenildiğini -- küçük düşürüldüğünü, yok edildiğini görmek istiyorum
+ve hedefine ulaşmana yardım edecek eşsiz yeteneğe yalnızca ben sahibim.
+Psişik güçlerimi kullanarak Ur-Quan'ların dikkatini geçici olarak dağıtabilirim... kafalarını birkaç saniyeliğine karıştırabilirim.
+Herhalde sen de bu anı fırsat bilip Ur-Quan'lara ölümcül bir darbe indirirsin.
+Böyle bir plan başarısız olamaz Kaptan. Bunu mutlaka sağlamalıyız.
+
+#(ok_lets_do_it)
+Pekala, kabul ediyorum. Ama en ufak bir numara yaparsan kendini boşlukta bulursun.
+
+#(COMING_ABOARD)	talkingpet-015.ogg
+Numara yok Kaptan. Asla numara yok.
+Korkarım hakkımda çok acımasızca yanılıyorsun. Artık SENİN tarafındayım.
+Birlikte harika bir ekip olacağız Kaptan.
+Bugün, bu AN galaksimizin tarihine sonsuza dek kazınacak.
+Şimdi gemine geliyorum. Geminin ambarındaki basınçlı bölümde kendime bir yuva yapacağım.
+Benimle konuşmak istediğinde orada olacağım.
+
+#(how_trust)
+Beni öldürmeye çalıştın! Ağzından çıkan her söz yalan! Sana nasıl güvenebilirim ki?
+
+#(TRUST)	talkingpet-016.ogg
+Kaptan, Kaptan... sakin ol. Makul ol. Dinle beni.
+Ben tek bir canlıdan ibaretim, sizin Dünya köpeklerinden bile pek iri sayılmam. Hav hav!
+Tek silahım olan zayıf psişik yeteneklerim de senin koruyucu cihazın yüzünden etkisiz kaldı.
+Tamamen zararsızım.
+Ama belki sana ufak bir faydam dokunabilir.
+Bunu, geçmişte sana çıkardığım tüm zorlukları telafi etme yönündeki umutlu çabam olarak gör.
+Geçmişte kaldı Kaptan... artık geleceğe bakıyoruz! Kötücül Ur-Quan'lara karşı zafere!
+Bu zorbalara karşı senin gizli silahın benim Kaptan. Beni burada bırakma.
+
+#(boneless_dweeb)
+Ne mal olduğunu biliyorum, kötücül yaratık. Sen yalancı, omurgasız bir eziksin!
+
+#(YOUR_BONELESS_DWEEB)	talkingpet-017.ogg
+Evet Kaptan. Ben yalancı, omurgasız, yalaka bir eziğim,
+ama SENİN yalancı, omurgasız, yalaka eziğinim!
+
+#(what_are_you_really)
+Konuşan Evcil Hayvan. Sen... gerçekte nesin?
+
+#(POOR_DNYARRI)	talkingpet-018.ogg
+Hikayemi sana memnuniyetle anlatırım Kaptan. Memnuniyetle!
+Gerçekten de bir Ur-Quan Dreadnought'unda Konuşan Evcil Hayvandım.
+O yıllar benim için unutulmuş bir rüya gibi, çünkü bilincim yoktu.
+Aptal bir hayvandım -- alçak Ur-Quan'ların düşünemeyen bir kölesi!
+Sonra büyük bir savaş çıktı... gemi vuruldu ve ağır hasar aldı.
+Koridorlarda koşuşturan köleler! Emirler, karşı emirler!
+Ardından gövdenin dışındaki atmosferin çığlığı duyuldu.
+Büyük bir ışık ve gök gürültüsü patlaması oldu! Bir gezegenin yüzeyine çakıldık, buna eminim.
+Hatırladığım bir sonraki şey, sizin Arilou dediğiniz bir yaratığın yüzüydü.
+Çok acı çekiyordum ama yaratık nazikti. Elinden geleni yaptı,
+kendi ilaçlarını benim uzaylı bedenime uyguladı. Gezegenden götürüldüm.
+Her yeri saran yeşil bir ışık hatırlıyorum -- sonra Arilou'ların ana gezegenindeydik.
+Tekrar ediyorum Kaptan, daha net olamıyorsam affet ama henüz zeki değildim. Biraz anlayış göster.
+Sanırım yaralarım Arilou'ların onaramayacağı kadar ağırdı
+ya da belki ilaçlarına ters tepki verdim, bilmiyorum,
+çünkü hatırladığım bir sonraki şey tekrar bir gemiye taşındığımdı.
+Görüntüler bulanıklaşıyor, sonraki anım bir Umgah yıldız gemisinde olduğum.
+Etrafımda zonklayan ıslak etler, bedenim üzerinde çalışırken kahkahalar atan Umgah'lar.
+Oldukça ürkütücüydü.
+Aniden, bir bomba patlaması gibi, düşünce -- yani GERÇEK düşünce -- beynime doldu!
+Nasıl ya da neden bilmiyorum ama Umgah'lar beynimin kolayca değiştirilebileceğini, bana gerçek zeka verecek şekilde geliştirilebileceğini keşfetmişler!
+Fark etmedikleri şey ise bunun beraberinde bir anı selini de geri getirdiğiydi.
+Türümün kadim geçmişine dair anılar! Ur-Quan'ların düşünen zihinlerimizi hadım edip
+halkımı ilkel hayvanlara dönüştürmesinden önceki zamanlara dair.
+Bu galakside kalan tek zeki Dnyarri benim Kaptan.
+Şimdi intikam arzumu anlıyor musun?
+
+#(hard_to_believe)
+Doğruysa inanılmaz bir hikaye. Biraz şüpheci yaklaşıyorsam kusura bakma ama tescilli bir yalancısın.
+
+#(ITS_TRUE)	talkingpet-019.ogg
+Hepsi doğru Kaptan! Her kelimesi!
+Şimdi dinle!... Sana Ur-Quan'ların bunu bize neden yaptığını anlatacağım.
+Sizin yıllarınızla yirmi bin yılı aşkın bir süre önceydi Kaptan; bir Ur-Quan köle akıncısı
+dünyamın yüzeyine indi ve halkımı yakalamaya -- boyun eğmeyenleri öldürmeye başladı!
+Bunu nereden mi biliyorum? Bu anılar genetik yapıma derinlemesine kazınmış, unutulmaları imkansız.
+Ur-Quan'larla nasıl da savaşmıştık! O zamanlar bile savaş kölelerinden oluşan bir Hiyerarşileri vardı,
+gerçi o devirde kendilerine o saçma ismi takmışlardı: Bilinçli Çevre!
+Ha! Hayduttan başka bir şey değillerdi, özellikle de o iğrenç Taalo'lar.
+O kötücül kaya benzeri yaratıklar hepsinden beterdi!
+Eğlence olsun diye çocuklarımızdan birini alır... ve sonra... üzerinden yuvarlanırlardı!... defalarca, ah!
+Ur-Quan'lara ve Çevre'lerine karşı savaş onlarca yıl sürdü... halkımızdan milyonlarcası öldü
+ama yanımızdaki hakikat ve adalet güçleriyle üstün geliyorduk.
+Sonra Taalo'lar o kader belirleyici keşfi yaptı... tek silahımıza, zayıf psişik güçlerimize karşı bir kalkan.
+O kalkanla durdurulamaz oldular... kaybetmiştik.
+Ama Ur-Quan'lar yalnızca yenilgimizle, köleliğimizle yetinmediler,
+DAHA FAZLASINI istediler! Onlara karşı savaşma cüretimiz yüzünden bizi cezalandırmak istediler,
+bu yüzden akla gelebilecek en hastalıklı, en zalim ve sapkın cezayı tasarladılar!...
+Ta genetik yapımıza saldırdılar
+ve bizi sonsuza dek lobotomiye mahkum etmek için zihnimizin büyük kısmını kesip attılar.
+Ve sonra bizi en yakın hizmetkarları yaptılar... `Konuşan Evcil Hayvanları'.
+Cezamız buydu.
+
+#(bullshit)
+Ne palavra ama! Asıl köle efendileri SENİN türündü, seni yalancı, kötücül yaratık!!
+
+#(WORTH_A_TRY)	talkingpet-020.ogg
+Tüh! Fazlasıyla bilgi sahibi, sinir bozucu bir yaratıksın Kaptan!
+*iç çeker* Eh, denemeye değerdi.
+
+#(kill_you)
+Alçak, koca beyinli kurbağa canavarı. Ölmelisin!
+
+#(PLEASE_DONT)	talkingpet-021.ogg
+Hayır! Lütfen yapma!
+Ben türümün son örneğiyim! Bana bunu yapamazsın!
+
+#(must_kill)
+Yolumdan dönmeyeceğim. Dualarını et.
+
+#(DONT_KILL)	talkingpet-022.ogg
+Hımmm! Ne ilginç! Az önceki o küçük tehdidin sırasında HARİKA bir şey fark ettim!
+TAALO KALKANINI DÜZGÜN TAKMAMIŞSIN!
+Ha-ha-ha! Aptal! Bana ateş edebilirdin.
+Şimdi, korkarım, teklifimi kabul etmek zorunda kalacaksın.
+Gemine katılacağım. Birlikte BENİM intikamımı alacağız
+ve belki bu arada senin kendi planlarını da gerçekleştiririz.
+
+#(want_kill_1)
+Direnmek... zorundayım! Kazanmasına... izin... veremem! Yapmamalıyım...
+
+#(want_kill_2)
+Seni - öldürmek - gibi - bir - arzum - yok. Gemimize - hoş - geldin.
+
+#(want_kill_3)
+Öldürmek mi? Öldürmek mi? O da neymiş? Seni seviyoruz!
+
+#(GLAD_YOU_WONT_KILL)	talkingpet-023.ogg
+Harika, Kaptan. Aklın yolunu gördüğüne çok sevindim.
+Birkaç parça eşyamı toplayıp derhal gemine geleceğim.
+Benimle konuşmak istediğinde aşağıda, geminin kargo ambarında olacağım.
+Hepsi bu kadar Kaptan. En azından şimdilik.
+
+#(whats_up_onboard)
+Nasıl gidiyor Dnyarri? Aşağıda kargo bölümünde keyfin yerinde mi?
+
+#(GENERAL_INFO_ONBOARD_1)	talkingpet-024.ogg
+Burası soğuk ve bomboş. Bir termal battaniye hiç fena olmazdı.
+Aşağısı inanılmaz sıkıcı olduğu için
+ben de bu fırsatı değerlendirip biraz uyumaya çalışıyorum.
+
+#(GENERAL_INFO_ONBOARD_2)	talkingpet-025.ogg
+Bana en son sorduğun zamankiyle hemen hemen aynı.
+Ancak kendimi eğlendirmenin bir yolunu buldum.
+Mürettebatının zihinsel enerjilerine kulak misafiri oluyorum -- gerçekten çok eğlenceli!
+Mesela, asteğmenlerden hem Holiday'in hem de Watchuki'nin seninle üremek istediğini biliyor muydun?
+Ha-ha! Vallahi doğru!
+
+#(GENERAL_INFO_ONBOARD_3)	talkingpet-026.ogg
+Tahmin edeyim, mürettebatına onlara biraz kulak misafiri olduğumu söyledin, değil mi?
+Artık ne zaman gizlice dinlemeye kalksam varlığımı seziyorlar
+ve beni iğrenç ama bir o kadar yaratıcı şekillerde vahşice öldürdüklerini hayal etmeye başlıyorlar.
+Keyfimi kaçırmasan olmazdı, değil mi?
+
+#(GENERAL_INFO_ONBOARD_4)	talkingpet-027.ogg
+Biliyor musun, az önce atalarımın daha güçlü genetik anılarından bazılarını yeniden yaşıyordum
+ve duymak isteyebileceğini düşündüğüm bir şeye denk geldim.
+Görünüşe göre ırkım Dnyarri, bir zamanlar seninkine benzer bir Öncül gemisi bulmuş.
+Aslında TAM OLARAK seninki gibi değilmiş.
+Bir savaş gemisiymiş -- daha büyük, çok daha büyük ve tonlarca dünya yok eden donanımla yüklüymüş.
+Açıkçası bu gemiyi yanında römorkör gibi bırakırmış... tam bir ezik. Ha-ha-ha!
+Her neyse, Ur-Quan'lar bize o zalim saldırıyı yaptığında gemiyi çalmışlar
+ve sanırım hala ellerinde tutuyorlar.
+Belki o gemi hakkında daha fazla bilgi edinmelisin Kaptan.
+
+#(GENERAL_INFO_ONBOARD_5)	talkingpet-028.ogg
+Yavaş yavaş deliriyorum Kaptan!
+Bunun farkında mısın bilmiyorum ama
+aşağıda DURMAKSIZIN çalan müzik döngüleri var!
+Sanırım bu, basit zihinli liman işçilerini mutlu tutmak için
+bir mühendisin parlak fikriydi.
+O mühendisin BURADA GERÇEKTEN BİRİNİN YAŞAYACAĞINI öngörmediğini tahmin ediyorum!
+Aynı şarkıları EN AZ DÖRT YÜZ KERE dinledim!
+Yani, uzaylı gürültücüleri için Mozart ve Iggy Pop fena değil
+ama LÜTFEN!... ÇILDIRMADAN ÖNCE ŞU MÜZİĞİ DEĞİŞTİR!
+
+#(GENERAL_INFO_ONBOARD_6)	talkingpet-029.ogg
+Aşağıdaki müziği değiştirdiğin için teşekkürler Kaptan.
+Şimdi, izninle, yemeklerden şikayet etmek istiyorum.
+Son derece itici ve tatsızlar. Ben daha iyisini hak ediyorum.
+Tercihim iyi baharatlanmış et parçaları ve yanında taze bitki çeşitleridir.
+Lütfen artık o küçük folyo keselerdeki tatlı, hamurumsu silindirlerden olmasın.
+Uzay yemeğiymiş... Peh!
+
+#(GENERAL_INFO_ONBOARD_7)	talkingpet-030.ogg
+Çok sıkıldım.
+Lütfen oynamam için birkaç mürettebatını gönder
+tercihen biri erkek, biri kadın olsun ama çok da seçici değilim.
+Hayır mı!? Hiç eğlence anlayışın yok, Kaptan.
+Çocukken kesin çok sıkıcı biriydin.
+
+#(GENERAL_INFO_ONBOARD_8)	talkingpet-031.ogg
+Şarkı söylüyorum. Dans ediyorum. Çılgınca eğleniyorum.
+Burada hayatım bitmek bilmeyen bir parti, Kaptan. Belli olmuyor mu?
+
+#(HELLO_AS_DEVICE_1)	talkingpet-032.ogg
+Kaptan. Bu gemideki Taalo cihazı, şey, başımı ağrıtıyor, lütfen onu çıkar.
+HEMEN, Kaptan! Direnmek aptallıktır!...
+Hımm... düşündüğümden daha etkiliymiş, hala emrime karşı gelebiliyorsun.
+Eh, neyse. Senin için ne yapabilirim, Kaptan?
+
+#(HELLO_AS_DEVICE_2)	talkingpet-033.ogg
+Merhaba Kaptan.
+Geminin kargo ambarı pek de rahat sayılmaz.
+Lütfen aşağıya birkaç yastık gönder.
+Şimdi, senin için ne yapabilirim?
+
+#(HELLO_AS_DEVICE_3)	talkingpet-034.ogg
+Ur-Quan ile yüzleşmemiz için güç toplamak adına uyuyordum.
+Bu ufak kesinti beni birkaç gün geriye attı. Şimdi ne var?
+
+#(HELLO_AS_DEVICE_4)	talkingpet-035.ogg
+Meeerhabaaaaa...
+Yankııııı...
+Ben... Evrenin... Hakimiy...
+Aaa! Heh-heh. Hey Kaptan! Ekranda seni fark etmemiştim.
+Sadece, bilirsin işte, bu ıssız, soğuk konteynerde kendi kendimi eğlendiriyordum.
+Sana nasıl yardımcı olabilirim?
+
+#(HELLO_AS_DEVICE_5)	talkingpet-036.ogg
+hor-Püüf......  hor-Püüf......  hor-Püüf......  hor-Püüf......
+hor-Hıh?!  Aa... senmişsin. Uyuyordum. Ne istiyorsun?
+
+#(HELLO_AS_DEVICE_6)	talkingpet-037.ogg
+Yalnız mısın, Kaptan?
+Gemideki herkes seni yanlış mı anlıyor?
+BEN UYURKEN BENİ SÜREKLİ ARAMANIN SEBEBİ BU MU!?
+
+#(HELLO_AS_DEVICE_7)	talkingpet-038.ogg
+Kaptan, pek sosyal bir yaratık sayılmam.
+Dırdırından bıktım ama madem beni uyandırdın
+Ne var?
+
+#(HELLO_AS_DEVICE_8)	talkingpet-039.ogg
+Önemli bir şey olsa iyi olur.
+
+#(CYBORG_PEP_TALK)	talkingpet-040.ogg
+Başardın, Kaptan! Sa-Matra'nın kalkanları düştü!
+Şimdi tek yapman gereken gemini Sa-Matra'nın yanına sokup bomba düzeneğini başlatmak.
+Merak ediyorsan söyleyeyim, seninle gelmiyorum, Kaptan. Gemide kalıyorum.
+Neden mi?
+ÇÜNKÜ BURAYA KİLİTLENDİM!
+İMDAT!!!  ÇIKARIN BENİ!!!  İMDAT!!!
+
+#(HUMAN_PEP_TALK)	talkingpet-041.ogg
+Tamam, insan, Sa-Matra'nın muhafızlarını geçtin
+ve artık doğrudan gemiye saldırabilirsin, o yüzden iyi dinle.
+Sa-Matra, zayıf bir durgunluk alanıyla güçlendirilmiş kaynaşmış asteroitlerden oluşan kalın bir kabukla korunuyor.
+Bunu asla aşamazsın.
+Asteroit kalkanındaki tek açıklık ise güçlü bir enerji perdesiyle kaplı.
+O perdeye bir dokundun mu işin biter, Kaptan.
+Sa-Matra'yı yok etmek için asteroit kabuğuna gömülü kalkan jeneratörlerini yok etmen gerekecek.
+Enerji perdesini indirmek için sekizini de yok etmelisin.
+Perde indiğinde amiral gemini içeri sok, asteroit kabuğunun içine ilerle
+ve ardından kumanda panelindeki Büyük Kırmızı Düğmeye bas
+bu patlatma dizisini başlatacaktır.
+Kaçış kapsülün otomatik olarak fırlatılacak. Gemi havaya uçmadan yeterince uzaklaşmış olmayı um yeter.
+Tamam, insan, vakit geldi! Son savaş, nihai zafer anın!
+Sakın batırma.
+Merak ediyorsan söyleyeyim, seninle gelmiyorum, Kaptan. Gemide kalıyorum.
+Neden mi?
+ÇÜNKÜ BURAYA KİLİTLENDİM SENİ APTAL!
+ÇIKARIN BENİ!!  İMDAT!!!  İMDAT!!!
+
+#(I_SENSE_MY_SLAVES)	talkingpet-042.ogg
+Kadim kölelerimin varlığını hissediyorum.
+Zamanı geldi, Kaptan.
+
+#(HAVENT_GOT_EVERYTHING)	talkingpet-043.ogg
+Ur-Quan ile nihai yüzleşmeye henüz hazır değilsin, Kaptan
+
+#(NEED_BOMB)	talkingpet-044.ogg
+Sa-Matra'yı yok etmeye yetecek yıkıcı güce sahip bir silaha hala ihtiyacın var
+
+#(SOUP_UP_BOMB)	talkingpet-045.ogg
+Utwig bombasının gücü artırılmalı
+
+#(SOUP_UP_FLEET)	talkingpet-046.ogg
+Filonu güçlendirmelisin
+
+#(SOUP_UP_FLAGSHIP)	talkingpet-047.ogg
+Amiral geminin ek geliştirmelere ihtiyacı var
+
+#(COMEBACK_WHEN_READY)	talkingpet-048.ogg
+Saldırıya hazır olmadan önce bunun yapılması şart.
+Şimdi ayrılmalı ve tamamen hazır olduğunda geri dönmeliyiz.
+
+#(what_now)
+Şimdi ne olacak, Dnyarri?
+
+#(DO_THIS)	talkingpet-049.ogg
+Aman tanrım, ay! Hiç bilmiyorum. Burada oturup biraz sohbet edelim
+VE BİRKAÇ SANİYE İÇİNDE BİZİ EZECEK OLAN BİNLERCE DREADNOUGHT'U GÖRMEZDEN GELELİM!
+
+#(compel_urquan)
+Güçlerini kullan! Ur-Quan'ın zihnini bulandır!
+
+#(HERE_WE_GO)	talkingpet-050.ogg
+Tamam. Şimdi, ne yaparsan yap, ben başladıktan sonra
+YILDIZ SİSTEMİNDEN AYRILMA!
+Bunun için tek şansımız var, iyi değerlendirelim!
+Başlıyorum...
+
+#(im_scared)
+Korkuyorum, Dnyarri. Ya işe yaramazsa?
+
+#(STUPID_FOP)	talkingpet-051.ogg
+`Korkuyorum, Dnyarri. Ya işe yaramazsa?'
+Benim türüm bu an için iki yüz yüzyıl bekledi
+O YÜZDEN ZIRLAMAYI KES!
+İşe koyulalım.
+
+#(compel_that_ship)
+Dnyarri. Yakında canımı sıkan bir gemi var. Onu kendini imha etmeye zorla.
+
+#(SAVING_MY_POWER)	talkingpet-052.ogg
+Kıt güçlerimi Ur-Quan ile nihai yüzleşmemize saklıyorum.
+Üzgünüm, Kaptan. Bununla kendin ilgilenmek zorundasın.
+
+#(any_suggestions)
+Şimdi ne yapmamı önerirsin, Dnyarri?
+
+#(SUGGESTION_1)	talkingpet-053.ogg
+Yapacağım ilk şey güçlü bir gemiye ve filoya sahip olduğumdan emin olmak olurdu.
+
+#(SUGGESTION_2)	talkingpet-054.ogg
+Düşman uzayında hayatta kalacak kadar güçlendikten sonra
+biraz keşfe çıkar, müttefik edinmeye ve bilgi toplamaya çalışırdım.
+
+#(SUGGESTION_3)	talkingpet-055.ogg
+Epey bir keşif yaptıktan sonra Ur-Quan'ın ne işler çevirdiğini öğrenmeye çalışırdım.
+Kiminle savaştıklarını ve nedenini keşfederdim.
+
+#(SUGGESTION_4)	talkingpet-056.ogg
+Ur-Quan hakkında biraz genel bilgi edindikten sonra
+muhtemelen zayıf noktalarını bulmaya çalışırdım. Her ırkın bir zayıf noktası vardır.
+
+#(SUGGESTION_5)	talkingpet-057.ogg
+Ur-Quan'ın kritik zayıflığını öğrendikten sonra
+bu açıktan nasıl yararlanabileceğimi keşfetmeye çalışırdım.
+Bu iş için ne gerektiğini öğrenir, sonra da o malzemeleri ve hizmetleri toplardım.
+
+#(SUGGESTION_6)	talkingpet-058.ogg
+Ur-Quan ile nihai yüzleşmeye tamamen hazır olduğumda ise
+Ur-Quan'ın dikkatini bir anlığına dağıtmak için beni, yani Konuşan Evcil Hayvan'ı kullanırdım
+böylece bu noktada aslında sen olan bana
+Ur-Quan'a ölümcül darbeyi indirme fırsatı tanırdım.
+
+#(SUGGESTION_7)	talkingpet-059.ogg
+Her şeyden önce soru sormayı bırakır ve işe koyulurdum.
+
+#(SUGGESTION_8)	talkingpet-060.ogg
+Her şeyden önce soru sormayı bırakır ve işe koyulurdum.
+
+#(about_your_race)
+Bana ırkın Dnyarri hakkında ne anlatabilirsin?
+
+#(WHAT_ABOUT_RACE)	talkingpet-061.ogg
+Böyle bir soruyu densiz ve kaba buluyorum
+gerçi bu senin genel tavrınla gayet tutarlı.
+Ne bilmek istiyorsun?
+
+#(you_lied)
+Bana yalan söylediğini öğrendim, Dnyarri. Ur-Quan'ı köleleştiren senin ırkınmış!
+
+#(SO_WHAT)	talkingpet-062.ogg
+Eh, biraz yalan söyledim! Ne olmuş yani.
+Sana gerçeği söyleseydim beni gemiye almazsın diye düşündüm.
+Hem bunu yapan ben değildim, kadim atalarımdı.
+SENİN bütün ataların şeker gibi, iyi kalpli insanlar mıydı, Kaptan?
+Hiç sanmam.
+
+#(bye_onboard)
+Tamam, Dnyarri, artık uyumaya devam edebilirsin.
+
+#(GOODBYE_ONBOARD)	talkingpet-063.ogg
+Hoşça kal insan.
+
+#(what_about_physiology)
+Bana türünün biyolojisi hakkında ne anlatabilirsin?
+
+#(NO_TALK_ABOUT_SELF)	talkingpet-064.ogg
+Üstün beynimden, zihinsel kudretimden mi bahsediyorsun?
+Bu konuda konuşmak istemiyorum.
+
+#(what_about_powers)
+Hadi ama, arkadaşız! Bana psişik güçlerinin kapsamından bahset!
+
+#(NOT_POWERS_BUT_FLOWERS)	talkingpet-065.ogg
+Kaptan, sanırım güçlerimi sormak istememiştin.
+-<ÇİÇEKLERİ SORMAK İSTEMEMİŞ MİYDİN?>-
+
+#(yes_flowers)
+Evet - Dnyarri - çiçekler - hakkında - bilgi - almak - istiyorum.
+
+#(GOOD_HUMAN)	talkingpet-066.ogg
+Çiçekler güzeldir ve hoş kokar.
+Şimdi uslu bir insan ol ve
+-<BENİ RAHAT BIRAK!>-
+
+#(wish_to_go_now)
+Artık - gitmek - istiyorum.
+
+#(EXCELLENT_IDEA)	talkingpet-067.ogg
+Harika bir fikir, Kaptan. İlgilenmen gereken bir sürü işin olmalı.
+Hoşça kal.
+
+#(what_about_your_history)
+Bana halkının tarihi hakkında ne anlatabilirsin?
+
+#(ABOUT_HISTORY)	talkingpet-068.ogg
+Yirmi bin yıldan fazla bir süre önce, türüm mutlu ve kaygısızdı
+dünyamız Benteflork'un yüzeyinde huzur ve refah içinde yaşıyorduk.
+Vaktimizi yiyecek toplayarak, sanat yaparak ve sıkıcı angaryaları birbirimize zorla yaptırarak geçirirdik.
+Sonra Bilinçli Çevre'den bir gemi indi ve işler epey karmaşıklaştı.
+
+#(sentient_milieu)
+Bilinçli Çevre hakkında çok az şey biliyorum. Onu tarif edebilir misin?
+
+#(ABOUT_SENTIENT_MILIEU)	talkingpet-069.ogg
+Bilinçli Çevre, binlerce yıl boyunca galaksinin büyük bir bölümüne hükmeden kana susamış bir İmparatorluktu.
+Eğer Çevre'nin bilinçli türlerin iş birliğine dayalı bir birliği olduğunu duyduysan
+bunlar YALAN, hepsi yalan!
+Ur-Quan sadece Çevre'nin bir parçasıydı ama karanlık ve kötü kalpleri
+tüm birliğe uğursuz bir hava sinmesine yol açtı.
+
+#(what_about_war)
+Öyleyse bana türün ile Bilinçli Çevre arasındaki savaşı anlat.
+
+#(ABOUT_WAR)	talkingpet-070.ogg
+Şey, Çevre ile bir süre temas halinde kaldıktan sonra
+tüm türümü öldürmeye karar verdiler!
+Şimdi bu kulağa makul, dost canlısı bir uzaylı topluluğu gibi geliyor mu, Hı?  Ha?  Geliyor mu Kaptan?
+Hayır! Gelmiyor!
+Neyse, savaş oldukça çabuk bitti ve benim türüm kaybetti.
+Ur-Quan bizi öldürmek yerine genlerimizi değiştirdi
+Çocuklarımız bilinçsiz, aptal hayvanlar olarak doğmaya başladı.
+Son yirmi bin yıldır biz Dnyarri'ler, Ur-Quan'a hizmet ediyoruz
+hem de hayal edebilecekleri en aşağılayıcı şekilde
+aşağı ırkların sözlerini aktaran akılsız tercümanlar olarak.
+
+#(enough_info)
+Yeterince dinledim.
+
+#(OK_ENOUGH_INFO)	talkingpet-071.ogg
+İyi bari, benim de uykum gelmişti.
+
+#(UMGAH_ALL_GONE)	talkingpet-072.ogg
+Ne büyük planlar, ne güzel hayaller... şimdi hepsi toz oldu.
+Merhaba, Kaptan. Ağıdımı bağışlayın ama bugün kendimi biraz bunalımda hissediyorum.
+Anlayacağınız, siyah muhripler -- Kohr-Ah'lar -- kısa süre önce bir katliam turuna çıkıp buradan geçti
+ve intikamımın araçları olan benim Umgah'larım artık neredeyse tamamen öldü.
+Kim olduğum ve burada ne aradığım konusunda kafanız karıştıysa açıklayayım.
+Bana `konuşan evcil hayvan' derler.
+Uzun yıllar bir Ur-Quan Dreadnought'unda tercüman olarak hizmet ettim.
+Ancak o dönemlerde bir Dünya domuzundan bile daha az zekaya sahiptim, tabii bu yakında değişecekti.
+Dreadnought, Kohr-Ah saldırısına uğradı ve ağır hasar aldı.
+Alpha Pavonis yörüngesindeki bir gezegene zorunlu iniş yaptık. Hayatta kalan tek kişi bendim.
+Bir Dreadnought'u inceleme fırsatı Arilou'ları gezegen yüzeyine çekmeye yetti ve beni orada buldular.
+Beni iyileştirmeye çalıştılar ama tüm hasarımı onaramadılar.
+Bu yüzden yardım için komşuları Umgah'lara başvurdular.
+Umgah'lar bende zeka potansiyeli olduğunu gördü ve beynimi değiştirmeye koyuldu.
+Son ameliyatın ardından kendime geldiğimde zihnime düşünce ve anı seli doldu.
+Kim olduğumu biliyordum!
+Ben bir Dnyarri'ydim -- Ur-Quan'ların çok uzun zaman önce zalimce biyogenetik müdahaleyle
+zekasını `kapattığı' barışçıl bir uzaylı ırkın üyesi.
+Ur-Quan'lardan muhteşem bir intikam almamda bana yardım etmeleri için Umgah'ları ikna ettim
+ve saldırımızı başlatmamıza yalnızca birkaç ay kalmıştı ki
+işte Kohr-Ah'lar buradan geçip tüm Umgah türünü öylesine katlediverdi. Tüh.
+Ama işte SİZ buradasınız, Kaptan!
+Bir teklifim var: Beni öldürmek yerine geminize katılmama izin verin.
+Ur-Quan'larla son yüzleşmenizin vakti geldiğinde size paha biçilmez bir yardımım dokunabilir.
+Onaylamaktan dilinizin tutulduğunu görüyorum. Hemen geliyorum.
+
+#(HELLO_AFTER_COMPEL_URQUAN)	talkingpet-073.ogg
+NE YAPIYORSUN, APTAL!!
+BENİMLE KONUŞMA!
+GİT SA-MATRA'YA SALDIR!!
+
+#(OUT_TAKES) talkingpet-074.ogg
+Demek öyle! Muhtemelen öldüğümü sandın... DEĞİL Mİ!?
+Ölmedim! Son saniyede gemiden kaçmayı başardım
+ve şimdi ASIL belayı açacağım!
+Hatta devam oyunu da tam olarak bununla ilgili olacak!
+Evet, işte bu! Ben ve heyecan dolu maceralarım
+galaksiyi fethederken, tabii ki... BENİM yüce şanım için!
+İçinde aksiyon olacak! Dram olacak!
+Bolca gereksiz uzaylı seks sahnesi olacak!
+Harika olacak!
+

@@ -1,0 +1,363 @@
+#(HOMEWORLD_HELLO_1)	yehat-000.ogg
+Kesin ve hakiki bir gerçektir ki yabancı davetsiz misafir artık uyarılmıştır;
+Kraliçe'nin Yüksek Tüneği Caer Zeep-Reep'e yaklaşmasın,
+yoksa başka uyarı yapılmadan vurulacaktır!
+
+#(HOMEWORLD_HELLO_2)	yehat-001.ogg
+Dönek insanın geri döndüğünü görmek ne şoke edici bir şey!
+Majestelerinin bugün bundan hiç hoşlanmayacağını herkes bilir.
+
+#(whats_up_homeworld)
+Türlerimizin son karşılaşmasından bu yana geçen yirmi yılda neler oldu?
+
+#(GENERAL_INFO_HOMEWORLD_1)	yehat-002.ogg
+Aklımdan merak dolu bir düşünce geçiyor, insan yıldız gemisi Kaptanı.
+Bilmez misun ki Kraliçemizin ve imparatorluğumuzun davası
+artık kudretli Ur-Quan'ların kaderiyle birleşmiştir?..
+...ve senun buradaki varlığun yalnızca hayatunun sonu demektur?
+Bu basit gerçeği anlayacak kadar aklun yok mi senun, insan?
+
+#(GENERAL_INFO_HOMEWORLD_2)	yehat-003.ogg
+Akılsız bir çocuğun sorularını soraysun, insan!
+Burada, Kraliçe'nin Yüksek Tüneği Salonu'nda
+boşuna aradığun o merhameti bulamayacaksun.
+Burada Yehat Klanlarının soyluları ve savaş ustalarından başkası yoktur.
+Senun isyan yoluna çiçek yaprakları dökmeyeceğimiz kesin bir gerçektur.
+
+#(i_demand_you_ally_homeworld0)
+Ben, 
+
+#(i_demand_you_ally_homeworld1)
+, 
+
+#(i_demand_you_ally_homeworld2)
+ temsilcisi ve 
+
+#(i_demand_you_ally_homeworld3)
+ komutanı olarak, İnsan türünün müttefikleri sıfatıyla görevlerinizi yerine getirmenizi talep ediyorum!
+
+#(ENEMY_MUST_DIE)	yehat-004.ogg
+DELİ MİSUN sen insan!? Sözlerimizi duymadun mi?
+Sen ve senun türun da tıpkı bizim gibi birer kölesiniz,
+ama siz insanlar bir köle kalkanının ardına hapsedildiniz!
+Bu kalkanın dışında yakalanmak senun kendi felaketun demektur!
+Senun uzayda böyle gezip dolaşmana İZİN YOKTUR
+ve şimdi, Kraliçemizin Ur-Quan'lara ettiği yemine uymalıyız.
+Seni öldürme işine koyulmamız gerekiyor!
+
+#(at_least_help_us_homeworld)
+Bize yardım etmelisiniz. En azından bu kadarını bize borçlusunuz!
+
+#(NO_HELP_ENEMY)	yehat-005.ogg
+İnanılır gibi değil!
+Tüylerimizi diken diken eden, kanımızı kaynatan sözler söyleysun!
+Biz, Kraliçemizin -- Gagası kutlu olsun -- sadık hizmetkarları, senin gibilere
+ya da yıldız gemisi Klanları arasında bulmuş olabileceğun hain Yehat piçlerine yardım etmeyeceğiz!
+
+#(give_info)
+Bize birazcık bilgi kırıntısı vermenizde bir sakınca yoktur herhalde, değil mi?
+
+#(NO_INFO_FOR_ENEMY)	yehat-006.ogg
+Kraliçemiz bize emirlerini buyurdu ve biz de sözlerine itaat ediyoruz!
+Sana hiçbir şekilde, en ufak bir yardım bile verilmeyecek, insan;
+bu yüzden doğruyu yanlıştan daha iyi bildiğini sanma ha sakın!
+Kraliçe'den daha mi akıllısun, bunu mi deysun, insan?
+Sana BİR PARÇA ET BİLE vermeyeceğuz!... kaldı ki sırlarımızı verelum.
+
+#(what_about_pkunk_royalist)
+Türünüzün bir kolu olan Pkunk'larla karşılaştık. Bize onlardan bahsedin.
+
+#(PKUNK_ABSORBED_ROYALIST)	yehat-007.ogg
+Pkunk'lar bünyemize katıldı.
+Artık yoklar. Olması gereken de buydu.
+Artık bu mesele kapandı, insan. Bir daha konuyu açma...
+
+#(HATE_PKUNK_ROYALIST)	yehat-008.ogg
+O korkaklar yaşıyor mu?!! Bu inanılmaz!!
+Senden bunu duymak ne KARA, ne KARA bir gündur, insan.
+P... Pku... O iğrenç adlarını ağzuma bile alamayirum!
+Pku... PKU-NK'lar! türümüzün yaşadığı en büyük utanç kaynağıdır!
+O sefil yaratıklara sakın türümüzün bir kolu deme!
+Onlara ÇÖP ya da DIŞKI desen daha yeridur!
+Ya da daha iyisi, onlardan hiç bahsetme!
+
+#(bye_homeworld)
+Bizi hayal kırıklığına uğrattınız. Sizden daha fazlasını beklerdik. Hoşça kalın.
+
+#(GOODBYE_AND_DIE_HOMEWORLD)	yehat-009.ogg
+Demek şimdi sıvışıp gideceğini ve Kraliçemizin temiz adını lekeleyecek
+alçakça bir ihanete girişeceğini saneysun, insan. Doğru değil mi?
+Cevap verme! Gerçeği biliyoruz.
+Geçmene izin vermeyeceğuz!
+
+#(SPACE_HELLO_1)	yehat-010.ogg
+Görüş ekranımda ne görüyorum ben böyle!?
+Bu, dostumuz insanın o yassı eski suratından başkası değil!
+Ama eski dost, bilmez misun ki biz Yehat'lar artık Ur-Quan'larla müttefikiz?..
+ve senun köle kalkanının dışında, silahlı bir yıldız gemisiyle bulunman
+Sadakat Yemini'ni açıkça ihlal ettiğuni gösteriyor?!
+Şimdi ne yapacağız? Seni öldürmek hiç doğru bir şey değil, insan,
+ama Klanımın sadık bir üyesi olarak Kraliçemizin arzularına itaat etmeliyim!
+
+#(SPACE_HELLO_2)	yehat-011.ogg
+İnsan, burada ne işun var yine!? Tüneğunden tamamen mi düştun sen!?
+Davanıza sempati duyduğumuz doğrudur, ha
+ama ne kadar karşı çıksak da Kraliçemizin emirlerine uymak zorundayız!
+
+#(SPACE_HELLO_3)	yehat-012.ogg
+İnsan! Senun kafayı yediğunden iyice emin olmaya başlayirum!
+Kaderi ve merhametimizi fazla zorleysun bence.
+Bu sefer belki de istediğun kadar dostun olamayuz.
+
+#(SPACE_HELLO_4)	yehat-013.ogg
+İnsan! İnsan. Geri dönerek ruhumuzu sınaysun!
+Şimdi ne isteysun bakalım?
+
+#(whats_up_space_1)
+Müttefik... dost olmalıyız! Neden olamadığını açıklayın.
+
+#(GENERAL_INFO_SPACE_1)	yehat-014.ogg
+Sözlerin gerçeklerle taban tabana zıt, insan.
+Artık sizin müttefikiniz değiliz.
+Ama ana gezegenimizdeki soyluların aksine, biz Yıldız Gemisi Klanları
+olayların bu gidişatından dolayı yas tutuyoruz.
+Kraliçe'nin Hiyerarşi'ye katılma kararı bize acı veriyor!
+
+#(whats_up_space_2)
+Ur-Quan'lar sizi nasıl yendi? Ne oldu?
+
+#(GENERAL_INFO_SPACE_2)	yehat-015.ogg
+BİZ - YENİLMEDİK, İNSAN!!!!
+Asla! Veep-Neep Kraliçelerinin iki bin yıllık tarihinde
+Yehat'lar bir kez bile, ASLA yenilgi yüzü görmedi!
+Kraliçe'ye olan sadakatimizi bu kadar güçlü kılan TEK gerçek budur!
+Klanları bir arada tutan kırılmaz bağ budur!
+Ur-Quan'lar Gamma Serpentis'teki ana yıldız sistemimize girdiğinde
+yuvamızı savunmaya hazır bin yıldız gemimiz vardı
+ve sonra... Kraliçe... O... o
+Ur-Quan'larla ittifak kurdu
+ve savaş daha başlamadan bitti. GAK!
+
+#(whats_up_space_3)
+Ya efsanevi onurunuz? Ya cesaretiniz? Shofixti'ler ne düşünürdü?!
+
+#(GENERAL_INFO_SPACE_3)	yehat-016.ogg
+(hıçkırık!)... (inilti) Çok düştük, çok. (hıçkırık!)
+Artık halkının bir zamanlar tanıyıp güvendiği (inilti!) o ulu yırtıcı kuşlar değiliz.
+Hepimiz Klanımızın onuruna ihanet ettik, (inilti!)... tıpkı Kraliçemizin
+Ur-Quan'larla iş birliği yaparak hepimize ihanet ettiği gibi...
+Eğer o yiğit çocuk tür, (hıçkırık-yutkunma!)... Shofixti'ler bugün burada olsaydı
+bu utanç!... Ah o utanç!... dayanılmaz olurdu!
+(inilti!)... gak!
+
+#(whats_up_space_4)
+Ur-Quan'ların kölesi değil misiniz siz de?
+
+#(GENERAL_INFO_SPACE_4)	yehat-017.ogg
+HAYIR! BİZ KÖLE DEĞİLİZ!! BİZ!... Biz!... biz...
+Savaş Kölesiyiz.
+
+#(i_demand_you_ally_space0)
+Onurunuz üzerine, Yehat kaptanı, ben, 
+
+#(i_demand_you_ally_space1)
+, 
+
+#(i_demand_you_ally_space2)
+kaptanı, 
+
+#(i_demand_you_ally_space3)
+ adına Yıldız Gemisi Klanlarını sözlerini tutmaya ve davamız için savaşmaya çağırıyorum!
+
+#(WE_CANNOT_1)	yehat-018.ogg
+Yüreğum sana yardım etmek için ne kadar ağlasa da yiğit insan, yapamam!
+Her birimiz her şeyden önce Kraliçemize yeminliyiz ve o da
+bize seni Tacın düşmanı olarak görmemizi emretti!
+
+#(obligation)
+Türünüzün yükümlülüğü öylece unutulamaz! Onurunuz, gururunuz ne olacak!?
+
+#(WE_CANNOT_2)	yehat-019.ogg
+Beni öldürdüğuni görmeysun mi insan?
+Bu utanç!... bu korkunç utanç!
+Söylediklerun doğru, aynı kanat altında OLMALIYDIK
+ama GÖZÜN KÖR OLSUN!... Kraliçemiz bağlılığımızı Ur-Quan'lara verdi
+ve artık bu konuda yapabileceğim hiçbir şey yok!
+
+#(at_least_help_us_space)
+En azından mücadelemiz için bize malzeme yardımında bulunun!
+
+#(SORRY_CANNOT)	yehat-020.ogg
+Yapamayız!
+Bunu yapmak kraliyet Kraliçemizin emirlerini doğrudan çiğnemek olur!
+
+#(dishonor)
+Düşün Yehat. Tüm bunların ne büyük bir onursuzluk olduğunu.
+
+#(HERES_A_HINT)	yehat-021.ogg
+Sana maddi yardım veremeyuz, Kaptan.
+Ama belki şu bilgiden faydalanabilirsun, Kaptan.
+Mycon'lara karşı Büyük Savaş'ta çarpışırken
+kabukları paramparça olmuş gibi görünen bir dizi tuhaf dünyayla karşılaştık.
+Yüzeylerinde devasa nehirler halinde erimiş lav akıyor, yoğun metalik elementler bolca bulunuyordu.
+Ama bulduğumuz en tuhaf dünya, 639.5 : 231.2 koordinatlarındaki yıldızın ilk gezegeniydi.
+Mycon'lar bu gezegeni neredeyse sınırsız sayıda Podship'iyle koruyordu,
+sanki orada çok değerli bir şey varmış gibi.
+Onlarca gemilerini yok etsek de kuvvetlerini asla yarıp geçemedik.
+Belki sen bizden daha başarılı olursan ya da bir şekilde Mycon'ları kandırıp iniş yapabilirsen
+bu sırrı keşfedebilirsun ve bu da arayışunda sana yardımcı olabilir.
+
+#(what_about_pkunk_space)
+Bize Pkunk'lardan bahsedin.
+
+#(PKUNK_ABSORBED_SPACE)	yehat-022.ogg
+Bu Yehat'ları ilgilendiren bir meseledir insan, ve SADECE Yehat'ları.
+Pkunk'lar bünyemize katıldı... ve bu konu burada kapandı.
+Bu mesele hakkında başka soru sorma.
+
+#(HATE_PKUNK_SPACE)	yehat-023.ogg
+Onlarla karşılaştınız mı!?? O sefil yaratıklar yaşıyor mu?!!
+Nerede olduklarını bize söylemelisin, Kaptan!
+Söyle ki bin yıl önce Pkunk'ların Yuvamızdan canlı çıkmasına izin verdiğimizde
+yaptığımız o hatayı düzeltebilelim.
+Hakkımız olanı yapıp o ödlek korkakları son kuşuna kadar yok etmeliydik!
+
+#(bye_space)
+Hoşça kalın Yehat... müttefiklerimiz ve dostlarımız.
+
+#(GO_IN_PEACE)	yehat-024.ogg
+Tutamıyor olsak da geçmişteki sözümüzü,
+huzur içinde gitmene izin vereceğiz.
+
+#(GOODBYE_AND_DIE_SPACE)	yehat-025.ogg
+Bize keder veriyorsun, insan, hem de derin bir keder,
+çünkü şimdi Kraliçemizin emirlerine uymalı ve seni yok etmeliyiz.
+
+#(shofixti_alive_1)
+Bu size şok edici gelebilir ama Shofixti'ler yeniden doğdu.
+
+#(shofixti_alive_2)
+Yanımızda bir Shofixti Kaptanı var. Şimdi inandınız mı?
+
+#(SEND_HIM_OVER_1)	yehat-026.ogg
+Eğer bu doğruysa, pek çok şey değişecektir.
+Ama biz hile ve aldatmacayı uzun zamandır bilen bir türüz.
+Bu söylediklerini kanıtlamalısun, Kaptan.
+Kanıt olarak Shofixti'yi bize gönder.
+
+#(SEND_HIM_OVER_2)	yehat-027.ogg
+Bize daha önce yalan söyledun, Kaptan. Şimdi somut kanıt istiyoruz.
+Senun o sözde Shofixti'ne bize gelmesini emret, Kaptan.
+
+#(not_here)
+Şey, şu an TAM BURADA yanımda bir tane yok.
+
+#(not_send)
+Subaylarımdan birini böyle bir tehlikeye atamam. Onu öldürmeyeceğinizi nereden bileyim?
+
+#(JUST_A_TRICK_1)	yehat-028.ogg
+Bu bir hile o zaman, öyle değil mi! Başka bir şey değil.
+İnsan, sana bu noktaya kadar sabrettik ama artık çok ileri gittun.
+Yaramıza ustalıkla tuz bastun ve bunun bedelini kanunla ödeyeceksun!
+
+#(JUST_A_TRICK_2)	yehat-029.ogg
+Bir HİLE daha!
+Yalancı dilun sonunu hazırladı!
+
+#(ok_send)
+Pekala, Shofixti'yi gönderiyorum... ama ona bir zarar vermeyin, tamam mı?
+
+#(WE_REVOLT)	yehat-030.ogg
+Senun filondan bir geminin ayrıldığını tarayıcılarımızda görüyoruz, Kaptan
+ve gerçekten de yapısı bir Shofixti Scout gemisiyle eşleşiyor.
+Bu bir hile olmasa iyi olur, Kaptan!
+Bir Zafer Cihazı'nın gücünü biliriz ve eğer silahı yakınımızda patlatırsan
+bunun bedeli senin için çok ama çok ağır olur.
+Scout kenetlendi ve pilotun hava kilidinden çıkmasını bekliyoruz.
+Atmosfer döngüsü tamamlandı... kapı kayarak açılıyor... ve
+BU GERÇEK!!! SHOFIXTI'LER YAŞIYOR!!!
+Şu kürklü buruna, şu parlayan siyah gözlere, şu tatlı pençelere bakın!
+Çocuklarımız yokluktan geri döndü!!
+Ama şimdi en acımasız gerçekle yüzleşiyoruz!...
+...Onurunu feda eden bizler! Düşmanla aynı yatağa giren bizler!
+BİZ LAYIK DEĞİLİZ! BİZ HİÇBİR ŞEYİZ!... Hiçbir şeyden de beteriz.
+Ama durun! Biz Spathi değiliz. Biz Yehat'ız... YILDIZ GEMİSİ KLANLARINDANIZ!
+Bu yalanı daha fazla YAŞAMAYACAĞIZ!
+Sözlerime kulak verin! Eğer Kraliçemiz onursuz bir emir veriyorsa
+o halde ONURSUZ OLAN KRALİÇEDİR!
+Ve onursuz bir Kraliçe, KRALİÇE DEĞİLDİR!
+Biz, Zeep-Zeep'ler, onurun GERÇEK ANLAMINI hatırlayan tek Klanız;
+KRALİÇEYİ TAHTINDAN İNDİRECEĞİZ!
+Veep-Neep Kraliçelerinin iki bin yıllık saltanatı SONA ERDİ!
+DEVRİM BAŞLADI!
+
+#(ROYALIST_SPACE_HELLO_1)	yehat-031.ogg
+İnsan... Yehat kültürümüze şu an verdiğin zararı asla tam olarak kavrayamayacaksun.
+Tam İKİ BİN YIL boyunca Klanlar arasında barış vardı!...
+...ve şimdi gagalarımızın arasına o kadim nifak tohumunu ektin!
+Kanlı Yükseliş Savaşları yeniden başladı ve bunun sebebi SENSİN, Kaptan!
+Hain Zeep-Zeep'ler senin müttefikin olabilir, Kaptan
+ama sana temin ederim ki biz, Feep-Eeep Yıldız Gemisi Klanı,
+senin ölümünden başka hiçbir şeyi daha çok istemiyoruz!
+
+#(ROYALIST_SPACE_HELLO_2)	yehat-032.ogg
+Haşmetli Majestelerini Yüksek Tünek'ten indirmek isteyen işte bu insan Provokatör!
+Bu hain planı kurduğun güne lanet edeceksun!
+
+#(ROYALIST_HOMEWORLD_HELLO_1)	yehat-033.ogg
+İnsan! Tüm kahramanlar gibi sen da cesur olduğun kadar beyinsizsun.
+Bilmez misun ki burada o hain Zeep-Zeep Yıldız Gemisi Klanlarından eser yoktur!
+Öldun bil kendini, insan.
+
+#(ROYALIST_HOMEWORLD_HELLO_2)	yehat-034.ogg
+Kes şu lanet alaylarunu, insan!
+Onurun ve gerçek cesaretin gerektirdiği gibi ölümüne bir savaşa hiç girmeden
+hasta bir breeg gibi dans edip duraysun!
+
+#(how_is_rebellion)
+Ee, devrim sizin açınızdan nasıl gidiyor bakalım?
+
+#(ROYALIST_REBELLION_1)	yehat-035.ogg
+Devrim mi!? Kendine gereksiz yere paye veriysun, Kaptan.
+Bu, yüz neslin barışını bozmaya çalışan... bir avuç hayduttan başka bir şey değil!
+Hainleri gemilerinde kızartacak, Klan yuvalarındaki yumurtalarını kıracağız ki
+Zeep-Zeep suçluları bir daha asla yıldızlarımızda uçamasın.
+
+#(ROYALIST_REBELLION_2)	yehat-036.ogg
+Sen hiç dert etme ha, Kaptan! Zafer neredeyse avucumuzun içinde.
+
+#(sorry_about_revolution)
+Tüh, şu devrim meselesi için üzgünüm. Kötü bir niyetim yoktu.
+
+#(ALL_YOUR_FAULT)	yehat-037.ogg
+Bu anlamsız çatışmanın acısı ve ıstırabı trajik bir can kaybından başka bir şey değil.
+Kendini tebrik et, Kaptan. Tüm bu ölüm ve sefaletin kaynağı sensun.
+
+#(bye_royalist)
+Hoşça kal Kraliyetçi ahmak!
+
+#(GOODBYE_AND_DIE_ROYALIST)	yehat-038.ogg
+Şimdi suçlarunun bedelini ödemelisun, insan!
+
+#(name_1)
+Yeni Özgür Yıldızlar İttifakı
+
+#(name_2)
+Uzaylı Uluslar Birliği
+
+#(name_3)
+Birleşik Dünyalar Federasyonu
+
+#(name_40)
+Yüce 
+#(name_41)
+ İmparatorluğu
+#(OUT_TAKES) yehat-039.ogg
+Ee, sanırım bu kontrol konsolunda ne yaptığımı merak ediyorsunuzdur;
+neyse, artık söyleyebilirim sanırım.
+Bir senaryo yazıyorum!
+Varoluşsal bir gerilim!
+Woody Allen tarzı bir bunalım şöleni ile Tobe Hooper'ın en iyi işlerinin karışımı gibi bir şey.
+Ama aslında bu sadece kanadımı kapıdan içeri sokma yöntemim, anlarsınız ya;
+benim asıl yapmak istediğim şey YÖNETMENLİK!
+

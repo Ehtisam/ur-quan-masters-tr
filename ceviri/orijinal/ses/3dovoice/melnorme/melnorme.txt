@@ -1,0 +1,1388 @@
+#(HELLO_NOW_DOWN_TO_BUSINESS_1)	melnorme-000.ogg
+Ben, Melnorme yıldız gemisi `Her Koşulda Kaçınılmaz Olarak Başarılı'nın
+komutasındaki Ticaret Ustası Greenish. 
+Size resmen hoş geldiniz diyorum, Kaptan.
+Biz Melnorme'lar uzayın bu bölgesine henüz yeni gelmiş olsak da
+türünüzle temas kurmayı uzun zamandır arzuluyorduk 
+ve uzun süreli, karlı bir ilişki kurmayı dört gözle bekliyoruz.
+
+#(HELLO_NOW_DOWN_TO_BUSINESS_2)	melnorme-001.ogg
+Melnorme ticaret filosunun usta bir tüccarı olarak sizi selamlıyorum, Kaptan.
+Türünüzün ve sıra dışı geminizin haberleri hızla yayıldı.
+Sizinle ve türünüzle ticaret yapmaya ne kadar hevesli olduğumuzu söylememe gerek yok! 
+Şimdi, size nasıl hizmet edebilirim?
+
+#(HELLO_NOW_DOWN_TO_BUSINESS_3)	melnorme-002.ogg
+Tekrar merhaba, İnsan uzay kaptanı. 
+Belki bu karşılaşmamızda başarılı ve iş odaklı bir ilişki kurabiliriz.
+
+#(KNOW_OF_YOU)	melnorme-003.ogg
+İlk karşılaşmamızdan önce bile sizden haberdardık, Kaptan.
+Dünya'yı özgürleştirme mücadeleniz büyük tehlikeler ve gizemlerle dolu
+uzun ve zorlu bir sınav olacak olsa da
+size ve yeteneklerinize büyük güven duyuyoruz.
+
+#(how_know)
+Bizimle tanışmadan önce hakkımızda nasıl bilgi edindiniz?
+
+#(KNOW_BECAUSE)	melnorme-004.ogg
+Uzay ve zamandaki binlerce gizli kaynaktan bilgi toplarız.
+Bu kaynaklardan tek birini bile açıklamanın bedeli o kadar yüksek olurdu ki
+türünüz bize yüzyıllar boyunca borçlu kalırdı.
+
+#(what_about_yourselves)
+Bize kendiniz hakkında ne anlatabilirsiniz?
+
+#(NO_TALK_ABOUT_OURSELVES)	melnorme-005.ogg
+Kökenlerimiz ve amaçlarımız açıkçası gizemlidir ve kaçınılmaz birkaç etken yüzünden
+kendimizden ayrıntılı olarak söz edemeyiz.
+
+#(what_factors)
+Neymiş bu `kaçınılmaz etkenler'?
+
+#(FACTORS_ARE)	melnorme-006.ogg
+Bu etkenlerin en başında gelen şey
+tarihimiz, psikolojimiz ve zihinsel güçlerimiz,
+eşsiz fizyolojimiz,
+ana gezegenlerimizin tam konumları
+veya potansiyel olarak uğursuz, uzun vadeli planlarımız hakkında
+BEDAVAYA bilgi vermeye hiç niyetli olmayışımızdır.
+Ancak bu önemli ve ilgili bilgi parçaları
+cüzi bir Kredi karşılığında MEVCUTTUR.
+
+#(what_about_universe)
+İşimize yarayabilecek herhangi bir bilginiz var mı?
+
+#(NO_FREE_LUNCH)	melnorme-007.ogg
+Kesinlikle. 
+Başlıca ticaret malımız BİLGİDİR.
+Hatta şu an ekranımda öyle bir şey var ki
+sizin için paha biçilmez değerde olacağından eminim!
+Bu ÇOK mühim bilginin ayrıntılarını daha sonra,
+normal ticaret usullerini oturttuğumuzda konuşabiliriz;
+o zaman ücretlerimizin niteliğini de ele alırız.
+
+#(giving_is_good_1)
+Ücret mi! Kültürünüz para gibi basitliklerin çok ötesinde olmalı, değil mi?
+
+#(GIVING_IS_BAD_1)	melnorme-008.ogg
+Elbette haklısınız.
+Para birimini çok uzun zaman önce terk ettik
+ve artık yalnızca değerli bilgi gibi özünde değer taşıyan emtialarla iş yapıyoruz.
+
+#(giving_is_good_2)
+Ama davamız haklı! Özveri ahlakın en yüce zirvesi değil midir?
+
+#(GIVING_IS_BAD_2)	melnorme-009.ogg
+Hayır, değildir.
+Aslında kültürümüzde, mal veya hizmetlerin
+adil bir değiş tokuşu olmaksızın `vermek'
+bayağı ve yakışıksız kabul edilir.
+Lütfen bu konudan bir daha söz etmeyin.
+
+#(get_on_with_business)
+Şimdi ticarete başlayalım mı?
+
+#(trade_is_for_the_weak)
+`Ticaret' zayıflar içindir. Biz istediğimizi ALIRIZ!
+
+#(WERE_NOT_AFRAID)	melnorme-010.ogg
+Tarif edilmez bir korkuyla sarsılıyor ve ani bir paniğe kapılıyoruz.  
+Doğamız gereği barışçıl olduğumuzdan
+daha geçen ay Keel-Verezy'lerden satın aldığımız o mükemmel silah sistemi olmasaydı
+ani düşmanlığınıza karşı hiç kuşkusuz hazırlıksız yakalanırdık.
+Bu arada o silah sistemi şu an tamamen komuta köprünüze kilitlenmiş durumda.
+
+#(no_trade_now)
+Bu konuşmayı sürdüremeyiz. Hoşça kalın.
+
+#(OK_NO_TRADE_NOW_BYE)	melnorme-011.ogg
+Bizimle ticaret yapmak istediğinizde herhangi bir süperdev yıldız sistemine gidin.
+Orada olacağız.
+
+#(HELLO_AND_DOWN_TO_BUSINESS_1)	melnorme-012.ogg
+Evet, haydi işe koyulalım.
+
+#(HELLO_AND_DOWN_TO_BUSINESS_2)	melnorme-013.ogg
+Sizi tekrar görmek ne güzel, Kaptan.
+
+#(HELLO_AND_DOWN_TO_BUSINESS_3)	melnorme-014.ogg
+Bu sabah keselerim kaşınıyordu Kaptan, işte karşımızdasınız!
+
+#(HELLO_AND_DOWN_TO_BUSINESS_4)	melnorme-015.ogg
+Ne tesadüf! Ben de tam bir Keel-Verezy kaptanıyla sizden bahsediyordum. 
+Keşiflerinize ve Ur-Quan'lara karşı verdiğiniz mücadelelere büyük ilgi duydular
+ama tüm Verezy'ler gibi, korkarım kendilerini tanıtmaktan çekindiler;
+şey, sizi korkutmaktan endişe ettikleri için. 
+Her neyse, sizinle bir kez daha karşılaşmak bizim için bir zevk.
+
+#(HELLO_AND_DOWN_TO_BUSINESS_5)	melnorme-016.ogg
+Değerli somut varlıkları değiş tokuş etmek için bir kez daha buluştuk.
+Çok eğlenceli değil mi?!
+
+#(HELLO_AND_DOWN_TO_BUSINESS_6)	melnorme-017.ogg
+Gelişiniz Tzo kristalimizin titreşimleriyle öngörülmüştü.
+Burada olma nedeninizi ve bizden neye ihtiyacınız olduğunu zaten biliyoruz; ancak
+görgü kuralları, arzularınızdan bihabermişiz gibi davranmamızı gerektiriyor.
+
+#(HELLO_AND_DOWN_TO_BUSINESS_7)	melnorme-018.ogg
+Daha bu sabah, astım Ochre'a tam da şunu söylüyordum:
+`Fe-Fi-Fo-Fum! Bir İn-İn-San ayağı kokusu alıyorum!'
+Güldük de güldük. Ne büyük bir eşzamanlılık!
+
+#(HELLO_AND_DOWN_TO_BUSINESS_8)	melnorme-019.ogg
+Sizi uyarmalıyım Kaptan,
+ayın bu zamanında biz Melnorme'lar olağanüstü sıkı pazarlık yaparız.
+Dikkatli olun!
+
+#(HELLO_AND_DOWN_TO_BUSINESS_9)	melnorme-020.ogg
+DİKKAT EDİN!
+Hey! Ne ucuz atlattınız!
+Kaptan, neden o Keel-Verezy gemisini ezip geçmeye çalıştınız!?
+Az kalsın paramparça ediyordunuz!
+Ne!? Görmediniz mi? Elbette siz -- ah
+Boş verin.
+
+#(HELLO_AND_DOWN_TO_BUSINESS_10) melnorme-021.ogg
+Tekrar hoş geldiniz, Kaptan! En sevdiğimiz müşterimizsiniz.
+
+#(whats_my_credit)
+Lütfen söyler misiniz, Kredi bakiyem ne kadar?
+
+#(HELLO_SLIGHTLY_ANGRY_1)	melnorme-022.ogg
+Demek o saldırgan yine döndü.
+Affımızı dilemeye mi geldiniz
+yoksa savunmasız gemimize bir kez daha saldırmaya mı?
+
+#(HELLO_SLIGHTLY_ANGRY_2)	melnorme-023.ogg
+Bizi hayal kırıklığına uğrattınız;
+gerçi dürüst olmak gerekirse
+türünüzün duygusal olgunlaşmamışlığı yüzünden
+ilişkimizin başlangıçta zorlu geçeceğine dair bazı ipuçları almıştık.
+
+#(HELLO_SLIGHTLY_ANGRY_3)	melnorme-024.ogg
+Resmi bir özür talep ediyoruz.
+
+#(explore_relationship)
+Bir ittifak kurma konusunu görüşebilir miyiz?
+
+#(EXAMPLE_OF_RELATIONSHIP)	melnorme-025.ogg
+Sorunuz, türler arası dostane ilişkilerin doğasına dair
+belli bir anlayış eksikliğini ortaya koyuyor. 
+Durumu açıklığa kavuşturalım. 
+Biriyle arkadaş olmak istiyorsanız
+ona asla, AMA ASLA
+aşırı ısıtılmış plazma topakları ateşlemeyin. 
+Anlaşıldı mı?
+
+#(excuse_1)
+Bakın, hatalar olabilir. Bu kadar büyütmeyin!
+
+#(NO_EXCUSE_1)	melnorme-026.ogg
+Spathi'ler de bir keresinde Algol IV'teki üslerinde yaşanan
+talihsiz bir olaydan sonra benzer bir bahane öne sürmüştü.
+Oradaki iklimi beğenmedikleri için
+`sadece birkaç ufak iklim ayarlaması' yapmaya karar vermişlerdi.
+Ekipmanları kontrolden çıktı, paniğe kapılıp kaçtılar
+ve gezegenin tüm atmosferi uzaya sıyrılıp gitti;
+yerli Algolluları içten ama
+kısa ömürlü bir üzüntüye boğdu.
+
+#(excuse_2)
+Savaşımızı hiç yaşanmamış sayalım, tamam mı?
+
+#(NO_EXCUSE_2)	melnorme-027.ogg
+Hayır.
+
+#(excuse_3)
+Benden ne istiyorsunuz, resmi bir özür mü?
+
+#(NO_EXCUSE_3)	melnorme-028.ogg
+Bir özrün işleri yoluna koyması için küçük bir ihtimal var.
+Ama içten olması gerekir.
+
+#(we_apologize)
+Özür dilerim. Üzgünüm. Lütfen beni affedin, yalvarırım.
+
+#(APOLOGY_ACCEPTED) melnorme-029.ogg
+Pekala, madem bu kadar güzel dile getirdiniz
+ve gerçekten pişman görünüyorsunuz
+size ticaret ortağımız olmanız için bir şans daha vereceğiz.
+Ama bize bir daha asla saldırmayın
+yoksa bir dahaki sefere bu kadar iyi niyetli olmayız.
+
+#(so_we_can_attack)
+Bu, size tekrar saldırmak için harika bir fırsat gibi görünüyor.
+
+#(DECEITFUL_HUMAN) melnorme-030.ogg
+Sahtekar İnsan!
+
+#(bye_melnorme_slightly_angry)
+Şimdi gidiyorum. Hoşça kalın.
+
+#(MELNORME_SLIGHTLY_ANGRY_GOODBYE) melnorme-031.ogg
+Elveda, saldırgan İnsan.
+
+#(HELLO_HATE_YOU_1) melnorme-032.ogg
+Sizi iyi biri sanmıştık.
+Vay canına, ne kadar da yanılmışız!
+Şimdi defolun ve bizi rahat bırakın.
+
+#(HELLO_HATE_YOU_2) melnorme-033.ogg
+Demek o pislik geri döndü.
+Bu sefer bizden ne istiyorsunuz?
+Boş verin, bilmek istemiyoruz.
+
+#(HELLO_HATE_YOU_3) melnorme-034.ogg
+Sizden sonsuza dek nefret edeceğiz.
+Fikrimizi değiştireceğimiz umuduyla buraya geri dönmenizin hiçbir faydası yok.
+Değiştirmeyeceğiz!
+
+#(well_if_thats_the_way_you_feel)
+Öl, göz ucubesi.
+
+#(you_hate_us_so_we_go_away)
+Hoşça kalın.
+
+#(HATE_YOU_GOODBYE) melnorme-035.ogg
+Bir daha sakın geri dönmeyin!
+
+#(WE_FIGHT_AGAIN) melnorme-036.ogg
+Bu sefer suçlarınızın bedelini ödeyeceksiniz!
+
+#(RESCUE_EXPLANATION) melnorme-037.ogg
+Tarayıcılarımıza ve diğer hassas cihazlarımıza göre
+Hiperuzay'da yakıt rezerviniz tükenmiş halde hareketsiz kalmışsınız.
+Bu ciddi bir durum.
+Yakıt olmadan bataryalarınız tamamen tükenene kadar burada sürüklenecek,
+ardından yaşam desteğiniz devre dışı kalacak
+ve öleceksiniz;
+tabii eğer
+düşman bir uzaylı gemisi sizi burada çaresiz halde bulup
+acımasızca yok etmezse.
+Böyle şeylerin yaşandığı bilinmektedir.
+
+Ancak
+bir iyi niyet göstergesi ve dostluk ruhuyla size yardımımızı sunuyoruz!
+Cüzi bir ücret karşılığında.
+
+#(RESCUE_AGAIN_1) melnorme-038.ogg
+Kendimizi bir kez daha size yardım edebilecek konumda buluyoruz.
+Ne harika.
+
+#(RESCUE_AGAIN_2) melnorme-039.ogg
+Daha fazla yakıt tankı satın almayı hiç düşündünüz mü?
+Sadece dostça bir öneri, Kaptan.
+
+#(RESCUE_AGAIN_3) melnorme-040.ogg
+Size bir kez daha yardım etmeye geldik, Kaptan.
+
+#(RESCUE_AGAIN_4) melnorme-041.ogg
+Böyle buluşmalara artık bir SON vermeliyiz, Kaptan!
+Ha, ha, ha!
+
+#(RESCUE_AGAIN_5) melnorme-042.ogg
+Yine mi yakıtınız bitti, ha Kaptan?
+
+#(CHANGED_MIND)	melnorme-043.ogg
+Fikrinizi değiştirdiniz mi
+ve yardım teklifimizi kabul etmeye karar verdiniz mi?
+
+#(no_changed_mind)
+Hayır teşekkürler, şu an yardımınıza ihtiyacım yok.
+
+#(yes_changed_mind)
+Belki de teklifinizi reddetmekte acele ettim. Neydi teklifiniz?
+
+#(SHOULD_WE_HELP_YOU) melnorme-044.ogg
+Şu anda size yardım etmemizi ister misiniz?
+
+#(yes_help)
+Evet, yardımınıza minnettar olurum. Ücretiniz nedir?
+
+#(no_help)
+Şu an yardımınıza ihtiyacım yok. Ama belki daha sonra.
+
+#(RESCUE_OFFER)	melnorme-045.ogg
+Ticari bilgisayarımızda hiç Kredi bakiyeniz bulunmuyor
+ve tarayıcılarımız işe yarar bir ticaret malına sahip olmadığınızı gösteriyor
+ama belki özel bir anlaşma yapabiliriz.
+Size şu kadar yakıt vermemiz karşılığında:
+
+#(RESCUE_TANKS)	melnorme-046.ogg
+tanklarınızı dolduracak kadar, karşılığında şunları alacağız:
+
+#(RESCUE_HOME)	melnorme-047.ogg
+sizi eve ulaştıracak kadar, karşılığında şunları alacağız:
+
+#(take_it)
+Başka çarem olmadığını görüyorum. Teklifinizi kabul ediyorum... istemeye istemeye.
+
+#(leave_it)
+Bu teklif saçmalık! Reddediyorum.
+
+#(HAPPY_TO_HAVE_RESCUED) melnorme-048.ogg
+Ekipman karşılığı yakıt takası tamamlandı.
+Her zamanki gibi, sizinle iş yapmak bir zevk.
+Hoşça kalın, Kaptan.
+
+#(MAYBE_SEE_YOU_LATER)	melnorme-049.ogg
+Öyleyse size veda ediyoruz.
+Sizi tekrar görmeyi umuyoruz
+gerçi uzayda ölü gibi hareketsiz,
+savunmasız ve yapayalnız otururken
+pek de umutlu değiliz.
+
+#(GOODBYE_AND_GOODLUCK)	melnorme-050.ogg
+İyi şanslar, Kaptan.
+
+#(GOODBYE_AND_GOODLUCK_AGAIN)	melnorme-051.ogg
+Tekrar görüşene dek hoşça kalın, Kaptan.
+
+#(HELLO_PISSED_OFF_1)	melnorme-052.ogg
+İnsan geri döndü.
+Ya geçmişteki yanlış davranışlarından duyduğu üzüntüye bizi ikna etmeyi umuyor
+ya da zor kullanarak bizi mantıksız pazarlıklara mecbur bırakmayı amaçlıyor.
+
+#(HELLO_PISSED_OFF_2) melnorme-053.ogg
+Ahhh-YING!! Ahhh-YING! Ahhh-YING! Ahhh-Y
+Ah, kusura bakmayın Kaptan. Bilincinizin kusurlu hali üzerine meditasyon yapıyordum da.
+Herhangi bir gelişme seziyor musunuz?
+
+#(HELLO_PISSED_OFF_3)	melnorme-054.ogg
+Belki bu kafa karışıklığı ve ıstırap zamanınızda size bir nebze yardımcı olabilirim;
+ya bizden içtenlikle özür dileyin ya da çekip gidin.
+
+#(beg_forgiveness)
+Yersiz saldırganlığımız için affınızı diliyoruz.
+
+#(LOTS_TO_MAKE_UP_FOR)	melnorme-055.ogg
+Sözlerinizi doğru kabul etsek bile
+telafi etmeniz gereken çok şey var.
+
+#(you_are_so_right)
+Önceki davranışlarımızın bedelini ödemeye hazırız.
+
+#(ONE_LAST_CHANCE)	melnorme-056.ogg
+Hım
+hım... hım... hım.
+Pekala, öyle olsun.
+Geçmişteki mantıksız saldırılarınızla
+ticaret filomuza verdiğiniz zararları telafi etmeniz için
+size tek bir fırsat vereceğiz.
+Bu teklifi ikinci kez yapmayacağız.
+Geminizdeki zorunlu olmayan tüm donanımı bize
+derhal vereceksiniz!
+Kabul ediyor musunuz?
+
+#(ok_strip_me)
+Tamam, anlaştık ama SADECE zorunlu olmayanları!
+
+#(no_strip_now)
+Beni ne enayisi sanıyorsunuz? Unutun gitsin!
+
+#(NOT_WORTH_STRIPPING)	melnorme-057.ogg
+Sökmeye bile değmez.
+
+#(FAIR_JUSTICE)	melnorme-058.ogg
+Zorunlu olmayan ekipmanın sökümü tamamlandı.
+Bu takastan memnunuz ve artık verimli bir iş ilişkisi
+yürütebileceğimize inanıyoruz.
+Geçmişte yaptığınız hataları unutacağız. Çoğunlukla.
+
+#(bye_melnorme_pissed_off)
+Hoşça kalın.
+
+#(MELNORME_PISSED_OFF_GOODBYE)	melnorme-059.ogg
+Sonunda kurtulduk.
+
+#(fight_some_more)
+Yok olmaya hazırlanın.
+
+#(OK_FIGHT_SOME_MORE)	melnorme-060.ogg
+Hayır, ASIL SİZ yok olmaya hazırlanın!
+
+#(why_blue_light)
+Köprünüz neden az önce maviye döndü?
+
+#(BLUE_IS_MAD)	melnorme-061.ogg
+Bizim için mavi ortam ışığı, beklenmedik bir tehdide verilen tepkiyi simgeler;
+duygusal sıkıntı içinde olduğumuzu gösterir
+ve tesadüf eseri değildir ki
+silah konsollarımızı daha net görmemizi de sağlar.
+
+#(we_strong_1)
+Sizden korkmuyoruz, Melnorme!
+
+#(YOU_NOT_STRONG_1) melnorme-062.ogg
+Oh, korkmalısınız.
+Bir zamanlar Dramya'lar da bizden çalabileceklerini sanmıştı.
+Bugünlerde etrafta pek Dramya göremiyorsunuz, değil mi?
+
+#(we_strong_2)
+Galaksinin bu bölgesindeki en güçlü gemiye sahibiz.
+
+#(YOU_NOT_STRONG_2) melnorme-063.ogg
+Belki doğrudur ama yalnızca tek bir geminiz var.
+
+#(we_strong_3)
+Neden istediğimizi sizden zorla almayalım ki?
+
+#(YOU_NOT_STRONG_3)	melnorme-064.ogg
+Çünkü bu yasalara aykırıdır ve ayrıca
+bizden çalarsanız diğer Melnorme gemileri fiyatlarını artırmak zorunda kalır
+ve diğer masum uzaylılar sizin yanlış davranışınızın bedelini ödemek zorunda kalır.
+Şimdi bu hiç adil değil, öyle değil mi?
+
+#(just_testing)
+Bakın, sadece niyetinizi test ediyorduk. Aslında barışçıl ve dost canlısıyız.
+
+#(REALLY_TESTING)	melnorme-065.ogg
+Arkadaş edinmek için tuhaf bir yönteminiz var, Kaptan.
+Sırtımızı döndüğümüz an bize saldırabilmek için
+bizi kandırmadığınızdan emin misiniz?
+
+#(yes_really_testing)
+Söz veriyorum, öyle sinsi bir şey yapmayacağız.
+
+#(TEST_RESULTS)	melnorme-066.ogg
+Size inanıyoruz.
+
+#(youre_on)
+Şu silah sistemini bir test edelim bakalım... SAVAŞTA!
+
+#(YOU_GIVE_US_NO_CHOICE) melnorme-067.ogg
+Bize başka seçenek bırakmıyorsunuz.
+
+#(TRADING_INFO)	melnorme-068.ogg
+Bizimle ilk kez ticaret yaptığınız için sistemimizin nasıl işlediğini açıklayayım.
+Biz belirli öğeleri satın almakla ilgileniyoruz, özellikle de
+uzaylı yaşam formlarına dair biyolojik verileri
+ve yaydıkları enerji tüm tarayıcılara meydan okuyarak
+gökkuşağı benzeri bir görüntü oluşturan tuhaf dünyaların koordinatlarını.
+Buna karşılık elimizde pek çok ilginç ve değerli mal var; örneğin
+yıldız geminizin HiperSürücü iticileriyle uyumlu yakıt,
+geminiz için yeni cihazlar üretmenizi sağlayacak teknolojik planlar
+ve yolculuklarınızda size yardımcı olabilecek birçok önemli sır.
+Ticareti kolaylaştırmak adına tüm satışlarınızı Yıldızlararası Kredi'ye çeviriyoruz
+ve bu kredilerle alışveriş yapabiliyorsunuz.
+Herhangi bir sorunuz olursa sormaktan çekinmeyin.
+
+#(BUY_OR_SELL)	melnorme-069.ogg
+Evet, bugün sizin için ne yapabiliriz?
+
+#(goodbye)
+Hoşça kalın, Ticaret Ustası.
+
+#(why_turned_purple)
+Köprünüz neden mora döndü?
+
+#(buy)
+Birkaç şey satın almak istiyorum.
+
+#(sell)
+Satmak istediğim bazı şeyler var.
+
+#(TURNED_PURPLE_BECAUSE)	melnorme-070.ogg
+Çok ilginç bir cevabı olan güzel bir soru!
+Bu bilginin ücreti 12.000.000 Kredi.
+
+#(NOTHING_TO_SELL)	melnorme-071.ogg
+İyi niyetinizi takdir ediyoruz ama satın almak istediğimiz hiçbir şeyiniz yok.
+
+#(WHAT_TO_SELL)	melnorme-072.ogg
+Ne satmak istersiniz, Kaptan?
+
+#(OK_DONE_SELLING) melnorme-073.ogg
+Nasıl arzu ederseniz.
+
+#(sell_life_data)
+Uzaylı yaşam formlarına dair verilerim var.
+
+#(SOLD_LIFE_DATA1)	melnorme-074.ogg
+Geminizden indirdiğimiz 
+
+#(SOLD_LIFE_DATA2)	melnorme-203.ogg
+ birimlik biyolojik veri size 
+
+#(SOLD_LIFE_DATA3)	melnorme-204.ogg
+ Kredi kazandırdı.
+
+#(sell_rainbow_locations)
+Size Gökkuşağı dünyalarının konumlarını satmak istiyorum.
+
+#(SOLD_RAINBOW_LOCATIONS1)	melnorme-075.ogg
+Geminizin seyir defteri bizi çok büyüleyen Gökkuşağı dünyalarından 
+
+#(SOLD_RAINBOW_LOCATIONS2)	melnorme-205.ogg
+ tanesinin yerini keşfettiğinizi gösteriyor.
+Karşılığında size 
+
+#(SOLD_RAINBOW_LOCATIONS3)	melnorme-204.ogg
+ Kredi vereceğiz.
+
+#(sell_precursor_find)
+Bir Öncül eseri bulduk. İster misiniz?
+
+#(SOLD_PRECURSOR_FIND)	melnorme-076.ogg
+Her zaman! Kesinlikle!
+Karşılığında size
+N Kredi vereceğiz
+
+#(changed_mind_no_sell)
+Tekrar düşündüm de, sanırım hiçbir şey satmak istemiyorum.
+
+#(done_selling)
+Şimdilik satışım bitti.
+
+#(NEED_CREDIT)	melnorme-077.ogg
+Ticari mallarımızı satın almak için Kredi'ye ihtiyacınız var.
+Kredi kazanmak için bize arzuladığımız şeyleri satmalısınız; bunlar:
+uzaylı yaşam formlarına dair biyolojik veriler
+ve yaydıkları enerji tüm tarayıcılara meydan okuyarak
+gökkuşağı benzeri bir görüntü oluşturan tuhaf dünyaların koordinatlarıdır.
+
+#(WHAT_TO_BUY)	melnorme-078.ogg
+Bugün hangi ticari malları satın almak istersiniz?
+
+#(WHAT_MORE_TO_BUY) melnorme-079.ogg
+Başka bir şey satın almak ister misiniz?
+
+#(OK_DONE_BUYING) melnorme-080.ogg
+Pekala o zaman.
+
+#(buy_fuel)
+Biraz yakıt satın almak istiyorum.
+
+#(done_buying)
+Şimdilik alışverişim bitti.
+
+#(be_leaving_now)
+Artık ayrılıyorum.
+
+#(HOW_MUCH_FUEL)	melnorme-081.ogg
+Ne kadar yakıt satın almak istiyorsunuz?
+
+#(buy_1_fuel)
+1 birim yakıt.
+
+#(GOT_FUEL)	melnorme-082.ogg
+Yakıt geminize aktarıldı.
+
+#(buy_5_fuel)
+5 birim yakıt.
+
+#(buy_10_fuel)
+10 birim yakıt.
+
+#(buy_25_fuel)
+25 birim yakıt.
+
+#(done_buying_fuel)
+Yakıt alımım bitti.
+
+#(FRIENDLY_GOODBYE)	melnorme-083.ogg
+Sizinle iş yapmak bir zevkti, Kaptan.
+Bir sonraki ziyaretinizi dört gözle bekliyoruz.
+
+#(CREDIT_IS0)
+Mevcut bakiyeniz 
+#(CREDIT_IS1)
+ Kredi.
+
+#(NEED_MORE_CREDIT0)	melnorme-084.ogg
+Ne yazık ki bu satın alım için 
+#(NEED_MORE_CREDIT1)	melnorme-206.ogg
+ Kredi daha gerekiyor.
+
+#(BUY_FUEL_INTRO)	melnorme-085.ogg
+Bildiğiniz gibi, gemimizde motor sisteminizle uyumlu geniş bir yakıt stoğu taşıyoruz.
+Bu maddeyi size yakıt birimi başına 1 Kredi karşılığında memnuniyetle satarız.
+
+#(NO_ROOM_FOR_FUEL)	melnorme-086.ogg
+Geminizin kapasitesi bu kadar yakıtı almaya yetersiz.
+
+#(buy_info)
+Bilgi satın almak istiyorum.
+
+#(buy_technology)
+Yeni teknoloji satın almakla ilgileniyorum.
+
+#(buy_current_events)
+Güncel olaylar hakkında bilgi satın almak istiyorum.
+
+#(buy_alien_races)
+Uzaylı ırklar hakkındaki faydalı veriler için ödeme yaparım.
+
+#(buy_history)
+Lütfen bize tarih hakkında bilgi satar mısınız?
+
+#(done_buying_info)
+Bilgi alımım bitti.
+
+#(no_buy_info)
+Şu an bilgi satın almak istemiyorum.
+
+#(BUY_INFO_INTRO)	melnorme-087.ogg
+Bildiğiniz üzere, yüzyıllardır süren yıldız ticaretimiz boyunca
+biz Melnorme'lar galaksimizde hem şu an hem de kadim geçmişte
+olup bitenler hakkında çok şey öğrendik.
+Ayrıca uzayın bu bölgesindeki çeşitli uzaylı ırkların kayıtlarını da tuttuk.
+Bu hayati bilgileri bilgi başına 75 Kredi ücret karşılığında sizinle paylaşırız.
+İade yoktur.
+
+#(OK_BUY_INFO)	melnorme-088.ogg
+Ne harika, Kaptan!
+
+#(OK_NO_BUY_INFO)	melnorme-089.ogg
+Başka ne satın almak istersiniz?
+
+#(OK_DONE_BUYING_INFO)	melnorme-090.ogg
+Başka ne satın almak istersiniz?
+
+#(OK_BUY_EVENT_1)	melnorme-091.ogg
+Muhtemelen Utwig'lerin süper bombasıyla aynı türde bir cihazla
+kendi güneşlerini patlatan Shofixti'lerin neslinin tükendiğine inanıyorsunuzdur,
+ancak gerçek o kadar basit değil.
+Kolay olmasa da bu meta-keseli türü yeniden diriltmek için hala bir şans var.
+Eldeki sorun basit görünüyor: farklı cinsiyetten iki Shofixti'yi bir araya getirin,
+gerisini malum üreme cimnastiği halleder. Shofixti'lerin kısa gebelik ve olgunlaşma süresi göz önüne alındığında
+on yılda binlerce, yirmi yılda ise milyonlarca Shofixti'niz olur.
+Bu türün bir erkeğini bulmak flup'tan bile kolay;
+tek yapmanız gereken Delta Gorno'daki harap olmuş Shofixti yıldız sistemini ziyaret etmek.
+Varışınızda Kaptan Tanaka veya kardeşi Katana sizi karşılayacaktır.
+Bir uyarı! -- Bu savaşçılar yaşlıdır ve zar zor çalışan gemilerle uçarlar.
+Sizi yanlışlıkla düşman sanırlarsa sakın ateşle karşılık vermeyin!
+Geri çekilin ve kendi dillerinden onlarla konuşmaya çalışın.
+Türün dişilerini elde etmek ise daha zor olacaktır.
+Galakside geriye kalan tek dişi grubu Alpha Cerenkov I'de,
+General ZEX'in tuhaf ve pek sevdiği hayvanat bahçesinin bir parçası olarak bulunuyor.
+Sizin şansınıza Kaptan, ZEX kendi VUX halkı tarafından... şey... sapkın olarak görülür.
+Bunun nedeni ZEX'in insanların varlığından gerçekten hoşlanmasıdır.
+Shofixti dişilerini almak için ZEX'i hoşnut etmeniz ya da öldürmeniz gerekecek.
+
+#(OK_BUY_EVENT_2)	melnorme-092.ogg
+Ur-Quan'lar şu anda Kohr-Ah adlı bir ırkla savaş halinde.
+Merkezi Crateris yıldız grubu olan küresel ve geniş bir uzay bölgesinde çarpışıyorlar.
+Kesin bir şey söylemek için muhtemelen henüz erken ama görünen o ki Kohr-Ah'lar kazanıyor.
+
+#(OK_BUY_EVENT_3)	melnorme-093.ogg
+Orionis takımyıldızında yaşayan Umgah adlı uzaylı ırkına şüphesiz aşinasınızdır.
+Güçlü ve çoğu zaman acımasız mizah anlayışlarıyla tanınan bu ırk,
+son yıllarda adeta kendi rekorunu kırdı.
+Daha açık söylemek gerekirse, sıra dışı bir HiperDalga Vericisi kullanarak
+Ilwrath tanrıları Dogar ve Kazon'u taklit ettiler.
+Ilwrath'lar HiperDalga alıcılarında `tanrılarının seslerini' dinlemeye başladığında
+rahip kastı anlaşılır bir şekilde şüpheye düştü
+ve pek çok takipçisine bu kafirce sinyalleri görmezden gelmelerini öğütledi.
+Ancak sürpriz bir hamleyle Ilwrath'ların çoğunluğu ayaklandı
+ve tüm rahip kastını katletti.
+Bu korkunç hamlenin nedenleri arasında aşırı vergiler, `törenlerde kaliteli ölüm' eksikliği
+ve rahiplerin Dogar ile Kazon'un buyruklarını gereksiz yere karmaşıklaştırdığı yönündeki genel kanı vardı.
+
+#(OK_BUY_EVENT_4)	melnorme-094.ogg
+Bildiğiniz gibi, boyutlar arasındaki ayrımda zayıf noktalar bulunur.
+Örneğin geminiz Hiperuzay'a girmek için bu tür zayıflıkları kullanır.
+Ancak galakside bambaşka boyutlara açılan başka zayıf noktalar da mevcuttur.
+Böyle bir geçit yakınlarda, Chandrasekhar ve Columbae takımyıldızları arasında yer alıyor.
+Geçit her ayın 17'sinden başlayarak yalnızca kısa bir süreliğine açılıyor.
+Bu geçide hiç girmediğimiz için bu konuda daha fazla bilgi veremiyoruz.
+
+#(OK_BUY_EVENT_5)	melnorme-095.ogg
+Muhtemelen farkında olduğunuz üzere, Ur-Quan yıldız gemileri -- sanırım onlara `Dreadnought' diyorsunuz --
+diğer ırkların Ur-Quan teknolojik sırlarını tersine mühendislikle çözmesini önleyen
+etkili kendini imha devrelerine sahiptir.
+Ancak büyük ölçüde sağlam kalmış enkaz halinde bir Dreadnought'tan haberdar olduk.
+Geminin kalıntılarını Alpha Pavonis yörüngesindeki mavi bir dünyanın yüzeyinde bulacaksınız.
+Orada ilginizi çekecek en az bir, belki de iki nesne bulacağınızdan şüpheleniyoruz.
+
+#(OK_BUY_EVENT_6)	melnorme-096.ogg
+Büyük bir hızla hareket eden ve acımasızca saldıran kırmızı sonda gemilerinin
+sayısının giderek arttığını fark etmiş olabilirsiniz.
+Üzülerek söylüyoruz ki bu bizim 2418-B numaralı katalog ürünümüzdür.
+Bizi suçlamayın! Bu vahşi çılgınlıktan biz sorumlu değiliz!
+Ürün doğru şekilde kullanılmıyor.
+Asıl suçlularla yüzleşmek isterseniz
+sondaların sahipleri için Beta Corvi'deki gezegenleri aramanızı öneririz.
+
+#(OK_BUY_EVENT_7)	melnorme-097.ogg
+Elli yıldan kısa bir süre önce
+artık nesli tükenmiş olan Burvixese ırkı, Druuge'lara
+Utwig adlı güçlü bir uzaylı ulustan söz etmişti.
+Burvixese'lerin anlattığına göre Utwig'ler hoş, kültürlü canlılardı
+ama aynı zamanda ölümcül bir depresyondaydılar ve sık sık hayatlarına son vermekten bahsediyorlardı;
+bunun için bir süper silahı, dünyalarından birinde -- sanırım Zeta Hyades VI-B idi --
+buldukları devasa bir tür bombayı etkinleştirmeyi düşünüyorlardı.
+Druuge'lar bombanın tarifinden bunun bir Öncül gezegen mühendisliği aracı olduğunu anladı;
+gerçekten de eşsiz güçte bir patlayıcıydı ve onu ele geçirmek için yola koyuldular.
+İğrenç, suçlu ve sinsi Druuge'lar nüfuz alanlarından nadiren çıksalar da
+(ki bu alan Algol, Almagest ve Persei yıldızlarını kapsar)
+bu seferlik özel bir yolculukla Aquarii takımyıldızına gidip Utwig'lerle temas kurdular.
+Genellikle `Ultron' olarak bilinen bir cihaz vardır.
+Şu anda sizde mi? Ah... Anlıyorum.
+Druuge'lar bu cihazı Utwig'lere, bunun bir Öncül `Kişisel Büyüteci' olduğunu
+ve tüm kültürlerinin yaşamını tek tek sayılamayacak kadar çok yönden zenginleştireceğini söyleyerek sattı.
+Üzülerek söylüyorum ki Utwig'ler Druuge'ların bu aşağılık oyununa kanıp Ultron'un üzerine hemen atladı.
+Hepimizin şansına Utwig'ler, Druuge'ların istediği bedeli -- yani süper bombayı -- ödemedi
+ve onun yerine `tarihi ıvır zıvırlar ve hakiki eserlerden' oluşan bir koleksiyon verdi;
+Druuge'lar da bugüne dek bunları dikkatsiz alıcılara kakalamaya çalışıyor.
+
+#(OK_BUY_EVENT_8)	melnorme-098.ogg
+Aquarii takımyıldızında yaşayan Utwig'ler son zamanlarda iyice depresyona girdi.
+Hain Druuge'ların kendilerine sattığı sözde `Ultron'u yanlışlıkla kırdılar.
+Sonuç olarak kederli ve melankolik bir haldeler
+ve muhtemelen Ur-Quan'lara karşı savaşmanıza yardım etmeye isteksiz olacaklardır.
+Onları müttefik olarak kazanmak istiyorsanız, kırık Ultron'u almanızı
+(sanki HİÇ çalışmış gibi)
+ve ona uygun yedek parçalar bulmanızı öneririz.
+Bilgilerimiz bu parçaları üç farklı yerde bulabileceğinizi gösteriyor:
+Druuge ticaret dünyasında Pembe Bir Küre,
+Thraddash bölgesinde bir yerlerde Su Sarmalı
+ve şu anda Pkunk'ların elinde bulunan Şeffaf Bir İğ.
+Kaptan, satılık son güncel olayımız buydu.
+
+#(OK_BUY_ALIEN_RACE_1)	melnorme-099.ogg
+Zoq-Fot-Pik, hepsi aynı dünyanın yerlisi olan üç uzaylı türünün dostane bir kooperatifidir.
+Şu anda Ur-Quan ve Kohr-Ah arasındaki törensel savaştan
+ağır dolaylı zarar görüyorlar.
+Bu durum Zoq-Fot-Pik için talihsiz olsa da -- dünyalarının çoğunu terk etmek zorunda kaldılar --
+Ur-Quan'lar arası savaşa bu denli yakın olmaları, onlara çatışma hakkında
+sizin çok işinize yarayacak içgörüler kazandıracaktır.
+Ayrıca Zoq-Fot-Pik, savaşın başlarında Chenjesu'larla tanıştı ve kendilerini düşmanlarından
+koruyabilecek müttefikler edinmeye can atıyor. 
+İlgilenirseniz, Zoq-Fot-Pik ana dünyası 400.0:543.7 koordinatlarında, I. gezegendedir.
+
+#(OK_BUY_ALIEN_RACE_2)	melnorme-100.ogg
+Ilwrath'lar şu anda Lacaille ve Krueger takımyıldızlarında Pkunk'lara saldırıyor.
+Bu varlıklar karanlık tanrıları Dogar ve Kazon'a kölece bir bağlılık duyarlar;
+ki bu bağlılık son birkaç yılda Umgah'lar tarafından onlara karşı kullanılmıştır.
+Ilwrath'ları yönlendirmeniz gerekirse, Umgah'ların tekniğini keşfetmenizi
+ve taklit etmenizi öneririz.
+
+#(OK_BUY_ALIEN_RACE_3)	melnorme-101.ogg
+Pkunk'lar, uzun zaman önce kuş kardeşlerinden ayrılıp Krueger ve Giclas yıldızlarında
+barışçıl bir bölge kuran Yehat türünün mistik bir koludur.
+Şu anda Pkunk'lar, Dogar ve Kazon tarafından bu mutlu kuşlara
+saldırmaları emredilen Ilwrath'lara karşı kendilerini savunuyorlar. 
+Pkunk'lar sizinle resmi bir ittifak kurmaya isteksiz olabilir
+ancak kendinizi dürüstçe açıklarsanız Ur-Quan'lara karşı
+çabalarınıza yardım edeceklerinden eminiz.
+
+#(OK_BUY_ALIEN_RACE_4)	melnorme-102.ogg
+Şu anda Ur-Quan'larla savaşan yaratıklara Kohr-Ah deniyor.
+Onlar binlerce yıl önce ana türden kopmuş bir Ur-Quan alt türüdür.
+Mevcut savaşları, Ur-Quan'ların köle efendileri Dnyarri'leri alt etmesinin ardından
+iki rakip Ur-Quan lideri arasında yaşanan büyük bir görüş ayrılığının törensel bir yeniden canlandırmasıdır.
+Kohr-Ah'lar mantığa kapalıdır; durumlarını nesnel olarak görme yetilerini uzun zaman önce kaybetmişlerdir.
+Kendi yarattıkları bir paradoks içinde yaşarlar: güvenlik ve emniyetlerini sağlamak için
+Kohr-Ah'lar diğer tüm akıllı türlere karşı bitmek bilmeyen bir savaş verirler.
+
+#(OK_BUY_ALIEN_RACE_5)	melnorme-103.ogg
+Sizi çok kötü bazı insanlar hakkında uyarmalıyım.
+`Bu kadar krediye değer mi?' diye kendi kendinize soruyorsunuz.
+Sizi temin ederim, değer!
+Bu yaratıklara `Druuge' denir ve onlar duygusuz, kötücül bir ırktır.
+Adil olmayan ticari takaslarla elde edecekleri kar ve kişisel kazançtan başka hiçbir şeyi umursamazlar..
+Neden bana öyle bakıyorsunuz, Kaptan? Bu hiç yakışık almıyor.
+Dediğim gibi, bu habis yaratıklar size makul olmayan derecede düşük fiyatlarla mal satmaya çalışacaktır.
+Hey! -- yakıtı neredeyse bedavaya veriyorlar! 
+Oyunlarına gelmeyin! Gizli maliyetler -- gizli gümrük vergileri var!
+Onlardan uzak durabilmeniz için ana ticaret dünyalarının Zeta Persei I olduğunu söyleyeyim.
+Neden gülümsüyorsunuz, Kaptan?
+
+#(OK_BUY_ALIEN_RACE_6)	melnorme-104.ogg
+Burvixese ırkı, Arcturus I gezegeninde evrimleşmiştir.
+Kohr-Ah gelip onları 2 ya da 3 talihsiz gün içinde yok edene dek
+orada nispeten barışçıl bir şekilde yaşamışlardır.
+Kohr-Ah'ın Burvixese'leri bulmasından büyük ölçüde Druuge sorumludur.
+Bakınız, Burvixese'ler sadece Gg olarak bilinen bir ırkla
+uzun mesafeli HiperDalga iletişimi kurmaktaydı.
+On yıllar boyunca Gg ve Burvixese birçok değerli bilgi takas etti
+ta ki Gg, sizin Kohr-Ah olarak bildiğiniz istilacı bir ırkın saldırısına uğrayana dek.
+Gg, Kohr-Ah'ın ırkları HiperDalga yayınlarından tespit ettiği
+ve Druuge'ların yaydığı sinyalleri çoktan keşfettiği konusunda Burvixese'leri uyardı.
+Burvixese'ler, düşman bir uzaylı ırkın HiperDalga yayınlarına kilitlendiğini bildirme nezaketini
+gösterdiğinde, Druuge'lar tüm vericilerini kapattı
+ve Burvixese uydusunun yüzeyine güçlü bir HiperDalga vericisi dikti.
+Kohr-Ah rota değiştirdi, zavallı Burvixese'lere saldırdı ve ne yazık ki hepsini yok etti.
+
+#(OK_BUY_ALIEN_RACE_7)	melnorme-105.ogg
+Thraddash'lar, Draconis ve Apodis yıldız sistemlerinde yaşayan
+kibirli, inatçı ve kalın kafalı bir türdür.
+Büyük hayranlık duydukları güç dışında neredeyse hiçbir şeye saygı duymazlar.
+Thraddash'larla dost olmak istiyorsanız, hepsini olmasa da çoğunu öldürmeyi düşünmelisiniz.
+Ayrıca, gerçek doğasını bilmemekle birlikte
+Zeta Draconis yıldız sisteminde bir tür kutsal emaneti korumaktadırlar.
+Thraddash ana gezegeni Delta Draconis'tedir.
+
+#(OK_BUY_ALIEN_RACE_8)	melnorme-106.ogg
+Savaştan sonra Chenjesu ve Mmrnmhrm, Procyon'daki Chenjesu ana gezegeninde
+köle kalkanına alınmayı seçti.
+İki türlerini birleştirerek yeni, melez bir ırk oluşturduklarından şüpheleniyoruz;
+Ur-Quan'ı tek başına yok edebilecek kadar güçlü olabilecek bir ırk.
+Ancak hesaplamalarımıza göre bu süreç yüzyıllar almasa bile onlarca yıl sürecektir.
+Onlarla konuşmak isterseniz, gezegenlerinin etrafındaki kalkanı
+delebilecek kadar güçlü bir HiperDalga yayın sistemine yatırım yapmanızı öneririz.
+
+#(OK_BUY_ALIEN_RACE_9)	melnorme-107.ogg
+Mycon'lar, Ur-Quan'ın dikkati başka yerdeyken bu zamanı
+etki alanlarını olabildiğince hızlı genişletmek için kullanıyor.
+Mycon'lar gezegenleri, yörüngeden dayanıklı spor kapsülleri fırlatarak
+ve bunları gezegen yüzeyinin altına enjekte ederek kolonileştirir.
+Aylar sonra, sporlar gezegen kabuğunun altında yüzlerce kalın, lifli filiz geliştirdiğinde
+filizler aniden gezegenden dışarı fırlar ve devasa kraterler oluşturur;
+üstelik bu esnada gezegen atmosferini Mycon'ların tercih ettiği gazlarla,
+yani aşırı kızgın buhar ve sülfürik asit bulutlarıyla doldurur.
+
+#(OK_BUY_ALIEN_RACE_10)	melnorme-108.ogg
+Savaşın bitiminin ardından Androsynth'ler, ışık hızından hızlı itki sisteminizle
+ilişkili olan ancak HiperUzay'dan çok daha yabancı boyutları içeren
+Boyutlar Arası Yorgunluk üzerinde deneyler yapmaya başladı.
+Tam büyük bir atılım gerçekleştirmişlerdi ki birdenbire ortaya çıkan
+Orz adlı bir ırk tarafından aniden yok edildiler.
+Aslında Orz'ların Androsynth'lere ne yaptığını bilmiyoruz -- sadece hepsi ortadan kayboldu.
+
+#(OK_BUY_ALIEN_RACE_11)	melnorme-109.ogg
+Arilou Lalee'lay, gizemli bir BAY varlıkları ırkıdır;
+BAY, Boyutlar Arası Yorgunluk anlamına gelir.
+Bu galakside, hatta bu evrenin herhangi bir yerinde yaşamazlar.
+Arilou'ların Columbae yıldız grubundan uzakta nadiren görüldüğü doğru olsa da
+dünyanıza düzenli ve gizli ziyaretler yaparlar ve bunu yüzyıllardır sürdürmektedirler.
+Dünya köle kalkanına alındığından beri dikkatlerini
+çoğu şu anda mürettebatınızın üyesi olan yıldız üssündeki insanlara odakladılar.
+Arilou Lalee'lay her zaman gülümsese ve asla açıkça düşmanca davranmasa da
+bir şekilde gezegeniniz Dünya'yı içeren gizli bir gündemleri olduğuna inanıyoruz.
+Bu gizli planlar siz Dünyalılara keder ve felaket getirebilir de getirmeyebilir de.
+
+#(OK_BUY_ALIEN_RACE_12)	melnorme-110.ogg
+20 yıldan biraz kısa bir süre önce, cesur ve intihara meyilli Shofixti'ler
+güneşlerinin iç kısmında bir Öncül cihazını -- bir tür bombayı -- patlatarak kendi türlerini yok etti.
+Ortaya çıkan güneş patlaması fırtınası Shofixti ana gezegenindeki yaşamı kavurdu
+ve Shofixti'leri fethetmek için sisteme yeni girmiş olan
+yüzden fazla Ur-Quan Dreadnought'unu kül etti.
+Aslında galakside hala hayatta olan en az bir düzine Shofixti var.
+Bir veya ikisi Delta Gorno'da, bir zamanlar güzel olan dünyalarının ölü enkazını koruyor.
+Diğerleri ise VUX bölgesinde bulunabilir.
+
+#(OK_BUY_ALIEN_RACE_13)	melnorme-111.ogg
+Slylandro'lar, Beta Corvi'deki bir gaz devinde yaşayan çoğunlukla katı olmayan, akıllı bir ırktır.
+Yakın zamanda onlara kendi kendini kopyalayan bir keşif sondası sattık
+ancak sonda bir şekilde düşmanca davranmaya başladı ve tespit ettiği her şeye saldırıyor.
+Bu tür karşılaşmalar sizi kızdırdıysa, Kaptan, lütfen şikayetlerinizi BİZİMLE paylaşmayın.
+Bir Slylandro Sözcüsü tarafından onaylanmış resmi bir Hasar Feragatnamesine sahibiz
+ve bu durumdan hiçbir şekilde sorumlu değiliz.
+
+#(OK_BUY_ALIEN_RACE_14)	melnorme-112.ogg
+Korkak Spathi'ler, Epsilon Gruis yörüngesindeki tek gezegende yaşarlar.
+Aslında kendi dünyalarında değil, onun havasız uydusunda ikamet ederler.
+Sebebi mi? Spathi'lerin tatlı etine can atan ksenomorfik bir tür
+gezegenlerinin yüzeyine taşınmıştır
+ve zavallı Spathi'leri yutmak için her türlü girişimde bulunmaktadır.
+Bu yaratıkları gezegenlerinden temizlerseniz
+Spathi'lerin size sonsuza dek minnettar kalacağından eminim.
+Ne? Uzaylı yaratıkların sizi de lezzetli bulacağından mı korkuyorsunuz?
+Korkmayın. Verilerimiz bu canavarların sizin türünüzle ilgilenmediğini gösteriyor.
+Spathi Yönetim Konseyi ile görüşmek isterseniz
+Gizli Spathi Şifresini bilmeniz gerekecek -- bu parola şudur:
+`Huffi-Muffi-Guffi'.
+
+#(OK_BUY_ALIEN_RACE_15)	melnorme-113.ogg
+Siz Dünyalılar gibi, Ur-Quan'a karşı savaş kaybedildiğinde
+Syreen'ler de köle kalkanına alınmayı seçti. Yeni dünyaları Betelgeuse'dedir.
+Syreen yıldız üssünün mürettebatı, savaşın sonunda terhis edilen
+yıldız gemisi komutanları ve mürettebatından oluşmaktadır.
+Syreen'ler Ur-Quan'dan intikam hırsıyla nefret etseler de, bir yüzyıl önce
+bir Mycon `Derin Çocuk' doğumuyla yok edilen asıl ana gezegenleri Syra'nın
+trajedisinin ardındaki gerçeği onlara açıklamadığınız sürece size yardım etmeleri pek olası değildir.
+
+#(OK_BUY_ALIEN_RACE_16)	melnorme-114.ogg
+Ur-Quan, Yehat'ların ana yıldızı Gamma Serpentis'e girdiğinde
+Kraliçeleri ani bir bağlılık değişikliği yaparak Ur-Quan Hiyerarşisi ile ittifak kurdu.
+Ur-Quan'ın savaş köleleri haline geldiler.
+Bu eylem, çoğu Yehat yıldız gemisi subayı tarafından son derece onursuzca,
+yozlaşmış bir naibenin tahtını korumak için yaptığı çaresiz bir hareket olarak görüldü.
+Yehat'ların utancı, Shofixti'lerin Ur-Quan Armadasını yavaşlatmak için
+kendi yıldız sistemlerini yok ederek gösterdikleri cesaretle katbekat arttı.
+Kaptan, bu bölgeye özgü uzaylılar hakkında söyleyeceğimiz her şeyi duydunuz.
+Yakın gelecekte daha fazlasını öğrenirsek, size satacağımızdan emin olabilirsiniz.
+
+#(OK_BUY_HISTORY_1)	melnorme-115.ogg
+Sizin yılınızla yaklaşık yirmi beş bin yıl önce, uzayın bu bölgesinin yakınında
+`Bilinçli Çevre' adı verilen, yıldızlararası yolculuk yapan ırklardan oluşan bir birlik vardı.
+Bu grup, kendi kültürlerini karşılıklı olarak zenginleştirmek,
+yeni ortaya çıkan akıllı türler için güvenli bir yuva sağlamak
+ve askeri ittifak yoluyla dış düşmanlıklara karşı bir dereceye kadar korunma elde etmek için binlerce yılda kuruldu.
+En aktif yedi Çevre üyesi arasında en ünlü ırk -- ki onları çok iyi tanıyorsunuz, Kaptan --
+Ur-Quan'lardı.
+
+#(OK_BUY_HISTORY_2)	melnorme-116.ogg
+Ur-Quan'lar, uzayın bu bölgesinin dışındaki bir yıldızın yörüngesinde dönen sert bir gezegende evrimleşti.
+Sizin peygamberdeveniz veya kutup ayınız gibi yalnız avcılardı, Kaptan;
+çoğu çiftleşmeyle ilgili olan çok sınırlı sosyal davranışlara sahiplerdi.
+Fiziksel olarak üstün birçok türe karşı hayatta kalmak için rekabet etmek zorunda kaldıklarından
+Ur-Quan'lar tıpkı sizin türünüz gibi zeka ve alet kullanımını geliştirdiler.
+Ur-Quan'lar ayrıca işbirlikçi bir gezegen kültürü inşa etmek için şiddetli bölgeciliklerini dizginlemeyi öğrendiler.
+Ur-Quan'lar Taalo'lar tarafından keşfedildiklerinde, ilkel atomik araçlarla
+güneş sistemlerini keşfetmeye henüz başlamışlardı.
+Ur-Quan'lar istilacı sandıkları şeye saldırsa da Taalo'lar sabırlı davrandı.
+Bilinçli Çevre'nin amacını açıkladılar ve Ur-Quan'lara üyelik teklif ettiler.
+Ur-Quan'lar böyle bir sistemin sağladığı faydaları fark etti
+ve Çevre'nin işbirlikçi, üretken üyeleri olmak için içlerindeki avcı canavarı
+bir kez daha yendiler. Bu durum birkaç bin yıl boyunca sürdü.
+
+#(OK_BUY_HISTORY_3)	melnorme-117.ogg
+Yirmi bin yıldan biraz daha uzun bir süre önce,
+atalarınız ayın ve yıldızların rotasını hayvan boynuzlarına çizmeyi öğrenirken
+Bilinçli Çevre beş yüz ışık yılına yayılmıştı ve yüz dünyanın üyeliğini içeriyordu.
+Diğer tüm yıldız gezginleri gibi onlar da sizin türünüzün `Öncüller' dediği
+çok daha kadim bir kültürün kalıntılarını ve emanetlerini keşfetmişlerdi.
+Birçok türden kaşifler hayatlarını bu kadim gizemi bir araya getirmeye adadı
+ancak tüm ırklar arasında en cesur maceracılar Ur-Quan'lardı.
+Tek kişilik gemilerle uçan gözcüleri keşfedilmemiş uzayın derinliklerine daldı ve bir milyon dünyaya iniş yaptı.
+Böyle bir görevde genç bir Ur-Quan, bazen Öncül tesislerinin işareti olan
+bazı anormal enerji okumalarını tespit etmek için yaşam barındıran küçük bir uzaylı dünyasına indi.
+Bunun yerine Ur-Quan küçük, iğrenç bir yaratık buldu -- bir Dnyarri.
+Gözcü kendini savunamadan Dnyarri yaratığı Ur-Quan'ın zihnini kontrolü altına aldı
+ve gözcüye Dnyarri'yi yüzlerce şeytani yavrusuyla birlikte Ur-Quan gemisine bindirmesini emretti.
+Ardından Ur-Quan Çevre'nin kalbine döndü ve başkent gezegenine iniş yaptı.
+Saatler içinde gezegenin her sakini bir Dnyarri kölesi oldu.
+Bir ay içinde Dnyarri kontrolündeki yıldız gemileri bu kötücül, psişik yaratıkları tüm Çevre'ye yaydı.
+
+#(OK_BUY_HISTORY_4)	melnorme-118.ogg
+Dnyarri Çevre'nin kontrolünü ele geçirdiğinde, bir ırk karşılık verdi -- Taalo'lar.
+Bu yavaş, sessiz yaratıklar silikon temelli yaşam formlarıydı
+ancak günümüzdeki Chenjesu'lara pek benzemiyorlardı.
+Taalo'lar Dnyarri psişik zorlamasına karşı doğal bağışıklığa sahipti; yaratıkların gücünden etkilenmiyorlardı
+ve Dnyarri kendi kontrolleri dışında kimsenin var olmasına izin vermeyecekti,
+bu yüzden Çevre'nin geri kalan ırklarına Taalo ana gezegenine saldırıp onu yok etmelerini emrettiler.
+Bu gezegen, uzayın bu bölgesinde bulunan birkaç Çevre dünyasından biriydi.
+Sanırım yıldızlarına Delta Vulpeculae diyorsunuz. Yuvaları ikinci gezegenin etrafında dönen bir uyduydu.
+Taalo'ların gerçekten de yok edildiğini üzülerek söylemeliyim.
+Ancak yıkımları sırasında, diğer ırklara kendilerininki gibi
+psişik bağışıklık kazandıracağını düşündükleri bir cihazı tamamlamışlardı.
+Bu cihaza, bu kalkana ne oldu? Söylemesi zor.
+Belki ana gezegenlerine yapılan saldırıda yok oldu, belki de olmadı.
+
+#(OK_BUY_HISTORY_5)	melnorme-119.ogg
+Dnyarri'nin yeni imparatorluğunda Ur-Quan'lar gözde kölelerdi.
+Bunun nedeni muhtemelen Ur-Quan'ların psişik açıdan en hassas, en kolay zorlanabilen ırk olmasıydı.
+Dnyarri hakimiyetinin yüzyılları geçtikçe, bir zamanların Bilinçli Çevresi
+bozuldu ve devasa bir galaktik çalışma kampına dönüştü.
+Dnyarri'nin talep ettiği verimlilik ve hızla hizmet etmeyen uzaylı ırklar
+dünyalarının yüzünden acımasızca yakılarak silindi.
+Bu soykırımın uygulayıcıları kaçınılmaz olarak Dnyarri'nin gözde evcil hayvanı Ur-Quan'lardı.
+Neredeyse iki bin beş yüz yıllık amansız Dnyarri kontrolünün ardından
+bir zamanların yüce Bilinçli Çevresinden geriye sadece dört canlı üye ırk kalmıştı.
+Bu noktada Dnyarri, Ur-Quan'ları iki alt türe ayırmak için genetik manipülasyon kullanmıştı:
+Dnyarri uygarlığının sınırlı altyapısını sürdürmekten sorumlu olan
+bilim insanları, teknisyenler ve yöneticiler -- Yeşil Ur-Quan'lar --
+ve temel işçi ile muharip asker saflarını dolduran Siyah Ur-Quan'lar.
+Ardından Kzer-Za adlı bir Ur-Quan'ın tesadüfi bir keşfi
+Dnyarri Köle İmparatorluğunun şiddetle devrilmesine yol açtı.
+
+#(OK_BUY_HISTORY_6)	melnorme-120.ogg
+Kzer-Za adlı Ur-Quan, Dnyarri'nin psişik zorlamasına uzun süre maruz kalmanın yol açtığı
+zihinsel hasarı onarma konusunda uzmanlaşmış bir Yeşil araştırmacıydı.
+Tarihin bu noktasında Dnyarri'ler hakimiyetlerinde gevşemişlerdi
+ve zaman zaman yanlışlıkla kölelerine kendi kendilerini yönetme anları tanıyorlardı.
+Kzer-Za o birkaç dağınık dakikayı bir teori oluşturmak için kullanmayı başardı.
+Gözlemlerinden Kzer-Za, bir köle öldüğünde kendisi de ölüme sürüklenmemek için
+Dnyarri'nin kölenin zihninden `bağlantıyı kestiğini' fark etti.
+Dahası, Ur-Quan bilim insanı bir köle büyük bir acı çektiğinde
+Dnyarri'nin geçici olarak bağlantıyı kestiğini -- ancak acı derecesinin aşırı, neredeyse ölümcül olması gerektiğini keşfetti.
+Kzer-Za anını dikkatle seçti -- açık bir yayın ünitesinin yakınında olana dek bekledi.
+Sonra, kısa bir zihinsel özgürlük anında, Ur-Quan kendine bir doz asidik zehir enjekte etti
+ve uzun vücuduna inanılmaz acı dalgaları yaydı.
+Ölümünden önceki birkaç an içinde Kzer-Za vericinin kontrolünü ele geçirmeyi başardı
+ve keşfinin haberini gezegene ve aynı zamanda uzaya yaydı.
+Dnyarri'ler neler olduğunu anlayamadan
+her yerdeki Ur-Quan'lar kendi vücutlarını cam parçalarıyla kesiyor, kendilerini korkunç şekilde yakıyor,
+en yakın Dnyarri'yi bulup o meleyen yaratığı ezmek için
+gerekli olan birkaç saniyelik özgürlüğü verecek her şeyi yapıyorlardı.
+Daha uzun kontrol süreleri kazandıkça Ur-Quan'lar kötücül efendilerini
+yok etmek için yeni aletler ve silahlar geliştirdiler. Bu cihazların en korkuncu,
+doğrudan beyne yerleştirilen ve sürekli bir acı akışı üreten Istırap Cihazı'ydı.
+Dnyarri'ler bu işkence gören Ur-Quan'larla gerekli zihinsel bağlantıyı kurmaya cesaret edemediler.
+Binlercesi katledildi.
+Ur-Quan Köle isyanı kazanılmıştı.
+
+#(OK_BUY_HISTORY_7)	melnorme-121.ogg
+Son Ur-Quan da zihinsel zorlamadan kurtulduğunda -- son özgür Dnyarri öldüğünde
+Ur-Quan yıldız filolarının birleşik gücü Dnyarri ana gezegeninin yörüngesinde toplandı.
+İki önemli karar almak üzere bir araya gelmişlerdi.
+Birincisi -- gezegen yüzeyinde sağ kalan birkaç korkmuş Dnyarri'nin nasıl cezalandırılacağı.
+İkincisi -- Ur-Quan'ların bir daha asla köle edilmemesinin nasıl sağlanacağı.
+İlk karar hızla verildi. Dnyarri'lerin ölmesine izin verilmeyecekti;
+ah, bu fazlasıyla merhametli bir kader olurdu.
+Bunun yerine bu yaratıklar genetik olarak değiştirilip akıl düzeyinin altına indirilecekti
+akılsız hayvanlara dönüşeceklerdi.
+Bu aşağılık yaratıklar sonsuza dek Ur-Quan'lara hizmet ederek daha da alçaltılacaktı
+hem de Ur-Quan'ların hayal edebileceği en onur kırıcı biçimde
+tercümanlık yaparak ve diğer türlerle fiziksel temas kurarak;
+Ur-Quan'ların artık kendilerinden katbekat aşağı ve tiksindirici bulduğu o türlerle.
+İkinci karar ise -- özgürlüklerini kalıcı kılma meselesi -- büyük bir çalkantıya yol açtı.
+
+#(OK_BUY_HISTORY_8)	melnorme-122.ogg
+Başarılı Ur-Quan köle isyanının ardından
+Ur-Quan'lar özgürlüklerini nasıl güvence altına alacaklarına karar vermek için toplandı.
+İsyanı başlatan Ur-Quan'ın onuruna kendilerine Kzer-Za diyen Yeşil Ur-Quan'lar
+`Şimdi ve Sonsuza Dek Yolu'nu kurmak istiyordu;
+bu yol, diğer tüm akıllı türlerin ya Ur-Quan'ların kölesi olmasını
+ya da aşılmaz bir güç kalkanının altına sonsuza dek hapsedilmesini gerektiriyordu.
+Bu plana yönelik muhalefetin başında karizmatik bir filo subayı olan Kohr-Ah vardı.
+Kohr-Ah daha basit bir seçenek sundu: `Ebedi Doktrin.'
+Basitçe söylemek gerekirse bu plan, evrendeki Ur-Quan'lar dışındaki
+tüm akıllı yaşamın sistematik olarak yok edilmesini öngörüyordu.
+Kaptan, bu tutumlar size aşırı ya da yersiz geliyorsa
+Ur-Quan'ların binlerce yıl boyunca istemeden kölelik yaptığını
+ve Dnyarri'leri yenmek için her birinin yıllarca acı içinde kalmak zorunda kaldığını unutmamalısınız.
+Kzer-Za ve Kohr-Ah yandaşlarının hepsi deliliğin eşiğindeydi
+ama iki taraf da boyun eğmedi ve böylece kanlı bir iç savaşa tutuştular.
+
+#(OK_BUY_HISTORY_9)	melnorme-123.ogg
+Satışa sunduğumuz son tarihi bilgi budur.
+Kzer-Za takipçileri olan Yeşil Ur-Quan'lar ile
+rakipleri ölüm saçan Kohr-Ah arasındaki iç savaş on yıllarca sürdü.
+Muhtemelen birbirlerini tamamen yok edeceklerdi
+ta ki bir Kzer-Za'nın tesadüfi keşfine kadar -- bir Öncül Savaş Gemisi!
+Gemi devasaydı, Ur-Quan gemilerinin katbekat büyüklüğündeydi.
+Öncül gemisi Kohr-Ah kuvvetlerini günler içinde biçip geçti -- Kohr-Ah yenilgiye uğradı.
+Ancak zafer sarhoşluğuna kapılmayan Kzer-Za'lar alçakgönüllü davrandı
+kendilerinin yanılıyor, Kohr-Ah'ların ise haklı olma ihtimali bulunduğunu fark ettiler.
+Kzer-Za'lar, Kohr-Ah'ları yok etmek yerine gitmelerine izin verdi
+ve galaksinin dönüş yönünün aksine doğru yıldızlar arasında yol almalarını istedi.
+Kzer-Za'lar ise ters yönde ilerleyecekti
+ve iki Ur-Quan gücü tekrar karşılaştığında törensel bir savaşta yeniden çarpışacaklardı
+kazanana ise Öncül Savaş Gemisi verilecekti.
+Kaptan, bu olay şu an tam burada yaşanıyor.
+Dünya'yı köleleştiren Ur-Quan'lar olan Kzer-Za'lar, Kohr-Ah'lara karşı törensel savaşlarını veriyor
+Crateris takımyıldızı yakınlarını merkez alan geniş bir bölgede.
+Eğer bu savaşı Kohr-Ah kazanırsa Kaptan, Kzer-Za'lar kenara çekilip hepimizi öldürmelerine izin verecek.
+Bunun yaşanmasını önlemenin sizin kaderiniz olduğuna inanıyoruz.
+
+#(INFO_ALL_GONE)	melnorme-124.ogg
+Gerçekten değerli bilgi stoğumuzu tükettiğinizi üzülerek bildiririz.
+Ancak elimizde binlerce işe yaramaz bilgi VAR ve bunları size memnuniyetle satarız
+hem de çok ciddi bir indirimle. İlgilenir misiniz?
+Hmm, biz de öyle düşünmüştük.
+
+#(buy_new_tech)
+Az önce anlattığınız teknolojiyi satın almak istiyorum.
+
+#(no_buy_new_tech)
+Artık daha fazla teknoloji satın almak istemiyorum.
+
+#(done_buying_new_tech)
+Artık daha fazla teknoloji satın almak istemiyorum.
+
+#(fill_me_up)
+Tüm yakıt tanklarımı sonuna kadar doldurun.
+
+#(OK_FILL_YOU_UP)	melnorme-125.ogg
+Emredersiniz efendim, depoları hemen fullüyoruz!
+
+#(BUY_NEW_TECH_INTRO)	melnorme-126.ogg
+Yatırım! Ah evet, çok haklısınız.
+Bu teknolojik atılımlar size Kredi kaybettirmez
+size Kredi KAZANDIRIR!
+Elbette... başlangıçta ufak bir bedeli var
+ancak her bir teknolojik sistem parçasının GARANTİSİ vardır
+önemli bir işte mutlaka işe yarayacaktır
+galaksinin bir yerlerinde
+gelecekteki bir zamanda.
+Tüm teknolojilerin bedeli 150 Kredidir.
+
+#(OK_BUY_NEW_TECH)	melnorme-127.ogg
+Şu anda sunduğumuz teknoloji 
+
+#(OK_NO_BUY_NEW_TECH)	melnorme-128.ogg
+Başka ne satın almak istersiniz?
+
+#(OK_DONE_BUYING_NEW_TECH) melnorme-129.ogg
+Başka bir şey satın almak ister misiniz?
+
+#(OK_DONE_BUYING_FUEL)	melnorme-130.ogg
+Başka bir şey satın almak ister misiniz?
+
+#(NEW_TECH_1)	melnorme-131.ogg
+Şu anda sunduğumuz teknoloji şunların yapım planlarını içeriyor:
+iyon-ışını toplarınızdan iki kat daha güçlü blaster silahları.
+
+#(NEW_TECH_2)	melnorme-132.ogg
+Şu anda sunduğumuz teknoloji şunların yapım özelliklerini içeriyor:
+gezegen iniş araçlarınızın hızını ikiye katlayacak modifikasyonlar.
+
+#(NEW_TECH_3)	melnorme-133.ogg
+Şu anda sunduğumuz teknoloji şunun nasıl ekleneceğine dair ayrıntıları içeriyor:
+amiral geminiz için `nokta-savunma' lazer savunma sistemleri.
+
+#(NEW_TECH_4)	melnorme-134.ogg
+Şu anda sunduğumuz teknoloji şunların yapım planlarını içeriyor:
+gezegen iniş araçlarınızı düşman uzaylı yaşam formlarına karşı dirençli kılan geliştirmeler.
+
+#(NEW_TECH_5)	melnorme-135.ogg
+Şu anda sunduğumuz teknoloji şu planları içeriyor:
+iniş aracınızın kargo alanını nasıl artıracağınızı gösteren şemalar
+mevcut hacminin iki katına çıkaracak şekilde.
+
+#(NEW_TECH_6)	melnorme-136.ogg
+Şu anda sunduğumuz teknoloji şunun nasıl ekleneceğini gösteren planları içeriyor:
+çift kapasiteli yakıt tankları.
+
+#(NEW_TECH_7)	melnorme-137.ogg
+Şu anda sunduğumuz teknoloji ateş hızını artırma planlarını içeriyor
+iniş aracınızın sersemletici ışın tabancası için.
+
+#(NEW_TECH_8)	melnorme-138.ogg
+Şu anda sunduğumuz teknoloji şunların yapım ayrıntılarını içeriyor:
+gezegen iniş araçlarınızı depremlere karşı dirençli kılan modifikasyonlar.
+
+#(NEW_TECH_9)	melnorme-139.ogg
+Şu anda sunduğumuz teknoloji şunların eklenme planlarını içeriyor:
+tüm silahlarınızın isabet oranını artıran otomatik takip modülleri.
+
+#(NEW_TECH_10)	melnorme-140.ogg
+Şu anda sunduğumuz teknoloji şunların eklenme planlarını içeriyor:
+gezegen iniş araçlarınızı sert gezegen hava koşullarına karşı dirençli kılan geliştirmeler.
+
+#(NEW_TECH_11)	melnorme-141.ogg
+Şu anda sunduğumuz teknoloji şunları birleştirmeniz için gereken her şeyi içeriyor:
+gezegen iniş araçlarınızı gezegendeki sıcak noktalara karşı dirençli kılan modifikasyonlar.
+
+#(NEW_TECH_12)	melnorme-142.ogg
+Şu anda sunduğumuz teknoloji şunların yapım planlarıdır:
+basit bir blaster'dan çok daha yıkıcı bir silah olan `Hellbore Topları'.
+
+#(NEW_TECH_13)	melnorme-143.ogg
+Şu anda sunduğumuz teknoloji şunun nasıl geliştirileceğine dair ayrıntıları içeriyor:
+savaş bataryalarınız için enerji üreten Shiva Fırını modülleri
+hem de standart dinamolarınızdan iki kat daha hızlı.
+
+#(OK_BUY_NEW_TECH_1)	melnorme-144.ogg
+Lütfen bu silahların savaş bataryalarınızdan enerji tükettiğini unutmayın
+hem de alışık olduğunuz iyon-ışını toplarından daha hızlı.
+Bunu dengelemek için amiral geminize ek dinamo modülleri kurmak isteyebilirsiniz.
+
+#(OK_BUY_NEW_TECH_2)	melnorme-145.ogg
+Ah evet, hız! Amansız avcılar için mükemmel bir seçim
+tabii ödlek korkaklar için de öyle.
+Bu modifikasyonlar hemen uygulanabilecek kadar basittir.
+İniş araçlarınız kısa sürede uygun şekilde donatılmış olacaktır.
+
+#(OK_BUY_NEW_TECH_3)	melnorme-146.ogg
+Bu ufaklıklar savunma için harikadır ama sınırlı menzilleri yüzünden
+iyi bir saldırı silahı sayılmazlar.
+Ancak geminize ne kadar çok kurarsanız her bir lazer vuruşu o kadar fazla hasar verir.
+
+#(OK_BUY_NEW_TECH_4)	melnorme-147.ogg
+İniş araçlarınızdaki güçlendirme işlemlerimiz tamamlandı.
+Artık mürettebatınız ellerini camlardan dışarı çıkarmadığı sürece
+düşman yaşam formlarına karşı çok daha iyi korunacaklar.
+
+#(OK_BUY_NEW_TECH_5)	melnorme-148.ogg
+Umarım bu, kaynak toplama işinizi daha karlı hale getirir, Kaptan.
+
+#(OK_BUY_NEW_TECH_6)	melnorme-149.ogg
+Umarız bu geliştirilmiş tanklar amiral geminizde daha fazla modül yuvası açar
+böylece oralara başka, daha kullanışlı ekipmanlar yerleştirebilirsiniz.
+
+#(OK_BUY_NEW_TECH_7)	melnorme-150.ogg
+Vahşi av peşindesiniz, hımm? Yaptığımız değişiklikler gerçekten fark yaratacaktır!
+Tabii kabloları ters bağlamadıysak
+ki öyleyse hiç ateş edemez, hatta kalkış bile yapamazsınız.
+Endişelenmeyin, Kaptan. İşimizin arkasındayız. Bir terslik çıkarsa
+bize geri getirmeniz yeterli, şipşak hallederiz!
+
+#(OK_BUY_NEW_TECH_8)	melnorme-151.ogg
+Bu emniyet kemerleri ve ağır hizmet tipi amortisörlerin eklenmesiyle
+zamansız bir deprem vurduğunda iniş aracınızdakiler çok daha güvende olacaktır.
+İşlem tamamlandı. İniş araçlarınız hazır.
+
+#(OK_BUY_NEW_TECH_9)	melnorme-152.ogg
+Büyük bir savaşa hazırlanıyorsunuz, öyle mi?
+Pekala, size bir tavsiyede bulunayım.
+Birden fazla Takip modülü kullanmayı düşünmelisiniz, bu nişan almanızı müthiş geliştirir
+ancak geminize asla üçten fazla eklemeyin. Fazlası işe yaramaz.
+
+#(OK_BUY_NEW_TECH_10)	melnorme-153.ogg
+Biraz süper iletken sprey boya ve işte bu kadar!
+İniş aracınız doğrudan bir yıldırım isabetine dayanabilir
+hem de içerideki yolcuları kızartmadan... genellikle.
+Bu iş bir larvanın bile yapabileceği kadar kolay olduğundan
+tüm iniş araçlarınızın bir saatten kısa sürede hazır olacağını öngörüyorum.
+
+#(OK_BUY_NEW_TECH_11)	melnorme-154.ogg
+Bu yeni aşınmalı-plazma ısı kalkanlarıyla mürettebatınız sıcak dünyalarda çok daha güvende olacak
+ancak tüm iniş aracı modifikasyonlarımız gibi bu koruma da kusursuz değildir, tedbiri elden bırakmayın.
+İniş araçlarınızdaki değişiklikler oldukça basit olduğundan
+siz geminize dönene kadar iniş araçlarınıza ısı kalkanları takılmış olacaktır.
+
+#(OK_BUY_NEW_TECH_12)	melnorme-155.ogg
+Kaptan, ufak bir öneri!
+Hellbore Topları enerji canavarıdır, bu yüzden atışlar arasında uzun süre beklemek istemiyorsanız
+geminize Dinamolar, hatta Shiva Fırınları eklemenizi öneririm.
+
+#(OK_BUY_NEW_TECH_13)	melnorme-156.ogg
+Bu yeni modülü çok beğeneceğinizden eminim, Kaptan!
+Bununla eskisinden iki kat daha hızlı yok edip yerle bir edebileceksiniz.
+
+#(CHARITY)	melnorme-157.ogg
+Geminizde kolayca sökülebilecek işe yarar bir ekipman bulunmadığından
+size ücretsiz yakıt sağlamaya karar verdik.
+Lütfen bunu bir `hediye' ya da hayırseverlik göstergesi sanma hatasına düşmeyin
+biz yalnızca müşterimiz olan sizinle ilişkimize yatırım yapıyoruz.
+Uzun vadede bunun son derece karlı bir yatırım olacağından eminiz.
+
+#(NEW_TECH_ALL_GONE)	melnorme-158.ogg
+Komutan, size sunabileceğimiz yeni teknolojilerin sınırına ulaştık.
+Müsaadenizle söylemek isterim ki harika bir müşteri oldunuz.
+Teşekkür ederiz!
+
+#(we_are_from_alliance0)
+Barış için geldik, temsil ettiğimiz birlik: 
+
+#(STRIP_HEAD)	melnorme-159.ogg
+Şunları alacağız: 
+
+#(LANDERS)	melnorme-160.ogg
+ adet Gezegen İniş Aracınızı
+
+#(THRUSTERS)	melnorme-161.ogg
+ adet Füzyon İticinizi
+
+#(JETS)	melnorme-162.ogg
+ adet Dönüş Jetinizi
+
+#(PODS)	melnorme-163.ogg
+ adet boş Mürettebat Bölmenizi
+
+#(BAYS)	melnorme-164.ogg
+ adet boş Depo Bölmenizi
+
+#(DYNAMOS)	melnorme-165.ogg
+ adet Dinamo modülünüzü
+
+#(FURNACES)	melnorme-166.ogg
+ adet Shiva Fırınınızı
+
+#(GUNS)	melnorme-167.ogg
+ adet İyon-Işını Topunuzu
+
+#(BLASTERS)	melnorme-168.ogg
+ adet Füzyon Blaster'ınızı
+
+#(CANNONS)	melnorme-169.ogg
+ adet Hellbore Topunuzu
+
+#(TRACKERS)	melnorme-170.ogg
+ adet Otomatik Takip Modülünüzü
+
+#(DEFENSES)	melnorme-171.ogg
+ adet Nokta-Savunma Lazerinizi
+
+#(name_1)
+Yeni Özgür Yıldızlar İttifakı!
+
+#(name_2)
+Uzaylı Uluslar Birliği!
+
+#(name_3)
+Birleşik Dünyalar Federasyonu!
+
+#(name_40)
+Yüce 
+#(name_41)
+ İmparatorluğu!
+
+#(ENUMERATE_ONE)	melnorme-172.ogg
+bir
+
+#(ENUMERATE_TWO)	melnorme-173.ogg
+iki
+
+#(ENUMERATE_THREE)	melnorme-174.ogg
+üç
+
+#(ENUMERATE_FOUR)	melnorme-175.ogg
+dört
+
+#(ENUMERATE_FIVE)	melnorme-176.ogg
+beş
+
+#(ENUMERATE_SIX)	melnorme-177.ogg
+altı
+
+#(ENUMERATE_SEVEN)	melnorme-178.ogg
+yedi
+
+#(ENUMERATE_EIGHT)	melnorme-179.ogg
+sekiz
+
+#(ENUMERATE_NINE)	melnorme-180.ogg
+dokuz
+
+#(ENUMERATE_TEN)	melnorme-181.ogg
+on
+
+#(ENUMERATE_ELEVEN)	melnorme-182.ogg
+on bir
+
+#(ENUMERATE_TWELVE)	melnorme-183.ogg
+on iki
+
+#(ENUMERATE_THIRTEEN)	melnorme-184.ogg
+on üç
+
+#(ENUMERATE_FOURTEEN)	melnorme-185.ogg
+on dört
+
+#(ENUMERATE_FIFTEEN)	melnorme-186.ogg
+on beş
+
+#(ENUMERATE_SIXTEEN)	melnorme-187.ogg
+on altı
+
+#(END_LIST_WITH_AND)	melnorme-188.ogg
+ve
+
+#(ENUMERATE_ZERO)
+sıfır
+
+#(ENUMERATE_SEVENTEEN)	melnorme-190.ogg
+on yedi
+
+#(ENUMERATE_EIGHTEEN)	melnorme-191.ogg
+on sekiz
+
+#(ENUMERATE_NINETEEN)	melnorme-192.ogg
+on dokuz
+
+#(ENUMERATE_TWENTY)	melnorme-193.ogg
+yirmi
+
+#(ENUMERATE_THIRTY)	melnorme-194.ogg
+otuz
+
+#(ENUMERATE_FOURTY)	melnorme-195.ogg
+kırk
+
+#(ENUMERATE_FIFTY)	melnorme-196.ogg
+elli
+
+#(ENUMERATE_SIXTY)	melnorme-197.ogg
+altmış
+
+#(ENUMERATE_SEVENTY)	melnorme-198.ogg
+yetmiş
+
+#(ENUMERATE_EIGHTY)	melnorme-199.ogg
+seksen
+
+#(ENUMERATE_NINETY)	melnorme-200.ogg
+doksan
+
+#(ENUMERATE_HUNDRED)	melnorme-201.ogg
+yüz
+
+#(ENUMERATE_THOUSAND)	melnorme-202.ogg
+bin

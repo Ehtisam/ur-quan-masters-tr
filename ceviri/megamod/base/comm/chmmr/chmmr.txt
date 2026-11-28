@@ -1,0 +1,364 @@
+#(WHY_YOU_HERE_1)	chmmr-000.ogg
+biz chenjesu'yuz... biz mmrnmhrm'yiz
+köle kalkanını nasıl veya neden aştığınızı anlamıyoruz
+ancak bunu yaparak süreci kesintiye uğrattınız
+bu izinsiz girişi açıklayın.
+
+#(WHY_YOU_HERE_2)	chmmr-001.ogg
+sürece bir kez daha müdahale ediyorsunuz... neden?
+
+#(WHY_YOU_HERE_3)	chmmr-002.ogg
+buradaki varlığınız bize acı veriyor... arzunuz nedir?
+
+#(WHY_YOU_HERE_4)	chmmr-003.ogg
+buradaki varlığınız bize acı veriyor... arzunuz nedir?
+
+#(find_out_whats_up)
+Aşağıda neler yaptığınızı öğrenmek için buraya geldik.
+
+#(HYBRID_PROCESS)	chmmr-004.ogg
+geminizin tasarımı bize yabancı olsa da
+artık insan kökenli olduğunuzu anlıyoruz ve bu nedenle sizinle paylaşacağız
+ur-quan kölesi statüsünü kabul etme nedenlerimizi
+2135 yılında, büyük ittifakımız bilinç potasının içinde kavruldu
+silahlı yıldız gemisi filolarımız hiyerarşinin ucube donanmasını yıllarca durdursa da
+sonunda ur-quan üzerimize öylesine ezici bir güç saldı ki
+boyun eğmezsek yok edileceğimizi biliyorduk
+bu durdurulamaz güç, bu nihai silah devasa bir yıldız gemisiydi
+kadim geçmişte öncüller tarafından inşa edilmiş durdurulamaz bir savaş platformu
+geminiz, ur-quan savaş platformuyla tasarımda bazı benzerlikler taşıyor
+onların `büyük ganimet' anlamına gelen `sa-matra' adını verdikleri platformla
+sa-matra sizin geminizden katbekat büyüktü ve öyle silahlarla savunma sistemleri taşıyordu ki
+tüm teknolojilerimize karşı onu yenilmez kılıyordu
+ur-quan'ın sa-matra'yı kullanmadan bizimle neden bu kadar uzun savaştığı bizim için hala bir gizem
+ancak gemiyi nihayet savaşa soktuklarında
+sa-matra en iyi kuluçka gemilerimizi kendi gemilerimizin silah menzilinin on katı mesafeden kül etti.
+boyun eğmek ya da mahvolmak dışında seçeneğimiz yoktu
+ur-quan teslimiyetimizi kabul etmeye gelmeden önce halkınıza son bir mesaj gönderdik
+türünüzün de biz chenjesu ve mmrnmhrm'nin planladığı şeyi yapmasını öneren bir mesaj
+ur-quan taleplerini kabul edip köle olacaktık
+ta ki sa-matra'yı yok etmenin veya etkisiz hale getirmenin bir yolunu bulana dek.
+
+#(need_help)
+Ur-Quan'lara karşı mücadele ediyoruz. Bize yardım edemez misiniz?
+
+#(CANT_HELP)	chmmr-005.ogg
+şu anda hiçbir yardımda bulunamayız... sürecin ortasındayız.
+açıklayayım
+biz chenjesu ve mmrnmhrm ur-quan tarafından yenilgiye uğratıldıktan sonra
+bu dünyada tek bir köle kalkanı içine hapsedilmeyi seçtik
+ur-quan ayrılır ayrılmaz süreci başlattık
+iki türümüzün, iki kültürümüzün sentezini başlattık
+biri kristal yapıda, diğeri tamamen mekanik
+yalnızca güneşimizin ışıma enerjisiyle beslenen bu süreç
+nihayetinde yeni bir melez ırk ortaya çıkaracak
+ve süreç tamamlandığında ur-quan köle kalkanını kıracağız
+ve kozasından kurtulan kanatlı bir böcek gibi krizalitimizden çıkacağız
+işte o zaman ur-quan'larla, onların savaş köleleriyle
+ve korkunç sa-matra'larıyla başa çıkmaya hazır ve muktedir olacağız.
+
+#(why_no_help)
+Peki ama neden şimdi yardım edemiyorsunuz?!
+
+#(LONG_TIME)	chmmr-006.ogg
+chenjesu ve mmrnmhrm türlerinin tam sentetik melezleşmesi
+sizin dünya yıllarınızla yaklaşık otuz beş yıl gerektirecek
+bu uzun süre gerekli çünkü sentez mekanizmalarımız
+enerji için yalnızca güneşimizin ışığına bağımlı.
+
+#(what_if_more_energy)
+Size daha fazla enerji sağlamanın bir yolunu bulsaydık ne olurdu? Bu işleri hızlandırır mıydı?
+
+#(DANGER_TO_US)	chmmr-007.ogg
+tarif ettiğiniz şey teorik olarak mümkün
+ancak bizim için büyük bir tehlike oluşturur
+süreç planlandığı gibi yürütülmeli... yoksa felaketle sonuçlanabilir
+yok oluruz.
+
+#(need_advice)
+Tavsiyenize gerçekten ihtiyacımız var.
+
+#(WHAT_ADVICE)	chmmr-008.ogg
+bilgeliğimiz hizmetinizde... ihtiyacınızı ayrıntılandırın.
+
+#(how_defeat_urquan)
+Sizce Ur-Quan'ları nasıl yenebiliriz?
+
+#(DEFEAT_LIKE_SO)	chmmr-009.ogg
+sa-matra'yı yok etmenin bir yolunu bulmalısınız
+bunu yapmak için koca bir gezegeni yok edebilecek güçlü bir silaha ihtiyacınız olacak
+ama hepsi bu değil
+ayrıca ur-quan'ların dikkatini dağıtmanın bir yolunu da bulmanız gerekecek
+ki size silahı kullanma fırsatı doğsun.
+
+#(what_about_tpet)
+Görünüşe göre bir Dnyarri edindim. Bu konuda ne düşünüyorsunuz?
+
+#(SCARY_BUT_USEFUL)	chmmr-010.ogg
+dnyarri'leri yalnızca efsanelerden biliyoruz
+orada kötülüğün ve zalimliğin vücut bulmuş hali olarak anlatılırlar
+eğer bir zamanlar bir şeytan var olduysa, kaptan, o dnyarri'ydi
+ancak elinizdeki yaratık gerçekten bu kadim soydan biriyse
+zihinsel gücü ur-quan'ların kafasını karıştırmaya yardımcı olabilir.
+
+#(what_about_bomb)
+Utwig adlı bir ırktan devasa bir bomba şeysi aldım. Bu gerçekten bir silah mı?
+
+#(ABOUT_BOMB)	chmmr-011.ogg
+bahsettiğiniz cihaz devasa bir madde-antimadde bombası
+onu etkinleştirseydiniz, silah geminizi ve beş yüz kilometre içindeki her şeyi yok ederdi
+bu silahın yıkıcı gücü onu üstleneceğiniz en önemli görev için uygun kılıyor
+ur-quan'ların neredeyse yenilmez savaş platformu sa-matra'nın etkisiz hale getirilmesi için.
+
+#(what_about_sun_device)
+Ben şey... Mycon'lardan bir cihaz ödünç aldım. Ne olduğunu biliyor musunuz?
+
+#(ABOUT_SUN_DEVICE)	chmmr-012.ogg
+bu cihazı tanımıyoruz
+ancak büyük miktarda enerji yayabilen bir öncül aleti gibi görünüyor.
+
+#(what_about_samatra)
+Bu Sa-Matra hakkında bana daha fazla ne anlatabilirsiniz?
+
+#(ABOUT_SAMATRA)	chmmr-013.ogg
+onu yalnızca bir kez, en güçlü filomuzu yerle bir ettiğinde gördük
+sizin geminizin birkaç katı büyüklüğündeydi
+pürüzlü gövdesinden dışarı fırlayan bir sürü sıradışı silahı vardı
+ancak sa-matra'nın en tehlikeli özelliği imha toroitleriydi...
+bu silahla bir yıldız sisteminin öbür ucundaki gemileri buharlaştırabilir
+veya saniyeler içinde bir gezegen boyunca geniş yıkım şeritleri açabilirlerdi.
+
+#(enough_advice)
+Teşekkürler! Şimdilik bu kadar tavsiye yeter.
+
+#(OK_ENOUGH_ADVICE)	chmmr-014.ogg
+buradaki varlığınız acı verici bir müdahale olsa da
+ne zaman isterseniz size her zaman tavsiye vereceğiz, kaptan. 
+
+#(bye_shielded)
+Hoşça kalın Chenjesu. Hoşça kalın Mmrnmhrm.
+
+#(GOODBYE_SHIELDED)	chmmr-015.ogg
+hoşça kal eski ve gelecekteki müttefikimiz, insan... süreç tamamlanıp krizalitimizden çıktığımızda
+torunlarına bugünkü sohbetimizi anlatacağım.
+
+#(WE_ARE_FREE)	chmmr-016.ogg
+ÖZGÜRÜZ!
+SENTEZ MEKANİZMALARIMIZI ZENGİN BİR IŞIMA ENERJİSİYLE DOLDURDUNUZ.
+ON YILLAR SÜRMESİ GEREKEN ŞEY SANİYELER İÇİNDE GERÇEKLEŞTİ.
+SÜREÇ TAMAMLANMADI, YİNE DE ORTAYA ÇIKTIK.
+BİZ CHMMR'IZ.
+
+#(WHO_ARE_YOU)	chmmr-017.ogg
+SİZ KİMSİNİZ?
+
+#(i_am_captain)
+Ben <% state.sis.getCaptainName() %>, <% state.sis.getShipName() %> adlı yıldız gemisinin kaptanıyım.
+
+#(i_am_savior)
+Ben Galaksiyi kurtarmaya çalışan adamım.
+
+#(i_am_silly)
+Ben kim miyim? Ben? Şey... kahretsin! Az önce unuttum.
+
+#(WHY_HAVE_YOU_FREED_US)	chmmr-018.ogg
+SÜRECİ NEDEN KESİNTİYE UĞRATTINIZ?!!!
+
+#(serious_1)
+Tüm ırkları Ur-Quan'lardan kurtarmak için mücadele ediyoruz. Yardımınıza ihtiyacımız var.
+
+#(serious_2)
+İttifakımızın özgürlüğünü geri kazanmasının anahtarı sizsiniz.
+
+#(silly)
+Bütün o turuncu ıvır zıvır olmadan neye benzediğinizi görmek istedim.
+
+#(WILL_HELP_ANALYZE_LOGS)	chmmr-019.ogg
+BİZİ KALKANIN ALTINDAN ÇIKARMAK İÇİN BU KADAR RİSK ALDIĞINIZA GÖRE
+İHTİYACINIZ BÜYÜK OLMALI.
+HAZIR DEĞİLDİK... AMA BU ARTIK GEÇMİŞTE KALDI.
+OLAN OLDU.
+UR-QUAN'LARI DURDURMAYA KARARLISINIZ... PEKALA.
+SİZE ELİMİZDEN GELEN HER ŞEKİLDE YARDIM ETMEYE HAZIRIZ.
+ÖNCELİKLE ŞUNU SÖYLEMELİYİZ Kİ KÖLE KALKANI ALTINA ALINMADAN ÖNCE BİLE
+UR-QUAN'LARI GERÇEKTEN YENMENİN TEK YOLUNUN
+ÖNCE ÖNCÜL SAVAŞ PLATFORMLARI... SA-MATRA'YI YOK ETMEK OLDUĞUNU FARK ETTİK.
+HİYERARŞİNİN İTTİFAK KARŞISINDAKİ ZAFERİNDEN BU GEMİ SORUMLUYDU.
+DÜNYALARIMIZA KARŞI KULLANILDIĞINDA ONA DİRENEMEDİK.
+ÖNCELİĞİNİZ BU OLMALI. NİHAİ HEDEFİNİZ BU OLMALI.
+BU AMACA ULAŞMAK İÇİN NEYİN GEREKLİ OLDUĞUNU BİLİYORUZ
+AMA ÖNCE ŞİMDİYE DEK NELER ÖĞRENDİĞİNİZİ BİLMELİYİZ
+BU YÜZDEN GEMİNİZDEKİ VERİ BANKALARINI VE KAYITLARI TARAYACAĞIZ.
+İŞTE.
+SÜREÇ TAMAMLANDI. ARTIK NE YAPMANIZ GEREKTİĞİNİ TARTIŞABİLİRİZ.
+
+#(YOU_KNOW_SAMATRA)	chmmr-020.ogg
+SA-MATRA GEMİSİNİN NEREDE OLDUĞUNU SÖYLEYECEK VERİLERE ZATEN SAHİPSİNİZ:
+GEMİ <% comm.getStarName("DELTA CRATERIS", "samatra") %> YILDIZ SİSTEMİNDE BULUNUYOR.
+
+#(DONT_KNOW_ABOUT_SAMATRA)	chmmr-021.ogg
+UR-QUAN'LARIN SA-MATRA GEMİSİNİN YERİNİ BULMALISINIZ.
+KENDİNİZ BULAMAZSANIZ, UR-QUAN'LARA YAKIN OLAN DİĞERLERİNE SORUN.
+BELKİ ONLAR BİLİYORDUR.
+
+#(NEED_DISTRACTION)	chmmr-022.ogg
+SA-MATRA KESİNLİKLE AĞIR ŞEKİLDE KORUNUYORDUR.
+SA-MATRA'YA YETERİNCE YAKLAŞABİLMENİZ İÇİN
+BİR TÜR ŞAŞIRTMA YARATMANIZ GEREKECEK.
+
+#(HAVE_TALKING_PET)	chmmr-023.ogg
+GEMİNİZDE BİR DNYARRI VARLIĞI TESPİT ETTİK.
+BU VARLIK KARANLIK BİR KÖTÜLÜĞE SAHİP VE İNANILMAZ DERECEDE TEHLİKELİ OLSA DA
+SAHİP OLDUĞUNUZ TAALO CİHAZI YARATIĞIN ÜZERİNİZDEKİ GÜCÜNÜ ETKİLİ BİR ŞEKİLDE SIFIRLAMIŞ.
+YİNE DE, SA-MATRA'YA YAKLAŞIP ONU YOK ETMENİZE YETECEK SÜRE BOYUNCA
+UR-QUAN'LARIN DİKKATİNİ DAĞITMAKTA MÜKEMMEL BİR İŞ ÇIKARACAKTIR.
+
+#(NEED_WEAPON)	chmmr-024.ogg
+UR-QUAN'LARI YENMEK İÇİN ÖNCE SA-MATRA SAVAŞ PLATFORMUNU YOK ETMELİSİNİZ.
+BUNUN GERÇEKLEŞMESİNİ ÖNGÖREBİLDİĞİMİZ TEK YOL DEVASA BİR PATLAYICI CİHAZI
+SAVAŞ PLATFORMUNUN HEMEN YANINDA, SIFIR MESAFEDEN PATLATMANIZDIR.
+YETERLİ YIKICI GÜCÜ ÜRETEBİLECEK TEK SİLAHIN
+BİR MADDE-ANTİMADDE BOMBASI OLDUĞUNA İNANIYORUZ, ANCAK KENDİMİZ BİR TANE İNŞA EDEMEYİZ.
+
+#(HAVE_BOMB)	chmmr-025.ogg
+BİR ANTİ-MADDE BOMBASINA SAHİPSİNİZ. BU İYİ.
+ANCAK ONU ETKİNLEŞTİRSEYDİNİZ, CİHAZ GEMİNİZİ
+VE BEŞ YÜZ KİLOMETRE İÇİNDEKİ HER ŞEYİ YOK EDERDİ.
+YİNE DE BU CİHAZI GELİŞTİRMEMİZ, KRİSTAL TEKNOLOJİMİZLE GÜCÜNÜ BÜYÜTMEMİZ GEREKECEK.
+BU SİLAHIN YIKICI POTANSİYELİ ONU DAHA SONRA UYGUN KILACAKTIR
+ÜSTLENECEĞİNİZ EN ÖNEMLİ GÖREV İÇİN
+UR-QUAN'LARIN NEREDEYSE YENİLMEZ SAVAŞ PLATFORMU SA-MATRA'NIN ETKİSİZ HALE GETİRİLMESİ.
+
+#(RETURN_WHEN_READY)	chmmr-026.ogg
+TARİF ETTİĞİMİZ KAYNAKLARI TOPLADIĞINIZDA GERİ DÖNÜN.
+
+#(YOU_ARE_READY)	chmmr-027.ogg
+HAZIRSINIZ...
+
+#(further_assistance)
+Şimdi bize daha fazla yardımda bulunabilir misiniz?
+
+#(NO_FURTHER_ASSISTANCE)	chmmr-028.ogg
+GEREKLİ KAYNAKLARI TOPLAYANA DEK SİZE YARDIM EDEMEYİZ.
+
+#(tech_help)
+Üstün bir teknolojiye sahip görünüyorsunuz. Bunu bizimle paylaşır mısınız?
+
+#(USE_OUR_SHIPS_BEFORE)	chmmr-029.ogg
+SİZE YENİ BİR SAVAŞ GEMİSİ SINIFININ TASARIMLARINI SAĞLAYACAĞIZ... AVATAR
+İNŞA EDEBİLECEĞİNİZ HER GEMİYE KOMUTA EDECEK YETERLİ CHMMR İLE BİRLİKTE.
+AVATAR SAVAŞ GEMİLERİ KULUÇKA VEYA X-FORM GEMİLERİMİZDEN ÇOK DAHA ETKİLİDİR.
+USTA ELLERDE BU GEMİLER UZAYDAKİ HER GEMİYİ YENEBİLİR.
+
+#(where_weapon)
+Tarif ettiğiniz süper silahı nerede bulabilirim?
+
+#(PRECURSOR_WEAPON)	chmmr-030.ogg
+BÖYLE BİR CİHAZA, BİR ÖNCÜL GEZEGEN MÜHENDİSLİĞİ ALETİNE DAİR SÖYLENTİLER VAR;
+<% comm.getConstellation("MERKEZ", "bomb") %> <% comm.swapIfSeeded("YÖNÜNDE ÇOK UZAKLARDA", "YAKINLARINDA") %> BİR YERLERDE BULUNUYORMUŞ...
+...DÜŞMANCA OLMAYAN BİR UZAYLI IRKIN ELİNDEYMİŞ.
+ŞU ANDA DAHA FAZLA BİLGİ SAĞLAYAMAYIZ.
+
+#(where_distraction)
+Bir Ur-Quan'ın dikkatini ne dağıtabilir ki?
+
+#(PSYCHIC_WEAPONRY)	chmmr-031.ogg
+ARAŞTIRMALARIMIZDA UR-QUAN'LARIN PSİŞİK MANİPÜLASYONA ÖZELLİKLE DUYARLI OLDUĞUNU ÖĞRENDİK.
+EN İYİ STRATEJİNİZ BU TÜRDE BİR SİLAH BULMAK OLACAKTIR.
+ÇOĞU PSİŞİK SİLAHIN MEKANİK YAPILAR OLMADIĞINI UNUTMAYIN.
+GENELLİKLE ZEKİ YAŞAM FORMLARIDIR VE ÇOĞU ZAMAN DÜŞMANCADIRLAR.
+
+#(what_now)
+Peki şimdi ne olacak?
+
+#(WE_WILL_IMPROVE_BOMB)	chmmr-032.ogg
+BU GİRİŞİM İÇİN TAMAMEN HAZIRSINIZ.
+SA-MATRA'YI YOK ETME VE HEM UR-QUAN'LARI HEM DE KOHR-AH'LARI
+DURDURMA ŞANSINIZ OLDUKÇA YÜKSEK.
+
+#(MODIFY_VESSEL)	chmmr-033.ogg
+ŞİMDİ ÖNCÜL SİLAHINI VE KENDİ KRİSTAL GÜÇLENDİRME SİSTEMİMİZİ GEMİNİZE MONTE EDECEĞİZ.
+AMİRAL GEMİNİZİN FÜZYON GÜCÜNÜN BİR KISMINI SİLAHIN ATEŞLEME ODASINDAN GEÇİREREK
+YIKICI GÜCÜ BÜYÜK BİR KATSAYIYLA ÇARPILACAK.
+
+#(wont_hurt_my_ship)
+Bu silahı Sa-Matra'ya ateşleyeceğiz, değil mi? Gemime bir zararı olmayacak, değil mi?
+
+#(WILL_DESTROY_IT)	chmmr-034.ogg
+GEMİNİZ TAMAMEN YOK OLACAK.
+
+#(bummer_about_my_ship)
+Vay canına. Tüh, bu kötü oldu. Bunu değiştirmek için yapabileceğimiz bir şey yoktur sanırım, değil mi?
+
+#(DEAD_SILENCE)	chmmr-035.ogg
+HAYIR.  
+
+#(other_assistance)
+Bize başka bir yardımda bulunabilir misiniz?
+
+#(USE_OUR_SHIPS_AFTER)	chmmr-036.ogg
+AMİRAL GEMİNİZ MODİFİKASYONLARIMIZ NEDENİYLE ÖNEMLİ ÖLÇÜDE ZAYIFLAYACAĞINDAN
+KORUMA İÇİN EK MUHAREBE ARAÇLARINA İHTİYAÇ DUYABİLİRSİNİZ
+Kİ SİLAHI PATLATMAK ÜZERE SA-MATRA'YA YETERİNCE YAKLAŞABİLESİNİZ.
+SİZE YENİ AVATAR SINIFI SAVAŞ GEMİLERİMİZİN TASARIMLARINI SAĞLAYACAĞIZ.
+USTA ELLERDE BU GEMİLER HEM UR-QUAN HEM DE KOHR-AH GEMİLERİNE DENKTİR.
+
+#(proceed)
+Pekala. Modifikasyonlara devam edin.
+
+#(TAKE_2_WEEKS)	chmmr-037.ogg
+GEMİNİZİN MODİFİKASYONU İÇİN TAMAMLANMA TARİHİ YAKLAŞIK İKİ HAFTA SONRASI.
+SİZİN VE İNSAN YOLDAŞLARINIZIN YILDIZ ÜSSÜNÜZDE GEREKLİ HAZIRLIKLARI YAPABİLMESİ İÇİN
+SİZİ VE MÜRETTEBATINIZI ŞİMDİ DERHAL DÜNYA'YA IŞINLAYACAĞIZ.
+İYİ ŞANSLAR, KAPTAN.
+
+#(HELLO_AFTER_BOMB_1)	chmmr-038.ogg
+SİZİ SELAMLARIZ İNSAN KAPTAN. BİZDEN NEYE İHTİYACINIZ VAR?
+
+#(HELLO_AFTER_BOMB_2)	chmmr-039.ogg
+TEKRAR HOŞ GELDİNİZ İNSAN. NEDEN GERİ DÖNDÜNÜZ?
+
+#(whats_up_after_bomb)
+Son gelişimden bu yana yeni bir şey öğrendiniz mi?
+
+#(GENERAL_INFO_AFTER_BOMB_1)	chmmr-040.ogg
+EVET. İKİ SONUCA VARDIK
+BİR: SA-MATRA'NIN KONUMU <% comm.getConstellation("CRATERIS", "samatra") %> TAKIMYILDIZI<% comm.swapIfSeeded("NDAKİ", " YAKINLARINDAKİ") %> YILDIZLARLA SINIRLANDIRILABİLİR.
+ARACI BU BÖLGEDE ARAYIN.
+İKİ: SHOFIXTI'LER KENDİ GÜNEŞLERİNİ PATLATTIĞINDA UR-QUAN ÇOK FAZLA GEMİ KAYBETTİĞİ İÇİN
+KOHR-AH'LARIN KUVVETLERİ UR-QUAN'LARDAN ÇOK DAHA ÜSTÜN DURUMDA.
+UR-QUAN VE KOHR-AH ARASINDAKİ SAVAŞ BİTMEDİYSE BİLE YAKINDA KOHR-AH ZAFERİYLE BİTECEK.
+BU GERÇEKLEŞTİĞİNDE KOHR-AH UZAYDA İLERLEYEREK
+HİÇBİRİ KALMAYANA DEK TÜM ZEKİ IRKLARI TEKER TEKER YOK EDECEK.
+DİKKATİNİZ DAĞILMAMALI! SA-MATRA ONLARIN HAKİMİYETİNİN ANAHTARIDIR!
+KUTSAL GANİMETLERİNİ YOK EDİN, MÜTTEFİKLERİMİZLE BİRLEŞEREK YILDIZ FİLOLARINI YENEBİLİRİZ.
+
+#(GENERAL_INFO_AFTER_BOMB_2)	chmmr-041.ogg
+BİLDİĞİMİZ HER ŞEYİ SİZE ANLATTIK.
+<% comm.getConstellation("CRATERIS", "samatra") %> TAKIMYILDIZINA GİDİN. SA-MATRA'YI BULUN. DNYARRI'NİN GÜÇLERİNİ KULLANIN.
+SA-MATRA'YI YOK EDİN!
+
+#(what_do_after_bomb)
+Peki ŞİMDİ ne yapacağım?
+
+#(DO_AFTER_BOMB)	chmmr-042.ogg
+SA-MATRA'NIN KONUMUNU ARAYIN. EN YÜKSEK HIZLA ORAYA UÇUN!
+DNYARRI'NİN GÜÇLERİNİ KULLANIN VE UR-QUAN'LAR KAOS İÇİNDEYKEN SA-MATRA'YI YOK EDİN!
+
+#(bye_after_bomb)
+Umarım her şey bittiğinde görüşürüz.
+
+#(GOODBYE_AFTER_BOMB)	chmmr-043.ogg
+HAZIRSINIZ. YANINIZDA CESARET VE TALİHLE ZAFER KAZANACAKSINIZ.
+
+#(bye)
+Elveda. İhtiyacımız olan her şeyi topladığımızda geri döneceğiz.
+
+#(GOODBYE)	chmmr-044.ogg
+DÖNÜŞÜNÜZÜ BEKLİYORUZ.
+
+#(perhaps_not_install)
+Of... Aslında halletmem gereken birkaç iş var. Modifikasyonları erteleyebilir miyiz?
+
+#(YES)	chmmr-045.ogg
+EVET.  

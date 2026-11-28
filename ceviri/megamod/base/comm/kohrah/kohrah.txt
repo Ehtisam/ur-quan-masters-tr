@@ -1,0 +1,394 @@
+#(SENSE_EVIL)	kohrah-000.ogg
+Bir şey... kadim bir şey seziyoruz... hastalıklı bir koku... ürpertici bir rüzgar.
+Atalarım zihnimdeki odacıklarından çığlık atıyor
+ama sözlerini anlayamıyorum.
+Bu his... bir anı mı? Bizi hasta ediyor ve hayatımızda ilk kez
+nesillerdir ilk kez
+Korkuyoruz.
+
+#(HELLO_AND_DIE_1)	kohrah-001.ogg
+Biz Ur-Quan Kohr-Ah'ız.
+Kaderimizi arındırırız.
+Yakında öleceksiniz.
+Türünüz için gerekli ayinler neyse onları yapın.
+
+#(HELLO_AND_DIE_2)	kohrah-002.ogg
+Biz Ur-Quan Kohr-Ah'ız.
+Buraya vaktinden önce geldiniz.
+Doktrin üstünlüğü ve Sa-Matra'ya sahip olmak için
+Kzer-Za ile savaşıyoruz.
+Savaş kazanıldığında görevimiz basit.
+Arındırırız. Siz pisliksiniz.
+
+#(HELLO_AND_DIE_3)	kohrah-003.ogg
+Biz Ur-Quan Kohr-Ah'ız.
+Arındırma girişimlerimizden kaçtınız.
+Artık pislik değilsiniz. Bir tehditsiniz.
+Tehditler pislikten daha fazla ilgiyi hak eder.
+
+#(HELLO_AND_DIE_4)	kohrah-004.ogg
+Biz Ur-Quan Kohr-Ah'ız.
+Doğamız, kaderimizin gerçekleşmesi
+sizin yok edilmenizi gerektiriyor.
+
+#(HELLO_AND_DIE_5)	kohrah-005.ogg
+Biz Ur-Quan Kohr-Ah'ız.
+Doğamız, kaderimizin gerçekleşmesi
+sizin yok edilmenizi gerektiriyor.
+
+#(HELLO_AND_DIE_6)	kohrah-006.ogg
+Biz Ur-Quan Kohr-Ah'ız.
+Doğamız, kaderimizin gerçekleşmesi
+sizin yok edilmenizi gerektiriyor.
+
+#(HELLO_AND_DIE_7)	kohrah-007.ogg
+Biz Ur-Quan Kohr-Ah'ız.
+Doğamız, kaderimizin gerçekleşmesi
+sizin yok edilmenizi gerektiriyor.
+
+#(HELLO_AND_DIE_8)	kohrah-008.ogg
+Biz Ur-Quan Kohr-Ah'ız.
+Doğamız, kaderimizin gerçekleşmesi
+sizin yok edilmenizi gerektiriyor.
+
+#(HELLO_SAMATRA)	kohrah-009.ogg
+PİSLİK! SİZ Sa-Matra'ya YAKLAŞAMAZSINIZ.
+Ölümünüz kaçınılmazdı ama artık eli kulağında.
+
+#(WE_KILL_ALL_1)	kohrah-010.ogg
+Biz Ur-Quan Kohr-Ah'ız.
+Kuzenlerimiz Kzer-Za'ya karşı ayinsel savaşı kazandık.
+Doktrinimiz, Şimdi ve Sonsuza Dek Yolu, Kzer-Za böyle bir savaşı
+kazanana dek hakim olacak.
+Şimdi Kzer-Za'nın köle ırklarını arındırıyoruz.
+Ardından Sa-Matra'yı ele geçirip yolumuza devam edeceğiz
+yeni zekalar bulmak için
+arındırılacak yeni pislikler bulmak için.
+
+#(WE_KILL_ALL_2)	kohrah-011.ogg
+Biz Ur-Quan Kohr-Ah'ız.
+Arındırmaya hazırlanın.
+
+#(WE_KILL_ALL_3)	kohrah-012.ogg
+Biz Ur-Quan Kohr-Ah'ız.
+Arındırmaya hazırlanın.
+
+#(WE_KILL_ALL_4)	kohrah-013.ogg
+Biz Ur-Quan Kohr-Ah'ız.
+Arındırmaya hazırlanın.
+
+#(why_kill_all_1)
+Bu delilik de ne!? Neden herkesi öldürmeye çalışıyorsunuz?
+
+#(why_kill_all_2)
+Bu soykırımı sürdürmeye hakkınız yok!
+
+#(why_kill_all_3)
+Sizi bu hale getiren ne? Bu delilik!
+
+#(why_kill_all_4)
+Bunu neden yaptığınızı anlayamıyorum.
+
+#(KILL_BECAUSE_1)	kohrah-014.ogg
+Biz öldürmeyiz. Arındırırız.
+Arındırma, ebedi özgürlüğümüzü ve güvenliğimizi sağlamak için gereklidir.
+Gerçekten de anlamıyorsunuz: ölüm yoktur.
+Yalnızca sonlandırma ve yeniden doğuş vardır.
+Her sonlandırma yeni bir şansı beraberinde getirir
+bir Ur-Quan olarak doğma ihtimalini.
+Biz yalnızca bu fırsatı sunuyor, herkes için erişilebilir kılıyoruz.
+
+#(KILL_BECAUSE_2)	kohrah-015.ogg
+Şimdi ve Sonsuza Dek Yolumuz kendini haklı çıkarır, onaya ihtiyacı yoktur.
+Arındırırız. Hepsi bu. Fazlası yok.
+
+#(KILL_BECAUSE_3)	kohrah-016.ogg
+Usulünce sormadınız.
+Usulünce sormazsanız bu konuyu tartışmayacağız.
+Bunun yerine arındırırız.
+
+#(KILL_BECAUSE_4)	kohrah-017.ogg
+Anlamanız gerekli değil.
+
+#(please_dont_kill_1)
+Lütfen, akıl aşkına! Bu deliliği durdurun!
+
+#(WILL_KILL_1)	kohrah-018.ogg
+Dinledik. Etkilenmedik. Arındırma devam edecek.
+
+#(please_dont_kill_2)
+Mantığınız hatalı. Sonsuz bir savaşın ortasında nasıl güvende olabilirsiniz?
+
+#(WILL_KILL_2)	kohrah-019.ogg
+Arındırma özgürlüğümüzü ve güvenliğimizi sağlar.
+Bu özgürlük ve güvenliğe yönelik tehditler, Ur-Quan olmayan akıllı yaşam formlarıyla sınırlıdır.
+Özgürlüğümüzü ve güvenliğimizi korumak için bu tehditleri arındırırız.
+
+#(please_dont_kill_3)
+Öldürmeyi bırakın artık! Durmak zorundasınız!
+
+#(WILL_KILL_3)	kohrah-020.ogg
+Durmak zorunda değiliz. Kzer-Za dışında kimse bizi durduramaz
+ve onlar da savaşı kaybetti. Doktrinimiz artık hakim.
+Arındırma sürecek.
+
+#(please_dont_kill_4)
+Bu katliamı durdurmanız için yapabileceğimiz bir şey var mı?
+
+#(WILL_KILL_4)	kohrah-021.ogg
+Kendiniz dahil Ur-Quan olmayan tüm bilinçli ırkları ortadan kaldırırsanız
+o zaman dururuz.
+Bu teklifi daha önce de yaptık. Kimse kabul etmiyor.
+Bu yüzden arındırırız.
+
+#(bye_frenzy_1)
+Şimdi gidiyoruz. Sizi bir şekilde durduracağız.
+
+#(bye_frenzy_2)
+Şimdi gidiyoruz. Sizi bir şekilde durduracağız.
+
+#(bye_frenzy_3)
+Şimdi gidiyoruz. Sizi bir şekilde durduracağız.
+
+#(bye_frenzy_4)
+Şimdi gidiyoruz. Sizi bir şekilde durduracağız.
+
+#(GOODBYE_AND_DIE_FRENZY_1)	kohrah-022.ogg
+Gidemezsiniz. Siz pisliksiniz.
+Arındırılacaksınız.
+
+#(GOODBYE_AND_DIE_FRENZY_2)	kohrah-023.ogg
+Gidemezsiniz. Siz pisliksiniz.
+Arındırılacaksınız.
+
+#(GOODBYE_AND_DIE_FRENZY_3)	kohrah-024.ogg
+Gidemezsiniz. Siz pisliksiniz.
+Arındırılacaksınız.
+
+#(GOODBYE_AND_DIE_FRENZY_4)	kohrah-025.ogg
+Gidemezsiniz. Siz pisliksiniz.
+Arındırılacaksınız.
+
+#(threat_1)
+Bize saldırırsanız sizi yok ederiz. Denemeyin bile.
+
+#(RESISTANCE_IS_USELESS_1)	kohrah-026.ogg
+Beş binden fazla ırk böyle bir iddiada bulundu.
+Biz hayatta kaldık. Onlar kalamadı.
+Siz de kalamayacaksınız.
+
+#(threat_2)
+Direnmek faydasız. Zaferimiz kaçınılmaz!
+
+#(RESISTANCE_IS_USELESS_2)	kohrah-027.ogg
+Değil.
+
+#(threat_3)
+Bize daha önce saldırdınız ve hayatta kaldık! Bizi yenemezsiniz. Boyun eğin!
+
+#(RESISTANCE_IS_USELESS_3)	kohrah-028.ogg
+Saldırdık. Kaldınız. Yenebiliriz. Hayır.
+
+#(threat_4)
+Teslim olun ya da ölün.
+
+#(RESISTANCE_IS_USELESS_4)	kohrah-029.ogg
+Sözünüze vereceğimiz karşılık daha basit
+sadece `ölün'.
+
+#(key_phrase)
+Durun! Bize yaptığınız şey yanlış! Bunu neden yapıyorsunuz?
+
+#(RESPONSE_TO_KEY_PHRASE)	kohrah-030.ogg
+SÖZLER!... Sözler... sözler
+Yabancı, Sözleri söyledin. Onları doğru söyledin.
+Sana köle efendilerimiz Dnyarri'lerden bahsedeceğiz
+tek dostlarımız olan... ve kökünü kazıdığımız Taalo'lardan
+ve galaksiyi diğer tüm bilinçli yaşamlardan arındırma nedenlerimizden.
+Bunu daha önce, yirmi bin yılı aşkın süre önce de açıklamıştık.
+`Bunu neden yapıyorsunuz?' sözlerin o kadim yakarışı yankılıyor.
+Bil ki yabancı, zalimce köleleştirilmiş gururlu ve kudretli bir ırktık.
+Binlerce yıl boyunca özgür irademiz olmadı.
+Aletlerden başka bir şey değildik.
+Bir daha asla kimse halkımızı köleleştiremeyecek.
+Galaksiyi bu tür tehditlerden arındırıyoruz.
+
+#(why_do_you_destroy)
+Kohr-Ah, bize kendinizden bahsedin.
+
+#(WE_WERE_SLAVES)	kohrah-031.ogg
+Yalnız avcıların soyundan gelerek düşmanca bir dünyada evrimleştik.
+Tek bir türün hakim katil olduğu bir dünyada
+kişinin tek tehdidi erkek kardeşi, kız kardeşi, kendi türünden herhangi biridir.
+Medeniyete kolay ulaşmadık, onu hak ederek kazandık.
+Kudretli bir kültür oluşturmak için nefretlerimize ve katletme arzularımıza hakim olduk.
+O kadim günlerde Kohr-Ah ya da Kzer-Za yoktu, yalnızca Ur-Quan vardı.
+Dünyamızı, ardından da ötesindeki uzayı keşfettik.
+Burada Bilinçli Çevre'nin altı ırkıyla tanıştık
+burada Taalo ile tanıştık... `dost' dediğimiz tek türle.
+Taalo ve Çevre ile birlikteliğimiz üç bin yıl sürdü.
+Başkalarının varlığına tahammül edemeyen biz Ur-Quan'lar
+Çevre'nin gözcüleri, onların yalnız kaşifleri olduk.
+	
+#(relationship_with_urquan)
+Taalo kimdi?
+
+#(WE_ARE_URQUAN_TOO)	kohrah-032.ogg
+Karşılaştığımız tüm türler arasında yalnızca Taalo içgüdüsel bölgeciliğimizi tetiklemedi.
+İçimizdeki avcı bağırmadan yanında durabildiğimiz veya konuşabildiğimiz tek halk onlardı
+`Davetsiz misafiri öldür! Canını söküp al!'
+Taalo'yu bizim için tehdit olmaktan çıkaran aynı etkenlerin
+olağandışı kaya benzeri biyolojilerinin
+Taalo'ya Dnyarri'nin psişik zorlamasına karşı doğal bağışıklık da verdiğine inanıyoruz.
+Dnyarri buna izin vermezdi.
+Çevre'deki diğer altı ırkın tamamını fethettikten sonra
+bize Taalo'ya saldırmamızı emrettiler ve saldırdık.
+Taalo karşılık vermedi... öldüler.
+
+#(what_about_culture)
+Dnyarri kimdir veya nedir?
+
+#(BONE_GARDENS)	kohrah-033.ogg
+Çevre gözcü gemilerimizden birinin Dnyarri ile ilk karşılaşması sıradan bir gezegen inişinde oldu
+sizin Konuşan Evcil Hayvanlarımız olarak bildiğiniz yaratıklarla.
+Ama Dnyarri o zamanlar farklıydı.
+Şeytani bir zekaya sahiplerdi ve başkalarının zihinlerini kontrol etmek için psişik güçler kullanıyorlardı.
+Evreni yönetmek istediler. Onlara vermekten başka çaremiz yoktu.
+Ur-Quan gözcü gemilerimiz Dnyarri'yi Çevre boyunca taşıdı.
+Hakimiyet savaşı -- buna savaş denebilirse -- hızlı ve kansızdı.
+Haftalar içinde Dnyarri biri hariç tüm ırkları kontrol ediyordu... Taalo'yu.
+
+#(how_leave_me_alone)
+Dnyarri'yi nasıl yendiniz?
+
+#(YOU_DIE)	kohrah-034.ogg
+Binlerce yıl boyunca Dnyarri'nin düşünmeyen köleleri olduk.
+Eski Çevre'nin hayatta kalan diğer beş ırkı gibi bizim de çaremiz yoktu.
+Dnyarri'nin zorlaması direnilemeyecek kadar güçlüydü.
+Ama Dnyarri köle ırklarından memnun değildi.
+Yuli ve Drall'ın aşağılık olduğuna karar verdiler
+ve bu yüzden dünyalarını yakıp kül etmemizi emrettiler, biz de yaptık.
+Dnyarri biz Ur-Quan'lara özel bir ilgi duyuyordu
+bu yüzden genlerimizle oynamaya başladılar... gözde köleleri olan bizleri geliştirmek için.
+Çabaları Ur-Quan'ı iki alt ırka böldü
+Yeşil Ur-Quan, narin bilim insanları ve bürokratlar
+ve Siyah Ur-Quan, onların Uygulayıcıları, inşaatçıları, savaşçıları, icraatçıları.
+Kohr-Ah Siyah Ur-Quan'dır. Kzer-Za ise Yeşil.
+Konuşmaktan yoruldum yabancı ve senin de vaktin daralıyor.
+Yalnızca bir an daha devam edeceğim.
+Yoğun acının Dnyarri'nin zihinsel güçlerini engelleyebildiğini keşfettiğimizde
+onları yok edebildik ama bu yıllar sürdü.
+Bir Istırap Cihazı takmanın nasıl bir şey olduğunu hayal edebilir misin yabancı?
+Aylarca bitmeyen çığlıklar içinde acı çekerek yaşamak? Hayır, edemezsin.
+
+#(guess_thats_all)
+Sanırım hepsi bu. Bilgi için teşekkürler. Biz artık gidelim.
+
+#(THEN_DIE)	kohrah-035.ogg
+Hayır, değil. Duyman gereken daha fazlası var.
+Savaş bittiğinde saflarımızdan büyük Kohr-Ah yükseldi
+ve Şimdi ve Sonsuza Dek Yolu'nu ilan etti. Galaksiyi arındıracaktık.
+Bir daha kimse Ur-Quan'ı bu şekilde tehdit edemeyecekti.
+Kalan üç Çevre ırkından birini arındırmıştık ve ikincisinin ana dünyasının yörüngesindeydik.
+Yüzeyden bir yakarış yükseldi... az önce senin söylediğin sözlerle birebir aynıydı.
+Tek gözlü yaratıklar, Mael-Num, o kadar basit, o kadar net sordu ki
+açıklama yapma ihtiyacı hissettik. Biz bunu yaparken Kzer-Za ortaya çıktı.
+Yok etmemize izin vermeyeceklerini söylediler. Köleleştirmek, evet. Hapsetmek, evet. Ama asla yok etmek değil.
+Ortam gergindi. Biri ateş açtı. İlk Doktrin Savaşı başlamıştı.
+Biz savaşırken Mael-Num kaçtı. Onları bir daha hiç bulamadık. 
+Savaşımız bittiğinde biz Kohr-Ah yenilmiştik
+ancak Kzer-Za gitmemize izin verdi. Sürgün edildik.
+Uzayda yol aldık, savaş filolarımızın gücünü yeniden inşa ettik
+ve tüm Ur-Quan'lar adına galaksiyi tehditlerden arındırma planımızı sürdürdük.
+Sözlerimizi duydun ve belki de bizi biraz daha iyi anlıyorsun.
+Ama şimdi, seni arındırma vaktimiz geldi.
+
+#(what_are_you_hovering_over)
+Neyin üzerinde duruyorsunuz?
+
+#(BONE_PILE)	kohrah-036.ogg
+Ganimet kemik çukurumun.
+Burada bizzat kökünü kazıdığım ırkların her birinden bir iskelet var.
+Bu kemikleri okşar ve o güzel arındırmayı yad ederim.
+Belki birazdan senin kemiklerin de bu çukuru şereflendirir
+tabii yanlışlıkla buharlaşmazlarsa.
+
+#(you_sure_are_creepy)
+Gerçekten ürkütücüsünüz.
+
+#(YES_CREEPY)	kohrah-037.ogg
+Eli kulağındaki ölümünü
+ve tüm türünün sonlandırılmasını temsil ettiğime göre
+korkunun gayet yerinde olduğunu düşünüyorum.
+Yine de arındırılman gerekiyor.
+
+#(stop_that_gross_blinking)
+Şu iğrenç göz kırpmayı kesin!
+
+#(DIE_HUMAN)	kohrah-038.ogg
+Vakit geldi. Arındırılman gerekiyor.
+
+#(plead_1)
+Lütfen bu gemiyi yok etmeyin. Size zarar vermek istemiyoruz!
+
+#(PLEADING_IS_USELESS_1)	kohrah-039.ogg
+Misyonumuzun yirmi bin yılı boyunca
+hayal bile edemeyeceğin kadar çok merhamet yakarışı duyduk.
+Kıyametlerini karşılarında gören medeniyetler bizi yatıştırmak için dahilerini çağırdı
+ama nafile.
+
+#(plead_2)
+Gitmemize izin verirseniz size büyük bir sır söyleriz!
+
+#(PLEADING_IS_USELESS_2)	kohrah-040.ogg
+Biz kendi kendimize yeteriz. Hiçbir şeye ihtiyacımız yok. Hiçbir şey istemiyoruz
+Ur-Quan olmayan tüm bilinçlerin tamamen yok edilmesi dışında.
+
+#(plead_3)
+Ya köleniz olmaya söz verirsek? O zaman yaşamamıza izin verir misiniz?
+
+#(PLEADING_IS_USELESS_3)	kohrah-041.ogg
+Köleleştirme utancını kuzenlerimiz Kzer-Za'ya bırakıyoruz.
+Hizmetkar olarak aşağılık varlıklara ihtiyacımız yok.
+
+#(plead_4)
+Bize saldırmayın! Biz düşmanınız değiliz!
+
+#(PLEADING_IS_USELESS_4)	kohrah-042.ogg
+Haklısın.
+Düşmanımız değilsin.
+HİÇBİR düşmanımız yok
+ebedi çatışmadaki ortaklarımız Kzer-Za dışında.
+Sen sadece... bir sporsun, bir tohum.
+Bugün bir hiçsin... önemsizsin.
+Ama bir gün filizlenip büyümene izin verilirse...
+bir gün, özgürlüğümüz ve güvenliğimiz için bir tehdit oluşturabilirsin.
+Bu yüzden arındırırız.
+
+#(bye)
+Şimdilik bu deliliğini yeterince dinledim. Hoşça kal.
+
+#(GOODBYE_AND_DIE)	kohrah-043.ogg
+Diğer düşünen varlıkları yok etmeden önce onlarla bu teselli edici gerçeği paylaşırız
+Bu sözün hemen ardından sona erecek olan bu hayatın...
+yaşayacağın pek çok hayattan yalnızca biridir.
+Belki bir sonraki doğuşunda
+bir Ur-Quan olarak doğarsın.
+
+#(GAME_OVER_DUDE)	kohrah-044.ogg
+Dikkat insan!
+Bu yayın yenilgini bildirmek içindir.
+Biz Kohr-Ah, uzayın bu bölgesindeki tüm bilinçli türleri yok ettik
+ve şimdi Dünya gezegeninin yörüngesindeki Yıldız Üssü'nü de ortadan kaldırdık.
+Bize direnme çabaların beyhude.
+Yenildin!
+
+#(OUT_TAKES) kohrah-045.ogg
+Biz Ur-Quan Kohr-Ah'ız
+Şimdi ve Sonsuza Dek Yolu'nun takipçileri!
+Siz pisliksiniz. Arındıracağız.
+Sizi İMHA... yani ihma edeceğiz... yani inha... lanet olsun!
+KESTİK! KESTİK! Baştan alalım!
+Hey, bay yönetmen... LÜTFEN ihma etmek dışında BAŞKA bir kelime
+düşünebilir misiniz... yani inha... aman ne fayda. Pes ediyorum.
+  

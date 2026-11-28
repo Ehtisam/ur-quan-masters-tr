@@ -1,0 +1,1376 @@
+#(BEFORE_WE_GO_ON_1) starbase-000.ogg
+ Devam etmeden önce, size söylemem gereken önemli bir şey var.
+#(BEFORE_WE_GO_ON_2) starbase-001.ogg
+ Bilmeniz gerektiğini düşündüğüm bir şey var.
+#(BEFORE_WE_GO_ON_3) starbase-002.ogg
+ Bu arada, bunu bilmeniz gerektiğini düşündüm.
+#(BEFORE_WE_GO_ON_4) starbase-003.ogg
+ İlerlemeden önce, şunu bilmenizi istedim.
+#(BEFORE_WE_GO_ON_5) starbase-004.ogg
+ Duymanız gerektiğini düşündüğüm bazı bilgiler var.
+#(BEFORE_WE_GO_ON_6) starbase-005.ogg
+ Sizi yeni bir durum hakkında bilgilendirmeyi bekliyordum.
+#(BEFORE_WE_GO_ON_7) starbase-006.ogg
+ Meşgul olduğunuzu biliyorum ama size bazı haberlerim var.
+
+#(NORMAL_HELLO_A) starbase-007.ogg
+Tekrar hoş geldiniz, Kaptan <% state.sis.getCaptainName() %>.
+
+#(NORMAL_HELLO_B) starbase-008.ogg
+Selamlar, Kaptan <% state.sis.getCaptainName() %>. Size yardıma hazırım.
+
+#(NORMAL_HELLO_C) starbase-009.ogg
+Sizi tekrar görmek güzel, Kaptan <% state.sis.getCaptainName() %>.
+
+#(NORMAL_HELLO_D) starbase-010.ogg
+Ah, Kaptan <% state.sis.getCaptainName() %>, döndüğünüze sevindim.
+
+#(NORMAL_HELLO_E) starbase-011.ogg
+Merhaba Kaptan <% state.sis.getCaptainName() %>.
+
+#(NORMAL_HELLO_F) starbase-012.ogg
+Emrinizdeyim, Kaptan <% state.sis.getCaptainName() %>.
+
+#(NORMAL_HELLO_G) starbase-013.ogg
+Kaptan <% state.sis.getCaptainName() %>. Tek parça halinde dönebilmenize sevindim.
+
+#(NORMAL_HELLO_H) starbase-014.ogg
+Umarım savaş iyi gidiyordur, Kaptan <% state.sis.getCaptainName() %>.
+
+#(RETURN_HELLO) starbase-015.ogg
+Evet, Kaptan?
+
+#(NORMAL_GOODBYE_A) starbase-016.ogg
+Hoşça kalın, Kaptan <% state.sis.getCaptainName() %>.
+
+#(NORMAL_GOODBYE_B) starbase-017.ogg
+Bol bol mineralle dönün, Kaptan <% state.sis.getCaptainName() %>.
+
+#(NORMAL_GOODBYE_C) starbase-018.ogg
+Çabuk dönün, Kaptan <% state.sis.getCaptainName() %>.
+
+#(NORMAL_GOODBYE_D) starbase-019.ogg
+Esen kalın Kaptan <% state.sis.getCaptainName() %>.
+
+#(NORMAL_GOODBYE_E) starbase-020.ogg
+Feci şekilde ölmemeye çalışın, Kaptan <% state.sis.getCaptainName() %>.
+
+#(NORMAL_GOODBYE_F) starbase-021.ogg
+Dönüşünüzü bekliyor olacağız, Kaptan <% state.sis.getCaptainName() %>.
+
+#(NORMAL_GOODBYE_G) starbase-022.ogg
+Benim için bir Ur-Quan havaya uçurun, Kaptan <% state.sis.getCaptainName() %>.
+
+#(NORMAL_GOODBYE_H) starbase-023.ogg
+Oralarda dikkatli olun, Kaptan <% state.sis.getCaptainName() %>.
+
+#(LIGHT_LOAD_A) starbase-024.ogg
+Bize ne kadar çok mineral getirirseniz, Kaptan <% state.sis.getCaptainName() %>, Ur-Quan'larla o kadar çabuk başa çıkabiliriz.
+
+#(LIGHT_LOAD_B) starbase-025.ogg
+Bu sefer yük hafif olmuş, Kaptan <% state.sis.getCaptainName() %>.
+
+#(LIGHT_LOAD_C0) starbase-026.ogg
+Yine küçük bir yük, Kaptan <% state.sis.getCaptainName() %>.
+
+#(LIGHT_LOAD_C1) starbase-027.ogg
+Neyse, hiç yoktan iyidir herhalde.
+
+#(LIGHT_LOAD_D) starbase-028.ogg
+Sizi eleştirmek istemem, Kaptan <% state.sis.getCaptainName() %>, ama, şey, daha büyük yüklerle dönseniz daha verimli olmaz mıydı?
+
+#(LIGHT_LOAD_E) starbase-029.ogg
+Miktarlar epey az, Kaptan <% state.sis.getCaptainName() %>. Bu kadar az miktarda mineral getirmek pek verimli değil. Daha büyük yükler toplamaya çalışın.
+
+#(LIGHT_LOAD_F) starbase-030.ogg
+Bugün pek bir şey yokmuş, Kaptan <% state.sis.getCaptainName() %>. Umarım bir dahaki sefere şansınız daha yaver gider.
+
+#(LIGHT_LOAD_G) starbase-030.ogg
+Bugün pek bir şey yokmuş, Kaptan <% state.sis.getCaptainName() %>. Umarım bir dahaki sefere şansınız daha yaver gider.
+
+#(MEDIUM_LOAD_A) starbase-031.ogg
+Fena iş değil, Kaptan <% state.sis.getCaptainName() %>.
+
+#(MEDIUM_LOAD_B) starbase-032.ogg
+İyi iş, Kaptan <% state.sis.getCaptainName() %>.
+
+#(MEDIUM_LOAD_C) starbase-033.ogg
+Teşekkürler, Kaptan <% state.sis.getCaptainName() %>.
+
+#(MEDIUM_LOAD_D) starbase-034.ogg
+Böyle devam, Kaptan <% state.sis.getCaptainName() %>.
+
+#(MEDIUM_LOAD_E) starbase-035.ogg
+Gayet iyi bir yük, Kaptan <% state.sis.getCaptainName() %>. Bir dahaki sefere daha iyisini yapabilir misiniz?
+
+#(MEDIUM_LOAD_F) starbase-036.ogg
+Şimdi durmak yok, Kaptan <% state.sis.getCaptainName() %>. Getirdiğiniz her zerreyi değerlendirebiliriz.
+
+#(MEDIUM_LOAD_G) starbase-037.ogg
+İyi bir yük, Kaptan <% state.sis.getCaptainName() %>. Daha büyük yükler toplayabilmek için bir kargo bölmesi eklemeyi düşünebilirsiniz.
+
+#(HEAVY_LOAD_A) starbase-038.ogg
+Mükemmel iş, Kaptan <% state.sis.getCaptainName() %>!
+
+#(HEAVY_LOAD_B) starbase-039.ogg
+Bu gerçekten çok işimize yarayacak, Kaptan <% state.sis.getCaptainName() %>.
+
+#(HEAVY_LOAD_C) starbase-040.ogg
+Harika bir iş, Kaptan <% state.sis.getCaptainName() %>!
+
+#(HEAVY_LOAD_D) starbase-041.ogg
+Vay canına, <% state.sis.getCaptainName() %>, bu sefer resmen ana damarı bulmuşsunuz!
+
+#(HEAVY_LOAD_E) starbase-042.ogg
+Böyle devam ederseniz, <% state.sis.getCaptainName() %>, o amiral geminizi gerçek bir Dreadnought-Katili'ne dönüştüreceğiz.
+
+#(HEAVY_LOAD_F) starbase-043.ogg
+Kaptan <% state.sis.getCaptainName() %>, takdiri hak ediyorsunuz. İyi çalışmaya devam!
+
+#(HEAVY_LOAD_G) starbase-044.ogg
+Ateşe biraz daha yakıt, ha, Kaptan <% state.sis.getCaptainName() %>? Son yükünüz ateşi harlı tutacaktır!
+
+#(STARBASE_IS_READY) starbase-045.ogg
+Size verecek iyi haberlerim var, Kaptan.
+Geminizdeki Öncül teknolojisini üretici sistemimize başarıyla entegre ettik
+ve gördüğünüz gibi <% state.sis.getShipName() %> üzerinde küçük onarımlara şimdiden başladık, mikrometeorit deliklerinden bazılarını yamıyoruz.
+Geminizde acil durum büküm kaçış ünitesi olmadığını fark ettik
+Bu yüzden mühendislerimiz hem size hem de eskort gemilerinizin her birine birer tane yerleştirdi.
+Artık kötü bir durumdan kaçabileceksiniz,
+hem de tek bir tuşa basarak.  Ancak bunun bir bedeli var
+Ünite, Öncül geminiz onu her kullandığında beş birim yakıt yutuyor.
+Ayrıca artık geminizde değişiklikler yapabilecek sınırlı bir kapasitemiz var:
+yıldız gemisi yakıtı arıtabilir, ek savaş gemileri inşa edebilir
+ve yeni mürettebat eğitebiliriz; hem <% state.sis.getShipName() %> hem de filonuza katacağınız diğer gemiler için.
+Kaptan, işe koyulmak için sabırsızlandığınızı biliyorum, bu yüzden kısa keseceğim.
+Sorularınız varsa -- bu Yıldız Üssü nasıl çalışır, hangi kaynaklara ihtiyacımız var
+ya da sadece galaksi hakkında biraz genel bilgi -- sormaktan çekinmeyin.
+
+#(WHAT_KIND_OF_INFO) starbase-046.ogg
+Elbette, Kaptan. Neyi öğrenmek istersiniz?
+
+#(WHICH_FUNCTION) starbase-047.ogg
+Öncül geminizde değişiklikler yapabilir, ek savaş gemileri inşa edebilir
+ve size yakıt ile mürettebat sağlayabiliriz.
+
+#(WHICH_HISTORY) starbase-048.ogg
+Tarihin hangi yönünü, Kaptan?
+
+#(WHICH_MISSION) starbase-049.ogg
+Biraz daha açık olabilir misiniz?
+
+#(OK_NO_NEED_INFO) starbase-050.ogg
+Peki. İhtiyacınız olan başka bir şey var mı?
+
+#(ABOUT_FUEL) starbase-051.ogg
+Bu üs, Hiyerarşi gemilerine hizmet vermek üzere tasarlanmıştır.
+Neyse ki amiral geminiz de Hiyerarşi gemileriyle aynı kararlı antimadde teknolojisini kullanıyor
+ve ihtiyacınız olanı sentezleyebileceğiz.
+Ancak geminizin boyutu nedeniyle devasa miktarda yakıt üretmemiz gerekecek
+ki bu da kaynaklarımızı büyük ölçüde tüketecektir.
+
+#(ABOUT_MODULES) starbase-052.ogg
+Mühendislerimiz ve Öncül uzmanları, dünyanızdaki bilim insanlarıyla aynı görüşte:
+yıldız geminiz bir `yük beygiri' olarak tasarlanmış
+ve farklı görevler için kolayca yeniden yapılandırılabiliyor;
+bunu da `modül' dediğimiz bağımsız ekipman paketlerini ekleyip değiştirerek yapıyor.
+Şu anda üretebileceğimiz modüller şunlar:
+Geminizin daha hızlı hareket etmesini sağlayan İtici Üniteleri
+Gemiyi daha çabuk döndürmenizi sağlayan Yönelim Jetleri
+50'ye kadar ek mürettebat için yaşam desteği sağlayan Mürettebat Kapsülleri
+Maden kaynakları için geminizin kargo kapasitesini artıran Depo Bölmeleri
+Ek 50 birim yakıt taşıyan Yakıt Tankları
+Savaş enerji bataryalarınıza güç vererek silahlarınızın atış hızını artıran Dinamolar.
+Ve son olarak, ama en az diğerleri kadar önemli
+İyon-Atım Topları - tam işlevi gemideki konumuna bağlı olan savaş silahları:
+ilk, yani ön modül yuvasına takıldığında ileri doğru tek bir atış yapar
+ikinci yuvaya takıldığında merkezden sola ve sağa açılan iki atış yapar
+üçüncü yuvaya takıldığında doğrudan sola ve sağa iki atış yapar
+ve son, yani arka yuvaya takıldığında dümdüz geriye tek bir atış yapar.
+
+#(ABOUT_CREW) starbase-053.ogg
+Bu yıldız üssünde neredeyse 2000 tane son derece istekli, yetenekli uzmanımız var
+ve her biri <% state.sis.getShipName() %> adlı gemide görev almak istiyor. Ancak geminize gönderdiğimiz her kişi, burada yıldız üssünde daha az iş gücü demek
+ve bu durum Mürettebat KB maliyetine yansıyor.
+Çatışmalarda veya gezegen keşiflerinde çok fazla mürettebat kaybetmediğiniz sürece
+KB maliyeti sabit kalacaktır; fakat bu yıldız üssünde elimizdeki insan sayısı sınırlı
+ve mürettebat ihtiyacınız belirli bir noktanın ötesine geçerse
+maliyet katlanarak artabilir.
+
+#(ABOUT_SHIPS) starbase-054.ogg
+Tersane tesislerimiz son derece gelişmiş ve tam otomatiktir;
+bu sayede bir avuç yıldız üssü personeli,
+uzay giysili beş yüz inşaat işçisinin yapacağı işi halledebilir.
+Ancak bilgisayarlarımızda bulunan tek tasarım, eksik Hiyerarşi gemisi tasarımlarıydı.
+Subaylardan biri inanılmaz bir hikayeyle çıkagelene kadar durum umutsuz görünüyordu.
+Ur-Quan'lar filodaki tüm Dünyalı Kruvazörlerini neredeyse 20 yıl önce yok etmiş olsa da
+bakım mühendislerimden biri Detroit tersanelerinde yıldız gemisi üretim asistanıymış.
+Dünya fethedildiğinde tüm gemi inşa veritabanlarını yok etmesi emredilmiş;
+ama o gizlice plan disklerinin kopyalarını almış ve o zamandan beri yanında saklamış.
+Bu diskler, istediğiniz kadar Dünyalı Kruvazörü inşa etmemiz için gereken tüm veriyi içeriyor;
+tabii Kaptan, bu gemilerin inşası için gereken yüksek miktarda maden kaynağını sağlayabilirseniz.
+Teoride, Kaptan, tasarımları elimizde olsaydı burada uzaylı yıldız gemileri de üretebilirdik; ancak
+uzaylı gemilerinin, dümende kendi yerli kaptanları olmadan
+çatışmada kullanılamayacağı herkesçe bilinen bir gerçektir.
+
+#(ABOUT_RU) starbase-055.ogg
+Bildiğiniz üzere, Kaptan, bu istasyonun tüm üretim gücünü
+amiral geminizi ve savaş filonuzu mümkün olan en güçlü kuvvete dönüştürmeye adadık.
+Ancak kaynaklarımız çok sınırlı ve SİZİN karar vermeniz gerektiğini düşünüyoruz;
+emeğimizi ve malzemelerimizi nasıl harcayacağımıza.
+Bu kararları vermenize yardımcı olmak için bir kaynak tahsis sistemi kurduk.
+Size istasyonun kaynaklarının sayısal bir dökümünü sunuyor,
+yapabileceğimiz her görev ve üretebileceğimiz her cihaz için bir maliyet belirliyoruz.
+Kaynak birimlerinizi ya da bizim deyişimizle `KB'lerinizi nasıl `harcayacağınıza' karar vermek size kalmış.
+Daha fazla KB edinmek için yıldız üssüne kaynak getirmeniz gerekir.
+Bu kaynaklar gezegen yüzeylerinden toplanan maden cevherleri olabileceği gibi
+düşman yıldız gemilerinin enkazlarından elde edilen işlenmiş metaller ve diğer değerli materyaller de olabilir.
+
+#(ABOUT_MINERALS) starbase-056.ogg
+Kaynak Birimi biriktirmenin en doğrudan yolu
+bu yıldız üssüne maden cevherleri getirmektir.
+Sadece yakındaki bir düzine yıldızda bile
+geminizi güçlü bir savaş gemisine dönüştürmeye veya
+sağlam bir savaş filosu kurmaya yetecek kadar kaynak vardır.
+Ayrıca birkaç tane ek Depo Bölmesi inşa etmenizi de öneririm.
+Maden toplarken, her seferinde tek bir yıldız sistemini `temizlemeye' odaklanın.
+Böylece Hiperuzay yolculuğunun maliyetini en aza indirirsiniz.
+
+#(ABOUT_LIFE) starbase-057.ogg
+Soyut bilgi arayışınıza saygı duymakla birlikte
+açıkçası, Kaptan, mevcut koşullarımızda burada bu tür verilerden pek bir fayda görmüyorum.
+Belki biyolojik bilgileri başka bir yerde değerlendirebilirsiniz.
+
+#(OK_ENOUGH_STARBASE) starbase-058.ogg
+Size başka ne anlatabilirim?
+
+#(OK_ENOUGH_MISSION) starbase-059.ogg
+Size başka ne anlatabilirim?
+
+#(GET_MINERALS) starbase-060.ogg
+Sabrınız varsa, birkaç ay
+hatta bir yıl kadar mineral kaynakları toplamanızı öneririm.
+Bu tür mineralleri neredeyse her gezegen yüzeyinde bulabilirsiniz,
+ancak kalitesi ve yoğunluğu bulunduğunuz gezegenin türüne göre değişir.
+Bulacağınız en yaygın maddeler muhtemelen temel metallerdir, ama bunlar pek değerli değildir.
+Merkür gibi metal zengini dünyalarda daha nadir değerli ve radyoaktif elementler bulabilirsiniz.
+Eski bir madenci bir keresinde bana, bir gezegendeki minerallerin göreceli kalitesini
+gezegenin uzaydan görünen rengine bakarak anlayabileceğimizi söylemişti.
+Renk sırasını iyiden kötüye hatırlamak için
+madencinin şöyle bir tekerlemesi vardı:
+`Minik Sincaplar Taze Ceviz Yer, Muhtemelen Epey Kaliteli Beslenir'.
+Ayrıca daha sıcak yıldızlarda mineral veriminin daha yüksek olduğu da bir gerçektir.
+Sıcaklık, yıldızın büyüklüğü ve rengiyle ilişkilidir
+Kırmızı yıldızlar en soğuğudur; ardından turuncu, sarı, yeşil, mavi gelir
+ve en sıcak yıldızlar beyazdır.
+
+#(ABOUT_ALIENS) starbase-061.ogg
+Bu tamamen kiminle karşılaştığınıza bağlı, öyle değil mi Kaptan?
+Ciddi olmak gerekirse, Ilwrath, VUX, Androsynth veya diğer Hiyerarşi savaş köleleriyle karşılaşırsanız
+barışçıl bir karşılaşma için pek umutlanmazdım.
+Bu yüzden üstün olduğunuzu hissederseniz, saldırın!
+Düşman enkazından toplayacağınız kaynaklar bu zahmete fazlasıyla değer.
+Bize yardım edebilecek durumda olan İttifak ırklarını bulabilirseniz
+onları bize katılmaya MUTLAKA ikna etmelisiniz!
+Yardımları başarımız için hayati önem taşıyabilir.
+
+#(MUST_DEFEAT) starbase-062.ogg
+Kaptan, keşke kolay bir cevabım olsaydı, ama yok.
+Dünya'yı ve İttifak müttefiklerini kurtarmanın görebildiğim tek yolu,
+Ur-Quan'ları ve savaş kölesi armadalarını tamamen yok etmektir.
+
+#(DEFEAT_LIKE_SO) starbase-063.ogg
+Düşmanlarımızı yenmek için hem amiral geminizde hem de filoda müthiş bir güce
+ve güçlü yeni müttefiklerin yardımına ihtiyacımız olacak.
+Hedeflerimize ulaşmak için çatışma kaçınılmaz ve bazen gerekli olsa da
+zekanızın en az silahlarınız kadar önemli olacağından eminim.
+Uzayın bu bölgesini keşfetmeniz, gittiğiniz her yerde kaynak ve bilgi toplamanız gerekecek.
+
+#(FIND_URQUAN) starbase-064.ogg
+Bilmiyorum, Kaptan,
+ama savaş kölelerinin bizden daha çok şey bildiğinden şüpheleniyorum;
+bu yüzden onlardan bilgi toplamaya çalışmanızı öneririm, gerekirse zorla.
+
+#(FIGHT_URQUAN) starbase-065.ogg
+Başlangıçta geminiz Ur-Quan'lara cepheden saldırmak için fazlasıyla savunmasız olacak.
+Geminiz tam güce ulaştığında bile şu gerçekle karşı karşıyayız:
+Hiyerarşinin BİNLERCE gemisi var
+Bu savaşı tek başınıza kazanamazsınız, Kaptan. Müttefiklere ihtiyacınız var.
+Ayrıca Savaşın sonlarına doğru, Hiyerarşi Merkez Cephesi'ni yardığında,
+Ur-Quan'ların bir tür süper silah çıkardığına dair söylentiler duyduk
+ki normal yollarla durdurulamayan bir silahmış.
+Bu söylentinin doğru olup olmadığını öğrenmelisiniz, Kaptan
+çünkü Ur-Quan'ların gerçekten böyle bir silahı varsa, onu durdurmanın bir yolunu bulmalıyız
+yoksa tüm çabalarımız boşa gider.
+
+#(ALLY_LIKE_SO) starbase-066.ogg
+Bilinmeyen bir uzaylı ırkla karşılaşırsanız dikkatli ve diplomatik ilerleyin --
+-- bulabildiğimiz tüm dostlara ihtiyacımız var ve kesinlikle yeni düşmanlar edinemeyiz.
+Unutmayın Kaptan, Öncül yıldız geminizle elinizde müthiş bir güç tutuyorsunuz
+ama bir uzaylı ırkla muhatap olurken öyle durumlar olacak ki
+`havuç' göstermek `sopa' göstermekten daha iyi sonuç verecektir.
+Ama önce o uzaylının nasıl bir `havuç' istediğini belirlemelisiniz.
+
+#(STRONG_LIKE_SO) starbase-067.ogg
+Amiral geminizi geliştirebilmemiz için yeterli kaynak biriktirmeniz
+ve güçlü bir filo kurmamız gerekiyor. Ayrıca emektar Kruvazörümüzden
+daha güçlü başka gemilerin planlarını edinmenizi de tavsiye ederim.
+Uzaylıların, onlarla ittifak kurmadığınız sürece size bu planları vereceğini sanmıyorum.
+
+#(OK_ENOUGH_DEFEAT) starbase-068.ogg
+Başka ne konuşabiliriz?
+
+#(WHICH_ALIEN) starbase-069.ogg
+Hangi uzaylı grubu?
+
+#(WHICH_WAR) starbase-070.ogg
+Savaşla ilgili ne?
+
+#(WHICH_ANCIENT) starbase-071.ogg
+Bu konuda elimizde biraz veri var. Ne hakkında bilgi almak istersiniz?
+
+#(OK_ENOUGH_HISTORY) starbase-072.ogg
+Elbette. Başka bir şey?
+
+#(WHICH_ALLIANCE) starbase-073.ogg
+Peki, hangi ırk?
+
+#(WHICH_HIERARCHY) starbase-074.ogg
+Hangi tür?
+
+#(ABOUT_OTHER) starbase-075.ogg
+Resmi temas kurduğumuz kimse yoktu.
+Chenjesu'lar yıldızlararası yolculuk yapan 2 başka türle karşılaştıklarını ima etmişti;
+biri <% comm.getConstellation("Giclas", "pkunk") %> takımyıldızı yakınında, diğeri <% comm.swapIfSeeded("Procyon'dan ", "") %><% comm.getConstellation("doğrudan merkeze doğru", "zoqfot") %><% comm.swapIfSeeded("", " takımyıldızı yakınında") %>.
+Ariloulaleelay bir keresinde <% comm.getConstellation("Draconis", "thraddash") %> bölgesinde bir uzaylı ırkla `biraz eğlendiklerinden' bahsetmişti...
+...ama Arilou'larla ilgili pek çok şey gibi, hikayenin tamamını asla anlatmadılar.
+Galaksimizde yüzlerce başka uzaylı ırk olduğundan eminim,
+ama anlattıklarımın ötesini ben de ancak sizin kadar tahmin edebilirim.
+
+#(OK_ENOUGH_ALIENS) starbase-076.ogg
+Tarihin başka bir yönü hakkında bilgi ister misiniz?
+
+#(ABOUT_SHOFIXTI) starbase-077.ogg
+Shofixti'ler, Savaş başladığında henüz birkaç on yıldır `uygarlaşmış' olan zeki bir keseli ırktır.
+Yehat'lar tarafından <% comm.getStarName("Delta Gorno", "shofixti") %> yıldız sisteminde keşfedildiler;
+Yehat'lar onları evlat edinip `yükseltti', ileri teknoloji ve kültürel kimlik kazandırdı.
+Shofixti'ler asil ve korkusuz Savaşçılardır, Kaptan. Üstelik inanılmaz doğurganlıkları ve hızlı olgunlaşmaları
+Savaşın en kötü döneminde bile İttifak saflarını sağlam tuttu.
+Biliyor musunuz, bir keresinde gemilerinden birinde gözlemci olarak uçmuştum
+rutin bir devriyede; düşmanla hiç karşılaşmadık
+ama gövdesinin altına takılı duran o `Zafer Cihazı'nı aklımdan hiç çıkaramamıştım.
+
+#(ABOUT_YEHAT) starbase-078.ogg
+Yehat'lar, yüzyıllardır yıldızlar arasında yolculuk eden kadim savaşçı klanlardan oluşan bir ırktır.
+Klanlar son derece rekabetçidir ve hatta bazen birbirleriyle savaşa bile tutuşurlar;
+ancak klanların hepsi Kraliçe'ye ve Veep-Zeeps olarak bilinen kraliyet ailesine sadıktır.
+Veep-Zeeps 2.000 yılı aşkın süredir iktidardadır ve söylenenlere göre onların yönetimi altında
+Yehat'lar tek bir savaş bile kaybetmemiştir.
+
+#(ABOUT_ARILOU) starbase-079.ogg
+Önyargılı biri olmadığımı düşünmek isterim, Kaptan, özellikle müttefikler söz konusu olduğunda
+ama şu Arilou'larda tüylerimi ürperten bir şeyler var işte.
+Gerçi şu haklarını teslim edeyim,
+hiperuzayda GERÇEKTEN çok hızlı hareket etmelerini sağlayan bir teknikleri var.
+Ne olduğunu bize hiç söylemediler ama en hızlı gemilerimize bile toz yutturuyor.
+
+#(ABOUT_CHENJESU) starbase-080.ogg
+Chenjesu'lar, bu unvanı resmen kabul etmeyi reddetseler de İttifak'ın liderleriydi.
+Silikon bazlı biyolojileri bizim eski karbon modellerden düpedüz üstün müydü,
+yoksa o müthiş zekaları kadim, barışçıl bir kültürün ürünü müydü, bilmiyorum.
+Nedeni her ne olursa olsun, başka her canlı yerine kesinlikle bir Chenjesu'dan emir alırdım.
+Onlarla ilgili en şaşırtıcı şeylerden biri de HiperDalga iletişim cihazı hiç kullanmamalarıydı.
+Doğal yoldan mesaj gönderebiliyorlardı
+Ve doğal HiperDalga alıcıları bizim en iyi ünitelerimizden bile çok daha hassastı.
+
+#(ABOUT_MMRNMHRM) starbase-081.ogg
+Bu mekanik varlıkları tanımak için pek fırsatımız olmadı,
+ama bildiklerimi size anlatayım.
+Uzak, bilinmeyen bir kültürün ürünleridir;
+bu kültür yüzyıllar önce uzay bölgemize dev bir Fabrika-Gemi göndermiş.
+Ana-Gemi (Dünya basını ona bu adı takmıştı) milyonlarca robot üretip sonunda bozulmuş.
+Mmrnmhrm'lerin Ana-Gemi'yi neden onarmadığını bilmiyorum, belki de onaramıyorlardır.
+Buraya neden gönderildiklerine dair şahsi tahminim, bir kolonileşme projesinin öncüleri oldukları;
+Mmrnmhrm'ler yeterince yeni dünyayı ehlileştirince, asıl kolonistler -- her kimlerse
+gelip haklarını talep edecekler.
+
+#(ABOUT_SYREEN) starbase-082.ogg
+Acemi erlerin çoğu Syreen'leri etten kemikten birer poster güzelinden ibaret sanırdı.
+Sıcakkanlıdırlar, evet ve nefes alışları da doğrusu pek muhteşemdir
+ama Kaptan, basit birer eğlence nesnesinden çok daha fazlasıdırlar.
+Tarihleri, Syreen'lerin barışçıl bir kültür kurup sürdürdüğünü gösterir;
+ta Tunç Çağı'ndan yıldız uçuşunu keşfedişlerine kadar.
+Gezegenleri korkunç bir felaketle yok olmadan önce dünyaları adeta bir Cennetti.
+
+#(OK_ENOUGH_ALLIANCE) starbase-083.ogg
+Başka hangi uzaylı grubunu merak ediyorsunuz?
+
+#(ABOUT_URQUAN) starbase-084.ogg
+Düşmanımız kurnaz, acımasız ve belki sizin yıldız geminizdeki dışında
+herkesten üstün bir teknolojiye sahip.
+Ur-Quan'lar tek bir amaç uğruna doğar, yaşar ve ölürler:
+galaksideki diğer tüm zeki yaşamları boyunduruk altına almak.
+Neden mi? Bilmiyorum.
+Zeki canlıları öylece yok etseler muhtemelen işleri çok daha kolay olurdu
+ama kurbanlarını itaate zorlamak için gerekenden fazla güç kullanmamaya çok dikkat ediyorlar.
+O solucan kılıklı piçleri bu hale neyin getirdiğini gerçekten bilmek isterdim
+ve neden durmadan hareket ettiklerini, bulduklarını köleleştirmeye yetecek süreden
+daha uzun süre asla durmadıklarını.
+
+#(ABOUT_MYCON) starbase-085.ogg
+Mycon'ları anlamak zordur.
+Hatta bir insanın bir Mycon'la gerçekten sohbet ettiğinden bile emin değilim.
+Onlar hakkında bildiklerimizi cesetlerinden öğrendik; ki şunu da ekleyeyim,
+basınç kaybıyla aniden donup çözüldüklerinde dirilmek gibi pis bir huyları var.
+Mycon gemileri yaşam desteğine epeyce enerji harcıyor gibi görünüyor.
+Bunun sebebi muhtemelen Mycon'ların yalnızca kurşunun erime noktasına yakın sıcaklıklarda yaşaması.
+Bildiğimiz kadarıyla Mycon'lar, Ur-Quan'ları bizzat gidip arayan tek ırktır;
+hem de savaş kölesi olmak için.
+
+#(ABOUT_SPATHI) starbase-086.ogg
+Obüsle silahlanmış, hareketli ve ödlek bir istiridyeyle karşılaştığınızı hayal edin,
+işte bir Spathi ile uğraşmanın nasıl bir şey olduğunu anlarsınız.
+Efendilerinin izin verdiği ölçüde savaştan kaçınma eğiliminde olsalar da
+Bir kez savaşa girdi mi, Spathi Eluder çetin cevizdir.
+Bir keresinde bir söylenti duymuştum, gerçi kendim de inanmak istemem ama,
+cesur Spathi'lerden oluşan asi bir grup ana yıldız filosundan ayrılmış,
+gemilerini parlak kırmızı şeritlerle siyaha boyamış
+ve cesur, saldırgan eylemlere adanmış `Kara Spathi Filosu'nu kurmuş.
+Dediğim gibi, inanmak için gözümle görmem lazım.
+
+#(ABOUT_UMGAH) starbase-087.ogg
+Umgah'ların Savaş'ın çok başında Ur-Quan'ların eline düşmesi talihsizlik oldu
+çünkü o iri pelte yaratıklarla iyi anlaşacağımızı tahmin ediyorum;
+en azından eğlenceli olurdu.
+Onları çoğu ırktan biraz daha iyi tanıyoruz, çünkü gemilerimizle konuşmaya pek hevesliydiler;
+savaştan önce, sonra ve savaş sırasında.
+Arilou'lar, Ur-Quan'lar gelmeden önce Umgah'larla bir ilişkileri olduğunu ima etmişti
+ama ayrıntıları bilmiyorum.
+
+#(ABOUT_ANDROSYNTH) starbase-088.ogg
+Merkez Cephesi boyunca savaş görevlerinde uçarken
+Androsynth Vur-Kaç Filosu'ndan daha fazla korktuğumuz hiçbir şey yoktu.
+Blazer gemileri bizim Kruvazörlerimize fazla bile geliyordu
+bu yüzden ana yıldızları olan <% comm.getStarName("Eta Vulpeculae", "androsynth") %> sisteminden uzak dururduk.
+Ayrıca, gemideki her birimizin içten içe bildiğini sanıyorum ki
+Androsynth'lerin bizden nefret etmek için bal gibi haklı bir sebebi vardı.
+Dedelerimiz onları neredeyse 50 yıl köle olarak tutmuştu.
+
+#(ABOUT_VUX) starbase-089.ogg
+Kaptan Jeffry L. Rand komutasındaki Far Voyager yıldız gemisi, Beta Mira yakınlarında VUX'larla karşılaştı.
+Ayrıntılar belirsiz olsa da, Rand'in VUX yıldız gemisi Komutanını istemeden
+ettiği bir hakaretle gücendirdiği genel kabul görür.
+
+#(ABOUT_ILWRATH) starbase-090.ogg
+Hala o örümceklerle ilgili kabuslar görüyorum
+beni esir aldıklarını -- beni Dogar ve Kazon'a sundukları o sapkın kurbanlardan biri yaptıklarını
+yani yıkım ve işkence ikiz tanrılarına adadıklarını.
+Derin uzay devriyesindeki bizler için neredeyse Androsynth'ler kadar korkutucuydular.
+Avenger gemileri yoktan var olup bir Kruvazörü saniyeler içinde eritip cürufa çevirebilirdi.
+Şansımıza, Ilwrath filosunun büyük kısmı Chenjesu ve Mmrnmhrm'lerin üzerine sürülmüştü.
+
+#(OK_ENOUGH_HIERARCHY) starbase-091.ogg
+Başka hangi uzaylı grubunu merak ediyorsunuz?
+
+#(ABOUT_PRECURSORS) starbase-092.ogg
+Valla, onlar hakkında benden çok daha fazlasını biliyorsunuzdur ama başlayalım... yaklaşık 200.000 yıl önce
+bilmem kaçıncı kuşaktan atalarımız henüz taş bıçaklar ve ayı postlarıyla oynamaya başlamışken
+yıldızlararası yolculuk yapan bir tür galaksi sahnesinde aniden belirip orman yangını gibi yayıldı.
+Varlıklarına dair kanıtları neredeyse her yerde bulduk
+<% comm.getStarName("Alpha Centauri", "melnorme 1") %> sistemindeki bir yörünge platformundan Pluto'daki bir mağarada bulunan bir yığın Veri Plakasına
+ve New Orleans'taki bir vudu dükkanında bulunan ne olduğu belirsiz bir ıvır zıvıra kadar.
+Hiçbir Öncül cesedi, hatta bir resmini bile bulamamış olsak da
+ekipmanlarının ölçeğini ve düzenini inceleyerek neye benzediklerini tahmin edebiliyoruz.
+Bu analizler onların dev olduğunu gösteriyor; diyelim ki 5 ila 8 metre boyunda ve bunun iki katı eninde.
+Bir brontozora mı yoksa bir file mi daha çok benziyorlardı, bilmiyorum.
+Her neyse, Öncüller bu çarpıcı çıkışlarını yaptıktan yaklaşık üç bin yıl sonra
+puf diye yok oldular! Bildiğimiz kadarıyla tüm bunlar on yıldan kısa bir sürede gerçekleşti.
+
+#(ABOUT_OLD_RACES) starbase-093.ogg
+Öncüller dışında mı diyorsunuz? Şey, elimizdeki tek bilgi ikinci elden,
+Akademi'de okuduğum bir Chenjesu tarihçisinin araştırmasına dayanıyor.
+Tarihçi Tzzz-Tzer-Tzak, bir grup uzaylı ırkın varlığına dair bazı kanıtlar bulmuş;
+bu ırklar yaklaşık 22.000 yıl önce buradan pek de uzakta olmayan bir yıldızlararası imparatorluk kurmuş.
+Bu imparatorlukta gerçekten bizim uzay bölgemizde yaşamış olan tek tür,
+<% comm.getConstellation("Vulpeculae", "taalo protector") %> takımyıldızında yaşayan kaya benzeri yaratıklardan oluşan bir ırkmış.
+Uzayın o bölgesindeki düşman Androsynth varlığı
+Tzzz-Tzer-Tzak'ın araştırmasını ciddi biçimde kısıtlamış.
+Bu ırkın adını bile öğrenememiş.
+
+#(ABOUT_ALIENS_ON_EARTH) starbase-094.ogg
+Evet, var.
+Dünya'da bulduğumuz Öncül kalıntılarının yanı sıra --
+-- çoğu zaman müzelerde yanlışlıkla `modern sanat' diye etiketlenmişlerdir --
+-- çok daha yakın tarihli ziyaretlere dair rahatsız edici kanıtlar keşfettik.
+Belki de 20. yüzyılın ortalarından sonlarına kadar olan dönemde
+sayısız UFO gözlemi ve uzaylı yaşam formlarıyla onlarca `karşılaşma' vakası bildirildiğini biliyorsunuzdur.
+Raporların çoğunu kuruntu ürünü uydurmalar veya travmatik yorumlamalar diye göz ardı edebilsek de
+o dönemin askeri yetkilileri, gerçek olan `olayların' gizli bir kaydını tutmuştu.
+Bu vakaların her birinde uzaylıların dış görünüşü neredeyse birebir aynıydı.
+Beyaz tenliydiler ve devasa, badem şeklindeki gözler dışında yüz hatları yok denecek kadar azdı;
+bu gözler genelde `parlayan' ya da `ışıldayan' şeklinde tarif ediliyordu.
+Bu tarif, neredeyse kusursuz bir şekilde Ariloulaleelay'lere uyuyor.
+Gerçek karşılaşmaların çoğunda,
+olayları yaşayan insanlar uzaylılar tarafından fiziksel olarak muayene edildiklerini veya değiştirildiklerini anlattı.
+Bazı vakalarda sıra dışı gebelikler görüldü ve neredeyse her seferinde tekrarlanan ziyaretler oldu;
+sanki Ariloulaleelay'ler denekleri üzerinde `kontrol muayeneleri' yapıyormuş gibi.
+Ariloulaleelay'lerle bize ne yaptıkları ve neden yaptıkları konusunda yüzleşme şansımız hiç olmadı.
+Acaba bir gün olacak mı?
+
+#(OK_ENOUGH_ANCIENT) starbase-095.ogg
+Tarihin başka bir yönü hakkında bilgi ister misiniz?
+
+#(URQUAN_STARTED_WAR) starbase-096.ogg
+Dünya oyuna geç dahil oldu; 2112'de, Chenjesu'lar güneş sistemimize ilk kez geldiğinde.
+Bu yüzden birkaç yıl geriye, 2098'e gidelim;
+Chenjesu'ların aşırı hassas alıcılarının Ophiuchi takımyıldızından tuhaf bir sinyal yakaladığı yıla.
+Chenjesu'ların kendileri bile bilmese de, bu Ur-Quan'ların gelişinin ilk işaretiydi.
+Birçok zeki türün varlığını tespit eden Ur-Quan'lar, zafer dolu bir av çığlığı yayınlıyordu.
+Ur-Quan'ların niyetine dair ilk doğrudan kanıt,
+<% comm.getConstellation("Orionis", "talking pet") %> takımyıldızında kendi halinde ama dostane sayılabilecek bir tür olan Umgah'ların aniden fethedilmesiydi.
+Bu istilayla sarsılan Chenjesu'lar, Ur-Quan'lar filolarını
+saldırgan ama zayıf Ilwrath ırkının üzerine çevirdiğinde daha da öfkelendi.
+Mmrnmhrm ve Chenjesu gemilerinden aceleyle kurulan bir savunma gücü Ur-Quan filosunu geri püskürttü
+ama istilacı, Spathi uzayına girip o ırkı hızla boyunduruk altına aldı.
+Her yeni fetihle birlikte, saflarına köle gemileri kattıkça Ur-Quan filosu daha da büyüdü.
+Dünya, Özgür Yıldızlar İttifakı'nı kurmak üzere Chenjesu'larla birleştiğinde neredeyse aynı sıralarda
+Androsynth yıldızları da Ur-Quan donanmasının eline düştü.
+2116'da Chenjesu'larla yaptığımız anlaşmanın mürekkebi bile kurumadan
+Ay'ın yörüngesinde yeni bir ırk belirip İttifak'a kabul edilmeyi istedi:
+Bunlar Ariloulaleelay'lerdi.
+Zamanlama sıra dışıydı ve Arilou'lar Mars'tan Gelen Uçan Daire Adamları gibi görünümleriyle kesinlikle tuhaftı
+ama biz rafa kaldırdığımız ağır sanayimizi yeniden ayağa kaldırmakla o kadar meşguldük ki
+o zamanlar bunun üzerinde pek durmadık.
+
+#(WAR_WAS_LIKE_SO) starbase-097.ogg
+Savaşın başında, burada Dünya'da deli gibi çalışıyor,
+yüzlerce ağır Kruvazör ve daha küçük destek aracı üretiyorduk.
+Ur-Quan'lar da boş durmuyordu. Bizden habersiz <% comm.getConstellation("Luyten", "vux") %> yıldız kümesine doğru inmiş
+ve varlığını sadece Yehat'ların bildiği VUX'lara saldırıyorlardı.
+VUX'larla elimize yüzümüze bulaştırdığımız ilk temas 2119'da yaşandı ve Savaş boyunca yaptığımız en büyük hataydı.
+Ur-Quan filoları VUX'ları yendikten sonra, Yehat ve Shofixti'lerin birleşik gücüyle çarpıştı;
+onları ilk kruvazör dalgamız destekliyordu.
+Ur-Quan'lar yine zorlu hedeften kaçınıp zayıfa saldırmayı seçti, biz ise sadece kaçtıklarını sanmıştık.
+Aslında Ur-Quan'lar, <% comm.getConstellation("Brahe", "mycon") %> takımyıldızında başka bir bağımsız uzaylı ırk olan Mycon'ları bulmuştu.
+Mycon'ların Ur-Quan'lara gönüllü olarak boyun eğmesi,
+yüz yıkıcı Mycon Podship'iyle kabarmış Ur-Quan filolarının geri dönüşünü getirdi.
+Çatışmaya en son katılanlarsa, bir uzay çingenesi ırkı olan Syreen'lerdi;
+yavaş hareket eden devasa yaşam alanları filosunu İnsan uzayına taşıyarak Hiyerarşi'den kaçmışlardı.
+Taraflar belirlenince, son Ur-Quan taarruzu başladı.
+
+#(LOST_WAR_BECAUSE) starbase-098.ogg
+Ur-Quan'lar VUX uzayından kükreyerek geçti ve Indi ile Mira yıldız sistemlerini yarıp geçmeye çalıştı.
+Saldırıları güç bela püskürtüldü ve karşı taarruzumuz Hiyerarşi güçlerinde neredeyse hiç gedik açamadı
+ama hattı tuttuk -- Merkez Cephesi sağlam kaldı.
+Sonraki on yıl boyunca, birleşik İttifak yıldız filosu ile
+Ur-Quan'lar ve onların Savaş Köleleri Hiyerarşisi arasında birçok büyük muharebe yaşandı.
+Ardından, 2134'te güç dengesinde çarpıcı bir değişim yaşandı --
+-- bu, <% comm.getStarName("Vela", "start colony") %> sistemindeki gezegene bilim araştırma görevinin gönderildiği sıralarda olmalı --
+-- filolarımız Indi-Mira hattından Raynet'in ötesine kadar geri püskürtüldü.
+Rigel'i tutmak Chenjesu güçlerine çok ağır kayıplara mal oldu ve bu zayıflığı fark eden Ur-Quan'lar,
+güçlerinin ana yükünü <% comm.getStarName("Procyon", "chmmr") %> üzerine odaklamaya yöneldi.
+Chenjesu ve Mmrnmhrm'lardan aldığımız son haber de bu oldu.
+Birkaç hafta sonra, her yönden gemi dalgaları üzerimize çullandı.
+Asteroit kuşağındaki ileri karakolumuz Ceres İstasyonu Hiyerarşi'nin eline geçince yenildiğimizi anladık
+ama yine de savaşmaya devam ettik.
+Üç gün sonra Ur-Quan'lar Ay'daki son lazer kalelerimizi buharlaştırdı
+ve Dreadnought'lar Roma,
+Moskova, Pekin, Tokyo, Londra, Buenos Aires ve Washington üzerinde sabit yörünge konumu aldı.
+Savaşı kaybetmiştik ve bunu biliyorduk, ama Ur-Quan'lar bunu iyice netleştirmeye karar verdi --
+-- işte bu yüzden en güncel haritalarımızdan herhangi birine bakarsanız, Buenos Aires'i bulamazsınız.
+
+#(AFTER_WAR) starbase-099.ogg
+BM resmi teslimiyetini sunduktan sonra
+köleliğimizin niteliğine karar vermemiz için bize bir hafta süre verildi.
+Ur-Quan'lar kararın halk oylamasıyla alınmasını şart koştu.
+Tüm oylar sayıldığında, Dünya Ur-Quan'lar için savaşmamayı seçmişti
+nadasa bırakılmış bir köle dünyasına dönüşmüştük.
+Tüm insanlarımızı ve ekipmanımızı Dünya'ya çekmemiz için bize bir ay verildi.
+Kalkan yükseldikten sonra gezegen dışında bıraktığımız herkes ve her şey yok edilecekti.
+Sonra Ur-Quan'lar tuhaf bir mesaj yayınladı
+500 yaşından eski insan yapımı tüm nesneler `terk edilecekti'.
+Ur-Quan'ların ne demek istediğini, Dreadnought'larını yeni yörünge konumlarına kaydırıp
+füzyon silahlarıyla yüzeye ateş açana kadar anlamadık.
+Saniyeler içinde Londra, Paris ve diğer Avrupa şehirlerinin büyük bölümleri kül oldu.
+Başta bizi yine de yok edeceklerini sandık
+ve Giza Piramitleri,
+Atina'daki Parthenon ve Stonehenge gibi hedefleri de vurduklarını fark ettik. İlginçtir ki Birleşik Devletler'e neredeyse hiç dokunulmamıştı.
+Ateş yağmuru cehennem gibi 40 saat sürdü.
+Tüten sığınaklarımızdan sürünerek çıktıktan sonra Ur-Quan'ların ne yaptığını anlamamız günler aldı.
+Yeni efendilerimiz 500 yıldan eski her binayı, anıtı veya diğer insan yapımı yapıları hedef almış
+ve yok etmişti.
+O iki günde İnsanlık tarihinin büyük bölümünü kaybettik.
+Bazı durumlarda Ur-Quan'lar,
+önemli olabileceğinden hiç şüphelenmediğimiz yerleri yok etti.
+Yörüngedeki konumlarından Dreadnought'lar orta Irak'ta bir kilometrelik araziyi havaya uçurdu,
+Amazon yağmur ormanlarındaki birkaç hedefi buharlaştırdı,
+yüzeyin derinliklerindeki bir şeyi yok etmek için Antarktika buz örtüsünde büyük bir delik açtı
+ve güneydoğu Atlantik'te okyanus tabanının geniş bir şeridini eritti.
+Sonra, sadece birkaç gün sonra kalkan yükseldi
+ve dış dünyayla bağlantımız kesildi.
+Yıldızları bir daha 8 yıl önce gördüm,
+bu yıldız üssünün yeni komutanı olarak buraya atandığımda.
+
+#(OK_ENOUGH_WAR) starbase-100.ogg
+Tarihin başka bir yönü hakkında bilgi ister misiniz?
+
+#(STARBASE_BULLETIN_TAIL) starbase-101.ogg
+Şimdilik bu kadar, Kaptan.
+
+#(BETWEEN_BULLETINS) starbase-102.ogg
+ayrıca
+
+#(STARBASE_BULLETIN_1) starbase-103.ogg
+Kaptan, Yüksek Konseylerinin emriyle buraya az önce bir Spathi heyeti ulaştı,
+ittifak kurmak ve Hiyerarşi'ye karşı size yardım etmek istiyorlar!
+`Eluder' uzay araçlarının üretim şeması verilerini sağladılar
+ve inşa ettiğimiz her gemi için düzenli olarak kaptan sağlamaya söz verdiler.
+Harika iş, Kaptan!
+
+#(STARBASE_BULLETIN_2) starbase-104.ogg
+Görünüşe göre diplomatik çabalarınız turnayı gözünden vurmuş, Kaptan.
+Zoq-Fot-Pik adlı bir ırk bizimle temasa geçti,
+`Birleşme' kapsamındaki üzerlerine düşen payı yerine getirmek istiyorlar --
+-- anladığım kadarıyla onlarla ayarladığınız bir şey.
+Bize Stinger sınıfı saldırı gemilerinin teknik özelliklerini
+ve çok sayıda Zoq-Fot-Pik komuta subayı gönderdiler.
+Çok iyi iş çıkarıyorsunuz, Kaptan.
+
+#(STARBASE_BULLETIN_3) starbase-105.ogg
+Siz yokken Supox adlı bitki yaratıklardan oluşan bir ırk geldi, Kaptan.
+Gemi tasarımlarını kullanmamızı teklif ettiler ve bize gereken sayıda yıldız gemisi kaptanı sağlayacaklar.
+Ben de elbette tekliflerini derhal kabul ettim.
+
+#(STARBASE_BULLETIN_4) starbase-106.ogg
+Küçük bir Utwig birliği bizi ziyaret etti.
+Birkaç gün boyunca üreticilerimizi Jugger yıldız gemilerini yapacak şekilde ayarlayıp
+bize yetenekli birkaç komutan sağladıktan sonra ayrıldılar.
+Kaptan, böyle güçlü ittifaklar kurmaya devam ederseniz
+Ur-Quan'a karşı savaşımızı kesinlikle kazanacağız!
+
+#(STARBASE_BULLETIN_5) starbase-107.ogg
+Kendilerine `Orz' diyen bir uzaylı ırkın istilasına uğradık; gerçi şimdilik dostça bir istila bu.
+Bu balıksı yaratıklar, yürüyen robotik dış iskeletleriyle üssün içinde güm güm gezip duruyor;
+bana sorarsanız bunlar savaş vakum giysilerine benziyor.
+`Nemesis' gemi tasarımlarına dair gördüğüm özet raporlara dayanarak tek bir yorumum var:
+Hoşuma gitti!
+Onlarla bir sonraki kapışmanızda Ur-Quan için elimizde oldukça fena ufak bir sürpriz var diyebilirim.
+
+#(STARBASE_BULLETIN_6) starbase-108.ogg
+İyi haberler var, Kaptan!
+Hiçbir duyuru yapmadan küçük bir Ariloulaleelay filosu yıldız üssümüzün yanı başındaki uzayda beliriverdi,
+Derin Radar operatörünün ödünü patlattı;
+ama şu anda o solgun küçük tuhafların her birini öpebilirim
+çünkü bize üç tane Skiff gemisi verdiler!
+
+#(STARBASE_BULLETIN_7) starbase-109.ogg
+<% comm.getStarName("Alpha Tucanae", "zoqfot") %> sistemindeki Zoq-Fot Ana Dünyası'ndan öncelikli bir imdat çağrısı alıyoruz.
+Sinyal acildi ama aşırı zayıftı. Yayının kesin olarak seçebildiğimiz tek kısımları şunlar:
+`YARDIM!'
+`KARA YOK EDİCİ!'
+`GEZEGEN SALDIRI ALTINDA!'
+`YARDIM!'
+`ZEBRANKY'DEN BİLE KÖTÜ!' (artık her ne demekse)
+ve son olarak
+`YARDIM!'
+
+#(STARBASE_BULLETIN_8) starbase-110.ogg
+Daha önce bilinmeyen bir uzaylı ırk yakın zamanda üssümüzle temas kurdu.
+Kendilerine Melnorme diyorlar ve bizimle ticari ilişkiler başlatmak için can atıyorlar.
+Eğer ilgilenirsek, <% comm.getStarName("Alpha Centauri", "melnorme 1") %> sisteminde buluşmamızı öneriyorlar.
+
+#(STARBASE_BULLETIN_9) starbase-111.ogg
+Melnorme geri döndü, onlarla ne zaman görüşmek istediğinizi merak ediyorlar.
+Dost canlısı görünüyorlardı ama bizimle iş yapmaya yanaşmadılar;
+değerli buldukları hiçbir veriye sahip olmadığımızı iddia ettiler.
+Kendileriyle herhangi bir süperdev yıldız sisteminde temas kurmamızı söylediler.
+
+#(STARBASE_BULLETIN_10) starbase-112.ogg
+Derin uzay izleme ekibimiz zayıf uzaylı sinyalleri tespit etti; çıkış yeri
+Uranüs
+ya da kabaca o taraflarda bir yer.
+Yayılımlar kesinlikle güneş sistemi içinden geliyor
+ve bir Hiyerarşi casusunun varlığına işaret ediyor olabilir.
+
+#(STARBASE_BULLETIN_11) starbase-113.ogg
+Büyük bir sorunumuz var Kaptan!
+Birkaç gün önce bütün Spathi yıldız gemisi kaptanları yıldız üssümüzden ortadan kayboldu.
+Nasıl ya da neden bilmiyoruz, ama Spathiwa'dan yerlerine yenileri gelene kadar
+filonuz için yeni Spathi Eluder gemileri görevlendiremeyeceksiniz.
+
+#(STARBASE_BULLETIN_12) starbase-114.ogg
+<% comm.getStarName("Rigel", "zoq scout") %> yıldız sistemi yönünden gelen geniş ışınlı bir HiperDalga yayınına maruz kalıyoruz.
+Yayının geniş dağılımı nedeniyle içeriğini çözümleyemiyoruz.
+
+#(STARBASE_BULLETIN_13) starbase-115.ogg
+Chmmr ile resmi bir ittifak kurduk.
+Gemileri artık tersanelerimizde inşa edilebiliyor.
+
+#(STARBASE_BULLETIN_14) starbase-116.ogg
+Shofixti geri döndü!
+Gemileri artık tersanelerimizde inşa edilebiliyor.
+Muazzam sayıları saflarımızı güçlendireceğinden
+eli silah tutan mürettebatın tükenmesinden endişe etmemize gerek kalmayacak
+ve eminim gönüllüleri yeni mürettebat maliyetini de düşürecektir.
+
+#(STARBASE_BULLETIN_15) starbase-117.ogg
+AraUzay dokusunda çok küçük ama ölçülebilir bir bozulma tespit ettik,
+yeri yaklaşık <% comm.getPoint("100:50", "pkunk") %> GerçekUzay koordinatında.
+Bilim insanlarımız bu bozulmaya aynı fazda gerçekleşen binlerce HiperBüküm geçişinin
+yol açtığını tahmin ediyor -- sanki devasa bir gemi filosu hareket halindeymiş gibi.
+
+#(STARBASE_BULLETIN_16) starbase-118.ogg
+Unzervalt'tan yaptığınız yolculuğun seyir defterinde, taklalar atarak ilerleyen
+kırmızı bir sondayla karşılaştığınızı ve Tobermoon'a saldırıp Kaptan Burton'ı öldürdüğünü okudum.
+Son birkaç aydır sisteme giren bu sondaların sayısında artış gözlemledik
+ve korkarım nüfusları geometrik olarak artıyor gibi görünüyor.
+Bu böyle devam ederse, bir yıl içinde uzay bunlarla kaynayacak!
+Bir felakete dönüşmeden önce bunu şimdiden ciddi bir sorun olarak ele almanızı öneririm.
+Bu sondaları kimin ürettiğini keşfedin ve daha fazla üretmelerini durdurun.
+
+#(STARBASE_BULLETIN_18) starbase-119.ogg
+Bu bana garip geliyor, hatta konuyu açmamayı bile düşündüm
+ama kısa süre önce altı personelim görünürde hiçbir sebep yokken aynı anda bilincini kaybetti.
+Saatler sonra uyandıklarında, içlerini bir hissin kapladığını anlattılar;
+ÇOK yanlış bir şeylerin yaşandığına dair bir his.
+Tıp Teknisyenleri bu mürettebat üyelerinde hiçbir sorun bulamadı, ancak bir ortak nokta keşfettiler.
+Altısının da olağanüstü yüksek esper puanları var.
+
+#(STARBASE_BULLETIN_19) starbase-120.ogg
+Chmmr'ın geminiz üzerinde çalışmaya başlamasından bu yana geçen iki haftada
+Utwig bombasını geminize monte ettiler ve ayrıca silahın gücünü büyük ölçüde artırmak için
+kendi kristal güçlendirici cihazlarını yerleştirdiler.
+Bu çalışma artık tamamlandı ve amiral geminiz istediğiniz son değişiklikler için hazır.
+Chmmr teknisyenleri, bombanın ve kristal güç yükselticilerinin hassas olduğunu ve
+aracınızın arkasındaki konumlarından oynatılamayacağını size açıklamamı istedi.
+Şimdi size biraz kötü haberim, biraz da iyi haberim var.
+Chmmr ana modüllerinizi, silahlarınızı, mürettebat bölmelerinizi ve diğer her şeyi sökmek zorunda kaldı,
+acil durum büküm kaçış üniteniz de dahil;
+bu yüzden çatışmalarınızı dikkatli seçin, Kaptan.
+Ayrıca ekipmanları artık arka on yuvayı dolduruyor ve kendi modülleriniz için size sadece altı yuva bırakıyor.
+Ama işte iyi haber
+Chmmr bize inanılmaz zenginlikte mineraller ve diğer kaynaklar sağladı.
+Artık amiral geminiz ya da filonuz için inşa edebileceklerimizde hiçbir sınırımız yok.
+
+#(STARBASE_BULLETIN_22) starbase-121.ogg
+Bazı üzücü haberlerim var.
+Haftalardır <% comm.getConstellation("Tucanae", "zoqfot") %> yıldızları yönünde uzayı tarıyor,
+Zoq-Fot-Pik müttefiklerimizden bir haber almayı umuyorduk,
+ancak bir sonuç alamadık. Başlarına ciddi bir şey geldiğini varsaymalıyız.
+Yine de bir uzaylı yayını yakaladık -- uzayda elektronik bir uluma gibi yankılandı.
+Sanırım bunu tanımlamanın en iyi yolu şu olurdu:
+`zafer sarhoşu'.
+
+#(STARBASE_BULLETIN_27) starbase-122.ogg
+Kaptan, sizinle konuşmam gereken tatsız bir konu var ama bunun derhal çözülmesi gerekiyor.
+Yıldız üssünde akıl almaz bir söylenti dolaşıyor;
+güya kendi mürettebatınızı Druuge'lara köle olarak satmışsınız.
+Oldukça çılgınca, değil mi?
+Bakın Kaptan, asla böyle bir şey yapmayacağınızı biliyorum ve bundan bahsetmek zorunda kaldığım için üzgünüm
+ama artık herkese bunun savaşta yayılan o lanet aptal yalanlardan biri olduğuna güvence verebilirim.
+Sabrınız için teşekkürler, Kaptan.
+
+#(STARBASE_BULLETIN_28) starbase-123.ogg
+Az önce tartışılamaz kanıtlar elime geçti;
+kendi mürettebatınızdan kişileri Druuge'lara GERÇEKTEN satmışsınız.
+Kaptan, bunu nasıl yapabildiniz!? Druuge'ların o insanları ne için kullanacağını bilmiyor musunuz?
+Top yemi olarak, bu kadar basit. Sizin yüzünüzden muhtemelen çoktan ölmüşlerdir.
+Bu bir suç Kaptan, iğrenç bir suç -- savaş zamanında bile.
+Bana bunu bir daha ASLA yapmayacağınıza dair söz vermelisiniz!
+Bu sözü verseniz bile, büyük bir zarar verildi bir kere.
+Yaptıklarınız herkesin kulağına gitti; artık lanet olsun, gönüllü bulmak çok zor olacak
+bir sonraki seferiniz için.
+Mürettebatın KB maliyetinin tavan yapmasını bekliyorum.
+
+#(STARBASE_BULLETIN_29) starbase-124.ogg
+Pekala Kaptan, başka bir sorunumuz var.
+Bizim adımıza gösterdiğiniz çabalar harikaydı, bu mücadeleyi kazanabileceğimize gerçekten inanıyorum
+ancak bu başarılar bir bedel ödenmeden elde edilmedi.
+İnsanlarımdan binden fazlası sizinle geminizde yola çıktı
+ve geri dönmedi.
+BİN KİŞİ, Kaptan!
+Mürettebat hızla değerli bir meta haline geliyor
+ve bunun KB maliyetine yansıyacağını öngörüyorum.
+
+#(STARBASE_BULLETIN_30) starbase-125.ogg
+Az önce duyduklarıma inanamıyorum!
+Kaptan, siz alçak bir köle tüccarısınız!
+Druuge'larla yaptığınız alışverişler tüm yıldız üssünde bir korku hikayesine dönüştü.
+Buradan mürettebatınıza katılacak kadar aptal biri çıkarsa, KB maliyetinin göklere çıkmasını beklerim.
+Özgürlük için tek umudumuz olmasaydınız, Kaptan, sizi olduğunuz yerde öldürürdüm.
+Bu durumda, her şey bittiğinde hakkınızda dava açacağımdan emin olabilirsiniz.
+
+#(DEVICE_HEAD) starbase-126.ogg
+Analiz sonucu şöyledir:
+
+#(BETWEEN_DEVICES) starbase-127.ogg
+Analizdeki bir sonraki kayıt şudur:
+
+#(DEVICE_TAIL) starbase-128.ogg
+Bilim insanlarımızın raporu burada sona eriyor.
+
+#(ABOUT_PORTAL) starbase-129.ogg
+KONU: KuaziUzay Geçit Oluşturucu.
+VERİ: Cihaz, Arilou ve Ur-Quan unsurları da dahil olmak üzere farklı uzaylı teknolojilerinin bir melezidir.
+Testlerimiz bu cihazın, HiperUzay ile farklı, tanımlanamayan bir boyut arasındaki dokuda
+geçici bir zayıflık yarattığını gösteriyor. Bu işlemin enerji maliyeti aşırı yüksek
+ve birimin güç kaynağı kendi içinde olduğundan, ne kadar süre işlevsel kalacağını tahmin edemiyoruz.
+ÖZET: Bu cihazın kullanımı bir yıldız gemisinin başka bir boyuta geçiş yapmasına olanak tanıyacaktır.
+Bu sürecin tehlikelerini ve faydalarını saha çalışması olmadan ölçmek imkansızdır.
+
+#(ABOUT_TALKPET) starbase-130.ogg
+KONU: Konuşan Evcil Hayvan Yaşam Formu.
+VERİ: Bu yaratık, tek bir önemli istisna dışında, Ur-Quan'ların `Konuşan Evcil Hayvan' dediği yaratıkla fizyolojik olarak özdeştir:
+Son derece zekidir ve güçlü psişik yetenekler sergilemektedir.
+İlk AIQR testleri onu insan üstün dehasının çok üzerinde derecelendirdi
+ancak bu şok edici değerlendirmeyi yapmamızın hemen ardından
+puanları normal-normal altı aralığına düştü.
+Denekle yapılan görüşmeler işbirlikçi olduğunu gösterdi
+ancak IV. sınıf türler arası psikolojik profili yaratığı `Sinsi-Nefret Dolu' alanının en uç noktasına yerleştiriyor.
+Ayrıca öyle rahatsız edici olaylar da yaşandı ki
+güller, papatyalar ve diğer güzel çiçeklerden konuştuk!
+ÖZET: Her şey yolunda! Bu sevimli küçük dostla ilgili endişelenecek hiçbir şey yok.
+Tek bir şey bile!
+
+#(ABOUT_BOMB) starbase-131.ogg
+KONU: Utwig Bomba Cihazı.
+VERİ: Analizler bu cihaz hakkında çok az bilgi verdi;
+bunun başlıca sebebi teknisyenlerimizin bombayı açmak, hatta geminizden çıkarmak bile istememesi.
+Bu bir yana, şimdiye kadar bildiklerimiz şunlar:
+Cihaz doğru bir şekilde Bomba olarak tanımlanabilir... muazzam bir yıkım potansiyeline sahip
+ancak Utwig kökenli değil -- hiçbir yönü Jugger gemisinde gördüğümüz teknolojiyle ilişkili değil.
+Geç dönem Öncül kökenli olduğuna inanıyoruz
+gerçi bazı Chenjesu teknolojilerine biraz benziyor.
+Asıl işlevi mi? -- Muhtemelen istenmeyen uyduları dağıtmak için kullanılan bir gezegen mühendisliği aracı.
+ÖZET: Aksi yönde çok güçlü bir neden olmadıkça
+BU CİHAZI ETKİNLEŞTİRMEYİN! KENDİ HALİNE BIRAKIN!
+Herhangi bir deney bu yıldız üssünden EN AZ 12 AU uzakta yapılmalıdır
+ve tercihen biraz daha uzakta.
+
+#(ABOUT_SUN) starbase-132.ogg
+KONU: Güneş Cihazı.
+VERİ: Birim, çıkış gücü büyüklüğü tek kelimeyle akıl almaz olan bir güç jeneratörü içeriyor.
+Etkinleştirildiğinde cihaz, güneşimizin %1'inin 1/100'ünden daha azına eşdeğer enerji yayıyor
+ancak bir gezegenin yakınına, belki de yörüngesine yerleştirildiğinde, çıkışı Sol ile boy ölçüşür.
+ÖZET: Enerji çıkışı bir güneşin ışımasını ikame edebilen veya artırabilen bir başka Öncül aracı.
+
+#(ABOUT_MAIDENS) starbase-133.ogg
+KONU: Shofixti Kızları.
+VERİ: Deneklerin tamamı genç yetişkinlik çağında 16 dişi Shofixti gibi görünüyor.
+Denekler iyi durumda görünüyor; donma yanığı ya da başka bir bozulma yok denecek kadar az.
+Kış uykusu bakım üniteleri normal çalışıyor ve canlandırma ekipmanı kolayca etkinleştirilebiliyor.
+ÖZET: Onları uyandırabiliriz ama neden? Onlara ne söyleyeceğiz? Soylarının tükendiğini mi?
+Yapay partenogenezi tetikleyebileceğimizi düşündüğümüz bir zamana kadar
+veya Shofixti'lere başka yolla üreme yetisi kazandırana dek, tavsiyemiz onları olduğu gibi
+uykuda bırakmak.
+
+#(ABOUT_SPHERE) starbase-134.ogg
+KONU: Pembe Küre Cihazı.
+VERİ: Numune 5 santimetre çapında, kusursuz derecede pürüzsüz
+ve kan kırmızısı yarı saydam bir maddeden oluşuyor.
+Testler atipik ferromanyetik özelliklere sahip olduğunu, ancak tamamen yalıtkan olduğunu gösteriyor.
+ÖZET: Muhtemelen bir Öncül aleti -- işlevi bilinmiyor.
+
+#(ABOUT_HELIX) starbase-135.ogg
+KONU: Su Sarmalı Cihazı.
+VERİ: Bu cihaz Mohs-13 sertliğinde, açık mavi, süper sert bir maddeden oluşuyor.
+Nesne, yaklaşık 1 metre uzunluğunda homojen bir maddeden yapılmış düz bir şeritten oluşuyor
+ve kusursuz bir sarmal şeklinde bükülmüş.
+Odaklanmış iyon ve nükleo-manyetik taramalar iç yapısı hakkında çok az şey ortaya koyuyor.
+ÖZET: Bilinmeyen tasarım. Bilinmeyen köken. Bilinmeyen işlev.
+
+#(ABOUT_SPINDLE) starbase-136.ogg
+KONU: Şeffaf İğ Cihazı.
+VERİ: Söz konusu nesnenin belirgin bir kullanım amacı veya etkinleştirme yolu yok
+ancak 18 ile 22 derece C arasında süper iletkenlik özellikleri gösteriyor.
+Öncül yapımı olduğundan şüpheleniyoruz, ancak kapsamlı bir inceleme olmadan emin olamayız.
+ÖZET: Büyük olasılıkla bu nesne, yetenekleri hala bilinmeyen daha büyük bir cihazın parçası.
+
+#(ABOUT_ULTRON_0) starbase-137.ogg
+KONU: Ultron Cihazı.
+Bu şeyi elimizdeki her testten geçirdik ve sanki bir çatal kullanmışız gibi aynı sonucu aldık
+hiçbir şey, sıfır, koca bir hiç.
+Bu şey bir zamanlar çalışmış olsa bile -- ki bundan şüpheliyiz -- şimdi kesinlikle çalışmıyor.
+Yaş ve fiziksel yıpranma, bir zamanlar sahip olabileceği `mistik güçleri' çoktan alıp götürmüş.
+ÖZET: Lütfen gelecekte değerli vaktimizi sözde `Ultron' gibi hurdalarla boşa harcamayın.
+
+#(ABOUT_ULTRON_1) starbase-138.ogg
+KONU: Ultron Cihazı.
+VERİ: Başta bunun bir hurda parçası olduğunu düşündük -- aslında hala da öyle olabilir
+ama siz bize teslim edince ona gama radyasyonu verdik
+ve saçılma imzasının şuradan kaydedilenlerle birebir aynı olduğunu gördük:
+`Boşluklar', `Şarkı Söyleyen Halkalar' ve `Büyük Fiyasko'
+ki bunların tümü <% comm.comm.getStarName("Procyon", "chmmr") %> sistemindeki Öncül kovuklarında bulunmuştu.
+ÖZET: Artık bunun bir Öncül aleti olduğuna ikna olduk, ancak hala işlevsiz durumda.
+
+#(ABOUT_ULTRON_2) starbase-139.ogg
+KONU: Ultron Cihazı.
+VERİ: Ultron kısmen işlevsel ve cihazdan enerji yayılımı tespit edebiliyoruz.
+Birimin tam işlevselliğe ulaşmadan önce ufak ek onarımlara ihtiyaç duyduğunu düşünüyoruz
+ve şu aşamada yetenekleri hakkında bir değerlendirme yapamıyoruz.
+ÖZET: Tek bir ek yedek parça Ultron'u hayata döndürecektir.
+
+#(ABOUT_ULTRON_3) starbase-140.ogg
+KONU: Ultron.
+VERİ: `Ultron' denen cihazın aslında `Şafağın Uzantıları' olduğunu saptadık,
+yani 2123'te Rigel'de bulunan Öncül parçasında anlatılan nesne.
+Kısmen çevrilmiş Öncül metninde cihaz bir `Zihinsel Yükseltici' olarak tanımlanıyor
+yani sahibinin zihinsel enerjilerini `gizli değişim amacıyla' odaklayan bir araç.
+Ne yazık ki insan beyin dalgaları Ultron ile uyumlu görünmüyor
+test ettiğimiz müttefik türlerinkiler de öyle.
+ÖZET: Belki bu cihazı anladığını iddia eden Utwig'ler biraz ışık tutabilir
+onun gerçek işlevine ve gücüne.
+
+#(ABOUT_UCASTER) starbase-141.ogg
+KONU: HiperDalga Vericisi - Umgah Tasarımı.
+VERİ: Bu birim son derece yoğun HiperDalga yayınları üretebiliyor
+ancak bunun dışında bizim kendi Vericilerimize benziyor.
+ÖZET: Bu şey eşek şakaları için harika olurdu. Bir Oort Bulutu'ndan `Böö!' diye bağırıp
+sistemdeki herkesin ödünü, ya da her neyi varsa, patlatabilirsiniz.
+Hiperuzay'da kullanırsanız, sizi kimin duyup koşarak geleceği hiç belli olmaz.
+
+#(ABOUT_BCASTER) starbase-142.ogg
+KONU: HiperDalga Vericisi - Bilinmeyen Tasarım.
+VERİ: Bu teknoloji bize yeni, ama İttifak standartlarına göre biraz ilkel olsa da
+ÇOK güçlü bir sinyal üretebiliyor.
+ÖZET: Hiperuzay'da birini çağırmak veya bir mil çeliğin içinden mesaj göndermek isterseniz
+bu bebek işinizi fazlasıyla görecektir.
+
+#(ABOUT_SHIELD) starbase-143.ogg
+KONU: Taalo Cihazı.
+VERİ: Taalo her kimdiyse çok zekiymiş -- bizden fersah fersah ilerde, muhtemelen Chenjesu'dan bile.
+Tüm ekipmanımızla görebildiğim kadarıyla bu şey sadece bir kaya.
+Sadece bir kaya; kayadan başka bir şey değil. Ancak,
+yüzeyinin herhangi bir yerine elektrik akımı verirseniz
+bu yıldız üssündeki psişik potansiyeli olan herkesin başı feci ağrımaya başlıyor.
+Neyse, bunu biraz daha inceledik; bu Taalo zımbırtısı etkinken
+tüm psikon etkileşimi izleri sıfırlanıyor -- hiçbir şey geçemiyor.
+ÖZET: Bu Taalo kaya cihazı şeysini geminizde tutarsanız
+bahse girerim her türlü psişik saldırıya karşı bağışık olursunuz
+ya da en azından büyük ölçüde bağışık.
+
+#(ABOUT_EGGCASE_0) starbase-144.ogg
+KONU: Mycon Yumurta Kesesi.
+VERİ: Mycon'ların yumurtadan çıktığını gerçekten bilmiyorduk ama bu kılıfın analizi
+muazzam sıcaklık ve basınçlara maruz kaldığını gösteriyor.
+Yumurta kesesinin en sıra dışı yanı ise boyutu
+Mycon'ların boyunun 0,5 ile 3,5 metre arasında değiştiğini biliyoruz
+ama bütün yumurta kesesinin rekonstrüksiyonu boyunun 25 metreden fazla olduğunu gösteriyor!
+ÖZET: Eğer bundan bir Mycon çıktıysa, gerçekten çok büyük olmalı.
+
+#(ABOUT_SHUTTLE) starbase-145.ogg
+KONU: Syreen Pilot Mekiği.
+VERİ: Saha araştırma ekibi henüz grup liderlerine geri bildirimde bulunmadı.
+Onları aradığımızda derin bir inceleme içinde olduklarını belirttiler
+ve üsse dönmeden önce birkaç önemli ayrıntıyla ilgilenmek istediklerini söylediler.
+ÖZET: Birkaç grup lideri, ekibe `ellerinden geldiğince yardım etmek' için gönüllü oldu.
+
+#(ABOUT_VUXBEAST0) starbase-146.ogg
+KONU: Saldırgan Uzaylı Yaratık.
+
+#(ABOUT_VUXBEAST1) starbase-191.ogg
+VERİ: Ben yeni terfi etmiş kıdemsiz bilim insanı Hawkins, rapor veriyorum.
+Dr. Chu -- hani bu bölümün lideri var ya -- hala revirde.
+Kafese fazla yaklaşıp o şey ona bir pençe attığından beri orada.
+Sanırım üç eklemli kolları mı ne var... her yeri dikenlerle ve jilet plakalarla kaplı.
+Şey... veri mi? Ha evet, doğru, tamam
+Özne bir Xenoteratomorph -- hem de bayağı irikıyım bir tanesi, onu da ekleyeyim.
+Her şeyi yiyor -- bitkiler, hayvan dokusu, ahşap
+seramik, plastik, asbest lifleri
+çeşitli metal türleri
+sandalyeler, bir masa ve bir güvenlik görevlisinin giydiği şeylerin yaklaşık yarısı.
+Yemediklerini çiğniyor, çiğnemediklerini de
+şey, ufacık parçalara ayırıyor.
+Ne... özet mi? Ha, ha evet
+ÖZET: O şeyi bu yıldız üssünden ne kadar çabuk çıkarırsanız
+serbest kalıp hepimizi öldürme ihtimali de o kadar azalır.
+Şey... ben, şey, sanırım bu kadar.
+
+#(ABOUT_DESTRUCT) starbase-147.ogg
+KONU: Slylandro Sondası İmha Kodu Dizisi.
+VERİ: Bu karmaşık program komutları dizisi,
+Rolling-Phung algoritmasına bazı yönlerden benzeyen bir şifreleme dizisi kullanıyor.
+ÖZET: Bir Slylandro Sondası yaklaştığında iletişim frekansı açın, yanıt bekleyin
+ve ardından kodu iletin.
+
+#(ABOUT_WARPPOD) starbase-148.ogg
+KONU: Ur-Quan Büküm Kapsülü.
+VERİ: Bu birim, bir Ur-Quan Dreadnought'unun sancak büküm kapsülünün çekirdeği gibi görünüyor.
+Kendi büküm çekirdeklerimize şaşırtıcı derecede benziyor
+ancak Kruvazörlerimizdeki donanımdan çok daha güçlü ve sıkı bir alan üretiyor.
+ÖZET: Bizim için Büküm Kapsülü merak uyandıran bir nesneden pek fazlası değil
+yine de gelecekte onun için faydalı bir kullanım alanı bulabilirsiniz.
+
+#(ABOUT_ARTIFACT_2) starbase-149.ogg
+KONU: Wimbli'nin Üç Dişli Mızrak Cihazı.
+VERİ: Sanırım bu cihaza `Wimbli'nin Üç Dişli Mızrağı' denmesinin nedeni
+kaidesine kabaca `Wimbli' adının kazınmış olması.
+ÖZET: Dürüst olmak gerekirse Kaptan, bence Druuge sizi fena kazıklamış.
+
+#(ABOUT_ARTIFACT_3) starbase-150.ogg
+KONU: Parlayan Çubuk Cihazı.
+VERİ: Yaydığı sürekli ve titreşimli hale nedeniyle bu cihazdan çok umutluyduk, Kaptan.
+Ancak korkarım nesneyi inceleyip gizli pil yuvasını bulduktan sonra
+bunun iyi yapılmış bir oyuncaktan başka bir şey olmadığı sonucuna varmak zorunda kaldık.
+ÖZET: Gelecekte ben olsam Druuge'lardan aldığım şeylere çok dikkat ederdim, Kaptan.
+
+#(LETS_SEE) starbase-151.ogg
+Hmm... bir bakalım...
+
+#(GO_GET_MINERALS) starbase-152.ogg
+Sanırım iyi bir kaynak birimi stoğu oluşturmak için daha fazla mineral toplardım.
+
+#(IMPROVE_FLAGSHIP_WITH_RU) starbase-153.ogg
+Biriktirdiğiniz Kaynak Birimlerini amiral geminizi geliştirmek için kullanın.
+
+#(GOT_OK_FLAGSHIP) starbase-154.ogg
+Amiral geminiz oldukça iyi durumda.
+
+#(GO_ALLY_WITH_ALIENS) starbase-155.ogg
+Düşmanca olmayan uzaylı ırklarla ittifak kurma yollarını araştırmalısınız.
+Onların yardımı başarımız için hayati önem taşıyor.
+
+#(MADE_SOME_ALLIES) starbase-156.ogg
+Uzaylı ırklarla birkaç başarılı ittifak kurdunuz.
+
+#(GET_SHIPS_BY_MINING_OR_ALLIANCE) starbase-157.ogg
+Savaş gemisi filonuzu güçlendirin.
+Sağladıkları ek güç ve çeşitli yeteneklerinin sunduğu esneklik
+uzayda hayatta kalma kabiliyetinizi büyük ölçüde artıracaktır.
+
+#(GOT_OK_FLEET) starbase-158.ogg
+Oldukça iyi büyüklükte bir savaş gemisi filosu topladınız.
+
+#(BUY_COMBAT_SHIPS) starbase-159.ogg
+Uzayda size eşlik edecek refakat savaş gemileri inşa edip bir filo kurmalısınız.
+
+#(GO_LEARN_ABOUT_URQUAN) starbase-160.ogg
+Ur-Quan'ların zırhında bir gedik bulmalıyız --
+-- gücümüzü öyle bir noktaya odaklamamızı sağlayacak bir zayıflık ki
+tüm imparatorluklarını tek bir cesur darbeyle yok edebilelim.
+
+#(MAKE_FLAGSHIP_AWESOME) starbase-161.ogg
+Tahminimce amiral geminizi daha da geliştirmeniz gerekiyor
+ki karşılaşabileceğiniz her türlü düşman gemisine fazlasıyla denk olabilsin.
+Ur-Quan'ların Aşil topuğunu biliyorsunuz -- süper yıldız gemileri Sa-Matra.
+
+#(KNOW_ABOUT_SAMATRA) starbase-162.ogg
+Ur-Quan'ların Aşil topuğunu biliyorsunuz -- süper yıldız gemileri Sa-Matra.
+
+#(GOT_AWESOME_FLAGSHIP) starbase-163.ogg
+Eşi benzeri olmayan güçte bir amiral gemisi inşa ettiniz.
+
+#(GOT_BOMB) starbase-164.ogg
+Utwig'lerden bombayı aldınız.
+
+#(FIND_WAY_TO_DESTROY_SAMATRA) starbase-165.ogg
+Ur-Quan süper gemisi Sa-Matra'yı yok etmenin bir yolunu bulmalısınız.
+
+#(MUST_INCREASE_BOMB_STRENGTH) starbase-166.ogg
+Utwig'lerden aldığınız bomba korkunç derecede güçlü olsa da,
+korkarım bilgisayar öngörülerimiz bu patlamanın
+Sa-Matra'nın savunmasını aşmaya yetmeyeceğini gösteriyor.
+Silahın enerji çıkışını artırmanın bir yolunu bulmalısınız.
+Belki Chenjesu'lar ve üstün bilimsel bilgileri bunu başarabilirdi,
+ancak ne yazık ki şu anda bu değişikliği yapacak teknolojiye sahip değiliz.
+
+#(MUST_ACQUIRE_AWESOME_FLEET) starbase-167.ogg
+Sa-Matra ile yüzleşmeden önce daha güçlü bir savaş gemisi filosu toplamamız gerektiğinden eminim.
+
+#(MUST_ELIMINATE_URQUAN_GUARDS) starbase-168.ogg
+Sa-Matra'yı koruyan Ur-Quan ve Kohr-Ah gemilerini nasıl ortadan kaldıracağınızı veya yok edeceğinizi bulmalısınız.
+
+#(CHMMR_IMPROVED_BOMB) starbase-169.ogg
+Chmmr'lar geminizi, silah gücünü Utwig bombasına yönlendirecek şekilde modifiye etti.
+
+#(GOT_AWESOME_FLEET) starbase-170.ogg
+Güçlü bir savaş gemisi filosu bir araya getirdiniz.
+
+#(GO_DESTROY_SAMATRA) starbase-171.ogg
+Gidip Ur-Quan gemisi Sa-Matra'ya saldırın!
+Zorlu bir savaş olacağından emin olsam da,
+zafere ulaşmak için ihtiyacınız olan her şeye sahipsiniz.
+
+#(GOOD_LUCK_AGAIN) starbase-172.ogg
+Hepimiz size güveniyoruz. Hoşça kalın ve iyi şanslar.
+
+#(IMPROVE_1) starbase-173.ogg
+Amiral geminizin gücünü artırıp dengeli hale getirmeniz gerekiyor.
+
+#(IMPROVE_2) starbase-174.ogg
+Tahminimce amiral geminizi geliştirmeniz gerekiyor
+ki karşılaşabileceğiniz her türlü düşman gemisine fazlasıyla denk olabilsin.
+
+#(NEED_THRUSTERS_1) starbase-175.ogg
+Ben olsam 5 veya 6 tane kadar itici eklerdim.
+Savaşta hız hayati önem taşır ama hiperuzaydaki uzun yolculuklarda da çok işinize yarar,
+üstelik çatışmadan kaçınmak isterseniz, sağlam iki bacağın yerini hiçbir şey tutmaz.
+
+#(NEED_THRUSTERS_2) starbase-176.ogg
+Geminizin iticilerini en üst seviyeye çıkarırdım. Ur-Quan ile yüzleştiğinizde hıza ihtiyacınız olacak.
+
+#(NEED_TURN_1) starbase-177.ogg
+Manevra kabiliyetini artırmak için dönüş jetleri eklerdim.
+
+#(NEED_TURN_2) starbase-178.ogg
+Dönüş jeti yuvalarını doldurarak dönüş hızını en üst düzeye çıkarırdım.
+
+#(NEED_GUNS_1) starbase-179.ogg
+Eskort gemiler olmadan yakalanırsanız kendinizi savunabilecek kadar silah eklerdim.
+
+#(NEED_GUNS_2) starbase-180.ogg
+Ateş gücünü artırarak geminizin savaş kapasitesinden yararlanırdım.
+Daha fazla silah ekleyin.
+
+#(NEED_CREW_1) starbase-181.ogg
+Uzaya verimli seferler yapabilmek için daha fazla mürettebata, en az 50 kişiye ihtiyacınız var.
+
+#(NEED_CREW_2) starbase-182.ogg
+Önünüzdeki zorluklarla yüzleşmek için daha da fazla mürettebata, belki 200 kişiye kadar ihtiyacınız var.
+
+#(NEED_FUEL_1) starbase-183.ogg
+Ek yakıta ihtiyacınız var, en az 50 birim.
+
+#(NEED_FUEL_2) starbase-184.ogg
+Büyük miktarda yakıta ihtiyacınız var, en az 150 birim.
+
+#(NEED_STORAGE_1) starbase-185.ogg
+Amiral geminize daha fazla Depo Bölmesi ekleyerek kargo kapasitenizi artırın.
+
+#(NEED_LANDERS_2) starbase-186.ogg
+En az bir iniş aracına ihtiyacınız var.
+
+#(NEED_LANDERS_1) starbase-187.ogg
+Daha fazla iniş aracı üretin.
+
+#(NEED_DYNAMOS_1) starbase-188.ogg
+En az 1 dinamonuz yoksa silahlarınız savaşta yetersiz kalacaktır.
+
+#(NEED_DYNAMOS_2) starbase-189.ogg
+Daha fazla dinamo gücüne ihtiyacınız var;
+aksi halde silahlarınızın yeniden dolma gecikmeleri savaşta sonunuz olur.
+
+#(NEED_POINT) starbase-190.ogg
+Bir veya daha fazla nokta savunma lazer sistemine yatırım yapmanızı öneririm.
+
+#(have_minerals)
+Komutan, boşaltılacak minerallerim var.
+
+#(goodbye_commander)
+Hoşça kalın, Komutan.
+
+#(repeat_bulletins)
+Komutan, bu konuşmaya başladığımızda söylediklerinizi tekrarlar mısınız?
+
+#(need_info)
+Devam etmeden önce biraz ek ön bilgiye ihtiyacım var.
+
+#(starbase_functions)
+Yıldız üssündeki tesisleriniz hakkında biraz daha ayrıntı verir misiniz?
+
+#(history)
+Biraz tarihsel bilgi almak istiyorum.
+
+#(our_mission)
+Ur-Quan'ı nasıl yenebileceğimiz konusunda görüşünüzü almak istiyorum.
+
+#(no_need_info)
+Ek bilgiye ihtiyacım yok.
+
+#(enough_starbase)
+Bu konudaki sorularımı yanıtladınız.
+
+#(enough_mission)
+Şimdilik bu konu hakkında bilmem gerekenleri öğrendim.
+
+#(tell_me_about_fuel)
+Söyleyin, <% state.sis.getShipName() %> için nasıl yakıt bulacağım?
+
+#(tell_me_about_modules)
+Peki <% state.sis.getShipName() %> için ne gibi geliştirme ve modifikasyonlar yapabilirsiniz?
+
+#(tell_me_about_crew)
+Gemim için ek personeli nasıl temin edeceğiz?
+
+#(tell_me_about_ships)
+Nasıl bir savaş gemisi filosu kurabilirim?
+
+#(tell_me_about_ru)
+Kaynak dağıtım sisteminizi açıklayabilir misiniz lütfen?
+
+#(tell_me_about_minerals)
+Görevimiz için en yararlı kaynaklar hangileridir?
+
+#(tell_me_about_life)
+İniş araçlarımızın gelişmiş yaşam formu analiz özellikleri ne işe yarıyor?
+
+#(where_get_minerals)
+En yararlı ve bol maden kaynaklarını nerede bulabilirim?
+
+#(what_about_aliens)
+Uzayda karşılaştığım uzaylılarla nasıl başa çıkmalıyım?
+
+#(what_about_urquan)
+Ur-Quan ile nasıl başa çıkabiliriz?
+
+#(how_defeat)
+Komutan, Ur-Quan Hiyerarşisi'ni yenmek için uzun vadeli planlarınız var mı?
+
+#(how_find_urquan)
+Ur-Quan'ı nasıl bulabilirim?
+
+#(how_fight_urquan)
+Ur-Quan'a en etkili şekilde nasıl saldırabiliriz?
+
+#(how_ally)
+Nasıl ve kimlerle ittifak kurabilirim?
+
+#(enough_defeat)
+Başka bir konuya geçelim.
+
+#(alien_races)
+Diğer yıldızlararası ırklar hakkında bilgi almak istiyorum.
+
+#(the_war)
+Hiyerarşi'ye karşı yapılan Savaş ilgimi çekiyor.
+
+#(ancient_history)
+Kadim galaktik tarih hakkında biraz bilgiye ihtiyacım var.
+
+#(enough_history)
+Bu kadar tarih yeter, teşekkürler.
+
+#(what_about_alliance)
+Eski İttifak'ın üyeleri.
+
+#(what_about_hierarchy)
+Hiyerarşi ve savaş köleleri.
+
+#(what_about_other)
+Savaş'ta yer almayan uzaylı ırklar var mıydı?
+
+#(enough_aliens)
+Bu konuda yeterli bilgiye sahibim.
+
+#(shofixti)
+Shofixti.
+
+#(yehat)
+Yehat.
+
+#(arilou)
+Arilou.
+
+#(chenjesu)
+Chenjesu.
+
+#(mmrnmhrm)
+Mmrnmhrm.
+
+#(syreen)
+Syreen.
+
+#(enough_alliance)
+İttifak hakkında şimdilik bu kadar yeter.
+
+#(urquan)
+Ur-Quan.
+
+#(mycon)
+Mycon.
+
+#(spathi)
+Spathi.
+
+#(umgah)
+Umgah.
+
+#(androsynth)
+Androsynth.
+
+#(vux)
+VUX.
+
+#(ilwrath)
+Ilwrath.
+
+#(enough_hierarchy)
+Hiyerarşi hakkında bu kadar bilgi yeter.
+
+#(precursors)
+Öncüller hakkında bana neler anlatabilirsiniz
+
+#(old_races)
+Peki ya kadim geçmişteki diğer ırklar?
+
+#(aliens_on_earth)
+Geçmişte uzaylıların Dünya'yı ziyaret ettiğine dair bir işaret var mı?
+
+#(enough_ancient)
+Bu büyüleyici, ama devam etmeliyim.
+
+#(what_started_war)
+Ur-Quan ile Savaş nasıl başladı?
+
+#(what_was_war_like)
+Savaş sırasında neler oldu?
+
+#(why_lose_war)
+Savaş nasıl sona erdi, Komutan?
+
+#(what_after_war)
+Savaş'tan sonra neler oldu?
+
+#(enough_war)
+Brifing için teşekkürler, Komutan.
+
+#(new_devices)
+Bilim insanlarınız son ziyaretimden beri edindiklerimi analiz edebilir mi?
+
+#(how_get_strong)
+Gücümüzü en hızlı nasıl artırabiliriz?
+
+#(what_do_now)
+Benim yerimde olsaydınız şimdi ne yapardınız?
+
+#(CARGO_LIST) null.ogg
+<% state.sis.getShipName() %> adlı geminin kargo listesinde şunlar var:
+
+#(ELLIPSES) null.ogg
+...
+
+#(BLANK) null.ogg
+ 
+
+#(KILOTONS_OF) null.ogg
+ kiloton
+
+#(COMMONR) null.ogg
+ yaygın element
+
+#(CORROSR) null.ogg
+ aşındırıcı
+
+#(BASEMER) null.ogg
+ temel metal
+
+#(NOBLESR) null.ogg
+ soy gaz
+
+#(RAREEAR) null.ogg
+ nadir toprak
+
+#(PRECIOR) null.ogg
+ değerli element
+
+#(RADIOAR) null.ogg
+ radyoaktif madde
+
+#(EXOTICR) null.ogg
+ egzotik madde
+
+#(FOR) null.ogg
+ karşılığında 
+
+#(RESUNITS) null.ogg
+ KB...

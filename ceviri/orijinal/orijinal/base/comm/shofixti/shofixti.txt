@@ -1,0 +1,378 @@
+#(name_1)
+Yeni Özgür Yıldızlar İttifakı
+
+#(name_2)
+Uzaylı Uluslar Birliği
+
+#(name_3)
+Birleşik Dünyalar Federasyonu
+
+#(name_40)
+Yüce 
+#(name_41)
+ İmparatorluğu
+
+#(tanaka) shofixti-000.ogg
+Tanaka
+
+#(katana) shofixti-001.ogg
+Katana
+
+#(HOSTILE_KATANA_1)	shofixti-002.ogg
+Ben Savaşçı Katana, uzun yıllar uzayda yol alıp sonunda evime döndüm
+ve karşılaştığım ilk şey, kardeşimi atomlarına ayırman oldu!
+Şimdi öleceksin!
+
+#(HOSTILE_KATANA_2)	shofixti-003.ogg
+Ur-Quan geri dönmüş! Senin gibi cüzzamlı, işlevsiz
+bir üreme organı için ne alışılmadık bir cesaret.
+
+#(HOSTILE_KATANA_3)	shofixti-004.ogg
+Alçak katil, benimle alay edebileceğini mi sanıyorsun?
+Ha! Ve bir daha diyorum, Ha!
+Senden çok daha beterleriyle yüzleştim ben
+Altı haftadır ölü bir Dhrang'ın acınası taklidi seni!
+
+#(HOSTILE_KATANA_4)	shofixti-005.ogg
+Kahraman Daikon adına yemin ederim ki bu kez seni öldüreceğim.
+
+#(HOSTILE_TANAKA_1)	shofixti-006.ogg
+Dikkat devasa uzaylı gemisi!
+Algılayıcı cihazlarımın çoğu arızalı olsa da
+kütle göstergem geminin devasa boyutunu ortaya koyuyor
+ve senin iğrenç bir Ur-Quan sümük yığınından
+başkası olmadığını ele veriyor!
+Ben şanlı Shofixti savaşçısı Tanaka'yım.
+Babamı... annemi... pek çok erkek kardeşimi
+altı kız kardeşimin tamamını
+aslında bütün türümü öldürdün.
+Ölmeye hazırlan!
+
+#(HOSTILE_TANAKA_2)	shofixti-007.ogg
+Demek ödlek sümüklüböcek dölü geri döndü!
+Geçen sefer çok şanslıydın, seni iğrenç, kesesiz ucube!
+Ama bu kez gemini kesinlikle yok edeceğim
+seni sürüngen çürük tüy yumağı yiyici!
+
+#(HOSTILE_TANAKA_3)	shofixti-008.ogg
+Daha da fazla küçük düşmek için geri dönmüşsün, seni osurukçu Ur-Quan irin çanağı.
+
+#(HOSTILE_TANAKA_4)	shofixti-009.ogg
+Bu kez seni öldüreceğim, seni acınası, sürü hayvanı dışkısı meraklısı ödlek!
+
+#(HOSTILE_TANAKA_5)	shofixti-010.ogg
+Bu kez seni öldüreceğim, seni acınası, sürü hayvanı dışkısı meraklısı ödlek!
+
+#(HOSTILE_TANAKA_6)	shofixti-011.ogg
+Bu kez seni öldüreceğim, seni acınası, sürü hayvanı dışkısı meraklısı ödlek!
+
+#(HOSTILE_TANAKA_7)	shofixti-012.ogg
+Bu kez seni öldüreceğim, seni acınası, sürü hayvanı dışkısı meraklısı ödlek!
+
+#(HOSTILE_TANAKA_8)	shofixti-013.ogg
+Bu kez seni öldüreceğim, seni acınası, sürü hayvanı dışkısı meraklısı ödlek!
+
+#(dont_attack)
+Saldırma -- biz Ur-Quan değiliz! Müttefikleriniziz!
+
+#(TYPICAL_PLOY)	shofixti-014.ogg
+Tipik bir Ur-Quan oyunu... ve başarısız oldu.
+Şimdi ölüm çığlığımı haykırıyorum!
+Kyaiee!
+
+#(hey_stop)
+Hey, ateş etmeyi kes! Birinin canı yanabilir!
+
+#(ONLY_STOP)	shofixti-015.ogg
+Ancak sen öldüğünde duracağım!
+Kyaiee!
+
+#(look_you_are)
+Bak, GERÇEKTEN tepemi attırıyorsun! Saldırmayı kes de konuşalım!
+
+#(TOO_BAD)	shofixti-016.ogg
+Çok yazık.
+Kyaiee!
+
+#(dont_know)
+Savaşın bittiğini bilmiyor musun?
+
+#(NEVER)	shofixti-017.ogg
+Benim için asla bitmeyecek!
+Kyaiee!
+
+#(look0)
+Bak 
+#(look1)
+, savaş bitti -- gerçekten!
+
+#(FOR_YOU)	shofixti-018.ogg
+Belki senin için bitmiştir, şişko ödlek içyağı kütüğü!
+Kyaiee!
+
+#(no_bloodshed)
+Daha fazla kan dökmenin bir anlamı yok.
+
+#(YES_BLOODSHED)	shofixti-019.ogg
+Gayet de var!
+Yeterince kan döktüğünde, Öleceksin!
+Kyaiee!
+
+#(dont_want_to_fight)
+Vay canına, böyle hissediyorsan ben yoluma gideyim o zaman.
+
+#(MUST_FIGHT_YOU_URQUAN_1)	shofixti-020.ogg
+Hiçbir yere gidemezsin!
+Kyaiee!
+
+#(MUST_FIGHT_YOU_URQUAN_2)	shofixti-021.ogg
+Hiçbir yere gidemezsin!
+Kyaiee!
+
+#(MUST_FIGHT_YOU_URQUAN_3)	shofixti-022.ogg
+Hiçbir yere gidemezsin!
+Kyaiee!
+
+#(MUST_FIGHT_YOU_URQUAN_4)	shofixti-023.ogg
+Hiçbir yere gidemezsin!
+Kyaiee!
+
+#(no_one_insults)
+Kimse bize böyle hakaret edemez, seni dişsiz, alacalı, iktidarsız çatı tavşanı!
+
+#(YOU_LIMP)	shofixti-024.ogg
+Seni gevşek, kansız çürümüş et torbası Ur-Quan! Öleceksin!
+Kyaiee!
+
+#(mighty_words)
+Ağzı salyalı, burnu çürük küçük bir tüy yumağına göre pek büyük laflar bunlar!
+
+#(HANG_YOUR)	shofixti-025.ogg
+Senin pörsümüş üreme organlarını arka monitörüme asacağım!
+Kyaiee!
+
+#(donkey_breath)
+Bak eşek nefesli - bir hakaret daha edersen buhar olup uçarsın!
+
+#(DGRUNTI)	shofixti-026.ogg
+Seni çamurda yuvarlanan, balgam dolu Dgrunti göbeği yalayıcısı seni
+hey
+Ur-Quan'lar bana daha önce hiç hakaret etmemişti!
+Kim olduğunu söylemiştin?
+
+#(i_am_captain0)
+Ben Kaptan 
+#(i_am_captain1)
+, 
+#(i_am_captain2)
+ adına, amiral gemisi 
+#(i_am_captain3)
+ güvertesinden sesleniyorum. Saldırıyı derhal kesin!
+
+#(i_am_nice)
+ÖLDÜRMEYE ÇALIŞTIĞIN o iyi, dost canlısı müttefikinim -- SENİ APTAL, GERİZEKALI FARE KAFALI!
+
+#(i_am_guy)
+Sana eşek nefesli diyen adamım, seni saldırgan küçük haşere.
+
+#(SO_SORRY)	shofixti-027.ogg
+Ah. Ben en özür dileyenim
+Azarlanmayı hak ediyorum.
+Yıldız Kontrolü'ne rapor verdiğimizde...
+
+#(MUST_UNDERSTAND)	shofixti-028.ogg
+Hyai! Ne aptalım ben!
+Avcı gemileri fırlatmadığınızda tahmin etmeliydim.
+Savaşta yapılan o hatalardan biri işte...
+
+#(NICE_BUT_WHAT_IS_DONKEY)	shofixti-029.ogg
+Ah, Dünya mizahı! Çok komik! Ha-ha-ha!
+Ama eşek ne de...
+
+#(IS_DEFEAT_TRUE)	shofixti-030.ogg
+Sözlerin birden kulaklarımda çınladı.
+Kaptan, bu doğru mu? Ur-Quan'lar yok edildi mi?
+Halkımın nihai fedakarlığı İttifak'a özgürlük getirdi mi?
+
+#(yes_and_no)
+Hem evet HEM hayır... çoğunlukla hayır.
+
+#(butt_blasted)
+Bunu sana söyleyen kişi olduğum için üzgünüm ama İttifak'ın kıçı tekmelendi.
+
+#(clobbered)
+Şey... belki bunu daha sonra konuşmalıyız.
+
+#(VERY_SAD_KILL_SELF)	shofixti-031.ogg
+HYAIEEE!
+Ben yenilmiş bir savaşçıyım! Değersiz bir kabuğum!
+Ölmeliyim!!!!
+
+#(important_duty)
+Hayır, bekle, Shofixti! Yerine getirmen gereken önemli bir görevim var.
+
+#(WHAT_DUTY)	shofixti-032.ogg
+Neymiş o?
+
+#(need_you_for_duty)
+Shofixti, artık yeni komutanın benim. Sana kendini öldürmemeni emrediyorum. Bunun yerine filomuza katıl. Bizimle savaş!
+
+#(OK_WILL_BE_SENTRY)	shofixti-033.ogg
+Yeniden savaşmak mı? UR-QUAN'LARA karşı mı!?
+EVET!!...  Ama hayır.
+Ana dünyamı savunmasız bırakamam. Burada kalıp tek başıma nöbet tutacağım.
+Hoşça kalın.
+
+#(dont_do_it)
+Yapma, yaşlı Savaşçı! Hala uğruna yaşayacak çok şeyin var!
+
+#(YES_I_DO_IT)	shofixti-034.ogg
+Ne gibi?!
+Irkım öldü. Dünyam havasız bir kaya parçası. Ve bütün FunRom'larımı en az yüz kere izledim.
+Hayatım bitti.
+Çarpıp parçalanmak için güzel bir asteroit seçtim bile
+o yüzden sakıncası yoksa gidip kendimi öldüreceğim.
+Tabii beni bizzat yok etmek istemiyorsanız.
+
+#(go_ahead)
+Pekala. Durma. Öldür kendini, seni saldırgan küçük gelincik.
+
+#(ON_SECOND_THOUGHT)	shofixti-035.ogg
+Bekleyin! Birden bir aydınlanma yaşadım!
+Eğer siz böylesine muhteşem bir gemiyle buradaysanız
+bu, o alçak Ur-Quan irin köpeklerini yenmek için hala umut var demektir!
+Yaşlı bedenimi ani bir coşku sardı
+Fikrimi değiştirdim, Kaptan! Kendimi bir asteroite çarpmayacağım
+bunun yerine burada bekleyeceğim ve zamanı geldiğinde, Kaptan
+yalnızca benim yerine getirebileceğim o görevi bulduğunuzda
+burada bekliyor olacağım... size yardım etmeye can atarak.
+
+#(procreating_wildly)
+Çılgınlar gibi üremeye ne dersin?
+
+#(replenishing_your_species)
+Sana türünü yeniden çoğaltma fırsatı verebilirim.
+
+#(hope_you_have)
+Shofixti, elimde FunRom'lardan çok daha iyi bir şey var. İlgilenir misin?
+
+#(SOUNDS_GREAT_BUT_HOW)	shofixti-036.ogg
+Meraklandım, Kaptan, ama neden bahsediyorsunuz?
+
+#(females)
+Türünün dişilerini bulduk.
+
+#(nubiles)
+Sana doğurgan Shofixti genç dişilerinden oluşan bir grup sağlayabiliriz.
+
+#(rat_babes)
+Bol bol fıstık gibi fare kızlara ne dersin?
+
+#(LEAPING_HAPPINESS)	shofixti-037.ogg
+Zıplayan dev mutluluk tepecikleri aşkına!
+Sonsuza dek Shofixti ırkının kurtarıcısı olarak onurlandırılacaksınız, Kaptan!
+Bana nihai ödül, şey.. görev bahşedildi.
+Bu naçizane savaşçı elinizdeki Shofixti kızlarını alacak
+onları nazikçe uyandıracak
+ve ardından eşsiz bir doğurganlıkla müstehcen kahramanlıklara imza atacak!
+Elbette onların rızasıyla.
+Halkımız yeniden doğacak!
+Adınız en kutsal metinlerimize sonsuza dek kazınacak!
+Teşekkürler Kaptan ve elveda... İlgilenmem gereken acil işler var.
+
+#(bye0)
+Elveda 
+#(bye1)
+.
+
+#(GOODBYE0)
+Hoşça kalın Kaptan 
+#(GOODBYE1)
+.
+
+#(why_here0)
+Peki burada ne yapıyordun 
+#(why_here1)
+?
+
+#(I_GUARD)	shofixti-038.ogg
+Ana dünyayı koruyorum. Onu yok eden Ur-Quan'lardan ve onların
+alçak savaş kölelerinden intikam almak istiyorum. Kahraman Daikon'un dönüşünü ve türümün yeniden doğuşunu bekliyorum.
+
+#(where_world)
+Hayat dolu ana dünyan Kyabetsu nerede?
+
+#(BLEW_IT_UP)	shofixti-039.ogg
+Halkım güneşi havaya uçurdu, heh, heh, heh!
+Ya da en azından bir nova gibi parlamasını sağlayarak, biz Shofixti'leri
+köleleştirmek için sistemimizi istila eden yüzlerce Hiyerarşi gemisini yok ettiler.
+
+#(how_survive)
+Güneşiniz novaya dönüştüyse sen nasıl hayatta kaldın?
+
+#(NOT_HERE)	shofixti-040.ogg
+Güneşi parlattıklarında burada değildim.
+Mycon bölgesinde derin keşif yapan bir Yehat filosuna öncü gözcü olarak atanmıştım.
+Beta Brahe civarındaki olağandışı Mycon hareketliliği raporlarını araştırmaya gönderilmiştik.
+Sisteme giren ilk gemi bendim.
+Tarayıcılarım gezegenin etrafında toplanmış, bir tür cihazı test eden küçük bir Mycon filosu gösterdi.
+Cihaz küçüktü, gemimin yarısı kadar bile değildi.
+Mycon'lar cihazı çalıştırdığında dışarıya doğru bir parıltı yayılmaya başladı.
+Daha yakından bakmak için gizlice yaklaştım.
+Aniden yeni doğmuş bir güneş gibi bir parlama oldu, gözlerimi kör etti ve algılayıcılarıma aşırı yük bindirdi.
+Saatler sonra görüşüm düzeldiğinde Mycon'lar ve cihazları gitmişti.
+Algılayıcılarımı onarıp sistemden ayrılmayı başardım
+ama filomdan kopmuştum ve eve tek başıma dönmek zorunda kaldım.
+
+#(what_happened)
+Peki gemine ne oldu?
+
+#(MET_VUX)	shofixti-041.ogg
+Eve dönerken bir VUX Intruder'ıyla karşılaştım.
+Onu yok etmeden önce VUX, gemime o iğrenç sülük şeylerden birkaçını yapıştırmayı başardı
+ve eve büyük ölçüde düşmüş bir hızla dönmek zorunda kaldım.
+Yine de Yehat bölgesinin kıyısından sıyrılırken ilginç bir şey buldum.
+Tükenen enerji hücrelerimden bazılarını şarj etmek için Zeta Sextantis'e uğradım
+bu yüzden sistemin en iç kısmına ilerledim. Orada, güneşin hemen dibinde
+çok garip bir gezegen buldum... bir şekilde algılayıcılarımı bozdu
+bu yüzden geminizi ilk başta tanıyamadım.
+Daha önce hiç öyle bir gezegen görmemiştim, belki araştırmalısınız?
+
+#(glory_device)
+Savaşırken neden Zafer Cihazı'nı kullanmadın?
+
+#(SWITCH_BROKE)	shofixti-042.ogg
+VUX ile savaşım sırasında silahı kullanmaya karar verdim.
+Ama sanırım düğmeye fazla şevkle bastım
+ve anahtar kırıldı.
+
+#(bye)
+Hoşça kal, Tanaka.
+
+#(GOODBYE)	shofixti-043.ogg
+İyi avlar.
+
+#(FRIENDLY_HELLO)	shofixti-044.ogg
+Selamlar Kaptan. Sizi tekrar görmek güzel.
+
+#(report0)
+Raporun nedir 
+#(report1)
+?
+
+#(NOTHING_NEW)	shofixti-045.ogg
+Rapor edilecek yeni bir şey yok, efendim.
+
+#(OUT_TAKES)	shofixti-046.ogg
+Ah, birinin yaklaştığını görüyorum, ama kim bu?
+Ho, ho! Yanlışlıkla iğrenç bir Ur-Quan sümük yığını
+ve ödlek bir sümüklüböcek dölü
+ve kesesiz bir içyağı kütüğü ucubesi
+ve cüzzamlı, işlevsiz bir üreme organı
+ve çamurda yuvarlanan, balgam dolu bir Dgrunti göbeği yalayıcısı dediğim yaratık bu.
+HA! İnsan dostum geri dönmüş!
+Peki burada ne yapıyorum diye soruyorsunuz, değil mi?
+BİRAZ DİNLENMEYE ÇALIŞIYORUM, İŞTE BUNU YAPIYORUM!!!
+Yakında kalp krizi geçirmezsem şanslıyım.
+Bütün bir türü bizzat yeniden çoğaltmanın ne kadar zor olduğu hakkında hiçbir fikriniz yok!
+

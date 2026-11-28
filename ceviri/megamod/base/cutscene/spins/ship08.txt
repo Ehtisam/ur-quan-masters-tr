@@ -1,0 +1,119 @@
+#(Load font to use later)
+FONT1X 0 base/fonts/micro.thin.fon
+#(Load font to use later)
+FONT1X 1 base/fonts/tiny.cond.fon
+
+#(Load font to use later)
+FONT4X 0 addons/mm-hd/fonts/micro.thin.fon
+#(Load font to use later)
+FONT4X 1 addons/mm-hd/fonts/tiny.cond.fon
+
+#(Set color)
+TC 55FF55
+
+#(Set color)
+TBC FFFFFF
+
+#(Load movie)
+ANI1X base/cutscene/spins/melnorme.ani
+
+#(Load movie)
+ANI4X addons/mm-hd/cutscene/spins/melnorme.ani
+
+#(Take up entire screen)
+DIMS 320 200
+
+#(Set font to use)
+FONT 0
+
+#(Ditty)
+DITTY melnorme
+
+#(Draw ship frame)
+DRAW 0
+
+#(Get the bounds of the last frame drawn)
+GETRECT
+
+#(Wait for ditty)
+WAITDITTY
+
+#(Text for spin)
+TEXTSPIN 2 2 MELNORME TRADER
+
+#(Wait)
+SPINWAIT 1000
+
+#(Text for spin)
+TEXTSPIN 129 107
+Köprü
+Renk
+Kontrolü
+
+#(Line for spin)
+LINESPIN 169 111 209 111
+
+#(Wait)
+SPINWAIT 1000
+
+#(Text for spin)
+TEXTSPIN 80 15
+Değişken Güçlü
+Blaster Yükü
+
+#(Line for spin)
+LINESPIN 122 35 137 50
+
+#(Line for spin)
+LINESPIN 113 35 103 45
+
+#(Line for spin)
+LINESPIN 47 28 76 28
+
+#(Wait)
+SPINWAIT 1000
+
+#(Text for spin)
+TEXTSPIN 215 2 Şaşırtma Işını
+
+#(Text for spin)
+TEXTSPIN 243 12 Kondansatör
+
+#(Line for spin)
+LINESPIN 216 11 206 21
+
+#(Wait)
+SPINWAIT 1000
+
+#(Statbox)
+STATBOX 2 77
+
+#(Set font to use)
+FONT 1
+
+#(Draw stat)
+SPINSTAT 4 0 EKİP SAYISI
+
+#(Draw stat)
+SPINSTAT 9 0 BAT. KAPASİTESİ
+
+#(Draw stat)
+SPINSTAT 4 0 BAT. YENİLENME
+
+#(Draw stat)
+SPINSTAT 1 0 İVME
+
+#(Draw stat)
+SPINSTAT 3 0 DÖNÜŞ HIZI
+
+#(Draw stat)
+SPINSTAT 5 0 AZAMİ HIZ
+
+#(Draw stat)
+SPINSTAT 9 0 SİLAH MENZİLİ
+
+#(Draw stat)
+SPINSTAT 3 6 SİLAH HASARI
+
+#(Wait for five minutes, or keypress)
+WAIT 300000

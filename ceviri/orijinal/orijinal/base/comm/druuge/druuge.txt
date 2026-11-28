@@ -1,0 +1,562 @@
+#(AMBUSH_IS_FIRST_HELLO)	druuge-000.ogg
+Biz Kızıl Şirket'ten Druuge'larız. Yaklaştığınız gezegen bize aittir.
+Diğer tüm hak iddiaları işbu beyanla geçersiz ve tartışılamaz ilan edilmiştir.
+Uzaklaşın.
+
+#(INIT_BOMB_WORLD_HELLO)	druuge-001.ogg
+Sizinle burada karşılaşmak ne hoş, Kaptan!
+
+#(SUBSEQ_BOMB_WORLD_HELLO)	druuge-002.ogg
+Bu dünyadaki hazine bizim malımızdır! Kızıl Şirket'e aittir.
+Buradaki varlığınız ancak hakkımız olanı
+bizden mahrum bırakma girişimi olarak yorumlanabilir!
+Gidin!.. Ve bizi bir daha rahatsız etmeyin!...
+Yoksa ağır sonuçlarına katlanmaya hazır olun.
+
+#(whats_up_at_bomb_planet)
+Druuge yıldız gemisi kaptanı. Buradaki varlığınızı açıklayın.
+
+#(GEN_INFO_AT_BOMB_PLANET)	druuge-003.ogg
+Biz, Kızıl Şirket'in atanmış temsilcileri, 
+yalnızca mallarımızın adil ve makul ödemesini almaya geldik!
+Yıllar önce işe yaramaz Ultron cihazını Utwig'lere satmak için bu uzay bölgesine geldik.
+O zaman bile altımızdaki yüzeyde duran silahtan haberdardık -- bedelimiz bu olacaktı!
+Ama Utwig'ler bizi kandırmak için kurnazca bir oyun oynadı!
+Kederli Utwig aptallarını, Ultron'un zavallı hayallerinin cevabı olduğuna ikna etmiştim.
+`Güçler mi?', diye sızlandı Gözetmenler. `Bize arzuladığımız güçleri verecek mi?' 
+Onlara söz verdim: evet, Ultron onlara İkinci Görüş bahşedecekti,
+Ultron geçmişi ve geleceği görmelerini sağlayacaktı,
+Ultron her birine yavaş yavaş büyük öneme sahip eşsiz gizli güçler aşılayacaktı,
+Ultron ırklarının muazzam büyüklük potansiyelinin gerçekleşmesini garantileyecekti.
+Sonra... sonra bir hata yapıldı.
+Bu kadar aptallık yeter! Yüzeydeki Öncül cihazını alıp gideceğiz.
+Ondan sonra, geçmişteki paha biçilmez hizmetleriniz karşılığında
+tüm gezegeni size bırakmayı uygun görebilirim, Kaptan,
+tabii hemen şimdi giderseniz!
+
+#(we_get_bomb)
+Bu Öncül eseri size ait değil. Haklı olarak bizimdir. Kenara çekilin.
+
+#(NOT_GET_BOMB)	druuge-004.ogg
+YALANCI!
+Gerçek sahipleri BİZİZ! Siz değil, Kaptan.
+Yıllar önce Ultron'u Utwig'lere sunduğumuzda
+şanslarına nasıl da sevinip zıplamış ve gülmüşlerdi... Aptallar!
+Sonra cihazı sadece bir anlığına tutmak için yalvardılar.
+Anlaşmayı bağlamak için buna izin verdim... vahim bir hataydı!
+Baş Gözetmen Ultron'a dokunduğu an bedeni yay gibi gerildi
+ve gözleri geriye devrildi.
+Anlamsız cümleler gevelemeye ve bir canavar gibi ulumaya başladı.
+Utwig'lerin numaramızı yutup o işe yaramaz cihazı almasını bekliyorduk. Ama böylesi bir coşkuyla değil!
+Kendilerinden şüphe etmeleri ve sağduyu eksiklikleri onları her türlü manipülasyonumuza açık hale getirmişti.
+Ama sonra Gözetmen'in bedeni gevşedi ve gözleri yavaşça kapandı.
+Tekrar açıldığında, göz küreleri vahşi ve korkutucu bir ışıkla parlıyordu.
+`Bu hayal edebileceğimiz her şey... ve daha fazlası!', diye buyurdu. `Şimdi Druuge, bedeline gelince...'
+Konuşmak için ağzımı açtım ama tek kelime edemeden Gözetmen sözümü kesti:
+`Dur! Ultron düşüncelerini doğrudan bana iletiyor. Konuşma! Ne arzuladığını biliyorum.'
+Ne diyebilirdim? Ultron'un bir düzmece olduğunu ve böyle bir şey yapamayacağını mı? Şaşkınlıktan dilim tutulmuştu.
+Gözetmen devam etti. `Siz Kızıl Şirket Druuge'ları çok eski çağlardan kalma bir nesne arzuluyorsunuz!'
+`Gizli bir işlevi ve değeri olan bir şey. Pekala! Yerine getirilecek.'
+Bunun üzerine küçük bir mahzene götürüldük.
+Gözetmen tören havasıyla mahzenin kapısını açtı
+ve böylesine büyük bir hizmette bulunduğumuz için içerideki TÜM hazinelerin artık bizim olduğunu açıkladı!
+İçeride eski ve işe yaramaz eserlerden oluşan karmakarışık bir yığın bulduk;
+parlayan bir çubuk, saçma bir üç dişli mızrak ve bunun gibi ıvır zıvırlar.
+O sırada bu feci durumu kurtarmanın hiçbir yolunu görememiştim.
+Ama sizin, yolculuklarınızın ve aptalca özgürlük arayışınızın haberini aldığımda
+adaletimizin aracısı olabileceğinizi fark ettim... ve işte!... öyle de oldu.
+Gerekçemizi duydunuz. Geçerli ve çürütülemezdir.
+Şimdi GİDİN! Ve bir daha dönmeyin.
+
+#(then_we_take_bomb)
+Bu konudaki hisleriniz ne olursa olsun, cihazı şimdi alacağız.
+
+#(FIGHT_FOR_BOMB)	druuge-005.ogg
+Hayır! Alamayacaksınız!
+Ruhunuzu biliyoruz, genç Kaptan. Bizimkinden daha aydınlık değil!
+Açgözlülüğümüzü kabul ediyoruz. Ondan keyif alıyoruz.
+Sahtekar olan sizsiniz! Utancınızı gölgelere gizleyip gerekçeler, bahaneler uyduruyorsunuz!
+Sonunda hepimiz aynıyız.
+Ama şimdi yolumuza çıkıyorsunuz. Geri adım atmıyorsunuz.
+Bu yüzden gerçek adınızı Nefret Defterimize ekleyeceğiz, ama önce
+Öl, evlat, ÖL!
+
+#(GOODBYE_FROM_BOMB_PLANET)	druuge-006.ogg
+Bu zor durumu anlayışla karşılamanız takdire şayan.
+
+#(NOT_ENOUGH_ROOM)	druuge-007.ogg
+Size vermek istediğimiz gemiler için filonuzda yeterli yer yok.
+
+#(TRADE_FOR_SPHERE)	druuge-008.ogg
+Kaptan! Özel bir teklif, eşi benzeri görülmemiş bir pazarlık!
+Bu eşya için vereceğimiz normal ödeme yerine
+farklı bir takasa ne dersiniz?
+Malınızı son derece değerli bir Öncül eseriyle takas etmek istiyoruz:
+Pembe Küre!
+Kökenleri mucizelerle doludur ve güçleri ince olsa da tartışılmazdır.
+Cevabınız nedir?
+
+#(no_way)
+Teşekkürler, almayayım.
+
+#(OK_REGULAR_DEAL)	druuge-009.ogg
+Pekala, tereddüdünüzü anlayabiliyoruz.
+Bu teklifi size bu kadar aniden sunmakla haksızlık ettik.
+Belki gelecekte, üzerinde düşünecek vaktiniz olduğunda
+bu anlaşmayı tekrar teklif edebiliriz.
+
+#(way)
+Bu sıra dışı teklifi kabul ediyorum.
+
+#(OK_HERES_SPHERE)	druuge-010.ogg
+Ha-ha! Gerçekten de bilge bir genç insansınız!
+Pembe Küre sizindir.
+
+#(whats_the_sphere_again)
+Bana bu Eserden, şu Pembe Küre'den biraz daha bahsedin.
+
+#(SPHERE_IS)	druuge-011.ogg
+Kökeni, onu yaratan ırkla birlikte antik çağların karanlığında kaybolmuştur:
+o muhteşem Öncüller!
+Cihazın nasıl parladığına, nasıl attığına bakın... yavaşça titreşiyor... parlak... sonra karanlık...
+uyuyan bir tanrının kalbi gibi.
+Kaptan, bu eser çağlardır bizim elimizde.
+Ona sahip olmak için devasa, acımasız savaşlar verildi.
+Bugün burada size sunduğumuz teklif oldukça eşsizdir!
+Aceleci bir seçim yapmayın.
+
+#(WE_SELL_FOR_CREW)	druuge-012.ogg
+Bizimle ilk kez ticaret yaptığınız için, Kaptan,
+standart işleyiş prosedürlerimizi açıklamama izin verin.
+Size yakıt, antik eserler, hatta kendi Mauler yıldız gemilerimizi bile satarız!
+Karşılığında tek istediğimiz, mürettebatınızdan bazılarının ticaret dünyamızda
+kalıcı olarak hizmet etmek üzere görevlendirilmesidir.
+
+#(i_will_never_trade_crew)
+Mürettebatımı asla size köle olmaları için satmam.
+
+#(YOUR_LOSS)	druuge-013.ogg
+Bu ikimiz için de büyük bir kayıp, ancak sizin durumunuzda bir istisna yapmayacağız.
+Yine de lütfen söyleyeceklerime açık fikirli yaklaşmaya çalışın.
+Geminizin bilgisayar sistemine girmeyi kendimize hak gördük
+ve geminizde görev yapan Dünyalı gönüllülerin imzaladığı sözleşmeyi inceledik.
+Beklediğimiz gibi, size her koşulda itaat etmeye söz verdiklerini gördük, Kaptan;
+hiçbir istisna olmaksızın.
+Bizimle talep ettiğimiz şekilde iş yapmak tamamen sizin hakkınızdır.
+Fikrinizi değiştirirseniz, sizinle çalışmaya her zaman hazır olacağız, Kaptan.
+
+#(isnt_this_slave_trading)
+Şey, bu biraz... köle ticareti gibi değil mi?
+
+#(NO_SLAVE_TRADE)	druuge-014.ogg
+Hayır, hayır, hayır, Kaptan! Kölelerin kaderleri üzerinde hiçbir seçimleri, hiçbir özgürlükleri yoktur.
+İnsanlarınızdan birinin kalıcı olarak görevlendirilmesini asla kabul etmeyiz,
+tabii böyle bir anlaşma yapma hakkını size bizzat vermedikleri sürece.
+
+#(what_do_with_crew)
+Peki, mürettebat üyelerim burada ne yapacak?
+
+#(HAVE_FUN)	druuge-015.ogg
+Amiral geminizin mürettebatı kadar yetenekli kişiler yıldız filomuzda derhal göreve alınacaktır.
+Kendi Druuge yıldız gemisi personelimizle yan yana hizmet vererek
+her görevi paylaşacaklar.
+
+#(im_ready_to_buy)
+...Alışveriş yapmaya hazırım.
+
+#(THIS_FOR_SALE)	druuge-016.ogg
+Mükemmel! Başlayalım.
+Envanterimizde şu anda şunlar bulunuyor...
+
+#(HAVE_SPHERE)	druuge-017.ogg
+Pembe Küre! Eşsiz güzellik ve gizeme sahip antik bir Öncül eseri.
+Sadece 100 mürettebatlık inanılmaz bir kelepir fiyata sizin olabilir.
+
+#(HAVE_ART_2)	druuge-018.ogg
+Parlayan Çubuk! Bu ışıltılı çubuğu başınızın üzerine kaldırıp
+`Kyeee! Lykeee-lieee!' diye haykırdığınızda ne doğaüstü güçler kazanacaksınız kim bilir!
+Ve sadece 100 mürettebat karşılığında sizin olabilir.
+
+#(HAVE_ART_1)	druuge-019.ogg
+Wimbli'nin Üç Dişli Mızrağı! Sadece bir değil, tam ÜÇ mistik diş bu esere
+o müthiş yeteneklerini veriyor. Gücüne hükmedecek kadar kuvvetli misiniz? Yoksa o mu size hükmedecek?
+Bedeli mi? 100 mürettebat.
+
+#(SHIPS_AND_FUEL)	druuge-020.ogg
+Her zamanki gibi, olağanüstü yüksek performanslı yıldız gemisi yakıtından da sınırsız stoğumuz var;
+on birim yakıt karşılığında on mürettebat bedeliyle,
+ayrıca yeni monte edilmiş bir Mauler yıldız gemisi de mevcut;
+bunu da 100 mürettebatınızla takas edebiliriz.
+
+#(BOUGHT_SHIP)	druuge-021.ogg
+İyi seçim. Filonuz güçle kabarıyor!
+İlave Mauler gemileri satın alırsanız neredeyse yenilmez olursunuz!
+
+#(BOUGHT_FUEL)	druuge-022.ogg
+Yakıt aracınıza aktarıldı.
+Gizli yakıt katkılarımızın anında sağladığı faydaları fark edeceğinizi umuyorum.
+
+#(BOUGHT_ART_2)	druuge-023.ogg
+Sizin için ne büyük şans! Benim içinse ne büyük hüzün. Korkarım görkemli geçmişin bu yadigarı,
+bu gözyaşı vadisinden ayrılmak için hayatıma son vermemi engelleyen tek şeydi.
+Şimdi ne yapacağım ben?
+
+#(BOUGHT_ART_1)	druuge-024.ogg
+Ho-ho, Kaptan! Dişleri bana doğru bu kadar kaygısızca doğrultmayın!
+Yanlışlıkla kül olabilir ya da düşmanca bir boyuta ışınlanabilirdim.
+Üç Dişli Mızrağı otoriteyle kullanıyorsunuz, Kaptan.
+Bu eserin güçlerinin gerçek kapsamını şimdiden fark ettiğinizi görebiliyorum.
+
+#(BOUGHT_SPHERE)	druuge-025.ogg
+Küre'nin muhafaza kabına doğru yürüyor ve onu antik yuvasından yavaşça çekiyorum.
+Yüzyılların tozu hafif bir kaynak yapmış... işte! Yerinden çıktı.
+Şimdi, antik küreyi ellerinize bırakıyorum. Bunu hissediyor musunuz, Kaptan?
+Sıcaklığı ellerinizin derisinden ruhunuza şimdiden işledi mi?
+Pek yakında işleyecektir, Kaptan. Sadece denemeye devam edin.
+
+#(repeat_what_to_sell)
+Şey, satacak neleriniz olduğunu tekrar edebilir misiniz?
+
+#(INIT_SPACE_HELLO)	druuge-026.ogg
+Selamlar dostum ve kaşif yoldaşım.
+Ben Kızıl Şirket'in bir Yetkilisiyim.
+Biz Druuge'larız.
+Sizinle tanışmaktan memnuniyet duyuyoruz ve birlikte iş yapabileceğimizi umuyoruz.
+Arzularınız benzer yöndeyse, lütfen Zeta Persei I'deki ana ticaret dünyamıza acele edin.
+
+#(SUBSEQUENT_SPACE_HELLO)	druuge-027.ogg
+Ah, Dünya'dan gelen genç yıldız gemisi kaptanı!
+Maceralarınızın size zenginlik getirdiğini umuyoruz.
+Nasıl hizmet edebiliriz?
+
+#(whats_up_in_space)
+Bize kültürünüzden, türünüzden ne anlatabilirsiniz?
+
+#(GENERAL_INFO_IN_SPACE_1)	druuge-028.ogg
+Bir kültürden öte, Kaptan, biz bir organizasyonuz -- Kızıl Şirket!
+Şirketimiz yalnızca yaşam kalitemizi artırmayı amaçlar
+ve bunu da `Aşağı Damlatma' etkisiyle gerçekleştirir.
+
+#(GENERAL_INFO_IN_SPACE_2)	druuge-029.ogg
+Hakkımızda daha fazla şey mi bilmek istiyorsunuz? Mükemmel! 
+Ne de olsa bilgi ücretsiz olmalı, değil mi Kaptan?!
+Bakalım... hakkımızda...
+Şey, BİZ Kızıl Şirket'iz ve Kızıl Şirket de biziz.
+Şirket'in kazancı arttığında yaşam kalitemiz yükselir ve yan hak paketlerimiz iyileşir.
+Basamaklarda ne kadar yukarıdaysanız, bireysel olarak o kadar çok kar edersiniz.
+Zor zamanlarda ise Şirket maliyetleri kısmak zorundadır, genellikle çalışanları işten çıkararak.
+Dünyamızdaki her şey Şirket malı olduğundan
+bu da her eski çalışanın anında izinsiz girmiş ve Şirket malını -- hava ve güneş ışığı gibi --
+çalmış sayılması demektir. Hırsızlığın tek uygun cezası ise
+fırını beslemektir.
+
+#(GENERAL_INFO_IN_SPACE_3)	druuge-030.ogg
+Biliyor musunuz Kaptan, galaksinin bu bölgesine yakın zamanda
+Melnorme adlı bir ırkın girdiğini duyduk.
+Anladığımız kadarıyla fahiş karlarla yakıt satıyor,
+sıradan bilgiler için ücret alıyor
+ve korsanlıktan pek de farkı olmayan bir `kurtarma hizmeti' sunuyorlarmış.
+Düpedüz suç.
+Sadece bir dipnot, Kaptan. Bir Melnorme enkazından kurtarılabilecek
+kaynakların olağanüstü olduğunu bilmek isteyebileceğinizi düşündük.
+
+#(GENERAL_INFO_IN_SPACE_4)	druuge-031.ogg
+Daha fazla bilgi mi, Kaptan? Hakkımızda şimdiden çok şey öğrendiniz!
+Pekala.
+Yakın zamanda düşmanca bir uzaylı ırkın saldırısını savuşturduğumuzu bilmek ilginizi çekebilir.
+Yaklaştıklarını eski müşterilerimiz Burvixese'lerden öğrendik.
+Nazik ve hayırsever Burvixese'ler bize karanlık ve uğursuz bir donanmanın
+HiperDalga yayınlarımızı tespit ettiğini ve hala uzakta olmasına rağmen
+Zeta Persei'deki merkezi ticaret dünyamıza amansızca yöneldiğini bildirdi.
+Parlak bir plan yaptık, kusursuzca uyguladık
+ve böylece daha sonra kendilerine `Kohr-Ah' dediklerini öğrendiğimiz uzaylıların
+elinde korkunç bir ölümden kurtulduk.
+
+#(GOODBYE_FROM_SPACE)	druuge-032.ogg
+Tekrar görüşünceye dek.
+
+#(HSTL_TRADE_WORLD_HELLO_1)	druuge-033.ogg
+Ne, Ticaret Dünyamızı mı soymak istiyorsun? Bugün değil, ufaklık!
+
+#(HSTL_TRADE_WORLD_HELLO_2)	druuge-034.ogg
+Buraya dönmekle hata ettiniz, Kaptan.
+Gerçek yüzünüzü biliyoruz. Siz bir karayüreklisiniz.
+
+#(HOSTILE_SPACE_HELLO_1)	druuge-035.ogg
+Alçaklar! Hırsızlar! Dolandırıcılar!
+Ruhunuzu yoklayın. Son duanızı edin.
+Ölmek üzeresiniz.
+
+#(HOSTILE_SPACE_HELLO_2)	druuge-036.ogg
+İğrenç korsan! Şiddetinizin ve hırsızlığınızın farkındayız.
+İşiniz bitti ve sefil eylemlerinizin bedelini ödemelisiniz!
+
+#(INITIAL_TRADE_WORLD_HELLO)	druuge-037.ogg
+Dikkat uzaylı yıldız gemisi.
+Kızıl Şirket'in Merkezi Ticaret Dünyasına,
+Druuge'ların Evine ulaştınız.
+Hoş geldiniz ve mükemmel fırsatlarımızdan yararlanın.
+
+#(SSQ_TRADE_WORLD_HELLO_1)	druuge-038.ogg
+Sizi tekrar görmek her zaman hoş, Kaptan.
+Bugün almaya mı geldiniz, satmaya mı?
+
+#(SSQ_TRADE_WORLD_HELLO_2)	druuge-039.ogg
+Ah! Devasa uzaylı gemisindeki genç insan gelmiş.
+
+#(SSQ_TRADE_WORLD_HELLO_3)	druuge-040.ogg
+Ticaret Dünyamıza bir kez daha hoş geldiniz, Kaptan.
+Hizmetinizdeyiz.
+
+#(SSQ_TRADE_WORLD_HELLO_4)	druuge-041.ogg
+Merhaba Kaptan. Bu kadar çabuk mu döndünüz?
+
+#(whats_up_at_trade_world)
+Bize bu ticaret dünyası hakkında ne anlatabilirsiniz?
+
+#(GEN_INFO_AT_TRADE_WORLD_1)	druuge-042.ogg
+Burası operasyonumuzun kalbi, Kızıl Şirket'in hayati çekirdeğidir.
+Burada her gün bir milyon anlaşma yapılır, belki daha da fazla.
+Tüm hizmetlerimizden yararlanmak akıllıca olur, Kaptan.
+Hiçbir yerde daha iyi fırsatlar bulamazsınız.
+
+#(GEN_INFO_AT_TRADE_WORLD_2)	druuge-043.ogg
+Eminim ki, Kaptan, siz asla böyle aptalca bir hata yapmazsınız
+ama yine de yasalarımızdan biri hakkında sizi uyarmam gerektiğini hissediyorum, özellikle de
+Druuge Tüzüğü 3429 - alt madde A86, Sahipsiz Yıldız Gemilerinin Tanımı hakkında.
+Basitçe söylemek gerekirse, Kaptan, bu tüzük evrenin doğası gereği düşmanca bir yer olduğunu
+ve kendini savunamayan herhangi bir geminin şiddeti kışkırttığını kabul eder,
+genellikle birileri silahsız gemiyi zorla ele geçirmeye çalışacağı için.
+Bu nedenle bölgemizdeki herhangi bir silahsız gemi sahipsiz enkaz olarak tanımlanır
+ve onu bulan herkes tarafından kurtarma malı olarak alınabilir.
+
+#(GEN_INFO_AT_TRADE_WORLD_3)	druuge-044.ogg
+Size tam olarak açıklanmadıysa Kaptan,
+mürettebatınız dışında takas etmeye istekli olduğumuz bazı eşyalar da vardır.
+Bunlar özellikle şunlardır: Girdap Oluşturucuları, HiperDalga Vericileri
+ve Mycon Derin Çocuklarının bir gezegenin kabuğunu delerken
+geride bıraktıkları o sert, mantarımsı kabuk parçaları.
+
+#(GEN_INFO_AT_TRADE_WORLD_4)	druuge-045.ogg
+Derin bir maneviyata sahip varlıklar olduğumuzu öğrenmek sizi şaşırtabilir, Kaptan.
+Tanrımıza büyük bir coşkuyla ibadet ederiz.
+Ayrıntıları mı merak ediyorsunuz? Elbette.
+Biz Druuge'lar bilhassa talihli ruhlarız.
+Karşılaştığımız çoğu uzaylının tanrılarıyla en iyi ihtimalle pamuk ipliğine bağlı bir ilişkisi var
+ama biz Druuge'ların kapı gibi bir sözleşmesi var!
+Belgemiz aynen şöyledir:
+İşbu sözleşmeyle Druuge'lar (bundan böyle `İbadet Edenler' olarak anılacaktır)
+her şeye kadir ve her şeyi bilen ilahi bir varlıkla
+(bundan böyle `Tanrı' veya `tanrı' olarak anılacaktır)
+her iki tarafın da yararına uzun vadeli bir ilişki kurmak istediğinden, taraflar aşağıdaki şartlara ve taahhütlere
+sonsuza dek uymayı kabul eder.
+İbadet Edenler, işbu belgeyle aşağıdakileri sadakatle ve ellerinden gelen en iyi şekilde
+yerine getireceklerini taahhüt eder:
+1. İbadet Edenler; dua, kurban ve büyük yapılar inşa etmek dahil ancak bunlarla sınırlı olmamak üzere
+Tanrı'ya düzenli ve samimi bir biçimde tazimde bulunacaktır.
+2. İbadet Edenler, inanmayanları (bundan böyle `Onlar' olarak anılacaktır) dine döndürmek için her türlü çabayı gösterecek
+ve söz konusu din değişikliğini tasdik eden imzalı belgeleri onlardan almayı ihmal etmeyecektir.
+3. İbadet Edenler, Tanrı'nın yazılı izni olmaksızın başka bir ilahla anlaşma yapmayacaktır.
+Yukarıda belirtilen ve usulüne uygun yerine getirilen ibadetlerin karşılığında Tanrı şunları sağlayacaktır:
+1. İbadet Edenlerin algıladığı gerçeklikte çok az değişiklikle veya hiç değişiklik olmaksızın varoluşun devamı.
+2. Kesin niteliği ve zamanlaması
+tamamen Tanrı'nın takdirine bırakılmak üzere en az 3 adet mucize (Mücbir Sebep).
+3. İbadet Edenler bir tür ölüm sonrası yaşamdan yararlanacaktır;
+bu yaşam, ölecekleri ana dek kendileri için tam ve mutlak bir gizem olarak kalacaktır.
+Aşağıda imzası bulunan bizler, yukarıda tanımlanan yükümlülüklerimizi yerine getireceğimize yemin ederiz.
+İmza, Druuge'lar.
+(Her yerde hazır ve nazır olan ve her şeyi bilen Tanrı'nın bu belgeyi varsayılan olarak imzaladığı kabul edilir.)
+
+#(SCAN_MAIDENS)	druuge-046.ogg
+Geminizde dişi Shofixti yaratıkları bulunduğu dikkatimizi çekti.
+Bu yaratıkları yapay olarak dölleyecek imkanlara sahibiz,
+bu da fırınlarımızda çalışacak melez bir canavar üretmemizi sağlayacaktır.
+O dişileri mutlaka almalıyız, Kaptan!
+Karşılığında size tam altı adet yıkıcı Mauler yıldız gemisi vermeye hazırız.
+
+#(SCAN_FRAGMENTS)	druuge-047.ogg
+Geminizde Mycon Derin Çocuğu yumurta kesesi parçaları bulunduğunu biliyoruz.
+Onları bize gıcır gıcır yeni bir Mauler yıldız gemisi karşılığında satmayı düşünür müsünüz?
+
+#(SCAN_DRUUGE_CASTER)	druuge-048.ogg
+Sensörlerimiz geminizde en güçlü HiperDalga Vericilerimizden birinin bulunduğunu gösteriyor.
+Korkmayın, Kaptan. O cihaz Burvixese uydusunda terk edilmişti
+ve yasalarımıza göre size aittir; ancak
+cihazı pek severiz ve takas yoluyla geri almak isteriz.
+Vericiyi bize verin, biz de size geminizin alabileceği kadar yakıt verelim.
+
+#(SCAN_ARILOU_SPAWNER)	druuge-049.ogg
+Elinizde bir Girdap Oluşturucu bulunduğunu görüyoruz.
+Bu basit cihaz karşılığında size üç Mauler yıldız gemisi vereceğiz
+ve hiçbir ek ücret almadan yakıt depolarınızı dolduracağız.
+
+#(ENOUGH_FRAGMENTS)	druuge-050.ogg
+Geminizde ilave Mycon Yumurta keseleri taradık
+ancak elimizde yeterli stok mevcut ve bu üründen daha fazla alım yapmayı düşünmüyoruz.
+
+#(READY_TO_BUY)	druuge-051.ogg
+Anlaşma yapmaya hazırız.
+
+#(READY_TO_SELL)	druuge-052.ogg
+Mükemmel! Başlayalım.
+Mevcut envanterimiz şunları içermektedir:
+
+#(BYE_FROM_TRADE_WORLD_1)	druuge-053.ogg
+Yakında yine gelin, Kaptan. Müşterimiz olmanız bizim için değerlidir.
+
+#(BYE_FROM_TRADE_WORLD_2)	druuge-054.ogg
+Bir dahaki sefere kadar, kaptan.
+
+#(NOT_ENOUGH_CREW)	druuge-055.ogg
+Maalesef, Kaptan, bu satın alımı yapacak kadar mürettebatınız yok.
+
+#(EXCHANGE_MADE)	druuge-056.ogg
+Üzerinde anlaşmaya varılan takas işbu an itibarıyla gerçekleştirilmiştir.
+
+#(OK_DONE_BUYING)	druuge-057.ogg
+Emin misiniz?... nasıl arzu ederseniz.
+
+#(OK_DONE_SELLING)	druuge-058.ogg
+Pekala.
+
+#(bye)
+Artık ayrılıyorum.
+
+#(want_to_sell)
+Eşya satmak istiyorum.
+
+#(want_to_buy)
+Satın alım yapmak istiyorum.
+
+#(buy_druuge_ship)
+Bir Druuge Mauler satın almak istiyorum.
+
+#(buy_fuel)
+Yakıta ihtiyacım var.
+
+#(buy_art_1)
+Wimbli'nin Üç Dişli Mızrağı'nı almalıyım.
+
+#(buy_art_2)
+Parlayan Çubuk'a ihtiyacım var.
+
+#(buy_rosy_sphere)
+Pembe Küre'yi edinmek istiyorum.
+
+#(done_buying)
+Şimdilik satın alacaklarım bu kadar.
+
+#(done_selling)
+Başka bir şey satmak istemiyorum.
+
+#(sell_maidens)
+Shofixti Kızlarını size satacağım.
+
+#(sell_caster)
+HiperDalga Vericisi'ni size satacağım.
+
+#(sell_fragments)
+Yumurta Kesesi parçalarını size satacağım.
+
+#(sell_spawner)
+Geçit Oluşturucu'yu size satacağım.
+
+#(BOUGHT_MAIDENS)	druuge-059.ogg
+Doğurgan genç Shofixti dişilerini satın alıyorum.
+
+#(BOUGHT_FRAGMENTS)	druuge-060.ogg
+Mycon Derin Çocuğu yumurta kesesi için yapılan anlaşmayı kabul ediyorum.
+
+#(BOUGHT_CASTER)	druuge-061.ogg
+HiperDalga Vericisi'ni satın alıyorum.
+
+#(YOU_GET)	druuge-062.ogg
+Karşılığında şunları alacaksınız: 
+
+#(YOU_ALSO_GET)	druuge-063.ogg
+Buna ek olarak, anlaştığımız gibi size şunları da vereceğiz: 
+
+#(BOUGHT_SPAWNER)	druuge-064.ogg
+Kuaziuzay Geçit Oluşturucu'yu alıyorum.
+
+#(SALVAGE_YOUR_SHIP_1)	druuge-065.ogg
+Geminizin silahsız ve refakatsiz olduğunu görüyorum.
+Bu nedenle, Druuge yasalarına göre geminiz sahipsiz enkaz sayılır ve kurtarma yasalarına tabidir.
+Geminizi tek parça halinde almayı tercih etsem de, korkarım beni onu hurda olarak satmaya zorlayacaksınız.
+
+#(SALVAGE_YOUR_SHIP_2)	druuge-066.ogg
+3429 sayılı Druuge Tüzüğü, A86 alt maddesi
+`Sahipsiz Yıldız Gemilerinin Tanımı' hükmüne dayanarak
+savunmasız teknenizi işbu beyanla kurtarılmış mülküm ilan ediyorum.
+Sizi zorla tahliye etmek zorunda kalmadan önce mekanı terk etmeniz için beş saniyeniz var
+Süreniz doldu!
+
+#(DEAL_FOR_STATED_SHIPS)	druuge-067.ogg
+üzerinde anlaşılan sayıda gemi.
+
+#(DEAL_FOR_LESS_SHIPS)	druuge-068.ogg
+başlangıçta teklif ettiğim gemi sayısından daha azı
+çünkü filonuzda tamamına yetecek yer yok!
+Sizin için talihsiz bir durum korkarım, ama sizi temin ederim ki tamamen yasal.
+
+#(DEAL_FOR_NO_SHIPS)	druuge-069.ogg
+filonuza eklenebilecek kadar gemi
+ve görev gücünüze yaptığım taramaya göre bu sayı sıfır.
+Sizin açınızdan ciddi bir hata kaptan, korkarım, ama Şirket için muazzam bir nimet.
+Böylesine karlı bir anlaşmayı cebime indirmişken, belki de günün geri kalanında izin yapmalıyım.
+
+#(FUEL0)	druuge-070.ogg
+Geminizin alabileceği kadar yakıt.
+Depolarınızı doldurmak için yakıt hatlarını şimdi bağlıyoruz.
+Hmm..
+
+#(FUEL1)
+ birim yakıt.
+
+#(HIDEOUS_DEAL)	druuge-071.ogg
+Eyvah! Mahvoldum! Dolu depolarımı son damlasına kadar emdiniz!
+Zalim Canavar! Şişkin Alçak! Masum boğazların celladı!
+Müdüre ne diyeceğim ben?! Eşime ne diyeceğim?!
+Kesinlikle fırınlara bakmakla görevlendirileceğim.
+Atom ateşlerinde yanacağım!
+Eyvaaah!
+
+#(BAD_DEAL)	druuge-072.ogg
+Bu sicilimde çok kötü görünecek, Kaptan. Beni derinden yaraladınız.
+Ticaret ortakları arasında, eşitler arasında bir anlayış olmasını beklemiştim
+ama HAYIR! Arkamı döndüğüm an o şişkin depolarınızı makul sınırların çok ötesinde doldurdunuz.
+Bugün sizden çok önemli bir ders aldım
+Asla unutmayacağım bir ders.
+
+#(FAIR_DEAL)	druuge-073.ogg
+Cihazınız karşılığında adil bir takas elde ettiniz, Kaptan.
+Belki de sizin açınızdan adilden bile fazlası.
+Bu takasla övünemeyeceğim ama en azından
+fırını besleyen ben olmayacağım.
+
+#(GOOD_DEAL)	druuge-074.ogg
+Aferin, Kaptan. Oldukça adil bir takas. İyi iş.
+(hi-hi-hi).
+
+#(FINE_DEAL)	druuge-075.ogg
+Ha-ha, evet! Evet! Evet! Evet! Evet! Evet!
+Harika bir anlaşma, Kaptan. Mükemmel bir pazarlık... benim için!
+Ho-ho-ho! Size geminizin alabileceği kadar yakıt teklif ettiğimde, elimdeki her damlayı kurutabilirdiniz.
+İşçilerim aktarıma başlarken avuçlarımdan soğuk terler süzülüyordu.
+Ve sonra bir anda bitti... ne kadar da çabuk! Ne kadar da muhteşem bir çabuklukla!
+En az üç kademe birden terfi edeceğim! Yeni bir ofis! Yan haklar paketi!
+Talih bugün yüzüme güldü!
+Buraya bir düzine boş depoyla gelmeyi akıl edemediğiniz için kendimi çok şanslı hissediyorum, Kaptan.
+Teşekkürler! Teşekkürler! Teşekkürler!
+
+#(OUT_TAKES) druuge-076.ogg
+Umarım devam oyunundaki rolüm için yapılacak sözleşme görüşmelerinin
+çok çetin geçeceğinin farkındasınızdır... evet, gerçekten çetin. Her şeyden önce
+telif gelirlerinden yüzde on pay, diyaloglarım üzerinde yaratıcı kontrol
+ve oyuncak lisanslarından dolgun bir hisse istiyorum.
+Ne!? Ne dediniz?! Devam oyunu tamamen BENİMLE mi ilgili olacak?
+Ne harika! Ne büyük onur! Basamakları tırmanmak için ne fırsat! Ta en tepeye,
+YAPIMCILIĞA!
+Lisans ücretleri hakkında söylediğim her şeyi unutun!
+Sadece sizinle çalışmak bile bir onurdur!
+
