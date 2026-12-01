@@ -38,6 +38,8 @@ Uydurma uzaylı kelimeleri, yıldız adları ve gemi sınıfı adları İngilizc
 
 `uqm-turkce.uqm` oyunun `content\packages` klasörüne, `mm-turkce.uqm` MegaMod'un `content\addons` klasörüne kopyalanır. İki paket de kendiliğinden yüklenir. Başlatma seçeneği ya da kısayol gerekmez.
 
+MegaMod'da ayrıca `megamod-exe-duzeltme.ps1` bir kez çalıştırılmalı. MegaMod 0.8.5'teki bir hata, Türkçe harfli gezegen raporlarında oyunu donduruyor; betik bunu düzeltir.
+
 Ayrıntılı anlatım: [KURULUM.md](KURULUM.md)
 
 ## Bilinen sınırlar
@@ -66,6 +68,7 @@ MegaMod paketinde iki klasör bulunur: `automods-sd` orijinal görüntü modunda
 ceviri/orijinal/   0.8.0 sürümünün Türkçe metinleri
 ceviri/megamod/    MegaMod sürümünün Türkçe metinleri
 araclar/           paketleri üreten betikler
+megamod-exe-duzeltme.ps1  MegaMod'un rapor donması hatasının düzeltmesi
 ekran-goruntuleri/ oyun içi ekran görüntüleri
 KURULUM.md         ayrıntılı kurulum
 DISCLAIMER.md      yasal durum
